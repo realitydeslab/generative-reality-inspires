@@ -973,7 +973,8 @@
    ],
    "timing": "offline",
    "access": [
-    "preview"
+    "product",
+    "api"
    ],
    "lenses": [
     "persistence",
@@ -981,8 +982,8 @@
     "perceptual-realism"
    ],
    "kind": "model",
-   "description": "World Labs' 'omni' world model, pretrained from scratch on text, images, video and 3D: from one to a few reference images and a hand-designed camera path it generates up to one minute of 1440p video, reconstructs real places from one to over a hundred photos, and outputs point clouds or Gaussian splats. Early access only as of October 2026; World Labs says it will power future versions of Marble.",
-   "description_zh": "World Labs 的“全模态”世界模型，从零开始在文本、图像、视频和三维数据上预训练：给定一到几张参考图和手工设计的镜头路径，可生成最长一分钟的 1440p 视频；能用一张到一百多张照片重建真实地点，并输出点云或高斯泼溅。截至 2026 年 10 月仅开放抢先体验；World Labs 表示它将驱动未来版本的 Marble。",
+   "description": "World Labs' 'omni' world model, pretrained from scratch on text, images, video and 3D: from one to a few reference images and a hand-designed camera path it generates up to one minute of 1440p video, reconstructs real places from one to over a hundred photos, and outputs point clouds or Gaussian splats. Released to everyone on 12 November 2026 with the tools Viewfinder, Chisel, Splats to Mesh and Relight and a developer API; World Labs says it powers Marble.",
+   "description_zh": "World Labs 的“全模态”世界模型，从零开始在文本、图像、视频和三维数据上预训练：给定一到几张参考图和手工设计的镜头路径，可生成最长一分钟的 1440p 视频；能用一张到一百多张照片重建真实地点，并输出点云或高斯泼溅。2026 年 11 月 12 日向所有人开放，附带 Viewfinder、Chisel、Splats to Mesh 和 Relight 等工具及开发者 API；World Labs 表示它驱动着 Marble。",
    "idea_en": "One model now spans imagined and real places: the more photos of a site you give it, the less it invents, which makes 'grounded versus imagined' a dial a study can set.",
    "idea_zh": "同一个模型既能想象也能重建：给它的现场照片越多，它编造的就越少，“真实与想象”的比例变成研究可以设定的一个旋钮。",
    "method": "A multimodal autoregressive diffusion transformer encodes every input image at a 3D position in a shared spatial context and generates new frames and depth maps conditioned on it with pixel-exact camera geometry; depth is fused into point clouds and completed into 3D Gaussian splats.",
@@ -993,7 +994,7 @@
     "sparse-view reconstruction",
     "bullet time",
     "real-to-sim",
-    "early access"
+    "World API"
    ],
    "date": "2026-09-01",
    "also": [

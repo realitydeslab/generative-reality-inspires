@@ -19516,5 +19516,907 @@
   "ok": true,
   "type": "image",
   "content_type": "image/jpeg"
+ },
+ "video:youtube:vclcTznkNjM": {
+  "url": "https://www.youtube.com/watch?v=vclcTznkNjM",
+  "ok": true,
+  "platform": "youtube",
+  "id": "vclcTznkNjM",
+  "title": "Agent joins a meeting: it listens, talks, and works at the same time | Higgs Realtime Duplex demo",
+  "author": "Boson AI ",
+  "thumbnail": "https://i.ytimg.com/vi/vclcTznkNjM/hqdefault.jpg"
+ },
+ "img:https://www.boson.ai/images/blog/higgs-realtime-duplex/cover-v2.png": {
+  "url": "https://www.boson.ai/images/blog/higgs-realtime-duplex/cover-v2.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "video:youtube:oItmrzDM9lk": {
+  "url": "https://www.youtube.com/watch?v=oItmrzDM9lk",
+  "ok": true,
+  "platform": "youtube",
+  "id": "oItmrzDM9lk",
+  "title": "Meet Live 3: Full-Duplex AI Voice Built for Real Conversations",
+  "author": "Fish Audio",
+  "thumbnail": "https://i.ytimg.com/vi/oItmrzDM9lk/hqdefault.jpg"
+ },
+ "img:https://public-platform.r2.fish.audio/media/blog-images/da9099ac575e4398b179d85bb24197a4": {
+  "url": "https://public-platform.r2.fish.audio/media/blog-images/da9099ac575e4398b179d85bb24197a4",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "video:youtube:bwZ82ef77Y8": {
+  "url": "https://www.youtube.com/watch?v=bwZ82ef77Y8",
+  "ok": true,
+  "platform": "youtube",
+  "id": "bwZ82ef77Y8",
+  "title": "Introducing Eleven Realtime: a simpler way to build natural voice agents",
+  "author": "ElevenLabs",
+  "thumbnail": "https://i.ytimg.com/vi/bwZ82ef77Y8/hqdefault.jpg"
+ },
+ "img:https://eleven-public-cdn.elevenlabs.io/payloadcms/dsoehvhxwtw-Open-Graph-Image.webp": {
+  "url": "https://eleven-public-cdn.elevenlabs.io/payloadcms/dsoehvhxwtw-Open-Graph-Image.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "video:youtube:O4662zuKj2A": {
+  "url": "https://www.youtube.com/watch?v=O4662zuKj2A",
+  "ok": true,
+  "platform": "youtube",
+  "id": "O4662zuKj2A",
+  "title": "Introducing SFX v3",
+  "author": "ElevenLabs",
+  "thumbnail": "https://i.ytimg.com/vi/O4662zuKj2A/hqdefault.jpg"
+ },
+ "img:https://eleven-public-cdn.elevenlabs.io/payloadcms/vemqqy7citb-OG%20Image%20SFX.webp": {
+  "url": "https://eleven-public-cdn.elevenlabs.io/payloadcms/vemqqy7citb-OG%20Image%20SFX.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "video:mp4:https://dalision.github.io/livefoley-page/static/videos/overview/livefoley_demo.mp4": {
+  "url": "https://dalision.github.io/livefoley-page/static/videos/overview/livefoley_demo.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://dalision.github.io/livefoley-page/static/videos/overview/livefoley_demo.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://dalision.github.io/livefoley-page/static/videos/overview/livefoley_demo_poster.jpg": {
+  "url": "https://dalision.github.io/livefoley-page/static/videos/overview/livefoley_demo_poster.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2611.05988": {
+  "arxiv": "2611.05988",
+  "ok": true,
+  "type": "arxiv",
+  "title": "LiveFoley: Dynamic Real-Time Video-to-Audio Generation for Immersive Interactive Worlds",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2611.05988"
+ },
+ "video:youtube:QebE-jVc0Ic": {
+  "url": "https://www.youtube.com/watch?v=QebE-jVc0Ic",
+  "ok": true,
+  "platform": "youtube",
+  "id": "QebE-jVc0Ic",
+  "title": "HeartMuLa: A Family of Open Sourced Music Foundation Models",
+  "author": "xyx",
+  "thumbnail": "https://i.ytimg.com/vi/QebE-jVc0Ic/hqdefault.jpg"
+ },
+ "img:https://heartmula.github.io/static/images/overview.png": {
+  "url": "https://heartmula.github.io/static/images/overview.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2601.10547": {
+  "arxiv": "2601.10547",
+  "ok": true,
+  "type": "arxiv",
+  "title": "HeartMuLa: A Family of Open Sourced Music Foundation Models",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2601.10547"
+ },
+ "video:youtube:XYa4RH1BwuY": {
+  "url": "https://www.youtube.com/watch?v=XYa4RH1BwuY",
+  "ok": true,
+  "platform": "youtube",
+  "id": "XYa4RH1BwuY",
+  "title": "Meet Emma, the First Nuance AI Persona",
+  "author": "Nuance Labs",
+  "thumbnail": "https://i.ytimg.com/vi/XYa4RH1BwuY/hqdefault.jpg"
+ },
+ "img:https://app.nuancelabs.ai/opengraph-image.png": {
+  "url": "https://app.nuancelabs.ai/opengraph-image.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "video:mp4:https://duo-v1.github.io/media/demo-final-03.mp4": {
+  "url": "https://duo-v1.github.io/media/demo-final-03.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://duo-v1.github.io/media/demo-final-03.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://jianchengpan.space/duov1-homepage/assets/hero-conversation.jpg": {
+  "url": "https://jianchengpan.space/duov1-homepage/assets/hero-conversation.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2611.15131": {
+  "arxiv": "2611.15131",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Duo: A Reciprocal World Model for Full-Duplex Interaction",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2611.15131"
+ },
+ "video:mp4:https://github.com/user-attachments/assets/8e8960ad-b68c-4f79-b560-13c4930d92cb": {
+  "url": "https://github.com/user-attachments/assets/8e8960ad-b68c-4f79-b560-13c4930d92cb",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://github.com/user-attachments/assets/8e8960ad-b68c-4f79-b560-13c4930d92cb",
+  "content_type": "video/mp4"
+ },
+ "img:https://kandinskyavatar.github.io/assets/architecture.png": {
+  "url": "https://kandinskyavatar.github.io/assets/architecture.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2610.19290": {
+  "arxiv": "2610.19290",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Kandinsky S2V 1.0: Audio-Driven Avatar Video Generation",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2610.19290"
+ },
+ "video:mp4:https://github.com/user-attachments/assets/4d2027de-49f2-433f-8c01-9345581640d5": {
+  "url": "https://github.com/user-attachments/assets/4d2027de-49f2-433f-8c01-9345581640d5",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://github.com/user-attachments/assets/4d2027de-49f2-433f-8c01-9345581640d5",
+  "content_type": "video/mp4"
+ },
+ "img:https://raw.githubusercontent.com/TaoLiveAIGC/TaoMate/main/assets/TaoMate_teaser.png": {
+  "url": "https://raw.githubusercontent.com/TaoLiveAIGC/TaoMate/main/assets/TaoMate_teaser.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2607.24359": {
+  "arxiv": "2607.24359",
+  "ok": true,
+  "type": "arxiv",
+  "title": "TaoMate: Anchor-Guided Memory Bridging Evolving and Reference States for Real-Time Audio-Video Digital Human Generation",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2607.24359"
+ },
+ "video:youtube:RaACHonOeow": {
+  "url": "https://www.youtube.com/watch?v=RaACHonOeow&t=2108s",
+  "ok": true,
+  "platform": "youtube",
+  "id": "RaACHonOeow",
+  "title": "ISMAR 2026   PS02 Crowd Interaction   Full Presentations",
+  "author": "Intl. Symposium on Mixed and Augmented Reality",
+  "thumbnail": "https://i.ytimg.com/vi/RaACHonOeow/hqdefault.jpg"
+ },
+ "doi:10.1109/tvcg.2026.3747472": {
+  "doi": "10.1109/tvcg.2026.3747472",
+  "ok": true,
+  "type": "doi",
+  "title": "Psychophysiological Effects of Violent and Non-Violent Crowd Behavior Simulation in Immersive and Non-Immersive Virtual Environments",
+  "year": 2026,
+  "venue": "IEEE Transactions on Visualization and Computer Graphics",
+  "url": "https://doi.org/10.1109/tvcg.2026.3747472"
+ },
+ "video:youtube:X4vMck8ITGM": {
+  "url": "https://www.youtube.com/watch?v=X4vMck8ITGM&t=10s",
+  "ok": true,
+  "platform": "youtube",
+  "id": "X4vMck8ITGM",
+  "title": "ISMAR 2026   PS06 Avatar Identity   Full Presentations",
+  "author": "Intl. Symposium on Mixed and Augmented Reality",
+  "thumbnail": "https://i.ytimg.com/vi/X4vMck8ITGM/hqdefault.jpg"
+ },
+ "doi:10.1109/tvcg.2026.3747541": {
+  "doi": "10.1109/tvcg.2026.3747541",
+  "ok": true,
+  "type": "doi",
+  "title": "The Impact of Point-Cloud Rendering on User Perceptions of Human- and AI-Controlled Avatar Embodiment",
+  "year": 2026,
+  "venue": "IEEE Transactions on Visualization and Computer Graphics",
+  "url": "https://doi.org/10.1109/tvcg.2026.3747541"
+ },
+ "video:youtube:YqwZVrYBsRU": {
+  "url": "https://www.youtube.com/watch?v=YqwZVrYBsRU&t=709s",
+  "ok": true,
+  "platform": "youtube",
+  "id": "YqwZVrYBsRU",
+  "title": "ISMAR 2026   PS38 Pedagogical Agents   Full Presentations",
+  "author": "Intl. Symposium on Mixed and Augmented Reality",
+  "thumbnail": "https://i.ytimg.com/vi/YqwZVrYBsRU/hqdefault.jpg"
+ },
+ "doi:10.1109/tvcg.2026.3747471": {
+  "doi": "10.1109/tvcg.2026.3747471",
+  "ok": true,
+  "type": "doi",
+  "title": "Transforming Lecture Videos into LLM-Enhanced Immersive Learning Experiences",
+  "year": 2026,
+  "venue": "IEEE Transactions on Visualization and Computer Graphics",
+  "url": "https://doi.org/10.1109/tvcg.2026.3747471"
+ },
+ "video:youtube:4Y9UrhSWMJk": {
+  "url": "https://www.youtube.com/watch?v=4Y9UrhSWMJk",
+  "ok": true,
+  "platform": "youtube",
+  "id": "4Y9UrhSWMJk",
+  "title": "Training Under Pressure: Designing and Evaluating a Multi-Stressor VR Environment... (Video Preview)",
+  "author": "ACM SIGCHI",
+  "thumbnail": "https://i.ytimg.com/vi/4Y9UrhSWMJk/hqdefault.jpg"
+ },
+ "doi:10.1145/3830398.3830711": {
+  "doi": "10.1145/3830398.3830711",
+  "ok": true,
+  "type": "doi",
+  "title": "Training Under Pressure: Designing and Evaluating a Multi-Stressor VR Environment for Public Speaking Training",
+  "year": 2026,
+  "venue": "Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology",
+  "url": "https://doi.org/10.1145/3830398.3830711"
+ },
+ "video:youtube:so8W0zQYMoo": {
+  "url": "https://www.youtube.com/watch?v=so8W0zQYMoo&t=10s",
+  "ok": true,
+  "platform": "youtube",
+  "id": "so8W0zQYMoo",
+  "title": "ISMAR 2026   PS33 Social Impact   Full Presentations",
+  "author": "Intl. Symposium on Mixed and Augmented Reality",
+  "thumbnail": "https://i.ytimg.com/vi/so8W0zQYMoo/hqdefault.jpg"
+ },
+ "img:https://arxiv.org/html/2610.30734v1/figures/figure01.png": {
+  "url": "https://arxiv.org/html/2610.30734v1/figures/figure01.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2610.30734": {
+  "arxiv": "2610.30734",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Do We Need to \"Be There\" to Say Goodbye? Comparing Participatory Agency and Spatial Presence Across Digital Farewell Formats",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2610.30734"
+ },
+ "img:https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs11896-026-09861-y/MediaObjects/11896_2026_9861_Fig1_HTML.png": {
+  "url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs11896-026-09861-y/MediaObjects/11896_2026_9861_Fig1_HTML.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "img:https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs11896-026-09861-y/MediaObjects/11896_2026_9861_Fig2_HTML.png": {
+  "url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs11896-026-09861-y/MediaObjects/11896_2026_9861_Fig2_HTML.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "doi:10.1007/s11896-026-09861-y": {
+  "doi": "10.1007/s11896-026-09861-y",
+  "ok": true,
+  "type": "doi",
+  "title": "Actions Speak Louder than Words: Pilot Testing a Virtual Reality Tool to Understand Burglar Co-Offender Decision-Making",
+  "year": 2026,
+  "venue": "Journal of Police and Criminal Psychology",
+  "url": "https://doi.org/10.1007/s11896-026-09861-y"
+ },
+ "img:https://media.springernature.com/lw685/springer-static/image/art%3A10.1057%2Fs41284-026-00574-9/MediaObjects/41284_2026_574_Fig1_HTML.png": {
+  "url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1057%2Fs41284-026-00574-9/MediaObjects/41284_2026_574_Fig1_HTML.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "doi:10.1057/s41284-026-00574-9": {
+  "doi": "10.1057/s41284-026-00574-9",
+  "ok": true,
+  "type": "doi",
+  "title": "Understanding situational fear of crime in context: a virtual reality interview approach to studying victimization avoidance strategies in nocturnal urban spaces",
+  "year": 2027,
+  "venue": "Security Journal",
+  "url": "https://doi.org/10.1057/s41284-026-00574-9"
+ },
+ "img:https://arxiv.org/html/2610.33191v1/figures/teaser_figure_beluga_1_comp.png": {
+  "url": "https://arxiv.org/html/2610.33191v1/figures/teaser_figure_beluga_1_comp.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "img:https://arxiv.org/html/2610.33191v1/figures/climatechat_experimenT_setup_comp.png": {
+  "url": "https://arxiv.org/html/2610.33191v1/figures/climatechat_experimenT_setup_comp.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2610.33191": {
+  "arxiv": "2610.33191",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Whale You Go Green? Immediate and Longitudinal Effects of Embodied Conversational AI Avatars on Sustainable Behavioral Tendencies and Pro-Environmental Attitudes",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2610.33191"
+ },
+ "img:https://arxiv.org/html/2610.23336v1/image2.png": {
+  "url": "https://arxiv.org/html/2610.23336v1/image2.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2610.23336": {
+  "arxiv": "2610.23336",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Wait for It: A Component-Level Analysis of Latency Feedback Mechanisms for LLM Agents in VR",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2610.23336"
+ },
+ "img:https://arxiv.org/html/2611.12529v1/figures/Screenshot_2026-08-23_012406.png": {
+  "url": "https://arxiv.org/html/2611.12529v1/figures/Screenshot_2026-08-23_012406.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "img:https://arxiv.org/html/2611.12529v1/figures/Group_30.png": {
+  "url": "https://arxiv.org/html/2611.12529v1/figures/Group_30.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2611.12529": {
+  "arxiv": "2611.12529",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Perceived Agency During Agent-Avatar Control Transitions in Virtual Reality",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2611.12529"
+ },
+ "arxiv:2610.32232": {
+  "arxiv": "2610.32232",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Virtual Placebo: a scoping review of control conditions in randomized controlled trials of psychological immersive virtual reality interventions",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2610.32232"
+ },
+ "doi:10.1186/s41077-026-00479-y": {
+  "doi": "10.1186/s41077-026-00479-y",
+  "ok": true,
+  "type": "doi",
+  "title": "The next frontier in healthcare simulation is human-AI teaming",
+  "year": 2026,
+  "venue": "Advances in Simulation",
+  "url": "https://doi.org/10.1186/s41077-026-00479-y"
+ },
+ "img:https://arxiv.org/html/2610.38825v1/Images/teaser.png": {
+  "url": "https://arxiv.org/html/2610.38825v1/Images/teaser.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2610.38825": {
+  "arxiv": "2610.38825",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Evaluating Visual Realism of AI-Generated Videos with Eye Tracking",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2610.38825"
+ },
+ "video:mp4:https://img.spaitial.ai/public/echo3-launch.mp4": {
+  "url": "https://img.spaitial.ai/public/echo3-launch.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://img.spaitial.ai/public/echo3-launch.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://spaitial.ai/echo3-wordmark-banner.jpg": {
+  "url": "https://spaitial.ai/echo3-wordmark-banner.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:mp4:https://storage.googleapis.com/nianticspatial-web-cdn/spatialplatform/uploads/7d35c6e9876e6b5ae11003d529117429bd71fde8.mp4": {
+  "url": "https://storage.googleapis.com/nianticspatial-web-cdn/spatialplatform/uploads/7d35c6e9876e6b5ae11003d529117429bd71fde8.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://storage.googleapis.com/nianticspatial-web-cdn/spatialplatform/uploads/7d35c6e9876e6b5ae11003d529117429bd71fde8.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://storage.googleapis.com/nianticspatial-web-cdn/spatialplatform/uploads/a8a9ac9692c329f7feb86ae3ba46afc5111f6675.png": {
+  "url": "https://storage.googleapis.com/nianticspatial-web-cdn/spatialplatform/uploads/a8a9ac9692c329f7feb86ae3ba46afc5111f6675.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "video:youtube:pvUy69I_Xuk": {
+  "url": "https://www.youtube.com/watch?v=pvUy69I_Xuk",
+  "ok": true,
+  "platform": "youtube",
+  "id": "pvUy69I_Xuk",
+  "title": "What's New in Blender 5.3! Official Overview",
+  "author": "Blender",
+  "thumbnail": "https://i.ytimg.com/vi/pvUy69I_Xuk/hqdefault.jpg"
+ },
+ "video:youtube:V88H3VgCp4g": {
+  "url": "https://www.youtube.com/watch?v=V88H3VgCp4g",
+  "ok": true,
+  "platform": "youtube",
+  "id": "V88H3VgCp4g",
+  "title": "Gaussian Splats Coming to Fortnite, Nike Shoots in 4D | Gaussian Splatting News",
+  "author": "Radiance Fields (Gaussian Splatting, NeRF, & More)",
+  "thumbnail": "https://i.ytimg.com/vi/V88H3VgCp4g/hqdefault.jpg"
+ },
+ "img:https://framerusercontent.com/images/jJd1vGrfMFpERFa4aXKcCtEhJA.png?width=1920&height=1080": {
+  "url": "https://framerusercontent.com/images/jJd1vGrfMFpERFa4aXKcCtEhJA.png?width=1920&height=1080",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/avif"
+ },
+ "video:mp4:https://speridlabs.com/assets/research/idol/reel.mp4": {
+  "url": "https://speridlabs.com/assets/research/idol/reel.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://speridlabs.com/assets/research/idol/reel.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://speridlabs.com/og?path=/research/idol": {
+  "url": "https://speridlabs.com/og?path=/research/idol",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:TQl_SOP5d0o": {
+  "url": "https://www.youtube.com/watch?v=TQl_SOP5d0o",
+  "ok": true,
+  "platform": "youtube",
+  "id": "TQl_SOP5d0o",
+  "title": "Meshy N1 Texture: Clean, Fast Texturing for Stylized Game Assets",
+  "author": "MeshyAI",
+  "thumbnail": "https://i.ytimg.com/vi/TQl_SOP5d0o/hqdefault.jpg"
+ },
+ "img:https://cdn.meshy.ai/landing-assets/blog/meshy-n1-texture/native-texture-cover.webp": {
+  "url": "https://cdn.meshy.ai/landing-assets/blog/meshy-n1-texture/native-texture-cover.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "img:https://raw.githubusercontent.com/zju3dv/SplatAnything/main/assets/readme/demo.gif": {
+  "url": "https://raw.githubusercontent.com/zju3dv/SplatAnything/main/assets/readme/demo.gif",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/gif"
+ },
+ "img:https://zju3dv.github.io/SplatAnything/images/method/pipeline_1.jpg": {
+  "url": "https://zju3dv.github.io/SplatAnything/images/method/pipeline_1.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2611.08264": {
+  "arxiv": "2611.08264",
+  "ok": true,
+  "type": "arxiv",
+  "title": "SplatAnything: Gaussian Spacing Normalization for Feed-forward 3DGS across Arbitrary Scenes",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2611.08264"
+ },
+ "video:mp4:https://cvlab-kaist.github.io/L3G-World/assets/teaser/teaser_v6.mp4": {
+  "url": "https://cvlab-kaist.github.io/L3G-World/assets/teaser/teaser_v6.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://cvlab-kaist.github.io/L3G-World/assets/teaser/teaser_v6.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://raw.githubusercontent.com/cvlab-kaist/L3G-World/main/assets/teaser.png": {
+  "url": "https://raw.githubusercontent.com/cvlab-kaist/L3G-World/main/assets/teaser.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2610.40614": {
+  "arxiv": "2610.40614",
+  "ok": true,
+  "type": "arxiv",
+  "title": "L3G-World: Real-Time Infinite World Generation with Latent 3D Gaussian Memory",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2610.40614"
+ },
+ "video:mp4:https://dy-craft.github.io/teaser/dycraft_teaser.mp4": {
+  "url": "https://dy-craft.github.io/teaser/dycraft_teaser.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://dy-craft.github.io/teaser/dycraft_teaser.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://dy-craft.github.io/teaser/dycraft_teaser.jpg": {
+  "url": "https://dy-craft.github.io/teaser/dycraft_teaser.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2610.40754": {
+  "arxiv": "2610.40754",
+  "ok": true,
+  "type": "arxiv",
+  "title": "DyCraft: An Agentic System for Long-Horizon 4D Scene Generation",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2610.40754"
+ },
+ "video:youtube:J6y5l2E6qjA": {
+  "url": "https://www.youtube.com/watch?v=J6y5l2E6qjA",
+  "ok": true,
+  "platform": "youtube",
+  "id": "J6y5l2E6qjA",
+  "title": "Trace Anything: Representing Any Video in 4D via Trajectory Fields",
+  "author": "Xinhang Liu",
+  "thumbnail": "https://i.ytimg.com/vi/J6y5l2E6qjA/hqdefault.jpg"
+ },
+ "img:https://trace-anything.github.io/static/images/teaser.png": {
+  "url": "https://trace-anything.github.io/static/images/teaser.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2510.13802": {
+  "arxiv": "2510.13802",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Trace Anything: Representing Any Video in 4D via Trajectory Fields",
+  "year": 2025,
+  "url": "https://arxiv.org/abs/2510.13802"
+ },
+ "video:youtube:0gRww2VjHWU": {
+  "url": "https://www.youtube.com/watch?v=0gRww2VjHWU",
+  "ok": true,
+  "platform": "youtube",
+  "id": "0gRww2VjHWU",
+  "title": "Fabula Rasa | Official Trailer",
+  "author": "ARVORE",
+  "thumbnail": "https://i.ytimg.com/vi/0gRww2VjHWU/hqdefault.jpg"
+ },
+ "img:https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/size/w1200/2026/10/fabula-rasa-header.png": {
+  "url": "https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/size/w1200/2026/10/fabula-rasa-header.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "video:youtube:-R2ftjEOSX0": {
+  "url": "https://www.youtube.com/watch?v=-R2ftjEOSX0",
+  "ok": true,
+  "platform": "youtube",
+  "id": "-R2ftjEOSX0",
+  "title": "Introducing Pika H3 Flex | Built for Professional Iteration",
+  "author": "Pika Labs",
+  "thumbnail": "https://i.ytimg.com/vi/-R2ftjEOSX0/hqdefault.jpg"
+ },
+ "img:https://pika.art/marketing/h3-flex/opengraph.jpg": {
+  "url": "https://pika.art/marketing/h3-flex/opengraph.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:mp4:https://huggingface.co/Viggle/Viggle-Remake/resolve/main/examples/media/lala-land.mp4": {
+  "url": "https://huggingface.co/Viggle/Viggle-Remake/resolve/main/examples/media/lala-land.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://huggingface.co/Viggle/Viggle-Remake/resolve/main/examples/media/lala-land.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Viggle/Viggle-Remake.png": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Viggle/Viggle-Remake.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "video:mp4:https://static.bach.art/offical/images/video-rebirth/landing/hyperflow-flash/media/real-time-generation.mp4": {
+  "url": "https://static.bach.art/offical/images/video-rebirth/landing/hyperflow-flash/media/real-time-generation.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://static.bach.art/offical/images/video-rebirth/landing/hyperflow-flash/media/real-time-generation.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://static.bach.art/offical/images/video-rebirth/landing/hyperflow-flash/x-share.jpg": {
+  "url": "https://static.bach.art/offical/images/video-rebirth/landing/hyperflow-flash/x-share.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:mp4:https://sjtu-deng-lab.github.io/WaveForcing/static/videos/demo/wf10-p003.mp4": {
+  "url": "https://sjtu-deng-lab.github.io/WaveForcing/static/videos/demo/wf10-p003.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://sjtu-deng-lab.github.io/WaveForcing/static/videos/demo/wf10-p003.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://sjtu-deng-lab.github.io/WaveForcing/static/images/paper/qual_reading.jpg": {
+  "url": "https://sjtu-deng-lab.github.io/WaveForcing/static/images/paper/qual_reading.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2611.00859": {
+  "arxiv": "2611.00859",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Wave Forcing: Towards Speed-of-Light Streaming Video Generation",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2611.00859"
+ },
+ "video:mp4:https://multi-shot-edit.github.io/asset/media/hero/man-child-subway-quad.mp4": {
+  "url": "https://multi-shot-edit.github.io/asset/media/hero/man-child-subway-quad.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://multi-shot-edit.github.io/asset/media/hero/man-child-subway-quad.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://multi-shot-edit.github.io/asset/media/intro/feature-2-edit.jpg": {
+  "url": "https://multi-shot-edit.github.io/asset/media/intro/feature-2-edit.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2611.02737": {
+  "arxiv": "2611.02737",
+  "ok": true,
+  "type": "arxiv",
+  "title": "MoviEdit: Long-form Multi-Shot Video Editing Made Easy",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2611.02737"
+ },
+ "video:mp4:https://bytedance.github.io/Video-As-Prompt/videos/application/same_ref_img_diff_ref_video_multi_kind/ours/vidu_hitchcock_zoom--man-19--man-1007.mp4": {
+  "url": "https://bytedance.github.io/Video-As-Prompt/videos/application/same_ref_img_diff_ref_video_multi_kind/ours/vidu_hitchcock_zoom--man-19--man-1007.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://bytedance.github.io/Video-As-Prompt/videos/application/same_ref_img_diff_ref_video_multi_kind/ours/vidu_hitchcock_zoom--man-19--man-1007.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://bytedance.github.io/Video-As-Prompt/method.png": {
+  "url": "https://bytedance.github.io/Video-As-Prompt/method.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2510.20888": {
+  "arxiv": "2510.20888",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Video-As-Prompt: Unified Semantic Control for Video Generation",
+  "year": 2025,
+  "url": "https://arxiv.org/abs/2510.20888"
+ },
+ "video:mp4:https://huggingface.co/IFM/PAN2-TEST/resolve/main/assets/video.mp4": {
+  "url": "https://huggingface.co/IFM/PAN2-TEST/resolve/main/assets/video.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://huggingface.co/IFM/PAN2-TEST/resolve/main/assets/video.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://huggingface.co/IFM/PAN2/resolve/main/assets/report/architecture.png": {
+  "url": "https://huggingface.co/IFM/PAN2/resolve/main/assets/report/architecture.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "video:youtube:m0LlkSEbAnI": {
+  "url": "https://www.youtube.com/watch?v=m0LlkSEbAnI",
+  "ok": true,
+  "platform": "youtube",
+  "id": "m0LlkSEbAnI",
+  "title": "Frameboy - Atlas in Real-Time",
+  "author": "World Labs",
+  "thumbnail": "https://i.ytimg.com/vi/m0LlkSEbAnI/hqdefault.jpg"
+ },
+ "img:https://www.worldlabs.ai/images/blog/atlas-realtime-frameboy-daydream.jpg": {
+  "url": "https://www.worldlabs.ai/images/blog/atlas-realtime-frameboy-daydream.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:mp4:https://xiaomiautoworldmodel.github.io/CausalWorldModel/media/m24.mp4": {
+  "url": "https://xiaomiautoworldmodel.github.io/CausalWorldModel/media/m24.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://xiaomiautoworldmodel.github.io/CausalWorldModel/media/m24.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://xiaomiautoworldmodel.github.io/CausalWorldModel/figures/arch.jpg": {
+  "url": "https://xiaomiautoworldmodel.github.io/CausalWorldModel/figures/arch.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2611.01677": {
+  "arxiv": "2611.01677",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Xiaomi Auto World Model 2.0: Causal World Models for Real-World Driving and Embodied Intelligence",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2611.01677"
+ },
+ "video:mp4:https://flowequivariantworldmodels.github.io/static/videos/planning_rollouts/flowm_planning_rollout.mp4": {
+  "url": "https://flowequivariantworldmodels.github.io/static/videos/planning_rollouts/flowm_planning_rollout.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://flowequivariantworldmodels.github.io/static/videos/planning_rollouts/flowm_planning_rollout.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://flowequivariantworldmodels.github.io/static/images/flowm_planning_final.png": {
+  "url": "https://flowequivariantworldmodels.github.io/static/images/flowm_planning_final.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2601.01075": {
+  "arxiv": "2601.01075",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Flow Equivariant World Models: Structured Memory for Dynamic Environments",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2601.01075"
+ },
+ "video:youtube:1M1WbQZnLvA": {
+  "url": "https://www.youtube.com/watch?v=1M1WbQZnLvA",
+  "ok": true,
+  "platform": "youtube",
+  "id": "1M1WbQZnLvA",
+  "title": "🚀 AGIBOT Genie Sim 3.0: First LLM-Driven Open-Source Simulation Platform for Embodied AI @ CES 2026",
+  "author": "AGIBOT",
+  "thumbnail": "https://i.ytimg.com/vi/1M1WbQZnLvA/hqdefault.jpg"
+ },
+ "img:https://raw.githubusercontent.com/AgibotTech/genie_sim/main/docs/banner.webp": {
+  "url": "https://raw.githubusercontent.com/AgibotTech/genie_sim/main/docs/banner.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "arxiv:2601.02078": {
+  "arxiv": "2601.02078",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Genie Sim 3.0 : A High-Fidelity Comprehensive Simulation Platform for Humanoid Robot",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2601.02078"
+ },
+ "ytmax:vclcTznkNjM": {
+  "url": "https://i.ytimg.com/vi/vclcTznkNjM/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:oItmrzDM9lk": {
+  "url": "https://i.ytimg.com/vi/oItmrzDM9lk/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:bwZ82ef77Y8": {
+  "url": "https://i.ytimg.com/vi/bwZ82ef77Y8/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:O4662zuKj2A": {
+  "url": "https://i.ytimg.com/vi/O4662zuKj2A/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:QebE-jVc0Ic": {
+  "url": "https://i.ytimg.com/vi/QebE-jVc0Ic/maxresdefault.jpg",
+  "ok": false,
+  "type": "image",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ "ytmax:XYa4RH1BwuY": {
+  "url": "https://i.ytimg.com/vi/XYa4RH1BwuY/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:RaACHonOeow": {
+  "url": "https://i.ytimg.com/vi/RaACHonOeow/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:X4vMck8ITGM": {
+  "url": "https://i.ytimg.com/vi/X4vMck8ITGM/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:YqwZVrYBsRU": {
+  "url": "https://i.ytimg.com/vi/YqwZVrYBsRU/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:4Y9UrhSWMJk": {
+  "url": "https://i.ytimg.com/vi/4Y9UrhSWMJk/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:so8W0zQYMoo": {
+  "url": "https://i.ytimg.com/vi/so8W0zQYMoo/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:pvUy69I_Xuk": {
+  "url": "https://i.ytimg.com/vi/pvUy69I_Xuk/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:V88H3VgCp4g": {
+  "url": "https://i.ytimg.com/vi/V88H3VgCp4g/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:TQl_SOP5d0o": {
+  "url": "https://i.ytimg.com/vi/TQl_SOP5d0o/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:J6y5l2E6qjA": {
+  "url": "https://i.ytimg.com/vi/J6y5l2E6qjA/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:0gRww2VjHWU": {
+  "url": "https://i.ytimg.com/vi/0gRww2VjHWU/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:-R2ftjEOSX0": {
+  "url": "https://i.ytimg.com/vi/-R2ftjEOSX0/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:m0LlkSEbAnI": {
+  "url": "https://i.ytimg.com/vi/m0LlkSEbAnI/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:1M1WbQZnLvA": {
+  "url": "https://i.ytimg.com/vi/1M1WbQZnLvA/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:pp6IjKgorGc": {
+  "url": "https://www.youtube.com/watch?v=pp6IjKgorGc&t=10s",
+  "ok": true,
+  "platform": "youtube",
+  "id": "pp6IjKgorGc",
+  "title": "ISMAR 2026   PS19 Embodied Agents   Full Presentations",
+  "author": "Intl. Symposium on Mixed and Augmented Reality",
+  "thumbnail": "https://i.ytimg.com/vi/pp6IjKgorGc/hqdefault.jpg"
+ },
+ "ytmax:pp6IjKgorGc": {
+  "url": "https://i.ytimg.com/vi/pp6IjKgorGc/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
  }
 }

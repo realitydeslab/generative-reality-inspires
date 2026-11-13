@@ -1,0 +1,24 @@
+{
+ "batch": "add-behavioral-2026-11",
+ "orgs": [
+  {
+   "id": "advances-in-simulation",
+   "name": "Advances in Simulation",
+   "type": "journal",
+   "themes": [
+    "training",
+    "behavioral-research"
+   ],
+   "fields": [
+    "behavioral"
+   ],
+   "description": "Open-access journal of the Society in Europe for Simulation Applied to Medicine (SESAM) on simulation-based education and research in healthcare, including AI-driven patients and teammates.",
+   "description_zh": "欧洲医学模拟应用学会（SESAM）主办的开放获取期刊，关注医疗领域基于模拟的教育与研究，包括 AI 驱动的模拟病人与团队成员。",
+   "known_for": [
+    "The next frontier in healthcare simulation is human-AI teaming (2026)"
+   ],
+   "url": "https://advancesinsimulation.biomedcentral.com/",
+   "found_via": "https://doi.org/10.1186/s41077-026-00479-y"
+  }
+ ]
+}

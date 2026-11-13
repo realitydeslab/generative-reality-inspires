@@ -1,0 +1,1080 @@
+{
+ "batch": "behavioral-2026-11",
+ "creators": [
+  {
+   "id": "massimiliano-pascoli",
+   "name": "Massimiliano Pascoli",
+   "kind": "person",
+   "role": "Researcher at the HCI Lab, University of Udine",
+   "bio": "First author, with Fabio Buttussi and Luca Chittaro, of an ISMAR 2026 study of violent crowd simulation in immersive and desktop virtual environments.",
+   "why": "Measures what immersion adds when a violent public incident is staged virtually: self-report alone does not show it, physiology does.",
+   "disciplines": [
+    "hci",
+    "behavioral"
+   ],
+   "role_zh": "乌迪内大学人机交互实验室研究者",
+   "bio_zh": "与 Fabio Buttussi、Luca Chittaro 合作，ISMAR 2026 一项关于沉浸式与桌面虚拟环境中暴力人群模拟的研究的第一作者。",
+   "why_zh": "测量在虚拟环境中呈现公共暴力事件时沉浸感带来了什么：仅靠自我报告看不出差别，生理指标才能看出。",
+   "based": "Udine, Italy",
+   "based_zh": "意大利乌迪内",
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "tianyu-song-tum",
+   "name": "Tianyu Song",
+   "kind": "person",
+   "role": "Researcher at the Chair for Computer Aided Medical Procedures, Technical University of Munich",
+   "bio": "First author, with Nassir Navab's group, of an ISMAR 2026 study comparing point-cloud and mesh rendering for human- and AI-controlled avatars.",
+   "why": "Shows that a rendering style can hide the motion artefacts of AI-driven virtual humans and narrow the plausibility gap to human-controlled ones.",
+   "disciplines": [
+    "hci",
+    "graphics"
+   ],
+   "role_zh": "慕尼黑工业大学计算机辅助医疗程序研究所研究者",
+   "bio_zh": "与 Nassir Navab 团队合作，ISMAR 2026 一项比较点云与网格渲染下人控与 AI 驱动虚拟化身的研究的第一作者。",
+   "why_zh": "表明渲染风格可以掩盖 AI 驱动虚拟人的动作瑕疵，缩小它与人控化身之间的似真性差距。",
+   "based": "Munich, Germany",
+   "based_zh": "德国慕尼黑",
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "angela-jimenez-purdue",
+   "name": "Angela L. Jimenez",
+   "kind": "person",
+   "role": "Researcher in Christos Mousas's Virtual Reality Lab, Purdue University",
+   "bio": "First author of an ISMAR 2026 workflow and study that turns recorded lecture videos into VR lectures with an LLM-driven pedagogical agent.",
+   "why": "Tests whether converting existing media into an interactive immersive situation changes learning, not just engagement.",
+   "disciplines": [
+    "hci"
+   ],
+   "role_zh": "普渡大学 Christos Mousas 虚拟现实实验室研究者",
+   "bio_zh": "ISMAR 2026 一项工作的第一作者：把录制的讲座视频转换为带大语言模型教学智能体的 VR 讲座，并开展对比研究。",
+   "why_zh": "检验把现有媒体转换为可交互的沉浸式情境，是否改变的不只是投入度，还有学习效果。",
+   "based": "West Lafayette, IN, USA",
+   "based_zh": "美国印第安纳州西拉法叶",
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "zhiyuan-wei",
+   "name": "Zhiyuan (Terry) Wei",
+   "kind": "person",
+   "role": "HCI researcher working with Lei Zhang on VR training",
+   "bio": "First author of the UIST 2026 paper on a multi-stressor VR public-speaking trainer that combines audience behaviour, crowd size and AI-generated questions.",
+   "why": "Treats generated interruptions as one calibrated stressor among several, the design move stress-inoculation training needs.",
+   "disciplines": [
+    "hci"
+   ],
+   "role_zh": "与 Lei Zhang 合作研究 VR 训练的人机交互研究者",
+   "bio_zh": "UIST 2026 论文第一作者，该系统把观众行为、人群规模与 AI 生成的提问结合为多重压力源的 VR 演讲训练环境。",
+   "why_zh": "把生成的打断作为多个可校准压力源之一，这正是压力接种式训练所需要的设计思路。",
+   "based": "USA",
+   "based_zh": "美国",
+   "links": {},
+   "connected_to": [
+    "lei-zhang"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "chan-in-sio",
+   "name": "Chan In Sio",
+   "kind": "person",
+   "role": "Researcher at The Hong Kong Polytechnic University",
+   "bio": "First author, with Lik-Hang Lee, of an ISMAR 2026 study comparing messaging, web-memorial and VR-ritual farewells for a digital pet.",
+   "why": "Separates participatory agency from spatial presence, two ingredients that VR studies usually bundle together.",
+   "disciplines": [
+    "hci",
+    "behavioral"
+   ],
+   "role_zh": "香港理工大学研究者",
+   "bio_zh": "与 Lik-Hang Lee 合作，ISMAR 2026 一项比较消息、网页纪念与 VR 仪式三种数字宠物告别方式的研究的第一作者。",
+   "why_zh": "把参与式能动性与空间临场感分开考察，而 VR 研究通常把两者捆绑在一起。",
+   "based": "Hong Kong, China",
+   "based_zh": "中国香港",
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "iris-van-sintemaartensdijk",
+   "name": "Iris van Sintemaartensdijk",
+   "kind": "person",
+   "role": "Criminologist and psychologist, University of Twente",
+   "bio": "Researcher on burglar decision-making in virtual reality; her earlier work put experienced burglars into a virtual neighbourhood to test guardianship cues.",
+   "why": "Extends the virtual-burglary paradigm from lone offenders to co-offending pairs who talk and act together in one virtual house.",
+   "disciplines": [
+    "social-science",
+    "behavioral"
+   ],
+   "role_zh": "特温特大学犯罪学与心理学研究者",
+   "bio_zh": "研究虚拟现实中入室盗窃者的决策；此前的工作让有经验的入室盗窃者进入虚拟街区，检验监护线索的作用。",
+   "why_zh": "把虚拟入室盗窃范式从单个犯罪者扩展到在同一虚拟房屋中交谈并共同行动的共犯二人组。",
+   "based": "Enschede, Netherlands",
+   "based_zh": "荷兰恩斯赫德",
+   "links": {},
+   "connected_to": [
+    "jean-louis-van-gelder"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "edoardo-cocco",
+   "name": "Edoardo Cocco",
+   "kind": "person",
+   "role": "Researcher at the School of Criminal Justice, University of Lausanne",
+   "bio": "Studies fear of crime with a LiDAR-based VR replica of night-time Lausanne and retrospective think-aloud interviews.",
+   "why": "Uses replay of one's own VR walk to surface avoidance behaviour that surveys and memory miss.",
+   "disciplines": [
+    "social-science"
+   ],
+   "role_zh": "洛桑大学刑事司法学院研究者",
+   "bio_zh": "借助基于激光雷达扫描的洛桑夜间 VR 复制城区与回顾性出声思维访谈，研究犯罪恐惧。",
+   "why_zh": "通过回放参与者自己的 VR 行走过程，揭示问卷与回忆捕捉不到的回避行为。",
+   "based": "Lausanne, Switzerland",
+   "based_zh": "瑞士洛桑",
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "rachel-poonsiriwong",
+   "name": "Rachel Poonsiriwong",
+   "kind": "person",
+   "role": "Researcher at the MIT Media Lab",
+   "bio": "First author, with Pat Pataranutaporn, of a large randomized experiment on embodied conversational AI avatars and pro-environmental choices.",
+   "why": "Runs the kind of large, longitudinal, controlled test of generated characters that behavioral claims need.",
+   "disciplines": [
+    "hci",
+    "behavioral"
+   ],
+   "role_zh": "MIT 媒体实验室研究者",
+   "bio_zh": "与 Pat Pataranutaporn 合作，一项关于具身对话 AI 化身与环保选择的大规模随机实验的第一作者。",
+   "why_zh": "对生成角色开展了行为学结论所需要的大样本、纵向、受控检验。",
+   "based": "Cambridge, MA, USA",
+   "based_zh": "美国马萨诸塞州剑桥",
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "pratham-arora",
+   "name": "Pratham Arora",
+   "kind": "person",
+   "role": "Researcher at the Human Technology Interaction Lab, Plaksha University",
+   "bio": "First author of a 2026 VR study isolating which kinds of waiting feedback work best while an LLM agent composes its reply.",
+   "why": "Turns LLM latency, the main weakness of conversational virtual humans, into a design variable with measured effects.",
+   "disciplines": [
+    "hci"
+   ],
+   "role_zh": "Plaksha 大学人机技术交互实验室研究者",
+   "bio_zh": "2026 年一项 VR 研究的第一作者，该研究分离比较了大语言模型智能体生成回复时哪种等待反馈最有效。",
+   "why_zh": "把大语言模型延迟这一对话虚拟人的主要短板，变成效果可测的设计变量。",
+   "based": "Mohali, India",
+   "based_zh": "印度莫哈里",
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "jingyi-zhang-ucl",
+   "name": "Jingyi Zhang",
+   "kind": "person",
+   "role": "Researcher in virtual environments at University College London",
+   "bio": "First author, with Anthony Steed, of a 2026 VR study on what happens to perceived agency when control of a virtual human switches between a person and a program.",
+   "why": "Brings the classic agent-versus-avatar question to hybrid systems where an LLM and a human operator take turns behind the same face.",
+   "disciplines": [
+    "hci",
+    "behavioral"
+   ],
+   "role_zh": "伦敦大学学院虚拟环境研究者",
+   "bio_zh": "与 Anthony Steed 合作，2026 年一项 VR 研究的第一作者，考察虚拟人的控制权在人与程序之间切换时，感知能动性会如何变化。",
+   "why_zh": "把经典的“智能体还是化身”问题带到混合系统中：同一张脸背后由大语言模型和人类操作员轮流控制。",
+   "based": "London, UK",
+   "based_zh": "英国伦敦",
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "madis-vasser",
+   "name": "Madis Vasser",
+   "kind": "person",
+   "role": "Researcher at the University of Tartu",
+   "bio": "Builds VR tools for psychology and, with Jaan Aru, reviews how immersive VR interventions are tested.",
+   "why": "Argues that VR trials need an immersive placebo, or device effects will be credited to content.",
+   "disciplines": [
+    "behavioral"
+   ],
+   "role_zh": "塔尔图大学研究者",
+   "bio_zh": "为心理学研究开发 VR 工具，并与 Jaan Aru 合作评述沉浸式 VR 干预的检验方式。",
+   "why_zh": "主张 VR 试验需要沉浸式安慰剂对照，否则设备本身的效应会被误记在内容头上。",
+   "based": "Tartu, Estonia",
+   "based_zh": "爱沙尼亚塔尔图",
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "sonia-jawaid-shaikh",
+   "name": "Sonia Jawaid Shaikh",
+   "kind": "person",
+   "role": "Researcher on human-AI teaming and healthcare simulation",
+   "bio": "First author, with simulation educator Walter Eppich, of a 2026 Advances in Simulation perspective on human-AI teaming.",
+   "why": "Sets an agenda for simulation in which AI agents are team members inside the scenario, not tools behind it.",
+   "disciplines": [
+    "medicine",
+    "behavioral"
+   ],
+   "role_zh": "研究人机协作团队与医疗模拟的学者",
+   "bio_zh": "与模拟教育学者 Walter Eppich 合作，2026 年 Advances in Simulation 一篇关于人机协作团队的观点文章的第一作者。",
+   "why_zh": "为模拟训练提出议程：AI 智能体是情境中的团队成员，而不是情境背后的工具。",
+   "based": "Dublin, Ireland",
+   "based_zh": "爱尔兰都柏林",
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "danqing-shi",
+   "name": "Danqing Shi",
+   "kind": "person",
+   "role": "Researcher at Lund University (with the University of Cambridge)",
+   "bio": "First author of a 2026 eye-tracking study of how people judge the realism of AI-generated video.",
+   "why": "Adds an implicit, behavioural measure of perceptual realism to the ratings that video-model evaluation relies on.",
+   "disciplines": [
+    "hci",
+    "behavioral"
+   ],
+   "role_zh": "隆德大学研究者（与剑桥大学合作）",
+   "bio_zh": "2026 年一项关于人们如何判断 AI 生成视频真实感的眼动研究的第一作者。",
+   "why_zh": "在视频模型评估依赖的主观评分之外，补充了一种隐性的、行为层面的感知真实感测量。",
+   "based": "Lund, Sweden",
+   "based_zh": "瑞典隆德",
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  }
+ ],
+ "works": [
+  {
+   "id": "massimiliano-pascoli--violent-crowd-vr",
+   "creator_ids": [
+    "massimiliano-pascoli"
+   ],
+   "title": "Psychophysiological Effects of Violent and Non-Violent Crowd Behavior Simulation in Immersive and Non-Immersive Virtual Environments",
+   "date": "2026-10-07",
+   "sub": "social-psych",
+   "modalities": [
+    "vr-scenario",
+    "behavior"
+   ],
+   "inputs": [
+    "body"
+   ],
+   "timing": "scripted",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "situational-reach",
+    "perceptual-realism"
+   ],
+   "kind": "study",
+   "description": "Participants sat as bystanders in a virtual replica of Udine train station while the crowd around them either went about its business or broke into fights, ending with an agent briefly attacking the participant. With 74 participants split between a Quest Pro headset and a desktop screen, violence lowered valence, presence and crowd plausibility in both, but only the headset group showed HRV changes and higher involvement.",
+   "description_zh": "参与者以旁观者身份坐在乌迪内火车站的虚拟复制场景中，周围人群要么照常活动，要么爆发斗殴，最后还有一个智能体短暂攻击参与者。74 名参与者分为 Quest Pro 头显组与桌面屏幕组：两组中暴力都降低了情绪效价、临场感与人群似真性，但只有头显组出现了心率变异性变化和更高的投入感。",
+   "idea_en": "Self-report can look the same on a screen and in a headset; the body is where immersion shows its difference, so physiological measures belong in any test of a generated threat scenario.",
+   "idea_zh": "屏幕与头显中的自我报告可能看起来一样，沉浸感的差别体现在身体上；因此任何对生成威胁情境的检验都应纳入生理指标。",
+   "method": "Unity crowd simulation (Violent Crowd Behavior Application) with scripted fighting pairs and spatial audio; 2 × 2 mixed design (immersivity between, violence within, counterbalanced) with IPQ presence, social presence, crowd plausibility, HRV and EDA.",
+   "method_zh": "基于 Unity 的人群模拟（Violent Crowd Behavior Application），含脚本化的斗殴双人组与空间音频；2 × 2 混合设计（沉浸程度为被试间、暴力为被试内并平衡顺序），测量 IPQ 临场感、社会临场感、人群似真性、心率变异性与皮电。",
+   "specs": "N=74 (37 + 37) · Meta Quest Pro vs desktop · HRV + EDA",
+   "keywords": [
+    "violent crowd",
+    "bystander",
+    "train station",
+    "physiological stress",
+    "ISMAR 2026",
+    "University of Udine"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=RaACHonOeow&t=2108s"
+   },
+   "paper": {
+    "doi": "10.1109/TVCG.2026.3747472",
+    "venue": "IEEE TVCG (ISMAR 2026)",
+    "url": "https://doi.org/10.1109/TVCG.2026.3747472",
+    "title": "Psychophysiological Effects of Violent and Non-Violent Crowd Behavior Simulation in Immersive and Non-Immersive Virtual Environments"
+   },
+   "source_url": "https://doi.org/10.1109/TVCG.2026.3747472",
+   "year": 2026,
+   "field": "behavioral"
+  },
+  {
+   "id": "tianyu-song-tum--point-cloud-ai-avatars",
+   "creator_ids": [
+    "tianyu-song-tum"
+   ],
+   "title": "The Impact of Point-Cloud Rendering on User Perceptions of Human- and AI-Controlled Avatar Embodiment",
+   "date": "2026-10-07",
+   "sub": "genai-research",
+   "also": [
+    "avatars"
+   ],
+   "modalities": [
+    "avatar",
+    "motion",
+    "dialogue"
+   ],
+   "inputs": [
+    "speech",
+    "body"
+   ],
+   "timing": "turn-based",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "behavioral-plausibility",
+    "perceptual-realism"
+   ],
+   "kind": "study",
+   "description": "A VR avatar system with a streaming conversational loop can be driven either by a tracked human or by an AI that picks context-aware animations from a generated library, and rendered as a shaded mesh or a point cloud. In a 2 × 2 × 2 within-subjects study, point-cloud rendering raised perceived human-likeness and appearance-behaviour plausibility, most for AI-controlled avatars, and closed their plausibility gap to human-controlled ones during movement-heavy exercise.",
+   "description_zh": "一个带流式对话环路的 VR 化身系统，可以由被追踪的真人驱动，也可以由 AI 从预先生成的动画库中按情境选取动作驱动，并以着色网格或点云方式渲染。在 2 × 2 × 2 被试内研究中，点云渲染提高了感知的人类相似度与外观-行为似真性，对 AI 驱动化身的提升最大，并在动作较多的健身引导场景中消除了它与人控化身之间的似真性差距。",
+   "idea_en": "When generated motion is imperfect, lowering visual fidelity on purpose can make a virtual human more believable, because appearance and behaviour stop contradicting each other.",
+   "idea_zh": "当生成的动作还不完美时，有意降低视觉保真度反而能让虚拟人更可信，因为外观与行为不再相互矛盾。",
+   "method": "Real-time VR avatar with HMD plus external-camera hybrid tracking (human control) or context-aware selection from an offline-generated animation library (AI control); within-subjects 2 (point cloud vs mesh) × 2 (human vs AI) × 2 (conversation vs guided exercise) with social presence, human-likeness, affinity and plausibility ratings.",
+   "method_zh": "实时 VR 化身：人控条件用头显加外部相机的混合追踪，AI 控制条件从离线生成的动画库中按情境选择动作；被试内 2（点云/网格）× 2（人控/AI）× 2（对话/健身引导）设计，测量社会临场感、人类相似度、亲和度与似真性。",
+   "specs": "2 × 2 × 2 within-subjects · conversation + guided exercise",
+   "keywords": [
+    "point-cloud rendering",
+    "AI-controlled avatar",
+    "plausibility",
+    "uncanny valley",
+    "ISMAR 2026",
+    "TUM"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=X4vMck8ITGM&t=10s"
+   },
+   "paper": {
+    "doi": "10.1109/TVCG.2026.3747541",
+    "venue": "IEEE TVCG (ISMAR 2026)",
+    "url": "https://doi.org/10.1109/TVCG.2026.3747541",
+    "title": "The Impact of Point-Cloud Rendering on User Perceptions of Human- and AI-Controlled Avatar Embodiment"
+   },
+   "source_url": "https://doi.org/10.1109/TVCG.2026.3747541",
+   "collections": [
+    "trend-genai-behavioral"
+   ],
+   "year": 2026,
+   "field": "behavioral"
+  },
+  {
+   "id": "angela-jimenez-purdue--lecture-to-immersive-llm",
+   "creator_ids": [
+    "angela-jimenez-purdue"
+   ],
+   "title": "Transforming Lecture Videos into LLM-Enhanced Immersive Learning Experiences",
+   "date": "2026-10-09",
+   "sub": "training",
+   "modalities": [
+    "vr-scenario",
+    "avatar",
+    "dialogue"
+   ],
+   "inputs": [
+    "video",
+    "speech"
+   ],
+   "timing": "turn-based",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "authoring",
+    "reactivity"
+   ],
+   "kind": "study",
+   "description": "A workflow rebuilds the lecture setting of an input video in VR and adds a pedagogical agent, driven by a prompt-engineered LLM, that answers students' questions. Compared with watching the video and with a desktop interactive version, both interactive versions raised engagement, but only the VR version raised intrinsic interest and produced significantly higher learning gains than the video, at the cost of more mental effort and pressure.",
+   "description_zh": "一套工作流程在 VR 中重建输入视频里的讲座场景，并加入一个由提示工程化的大语言模型驱动、能回答学生提问的教学智能体。与观看原视频和桌面交互版本相比，两种交互版本都提高了投入度，但只有 VR 版本提升了内在兴趣，且学习收益显著高于视频组；代价是更高的心理努力与压力感。",
+   "idea_en": "Existing recorded material can be turned into a situation that answers back, and the immersive version is the one that moved learning, not only liking.",
+   "idea_zh": "现有的录制材料可以变成一个会回应的情境，而真正提升学习效果（不只是好感）的是沉浸式版本。",
+   "method": "Pipeline replicating a lecture scene from video and embedding an LLM pedagogical agent with Q&A; between-groups comparison of video, desktop-interactive and immersive conditions on engagement, intrinsic motivation, effort and pre/post learning.",
+   "method_zh": "从视频复制讲座场景并嵌入带问答功能的大语言模型教学智能体的流程；在视频、桌面交互与沉浸式三种条件之间进行组间比较，测量投入度、内在动机、努力程度与前后测学习成绩。",
+   "specs": "3 conditions: video · desktop · immersive VR",
+   "keywords": [
+    "pedagogical agent",
+    "LLM",
+    "lecture video",
+    "immersive learning",
+    "ISMAR 2026",
+    "Purdue"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=YqwZVrYBsRU&t=709s"
+   },
+   "paper": {
+    "doi": "10.1109/TVCG.2026.3747471",
+    "venue": "IEEE TVCG (ISMAR 2026)",
+    "url": "https://doi.org/10.1109/TVCG.2026.3747471",
+    "title": "Transforming Lecture Videos into LLM-Enhanced Immersive Learning Experiences"
+   },
+   "source_url": "https://doi.org/10.1109/TVCG.2026.3747471",
+   "collections": [
+    "trend-genai-behavioral"
+   ],
+   "year": 2026,
+   "field": "behavioral"
+  },
+  {
+   "id": "zhiyuan-wei--multi-stressor-vr-public-speaking",
+   "creator_ids": [
+    "zhiyuan-wei",
+    "lei-zhang"
+   ],
+   "title": "Training Under Pressure: Designing and Evaluating a Multi-Stressor VR Environment for Public Speaking Training",
+   "date": "2026-11-02",
+   "sub": "training",
+   "modalities": [
+    "vr-scenario",
+    "avatar",
+    "dialogue"
+   ],
+   "inputs": [
+    "speech",
+    "body"
+   ],
+   "timing": "turn-based",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "adaptation",
+    "control",
+    "situational-reach"
+   ],
+   "kind": "study",
+   "description": "A VR public-speaking trainer exposes speakers to three stressors, each with manipulable levels: the audience's non-verbal behaviour, crowd size, and AI-generated contextual questions that interrupt the talk. In an exploratory within-subjects study (N=12), the parameterised design produced distinct anxiety levels; negative audience animations were a stronger stressor than crowd size or AI interruptions, and participants rated the high-stress negative audience as the most valuable for practice.",
+   "description_zh": "一个 VR 演讲训练系统让演讲者面对三种可分级调节的压力源：观众的非语言行为、人群规模，以及打断演讲的 AI 生成的情境化提问。在一项探索性被试内研究（N=12）中，这种参数化设计引发了不同水平的焦虑；负面观众动画比人群规模或 AI 打断带来的压力更大，参与者认为高压的负面观众条件对练习最有价值。",
+   "idea_en": "Instead of calming the trainee, the situation dials stress up and down on separate axes, and the generated questions are just one of the knobs.",
+   "idea_zh": "这个情境不是去安抚受训者，而是在几个独立维度上调高或调低压力，生成的提问只是其中一个旋钮。",
+   "method": "VR auditorium with parameterised audience animation, crowd size and LLM-generated adversarial questions; exploratory within-subjects study relating combined and individual stressor levels to anxiety and speaking performance, with interviews.",
+   "method_zh": "VR 礼堂，观众动画、人群规模与大语言模型生成的刁难提问均可参数化；探索性被试内研究，分析综合及单项压力水平与焦虑和演讲表现的关系，并辅以访谈。",
+   "specs": "N=12 · 3 stressors with graded levels",
+   "keywords": [
+    "public speaking",
+    "stress inoculation",
+    "virtual audience",
+    "AI-generated Q&A",
+    "UIST 2026"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=4Y9UrhSWMJk"
+   },
+   "paper": {
+    "doi": "10.1145/3830398.3830711",
+    "venue": "UIST 2026",
+    "url": "https://doi.org/10.1145/3830398.3830711",
+    "title": "Training Under Pressure: Designing and Evaluating a Multi-Stressor VR Environment for Public Speaking Training"
+   },
+   "source_url": "https://doi.org/10.1145/3830398.3830711",
+   "collections": [
+    "uist",
+    "trend-genai-behavioral"
+   ],
+   "year": 2026,
+   "field": "behavioral"
+  },
+  {
+   "id": "chan-in-sio--digital-farewells-presence",
+   "creator_ids": [
+    "chan-in-sio"
+   ],
+   "title": "Do We Need to \"Be There\" to Say Goodbye? Comparing Participatory Agency and Spatial Presence Across Digital Farewell Formats",
+   "date": "2026-10-08",
+   "sub": "theory",
+   "modalities": [
+    "vr-scenario"
+   ],
+   "inputs": [
+    "body"
+   ],
+   "timing": "scripted",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "co-creation",
+    "situational-reach"
+   ],
+   "kind": "study",
+   "description": "After caring for a 'cloud pet', 45 participants said goodbye to it by messaging, through a revisitable web memorial, or in an immersive VR ritual. Website and VR both gave more symbolic closure than messaging, with no detectable advantage for VR over the website, but VR produced stronger grief responses.",
+   "description_zh": "45 名参与者在照顾一只“云宠物”之后，分别通过发消息、可反复访问的网页纪念馆或沉浸式 VR 仪式与它告别。网页与 VR 带来的象征性了结感都高于发消息，VR 并未表现出优于网页的可检测优势，但 VR 引发了更强烈的哀伤反应。",
+   "idea_en": "Taking part in a ritual and being spatially present do different work: participation gives closure, presence amplifies emotion, and a study that bundles them cannot tell which did what.",
+   "idea_zh": "参与仪式和身临其境起的作用不同：参与带来了结感，临场放大情绪；把两者捆绑在一起的研究分不清是哪一个起了作用。",
+   "method": "Mixed-methods between-groups comparison of three farewell formats (messaging, web memorial, VR ritual) after a controlled digital-pet attachment phase, measuring perceived closure, spatial presence, Pet Bereavement Questionnaire and PANAS.",
+   "method_zh": "在受控的数字宠物依恋阶段之后，以混合方法组间比较三种告别方式（消息、网页纪念、VR 仪式），测量感知了结感、空间临场感、宠物丧失问卷与 PANAS。",
+   "specs": "N=45 · 3 formats",
+   "keywords": [
+    "presence",
+    "participatory agency",
+    "grief",
+    "ritual",
+    "digital farewell",
+    "ISMAR 2026"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=so8W0zQYMoo&t=10s"
+   },
+   "images": [
+    "https://arxiv.org/html/2610.30734v1/figures/figure01.png"
+   ],
+   "paper": {
+    "arxiv": "2610.30734",
+    "venue": "IEEE TVCG (ISMAR 2026)",
+    "url": "https://arxiv.org/abs/2610.30734",
+    "title": "Do We Need to \"Be There\" to Say Goodbye? Comparing Participatory Agency and Spatial Presence Across Digital Farewell Formats"
+   },
+   "source_url": "https://arxiv.org/abs/2610.30734",
+   "year": 2026,
+   "field": "behavioral"
+  },
+  {
+   "id": "iris-van-sintemaartensdijk--vr-burglary-pairs",
+   "creator_ids": [
+    "iris-van-sintemaartensdijk"
+   ],
+   "title": "Actions Speak Louder than Words: Pilot Testing a Virtual Reality Tool to Understand Burglar Co-Offender Decision-Making",
+   "date": "2026-09-14",
+   "sub": "criminology",
+   "modalities": [
+    "vr-scenario"
+   ],
+   "inputs": [
+    "body",
+    "speech",
+    "action"
+   ],
+   "timing": "scripted",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "situational-reach",
+    "control"
+   ],
+   "kind": "study",
+   "description": "Pairs of students entered the same virtual cul-de-sac on Quest 2 headsets, saw each other as avatars and burgled a house together, carrying items to drop zones while their talk, actions and heart rate were recorded. Across 67 pairs at Twente and Portsmouth, presence was high and predicted how cooperative the pair felt; burglary knowledge mattered more than friendship, and cooperation did not predict time in the house or what was taken.",
+   "description_zh": "学生二人组戴上 Quest 2 头显进入同一个虚拟死胡同街区，以化身形式看到彼此，一起入室盗窃，把物品搬到指定投放区；研究记录他们的对话、动作与心率。在特温特大学和朴次茅斯大学的 67 组中，临场感较高，并能预测二人感受到的合作程度；与入室盗窃相关的知识比友谊更重要，而合作程度并不能预测在屋内停留的时间或拿走的物品。",
+   "idea_en": "The virtual-burglary paradigm now holds two offenders at once, so co-offending can be observed as talk and joint action rather than reconstructed afterwards.",
+   "idea_zh": "虚拟入室盗窃范式现在可以同时容纳两名犯罪者，共同犯罪得以作为对话与联合行动被观察，而不是事后重构。",
+   "method": "Multiplayer Unity burglary environment on Meta Quest 2 with avatars and co-located voice; coded items, time and verbal interaction, heart rate across phases, and questionnaires on presence, cybersickness and cooperation.",
+   "method_zh": "基于 Unity 的多人入室盗窃环境，运行于 Meta Quest 2，带化身且二人同处一室可直接交谈；编码被盗物品、用时与言语互动，记录各阶段心率，并以问卷测量临场感、晕动症与合作程度。",
+   "specs": "67 pairs (N=134) · Meta Quest 2 · 2 sites (NL, UK)",
+   "keywords": [
+    "virtual burglary",
+    "co-offending",
+    "multiplayer VR",
+    "offender decision-making",
+    "presence"
+   ],
+   "images": [
+    "https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs11896-026-09861-y/MediaObjects/11896_2026_9861_Fig1_HTML.png",
+    "https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs11896-026-09861-y/MediaObjects/11896_2026_9861_Fig2_HTML.png"
+   ],
+   "paper": {
+    "doi": "10.1007/s11896-026-09861-y",
+    "venue": "Journal of Police and Criminal Psychology (2026)",
+    "url": "https://doi.org/10.1007/s11896-026-09861-y",
+    "title": "Actions Speak Louder than Words: Pilot Testing a Virtual Reality Tool to Understand Burglar Co-Offender Decision-Making"
+   },
+   "source_url": "https://link.springer.com/article/10.1007/s11896-026-09861-y",
+   "year": 2026,
+   "field": "behavioral"
+  },
+  {
+   "id": "edoardo-cocco--vr-rta-fear-of-crime",
+   "creator_ids": [
+    "edoardo-cocco"
+   ],
+   "title": "Understanding situational fear of crime in context: a virtual reality interview approach to studying victimization avoidance strategies in nocturnal urban spaces",
+   "date": "2026-10-15",
+   "sub": "criminology",
+   "modalities": [
+    "vr-scenario",
+    "scene-3d"
+   ],
+   "inputs": [
+    "body",
+    "action"
+   ],
+   "timing": "scripted",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "situational-reach",
+    "perceptual-realism"
+   ],
+   "kind": "study",
+   "description": "Sixty-one participants walked at night through an 8 km² LiDAR-based VR replica of central Lausanne, past groups, disorder and an aggressive beggar in scenarios designed with police officers, then watched a recording of their own walk while thinking aloud. The replays exposed anticipatory scanning, route management and distancing, many of them habit-driven or below awareness, that surveys cannot pick up.",
+   "description_zh": "61 名参与者在夜间穿行一个基于激光雷达、面积约 8 平方公里的洛桑市中心 VR 复制城区，途经人群、失序迹象和一名强行乞讨者，这些情境由警察参与设计；随后他们一边观看自己行走的录像，一边出声描述想法。回放揭示了预先扫视、路线管理和保持距离等策略，其中许多出于习惯或发生在意识之下，问卷无法捕捉。",
+   "idea_en": "Replaying a person's own walk through a dangerous-feeling place recovers behaviour they did not know they performed, which turns a VR scenario into an interview instrument.",
+   "idea_zh": "回放一个人穿过令人不安之地的行走过程，能找回他们自己都没意识到的行为，从而把 VR 情境变成一种访谈工具。",
+   "method": "Unity reconstruction of Lausanne from LiDAR scans, rendered in black and white, with police-informed night-time scenarios and three police-presence conditions; VR Retrospective Thinking Aloud interviews analysed qualitatively against Routine Activity Theory.",
+   "method_zh": "以激光雷达扫描数据在 Unity 中重建洛桑（黑白呈现），设置由警察参与设计的夜间情境与三种警力可见度条件；采用 VR 回顾性出声思维访谈，并结合日常活动理论进行质性分析。",
+   "specs": "N=61 · ~8 km² city replica · 15–30 min interviews",
+   "keywords": [
+    "fear of crime",
+    "retrospective think-aloud",
+    "urban VR",
+    "Lausanne",
+    "Routine Activity Theory"
+   ],
+   "images": [
+    "https://media.springernature.com/lw685/springer-static/image/art%3A10.1057%2Fs41284-026-00574-9/MediaObjects/41284_2026_574_Fig1_HTML.png"
+   ],
+   "paper": {
+    "doi": "10.1057/s41284-026-00574-9",
+    "venue": "Security Journal (2026)",
+    "url": "https://doi.org/10.1057/s41284-026-00574-9",
+    "title": "Understanding situational fear of crime in context: a virtual reality interview approach to studying victimization avoidance strategies in nocturnal urban spaces"
+   },
+   "source_url": "https://link.springer.com/article/10.1057/s41284-026-00574-9",
+   "year": 2026,
+   "field": "behavioral"
+  },
+  {
+   "id": "rachel-poonsiriwong--whale-you-go-green",
+   "creator_ids": [
+    "rachel-poonsiriwong"
+   ],
+   "title": "Whale You Go Green? Immediate and Longitudinal Effects of Embodied Conversational AI Avatars on Sustainable Behavioral Tendencies and Pro-Environmental Attitudes",
+   "date": "2026-10-23",
+   "sub": "genai-research",
+   "also": [
+    "avatars"
+   ],
+   "modalities": [
+    "speech",
+    "dialogue",
+    "image"
+   ],
+   "inputs": [
+    "speech",
+    "text"
+   ],
+   "timing": "turn-based",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "behavioral-plausibility",
+    "diversity"
+   ],
+   "kind": "study",
+   "description": "In an online randomized experiment (N=576), people talked about sustainability with one of four generated avatars (a beluga whale, Greta Thunberg, Emma Watson or a generic human), with a text chatbot, or with no one. All four avatars raised immediate sustainable product choices over both controls; only the beluga also raised pro-environmental attitudes, and among 287 people who returned two months later it still showed higher sustainable choice than the control.",
+   "description_zh": "在一项线上随机实验（N=576）中，参与者与四种生成化身之一（白鲸、Greta Thunberg、Emma Watson 或普通人）、文字聊天机器人交谈可持续发展话题，或不参与任何对话。四种化身都比两个对照组更能提升即时的环保商品选择；只有白鲸还提升了环保态度，且在两个月后回访的 287 人中，白鲸组的环保选择仍高于对照组。",
+   "idea_en": "A non-human generated character persuaded as well as celebrity likenesses and was the one that lasted, a reminder that the identity of a generated persona is an experimental variable.",
+   "idea_zh": "一个非人类的生成角色和名人形象一样有说服力，而且效果更持久；这提醒我们，生成角色的身份本身就是实验变量。",
+   "method": "Web app with Nano Banana-generated avatar portraits, ElevenLabs real-time voice sessions and Claude Sonnet 4.6 for text replies; six-arm randomized design with a product-choice task (TotalEco 0–4), attitude scales, and a two-month follow-up after an intermediate session.",
+   "method_zh": "网页应用：用 Nano Banana 生成化身形象，ElevenLabs 提供实时语音会话，Claude Sonnet 4.6 生成文字回复；六臂随机设计，采用商品选择任务（TotalEco 0–4）与态度量表，并在中途加一次会话后进行两个月随访。",
+   "specs": "N=576 · 6 arms · 287 at 2-month follow-up",
+   "keywords": [
+    "persuasion",
+    "embodied conversational agent",
+    "pro-environmental behavior",
+    "longitudinal",
+    "MIT Media Lab",
+    "screen-based"
+   ],
+   "images": [
+    "https://arxiv.org/html/2610.33191v1/figures/teaser_figure_beluga_1_comp.png",
+    "https://arxiv.org/html/2610.33191v1/figures/climatechat_experimenT_setup_comp.png"
+   ],
+   "paper": {
+    "arxiv": "2610.33191",
+    "venue": "arXiv preprint (2026)",
+    "url": "https://arxiv.org/abs/2610.33191",
+    "title": "Whale You Go Green? Immediate and Longitudinal Effects of Embodied Conversational AI Avatars on Sustainable Behavioral Tendencies and Pro-Environmental Attitudes"
+   },
+   "source_url": "https://arxiv.org/abs/2610.33191",
+   "collections": [
+    "trend-genai-behavioral"
+   ],
+   "year": 2026,
+   "field": "behavioral"
+  },
+  {
+   "id": "pratham-arora--latency-feedback-llm-vr",
+   "creator_ids": [
+    "pratham-arora"
+   ],
+   "title": "Wait for It: A Component-Level Analysis of Latency Feedback Mechanisms for LLM Agents in VR",
+   "date": "2026-10-16",
+   "sub": "genai-research",
+   "also": [
+    "avatars"
+   ],
+   "modalities": [
+    "avatar",
+    "speech",
+    "motion"
+   ],
+   "inputs": [
+    "speech"
+   ],
+   "timing": "turn-based",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "responsiveness",
+    "behavioral-plausibility"
+   ],
+   "kind": "study",
+   "description": "While an LLM-driven VR agent composed its reply, 18 participants experienced one of three isolated cues: verbal fillers ('um', 'hmm'), a loading spinner, or a thinking animation. The embodied thinking gesture made the agent feel more lifelike and socially present than the spinner, and the spinner lowered perceived humanness and broke immersion.",
+   "description_zh": "在大语言模型驱动的 VR 智能体组织回复时，18 名参与者分别体验三种单独的等待提示：口头填充词（“嗯”“呃”）、加载转圈图标或思考动画。具身的思考动作比转圈图标让智能体显得更有生命感和社会临场感，而转圈图标降低了感知的人类相似度并破坏了沉浸感。",
+   "idea_en": "Latency is unavoidable with today's LLMs, but how the wait is shown decides whether participants keep treating the agent as a social partner or start seeing a machine.",
+   "idea_zh": "对当前的大语言模型来说延迟不可避免，但等待时如何呈现，决定了参与者是继续把智能体当作社交对象，还是开始把它看作机器。",
+   "method": "Within-subjects comparison of verbal-filler, visual-indicator and embodied-gesture feedback during LLM agent response delays in VR, with social presence, humanness and immersion measures and interviews.",
+   "method_zh": "在 VR 中大语言模型智能体回复延迟期间，被试内比较口头填充、视觉指示与具身动作三种反馈，测量社会临场感、人类相似度与沉浸感，并进行访谈。",
+   "specs": "N=18 · 3 feedback types",
+   "keywords": [
+    "latency",
+    "conversational filler",
+    "thinking animation",
+    "LLM agent",
+    "social presence"
+   ],
+   "images": [
+    "https://arxiv.org/html/2610.23336v1/image2.png"
+   ],
+   "paper": {
+    "arxiv": "2610.23336",
+    "venue": "arXiv preprint (2026)",
+    "url": "https://arxiv.org/abs/2610.23336",
+    "title": "Wait for It: A Component-Level Analysis of Latency Feedback Mechanisms for LLM Agents in VR"
+   },
+   "source_url": "https://arxiv.org/abs/2610.23336",
+   "collections": [
+    "trend-genai-behavioral"
+   ],
+   "year": 2026,
+   "field": "behavioral"
+  },
+  {
+   "id": "jingyi-zhang-ucl--agent-avatar-control-transitions",
+   "creator_ids": [
+    "jingyi-zhang-ucl"
+   ],
+   "title": "Perceived Agency During Agent-Avatar Control Transitions in Virtual Reality",
+   "date": "2026-11-09",
+   "sub": "social-psych",
+   "modalities": [
+    "avatar",
+    "dialogue"
+   ],
+   "inputs": [
+    "speech"
+   ],
+   "timing": "turn-based",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "control",
+    "behavioral-plausibility"
+   ],
+   "kind": "study",
+   "description": "Participants interviewed virtual humans in VR after being told, truthfully, whether a person or a computer controlled them, without knowing that control might switch mid-conversation. Across four conditions (N=24), perceived agency stayed anchored to the controller announced at the start and did not update after a switch, while likeability and co-presence rose when human control came later and lasted longer.",
+   "description_zh": "参与者在 VR 中采访虚拟人，事先被如实告知它由人还是由计算机控制，但不知道控制权可能在对话中途切换。在四种条件下（N=24），感知能动性始终锚定在开始时被告知的控制者上，切换后并未更新；而当人类控制出现得更晚、持续更久时，好感度与共在感更高。",
+   "idea_en": "In hybrid systems where an LLM and a human operator share one virtual human, what participants are told at the start outweighs who is actually in control, which is both a confound and a manipulation.",
+   "idea_zh": "在大语言模型与人类操作员共用一个虚拟人的混合系统中，开场时告诉参与者的信息比实际控制者更重要；这既是混淆变量，也可以是实验操纵。",
+   "method": "Within-subjects VR interview task with four control schedules (always computer, computer-to-human, human-to-computer, always human), truthful initial instructions and covert transitions; measures of perceived agency, likeability and co-presence.",
+   "method_zh": "被试内 VR 采访任务，设置四种控制安排（始终计算机、计算机转人、人转计算机、始终人），开场如实告知、中途隐蔽切换；测量感知能动性、好感度与共在感。",
+   "specs": "N=24 · 4 control conditions",
+   "keywords": [
+    "agency",
+    "agent vs avatar",
+    "hybrid virtual human",
+    "first impressions",
+    "UCL"
+   ],
+   "images": [
+    "https://arxiv.org/html/2611.12529v1/figures/Screenshot_2026-08-23_012406.png",
+    "https://arxiv.org/html/2611.12529v1/figures/Group_30.png"
+   ],
+   "paper": {
+    "arxiv": "2611.12529",
+    "venue": "arXiv preprint (2026)",
+    "url": "https://arxiv.org/abs/2611.12529",
+    "title": "Perceived Agency During Agent-Avatar Control Transitions in Virtual Reality"
+   },
+   "source_url": "https://arxiv.org/abs/2611.12529",
+   "collections": [
+    "trend-genai-behavioral"
+   ],
+   "year": 2026,
+   "field": "behavioral"
+  },
+  {
+   "id": "madis-vasser--virtual-placebo",
+   "creator_ids": [
+    "madis-vasser"
+   ],
+   "title": "Virtual Placebo: a scoping review of control conditions in randomized controlled trials of psychological immersive virtual reality interventions",
+   "date": "2026-10-23",
+   "sub": "theory",
+   "modalities": [
+    "vr-scenario"
+   ],
+   "inputs": [],
+   "timing": "scripted",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "control"
+   ],
+   "kind": "paper",
+   "description": "A scoping review of recent randomized trials of psychological VR interventions finds that most compare active immersive VR with usual care that has no multimedia component. The authors argue this inflates specific VR effects and propose ways to build a suitable 'virtual placebo' condition.",
+   "description_zh": "一篇针对近期心理类 VR 干预随机对照试验的范围综述发现，多数研究把主动的沉浸式 VR 与不含任何多媒体成分的常规护理相比较。作者认为这会夸大 VR 的特异性效果，并提出构建合适“虚拟安慰剂”对照条件的方法。",
+   "idea_en": "Before crediting a generated scenario with an effect, compare it with an immersive control that has the headset but not the content.",
+   "idea_zh": "在把效果归功于某个生成情境之前，应先与“有头显、无内容”的沉浸式对照条件相比较。",
+   "method": "Scoping review classifying control conditions in recent RCTs of psychological IVR interventions and relating them to reported outcomes.",
+   "method_zh": "范围综述：对近期心理类沉浸式 VR 干预随机对照试验中的对照条件进行分类，并与报告的结果相对照。",
+   "keywords": [
+    "control condition",
+    "virtual placebo",
+    "RCT methodology",
+    "VR therapy",
+    "University of Tartu"
+   ],
+   "paper": {
+    "arxiv": "2610.32232",
+    "venue": "arXiv preprint (2026)",
+    "url": "https://arxiv.org/abs/2610.32232",
+    "title": "Virtual Placebo: a scoping review of control conditions in randomized controlled trials of psychological immersive virtual reality interventions"
+   },
+   "source_url": "https://arxiv.org/abs/2610.32232",
+   "year": 2026,
+   "field": "behavioral"
+  },
+  {
+   "id": "sonia-jawaid-shaikh--human-ai-teaming-simulation",
+   "creator_ids": [
+    "sonia-jawaid-shaikh"
+   ],
+   "title": "The next frontier in healthcare simulation is human-AI teaming",
+   "date": "2026-10-09",
+   "sub": "training",
+   "modalities": [
+    "vr-scenario",
+    "behavior"
+   ],
+   "inputs": [],
+   "timing": "turn-based",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "behavioral-plausibility",
+    "control"
+   ],
+   "kind": "paper",
+   "description": "A perspective arguing that healthcare simulation should stop treating AI as a tool that serves the scenario and start placing AI agents inside it as team members. It names five teamwork dimensions AI is reshaping and five imperatives for simulation practice, from fidelity standards for AI agents to transfer of learning.",
+   "description_zh": "一篇观点文章，主张医疗模拟不应再把 AI 当作服务于情境的工具，而应把 AI 智能体作为团队成员放进情境之中。文章列出 AI 正在重塑的五个团队协作维度，以及模拟实践需要应对的五项要务，从 AI 智能体的保真度标准到学习迁移。",
+   "idea_en": "Once AI agents work on real clinical teams, simulated situations have to contain AI teammates too, with their own fidelity standards and assessment tools.",
+   "idea_zh": "当 AI 智能体进入真实的临床团队，模拟情境中也必须有 AI 队友，并为其制定保真度标准与评估工具。",
+   "method": "Conceptual analysis of five teamwork dimensions (communication, shared mental models, trust calibration, reflexivity, performance) and five imperatives (fidelity, assessment, ethics and governance, faculty development, transfer).",
+   "method_zh": "概念分析：五个团队协作维度（沟通、共享心智模型、信任校准、团队反思、团队绩效）与五项要务（保真度、评估、伦理与治理、师资发展、学习迁移）。",
+   "keywords": [
+    "human-AI teaming",
+    "healthcare simulation",
+    "fidelity",
+    "simulation education",
+    "perspective"
+   ],
+   "paper": {
+    "doi": "10.1186/s41077-026-00479-y",
+    "venue": "Advances in Simulation (2026)",
+    "url": "https://doi.org/10.1186/s41077-026-00479-y",
+    "title": "The next frontier in healthcare simulation is human-AI teaming"
+   },
+   "source_url": "https://advancesinsimulation.biomedcentral.com/articles/10.1186/s41077-026-00479-y",
+   "collections": [
+    "trend-genai-behavioral"
+   ],
+   "year": 2026,
+   "field": "behavioral"
+  },
+  {
+   "id": "danqing-shi--gaze-realism-ai-video",
+   "creator_ids": [
+    "danqing-shi"
+   ],
+   "title": "Evaluating Visual Realism of AI-Generated Videos with Eye Tracking",
+   "date": "2026-10-28",
+   "sub": "genai-research",
+   "also": [
+    "video"
+   ],
+   "modalities": [
+    "flat-video"
+   ],
+   "inputs": [
+    "body"
+   ],
+   "timing": "offline",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "perceptual-realism"
+   ],
+   "kind": "dataset",
+   "description": "In two visual Turing test experiments, 90 participants watched videos from recent generative models twice while their gaze was tracked, then judged whether each was real. Gaze patterns aligned with their explicit judgments, and a model trained on the 4,286 eye-tracking trials (GazeEval) predicts perceived realism with 71.3% accuracy; the data are released.",
+   "description_zh": "在两项视觉图灵测试实验中，90 名参与者在眼动追踪下把近期生成模型产出的视频各看两遍，然后判断其是否真实。注视模式与他们的明确判断相一致；基于 4,286 次眼动试次训练的模型 GazeEval 预测感知真实感的准确率为 71.3%，数据已公开。",
+   "idea_en": "Where people look while watching a generated scene reveals whether it reads as real, an implicit realism measure that does not depend on asking.",
+   "idea_zh": "人们观看生成场景时的注视位置，能反映它是否被看作真实；这是一种不依赖询问的隐性真实感测量。",
+   "method": "Two eye-tracked visual Turing test experiments on 438 generated and real videos with explicit ratings, followed by a gaze-based classifier predicting perceived realism.",
+   "method_zh": "两项带眼动追踪的视觉图灵测试实验，涉及 438 段生成与真实视频并收集明确评分，随后训练基于注视数据的分类器来预测感知真实感。",
+   "specs": "N=90 · 438 videos · 4,286 trials · 71.3% accuracy",
+   "keywords": [
+    "eye tracking",
+    "visual Turing test",
+    "AI-generated video",
+    "perceptual realism",
+    "dataset"
+   ],
+   "images": [
+    "https://arxiv.org/html/2610.38825v1/Images/teaser.png"
+   ],
+   "paper": {
+    "arxiv": "2610.38825",
+    "venue": "arXiv preprint (2026)",
+    "url": "https://arxiv.org/abs/2610.38825",
+    "title": "Evaluating Visual Realism of AI-Generated Videos with Eye Tracking"
+   },
+   "source_url": "https://arxiv.org/abs/2610.38825",
+   "collections": [
+    "trend-genai-behavioral"
+   ],
+   "year": 2026,
+   "field": "behavioral"
+  }
+ ],
+ "leads": [
+  {
+   "name": "Wang, ... Cao 2026: An adaptive AI-driven VR simulation for de-escalation training in law enforcement (Computers & Graphics)",
+   "why": "Mixed-methods study from the Duo Wang / Caroline Cao team (creator duo-wang-uiuc). Strong fit for training/genai-research, but the abstract and figures sit behind Elsevier and no video was found.",
+   "link": "https://doi.org/10.1016/j.cag.2026.104808",
+   "found_via": "seed",
+   "status": "no_media"
+  },
+  {
+   "name": "Herrmann, Trivedi-Bateman, Hardie & Roman 2026: Virtual Reality Process Tracing Approach for offender decision-making (CrimRxiv)",
+   "why": "N=61 adolescents (SATNAV:Compass) faced a 3D 180° filmed VR theft opportunity; response times and confidence validated deliberation, and personal morality filtered crime as an option. Strong criminology work, but the CrimRxiv page blocks scraping and no image or video was found.",
+   "link": "https://doi.org/10.21428/cb6ab371.290b4a46",
+   "found_via": "seed",
+   "status": "no_media"
+  },
+  {
+   "name": "Zhou et al. 2026: Harassment Isn't Virtual When It Feels Real: Understanding Emotional Impact of Gendered Embodiment in VR (ISMAR 2026)",
+   "why": "Social-psych study with a talk in the ISMAR PS33 session video (so8W0zQYMoo, about 23:42), which this batch used for the digital-farewells paper. Abstract not retrievable (IEEE Xplore blocked).",
+   "link": "https://doi.org/10.1109/ismar70079.2026.00086",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Vallasciani et al. 2026: Inside the VRdrobe: How AI Agent Embodiment and Plurality Shape Persuasion in Virtual Outfit Selection (ISMAR 2026)",
+   "why": "AI-agent persuasion in VR, with its talk in the ISMAR PS44 session video (https://www.youtube.com/watch?v=5IoupOTka8w, about 23:01). Add once the abstract is accessible.",
+   "link": "https://doi.org/10.1109/ismar70079.2026.00078",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Cuber, ... Fritz 2026: Human-Like and Male? AI Assistant Design, Trust and Monetary Reward at Work in VR (NordiCHI 2026)",
+   "why": "N=189 knowledge workers paid human-like and male-presenting AI coworkers more while saying they preferred non-human-like ones: a good gap between stated and revealed preference. No video or open figures found.",
+   "link": "https://doi.org/10.1145/3829807.3829910",
+   "found_via": "seed",
+   "status": "no_media"
+  },
+  {
+   "name": "Zhang, ... Yim 2026: From Control to Authorship: user agency, 'generative presence' and therapeutic self-attribution in AI-driven VR mindfulness (IJHCS)",
+   "why": "Proposes 'generative presence' as a construct for AI-generated VR. Abstract is behind Elsevier (blocked); worth adding to theory once readable.",
+   "link": "https://doi.org/10.1016/j.ijhcs.2026.103928",
+   "found_via": "seed",
+   "status": "no_media"
+  },
+  {
+   "name": "Wei, ... Chen 2026: Sensed but Not Told: Hidden Physiological Adaptation Shapes LLM Persuasion (arXiv 2611.09394)",
+   "why": "N=24: a chatbot fed covert heart-rate and pupil features was more persuasive before disclosure. Relevant to headset biosignals, but the study ran as a chatbot, not in an immersive situation.",
+   "link": "https://arxiv.org/abs/2611.09394",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Yue, ... Mu 2026: Human-GenAI single-session exposure-based intervention for academic anxiety, two RCTs (npj Digital Medicine)",
+   "why": "N=425 across two preregistered RCTs; d=0.25–0.35 against active control. Unclear from the abstract whether any generated situation or immersive exposure is involved; check the full text.",
+   "link": "https://doi.org/10.1038/s41746-026-03199-9",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Bantidos, ... Bamidis 2026: AI-generated vs clinician-developed virtual cardiology patient scenarios, randomized (JMIR Medical Education)",
+   "why": "GPT-5-authored, expert-reviewed branching virtual patient rated as more realistic and less cognitively loading (n=131). Mobile app, not immersive; borderline for genai-research.",
+   "link": "https://doi.org/10.2196/100839",
+   "found_via": "seed",
+   "status": "off_topic"
+  },
+  {
+   "name": "Jongkind, ... Henselmans 2026: GenAI-patient for medical communication training, quasi-experiment (Frontiers in Education)",
+   "why": "N=383; text-based GPT-4o patient practice had no effect on nervousness or self-efficacy before a first standardized-patient class. A useful null result, but text-only.",
+   "link": "https://doi.org/10.3389/feduc.2026.1933319",
+   "found_via": "seed",
+   "status": "off_topic"
+  },
+  {
+   "name": "Tohvelmann, Kask, Haginoya & Santtila 2026: Transfer of Adult Witness Avatars training to mock investigative interviews",
+   "why": "Avatar interview training with feedback raised recommended questions in real mock interviews (67% vs 49%). Rule-based web avatars; part of the Santtila avatar-interview lineage worth adding as a group.",
+   "link": "https://doi.org/10.3013/vpag3r71",
+   "found_via": "seed",
+   "status": "no_media"
+  },
+  {
+   "name": "Kobylinski et al. 2026: VRrec, a zero-coding open-source VR body-motion capture tool for behavioral research (Behavior Research Methods)",
+   "why": "Records head, hand and body tracking in the background of any off-the-shelf VR application; infrastructure for VR studies rather than a generated situation.",
+   "link": "https://doi.org/10.3758/s13428-026-03169-9",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Berg, Fletcher, Robbins & Milton 2026: Immersive cinematic VR in behavioral neuroscience, the Immersive Behavioral Translation Framework (Frontiers in Psychiatry)",
+   "why": "Theory paper proposing controllability, ecological-validity bridging and clinical relatability as dimensions for VR experiments; published 2026-09-07, just before this window.",
+   "link": "https://doi.org/10.3389/fpsyt.2026.1893646",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Flathers, ... Torous 2026: Depictions of Depression in Sora 2 (JMIR)",
+   "why": "100 Sora 2 videos for 'Depression': the app showed a recovery arc in 78% vs 14% via the API. Relevant to generated stimuli for clinical uses; could fit genai-research or video.",
+   "link": "https://doi.org/10.2196/95682",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Video for the existing work xiaoran-yang--hallucination-cues-eca-vr",
+   "why": "The ISMAR 2026 PS19 'Embodied Agents' session video starts with this paper (00:10) and could be attached via data/media. Attached via data/media/round5-2026-11.json.",
+   "link": "https://www.youtube.com/watch?v=pp6IjKgorGc&t=10s",
+   "found_via": "seed",
+   "status": "duplicate"
+  }
+ ]
+}

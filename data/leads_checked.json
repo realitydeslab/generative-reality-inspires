@@ -848,6 +848,126 @@
   "batch": "infra-2026-10c"
  },
  {
+  "name": "Duo v1: Reciprocal World Model for full-duplex interaction (Ant Research, 2026-11-11)",
+  "why": "Full-duplex audio-visual character-and-scene model (arXiv 2611.15131); already added in round 5 as ant-group--duo by both the avatars and world-models batches (they collide on that id); speech is central but no backchannels are described, so timing real-time.",
+  "link": "https://duo-v1.github.io/",
+  "found_via": "ant-group",
+  "status": "duplicate",
+  "batch": "audio-2026-11"
+ },
+ {
+  "name": "Fun-Audio-Chat 8B (Alibaba Tongyi, 2025-12-23)",
+  "why": "Rechecked 2026-11-13: repo moved to QwenAudio/Fun-Audio-Chat (about 1.0k stars), still no official video; turn-based voice chat already represented by Kimi-Audio, Step-Audio 2 and Qwen3-Omni, so kept below the salience bar.",
+  "link": "https://github.com/QwenAudio/Fun-Audio-Chat",
+  "found_via": "alibaba-tongyi",
+  "status": "off_topic",
+  "batch": "audio-2026-11"
+ },
+ {
+  "name": "Step-Audio-EditX (StepFun, 2025-10-29)",
+  "why": "Rechecked 2026-11-13: about 1.0k stars, no commits since April 2026 and only third-party videos; expressive speech editing is covered by AuK and Step-Audio 2, so kept below the salience bar.",
+  "link": "https://github.com/stepfun-ai/Step-Audio-EditX",
+  "found_via": "stepfun",
+  "status": "off_topic",
+  "batch": "audio-2026-11"
+ },
+ {
+  "name": "GLM-4-Voice (2024-10) and GLM-TTS (2025-12) (Zhipu AI)",
+  "why": "Rechecked 2026-11-13: GLM-4-Voice (3.2k stars, no commits since December 2024) still has no official video on YouTube, only QuickTime clips in the README; GLM-TTS (1.1k stars) overlaps CosyVoice and Qwen3-TTS. Not added.",
+  "link": "https://github.com/zai-org/GLM-4-Voice",
+  "found_via": "zhipu-ai",
+  "status": "no_media",
+  "batch": "audio-2026-11"
+ },
+ {
+  "name": "Index-Echo S2ST / S2TT (Bilibili IndexTeam, 2026-09-28)",
+  "why": "Rechecked 2026-11-13: about 410 downloads for the 9B S2ST model and no demo video; the team's follow-up Index-Translate-Omni (2026-11-04) adds speech recognition and speech-to-text translation but no speech output. Kept below the salience bar.",
+  "link": "https://huggingface.co/IndexTeam/Index-Echo-S2ST-9B",
+  "found_via": "bilibili",
+  "status": "off_topic",
+  "batch": "audio-2026-11"
+ },
+ {
+  "name": "Xiaomi MiMo-V2-TTS and MiMo-V2.5-TTS series (2026)",
+  "why": "Rechecked 2026-11-13: MiMo-V2-TTS launched 2026-03-18 as an API model (page with audio samples, no video, no weights); the MiMo-V2.5-TTS series is listed on mimo.xiaomi.com but its page returns 404, and only third-party videos exist.",
+  "link": "https://mimo.xiaomi.com/mimo-v2-tts",
+  "found_via": "xiaomi",
+  "status": "no_media",
+  "batch": "audio-2026-11"
+ },
+ {
+  "name": "BayLing-Duplex (ICT, Chinese Academy of Sciences, 2026-06-12)",
+  "why": "Rechecked 2026-11-13: 100 stars, no commits since June; turn-based under the gallery rule (no backchannels) and overlaps D2 and Realtime-Venus, so kept below the salience bar.",
+  "link": "https://github.com/BayLing-Models/BayLing-Duplex",
+  "found_via": "zhipu-ai",
+  "status": "off_topic",
+  "batch": "audio-2026-11"
+ },
+ {
+  "name": "HeartMuLa (open music foundation models, 2026-01-15)",
+  "why": "Added in round 5 as heartmula--heartmula.",
+  "link": "https://heartmula.github.io/",
+  "found_via": "seed",
+  "status": "duplicate",
+  "batch": "audio-2026-11"
+ },
+ {
+  "name": "Seed-VC (Plachtaa, 2024-09)",
+  "why": "Rechecked 2026-11-13: 3.9k stars but no commits since April 2025; real-time voice conversion is covered by RVC, so kept below the salience bar.",
+  "link": "https://github.com/Plachtaa/seed-vc",
+  "found_via": "rvc-boss",
+  "status": "off_topic",
+  "batch": "audio-2026-11"
+ },
+ {
+  "name": "DeepL Aure (DeepL, 2026-11-11)",
+  "why": "Voice translation model behind DeepL Voice that carries the speaker's tone, pace and emphasis into the translated speech in their own voice (8 languages). Only an audio-sample page and third-party videos; add if DeepL posts an official video.",
+  "link": "https://www.deepl.com/en/press-release/aure-voice-ai-model",
+  "found_via": "seed",
+  "status": "no_media",
+  "batch": "audio-2026-11"
+ },
+ {
+  "name": "Apriel Voice 27B Preview (ServiceNow, 2026-10-29)",
+  "why": "Open speech-language model built on Gemma 4 that answers and calls tools directly from speech (arXiv 2610.40738); speech in, text out, so it generates no voice.",
+  "link": "https://arxiv.org/abs/2610.40738",
+  "found_via": "seed",
+  "status": "off_topic",
+  "batch": "audio-2026-11"
+ },
+ {
+  "name": "Phonic-1 (Phonic, 2026-10-29) and Rime Prism (Rime, 2026-10-28)",
+  "why": "Enterprise speech-to-speech models for call-centre agents; turn-based and below the salience bar next to GPT-Live, Eleven Realtime and Fish Audio Live 3.",
+  "link": "https://phonic.ai/blog/phonic-1",
+  "found_via": "seed",
+  "status": "off_topic",
+  "batch": "audio-2026-11"
+ },
+ {
+  "name": "Meta Muse Voice (Muse Realtime Voice, 2026-11-05)",
+  "why": "US rollout of real-time voice and avatar video chat in the Muse app; covered by meta--muse-realtime-avatar (status edit).",
+  "link": "https://about.fb.com/news/2026/11/introducing-muse-ai-voice-expressive-avatars/",
+  "found_via": "meta",
+  "status": "duplicate",
+  "batch": "audio-2026-11"
+ },
+ {
+  "name": "Voice Remixing for Gemini 3.8 Flash TTS (Google, 2026-11-04)",
+  "why": "Text-instructed editing of an existing voice (age, pitch, energy, timbre, accent); a feature of google-deepmind--gemini-3-8-flash-tts (status edit).",
+  "link": "https://aistudio.google.com/docs/voice-remixing",
+  "found_via": "google-deepmind",
+  "status": "duplicate",
+  "batch": "audio-2026-11"
+ },
+ {
+  "name": "Hume Audio Decision API (Hume, 2026-11-02)",
+  "why": "Waitlist API that answers developer-defined questions about audio; analysis, not generation; Hume's EVI and Octave APIs closed on 2026-11-13.",
+  "link": "https://www.hume.ai/blog/introducing-hume-audio-decision-api",
+  "found_via": "hume-ai",
+  "status": "off_topic",
+  "batch": "audio-2026-11"
+ },
+ {
   "name": "Qwen3.5-Omni (Alibaba, 2026)",
   "why": "Successor to Qwen3-Omni with official videos from Qwen and Tongyi Lab (Mar-Apr 2026); appears API-only (qwen3.5-omni-plus on Model Studio). Verify specs, date and whether it is full-duplex. Covered by work alibaba-tongyi--qwen3-5-omni (2026-10 update).",
   "link": "https://www.youtube.com/watch?v=-iTkqXlhLK8",
@@ -1144,6 +1264,14 @@
   "batch": "avatars-2026-10"
  },
  {
+  "name": "Kandinsky S2V 1.0 (Sber Kandinsky Lab, 2026-10-13)",
+  "why": "Added in avatars-2026-11 as kandinsky-lab--kandinsky-s2v: full Lite and Pro checkpoints, GitHub inference code (2026-10-27) and a README demo video are public.",
+  "link": "https://arxiv.org/abs/2610.19290",
+  "found_via": "avatars",
+  "status": "duplicate",
+  "batch": "avatars-2026-11"
+ },
+ {
   "name": "Real-Time Generation of Streamable Talking Portrait Video (Xu et al., MSRA, CVPR 2026 Highlight)",
   "why": "Streaming successor of the VASA line (causal deep-compression VAE + autoregressive rectified-flow generator); no project page or video found.",
   "link": "https://arxiv.org/abs/2606.01620",
@@ -1254,6 +1382,134 @@
   "found_via": "soul-machines",
   "status": "duplicate",
   "batch": "avatars-2026-10d"
+ },
+ {
+  "name": "X-Actor: Emotional and Expressive Long-Range Portrait Acting from Audio (ByteDance, 2025-08)",
+  "why": "Below salience bar: a research-only 2025 talking-head paper; ByteDance's audio-driven portrait line is represented by OmniHuman 1.5 / 2.0 and X-Streamer.",
+  "link": "https://byteaigc.github.io/X-Actor/",
+  "found_via": "bytedance-seed",
+  "status": "off_topic",
+  "batch": "avatars-2026-11"
+ },
+ {
+  "name": "InterActHuman: Multi-Concept Human Animation with Layout-Aligned Audio Conditions (ByteDance, 2025-06)",
+  "why": "Below salience bar: research only and folded into the OmniHuman line, which is already in the gallery (OmniHuman 2.0, 2026-10-15).",
+  "link": "https://arxiv.org/abs/2506.09984",
+  "found_via": "bytedance-seed",
+  "status": "off_topic",
+  "batch": "avatars-2026-11"
+ },
+ {
+  "name": "StableAvatar (Fudan et al., NeurIPS 2026)",
+  "why": "Below salience bar (rechecked 2026-11-13: 1.27k GitHub stars, no new release): infinite-length offline talking video is covered by InfiniteTalk, LongCat-Video-Avatar 1.5 and now Kandinsky S2V 1.0.",
+  "link": "https://francis-rings.github.io/StableAvatar",
+  "found_via": "shuyuan-tu",
+  "status": "off_topic",
+  "batch": "avatars-2026-11"
+ },
+ {
+  "name": "OmniAvatar (Zhejiang University and Alibaba, 2025-06)",
+  "why": "Below salience bar (rechecked 2026-11-13: 1.87k stars, repo idle since 2025-08): open Wan-based audio-driven body video is covered by InfiniteTalk, Kandinsky S2V 1.0 and Kling Avatar 2.0.",
+  "link": "https://omni-avatar.github.io/",
+  "found_via": "alibaba-tongyi",
+  "status": "off_topic",
+  "batch": "avatars-2026-11"
+ },
+ {
+  "name": "FantasyTalking (AMAP / Alibaba, ACM MM 2025)",
+  "why": "Below salience bar (rechecked 2026-11-13: 1.63k stars, no update since 2026-01): same overlap as OmniAvatar.",
+  "link": "https://fantasy-amap.github.io/fantasy-talking/",
+  "found_via": "amap",
+  "status": "off_topic",
+  "batch": "avatars-2026-11"
+ },
+ {
+  "name": "HunyuanPortrait (Tencent Hunyuan, CVPR 2025)",
+  "why": "Below salience bar (363 stars): Tencent's avatar line is represented by HunyuanVideo-Avatar.",
+  "link": "https://github.com/Tencent-Hunyuan/HunyuanPortrait",
+  "found_via": "tencent-hunyuan",
+  "status": "off_topic",
+  "batch": "avatars-2026-11"
+ },
+ {
+  "name": "X-Dub (Kling AI Research, 2026-03)",
+  "why": "Below salience bar: offline visual dubbing, not a conversational or immersive avatar; the KlingTeam/X-Dub repo no longer resolves as of 2026-11-13.",
+  "link": "https://hjrphoebus.github.io/X-Dub/",
+  "found_via": "kuaishou",
+  "status": "off_topic",
+  "batch": "avatars-2026-11"
+ },
+ {
+  "name": "SentiAvatar (Renmin University GSAI and SentiPulse, 2026-04-03)",
+  "why": "Below salience bar (472 stars, no update since 2026-04): conversational 3D motion is covered by Motion-Omni and EchoAvatar.",
+  "link": "https://arxiv.org/abs/2604.02908",
+  "found_via": "tavus",
+  "status": "off_topic",
+  "batch": "avatars-2026-11"
+ },
+ {
+  "name": "Anam Avatar Benchmark (2026-10-16)",
+  "why": "Below salience bar: a vendor-run latency comparison that its own maker tops; it is cited in the anam--cara-4 entry, and independent latency benchmarks (e.g. StreamEval) carry more weight.",
+  "link": "https://anam.ai/tools/latency-benchmark",
+  "found_via": "anam",
+  "status": "off_topic",
+  "batch": "avatars-2026-11"
+ },
+ {
+  "name": "Alibaba Cloud digital human application platform (public beta 2025-09)",
+  "why": "Below salience bar: an enterprise deployment console for digital-human video and livestreaming with no distinct model or real-time interaction claim; Alibaba's avatar models are represented by Wan-Streamer, LiveAnimate and TaoMate.",
+  "link": "https://help.aliyun.com/en/avatar/avatar-application/product-overview/product-release-announcement",
+  "found_via": "tavus",
+  "status": "off_topic",
+  "batch": "avatars-2026-11"
+ },
+ {
+  "name": "SoulX-LiveAct (Soul AI Lab, 2026-03-16)",
+  "why": "Below salience bar (rechecked 2026-11-13: 1.24k stars, repo idle since 2026-06): Soul's streaming avatar line is represented by SoulX-FlashHead and SoulX-FlashTalk, and hour-scale real-time streams now also by TaoMate.",
+  "link": "https://github.com/Soul-AILab/SoulX-LiveAct",
+  "found_via": "soul-ai-lab",
+  "status": "off_topic",
+  "batch": "avatars-2026-11"
+ },
+ {
+  "name": "TaoMate (Alibaba Taobao & Tmall Group, 2026-07-27)",
+  "why": "Added in avatars-2026-11 as alibaba-taobao--taomate (covers TaoMate-H3 and TaoMate-HD, 2026-11-02).",
+  "link": "https://github.com/TaoLiveAIGC/TaoMate",
+  "found_via": "tavus",
+  "status": "duplicate",
+  "batch": "avatars-2026-11"
+ },
+ {
+  "name": "CyberVerse (Lynpoint, 2026-04)",
+  "why": "Below salience bar: an individual developer's (dsd2077) GPL agent framework that wires third-party avatar and speech models together over WebRTC, with screenshots but no model of its own (1.96k stars as of 2026-11-13).",
+  "link": "https://github.com/Lynpoint/CyberVerse",
+  "found_via": "tavus",
+  "status": "off_topic",
+  "batch": "avatars-2026-11"
+ },
+ {
+  "name": "AvatarForcing (Zhejiang University and Kling Team, Kuaishou; arXiv 2603.14331, 2026-03)",
+  "why": "Below salience bar: streaming distillation of talking avatars is represented by alibaba-quark--live-avatar, soul-ai-lab--soulx-flashtalk, gavriel-habib--pixreenact and yu-han-meta--facegan; repo has moved and no new release as of 2026-11-13.",
+  "link": "https://cuiliyuan121.github.io/AvatarForcing/",
+  "found_via": "tavus",
+  "status": "off_topic",
+  "batch": "avatars-2026-11"
+ },
+ {
+  "name": "Knot Forcing (Alibaba Tongyi HumanAIGC, arXiv 2512.21734, 2025-12-25)",
+  "why": "Below salience bar: same streaming-avatar cluster as AvatarForcing; real-time infinite portrait animation is now also covered by TaoMate and LiveAnimate.",
+  "link": "https://humanaigc.github.io/knot_forcing_demo_page/",
+  "found_via": "alibaba-tongyi",
+  "status": "off_topic",
+  "batch": "avatars-2026-11"
+ },
+ {
+  "name": "JAVIS: Joint Audio-Visual Interaction and Streaming for Real-Time Conversational Agents (KAIST, arXiv 2610.22499, 2026-10-15)",
+  "why": "End-to-end streaming LLM with a joint head that drives speech and face from one representation, plus a 334-hour synthetic audio-visual dialogue corpus (JAVIS-Syn); no project page or video yet, and not full-duplex (listed as future work).",
+  "link": "https://arxiv.org/abs/2610.22499",
+  "found_via": "avatars",
+  "status": "no_media",
+  "batch": "avatars-2026-11"
  },
  {
   "name": "Moshi-Face (Jiang et al., 2026)",
@@ -1784,6 +2040,70 @@
   "batch": "genxr-2026-10b"
  },
  {
+  "name": "Wang, ... Cao 2026: An adaptive AI-driven VR simulation for de-escalation training in law enforcement (Computers & Graphics)",
+  "why": "Mixed-methods study from the Duo Wang / Caroline Cao team (creator duo-wang-uiuc). Strong fit for training/genai-research, but the abstract and figures sit behind Elsevier and no video was found.",
+  "link": "https://doi.org/10.1016/j.cag.2026.104808",
+  "found_via": "seed",
+  "status": "no_media",
+  "batch": "behavioral-2026-11"
+ },
+ {
+  "name": "Herrmann, Trivedi-Bateman, Hardie & Roman 2026: Virtual Reality Process Tracing Approach for offender decision-making (CrimRxiv)",
+  "why": "N=61 adolescents (SATNAV:Compass) faced a 3D 180° filmed VR theft opportunity; response times and confidence validated deliberation, and personal morality filtered crime as an option. Strong criminology work, but the CrimRxiv page blocks scraping and no image or video was found.",
+  "link": "https://doi.org/10.21428/cb6ab371.290b4a46",
+  "found_via": "seed",
+  "status": "no_media",
+  "batch": "behavioral-2026-11"
+ },
+ {
+  "name": "Cuber, ... Fritz 2026: Human-Like and Male? AI Assistant Design, Trust and Monetary Reward at Work in VR (NordiCHI 2026)",
+  "why": "N=189 knowledge workers paid human-like and male-presenting AI coworkers more while saying they preferred non-human-like ones: a good gap between stated and revealed preference. No video or open figures found.",
+  "link": "https://doi.org/10.1145/3829807.3829910",
+  "found_via": "seed",
+  "status": "no_media",
+  "batch": "behavioral-2026-11"
+ },
+ {
+  "name": "Zhang, ... Yim 2026: From Control to Authorship: user agency, 'generative presence' and therapeutic self-attribution in AI-driven VR mindfulness (IJHCS)",
+  "why": "Proposes 'generative presence' as a construct for AI-generated VR. Abstract is behind Elsevier (blocked); worth adding to theory once readable.",
+  "link": "https://doi.org/10.1016/j.ijhcs.2026.103928",
+  "found_via": "seed",
+  "status": "no_media",
+  "batch": "behavioral-2026-11"
+ },
+ {
+  "name": "Bantidos, ... Bamidis 2026: AI-generated vs clinician-developed virtual cardiology patient scenarios, randomized (JMIR Medical Education)",
+  "why": "GPT-5-authored, expert-reviewed branching virtual patient rated as more realistic and less cognitively loading (n=131). Mobile app, not immersive; borderline for genai-research.",
+  "link": "https://doi.org/10.2196/100839",
+  "found_via": "seed",
+  "status": "off_topic",
+  "batch": "behavioral-2026-11"
+ },
+ {
+  "name": "Jongkind, ... Henselmans 2026: GenAI-patient for medical communication training, quasi-experiment (Frontiers in Education)",
+  "why": "N=383; text-based GPT-4o patient practice had no effect on nervousness or self-efficacy before a first standardized-patient class. A useful null result, but text-only.",
+  "link": "https://doi.org/10.3389/feduc.2026.1933319",
+  "found_via": "seed",
+  "status": "off_topic",
+  "batch": "behavioral-2026-11"
+ },
+ {
+  "name": "Tohvelmann, Kask, Haginoya & Santtila 2026: Transfer of Adult Witness Avatars training to mock investigative interviews",
+  "why": "Avatar interview training with feedback raised recommended questions in real mock interviews (67% vs 49%). Rule-based web avatars; part of the Santtila avatar-interview lineage worth adding as a group.",
+  "link": "https://doi.org/10.3013/vpag3r71",
+  "found_via": "seed",
+  "status": "no_media",
+  "batch": "behavioral-2026-11"
+ },
+ {
+  "name": "Video for the existing work xiaoran-yang--hallucination-cues-eca-vr",
+  "why": "The ISMAR 2026 PS19 'Embodied Agents' session video starts with this paper (00:10) and could be attached via data/media. Attached via data/media/round5-2026-11.json.",
+  "link": "https://www.youtube.com/watch?v=pp6IjKgorGc&t=10s",
+  "found_via": "seed",
+  "status": "duplicate",
+  "batch": "behavioral-2026-11"
+ },
+ {
   "name": "Generative Agent Simulations of 1,000 People (Park et al. 2024; arXiv now titled 'LLM Agents Grounded in Self-Reports Enable General-Purpose Simulation of Individuals')",
   "why": "LLM agents built from interviews with about 1,000 people that replicate their survey and experiment responses; owned by the agents batch (also behavioral).",
   "link": "https://arxiv.org/abs/2411.10109",
@@ -1856,6 +2176,46 @@
   "batch": "bytedance-2026-10"
  },
  {
+  "name": "BytePlus Dramagic (2026-09-20, beta)",
+  "why": "Still request-only beta as of 2026-11-13 with no public pricing or named models; a short-drama production workflow wrapped around ByteDance models, not a model or research work.",
+  "link": "https://www.youtube.com/watch?v=zogExlWbX_c",
+  "found_via": "volcano-engine",
+  "status": "off_topic",
+  "batch": "video-2026-11"
+ },
+ {
+  "name": "Trace Anything: Representing Any Video in 4D via Trajectory Fields (ByteDance Seed, ICLR 2026)",
+  "why": "Added in round 5 as xinhang-liu--trace-anything (official video by the first author, open code).",
+  "link": "https://trace-anything.github.io/",
+  "found_via": "bytedance-seed",
+  "status": "duplicate",
+  "batch": "spatial-2026-11"
+ },
+ {
+  "name": "Video-As-Prompt: Unified Semantic Control for Video Generation (ByteDance, ICLR 2026)",
+  "why": "Added in round 5 as yuxuan-bian--video-as-prompt.",
+  "link": "https://bytedance.github.io/Video-As-Prompt/",
+  "found_via": "bytedance-seed",
+  "status": "duplicate",
+  "batch": "video-2026-11"
+ },
+ {
+  "name": "DreamX-Creator 1.0 (AMAP / Alibaba, 2026-09-03)",
+  "why": "319 GitHub stars as of 2026-11-13 and no new release; open joint audio-video generation at this scale is covered by shuyuan-tu--prism and pika--pika-h3-flex.",
+  "link": "https://github.com/AMAP-ML/DreamX-Creator",
+  "found_via": "amap",
+  "status": "off_topic",
+  "batch": "video-2026-11"
+ },
+ {
+  "name": "NAVA: Native Audio-Visual Alignment for Generation (Baidu ERNIE team, 2026-05-29)",
+  "why": "Now listed as NeurIPS 2026, but still 230 GitHub stars as of 2026-11-13 and covered by shuyuan-tu--prism, Ovi and the open MiniMax H3 derivatives (pika--pika-h3-flex); below the salience bar.",
+  "link": "https://ernie-research.github.io/NAVA/",
+  "found_via": "baidu",
+  "status": "off_topic",
+  "batch": "video-2026-11"
+ },
+ {
   "name": "Seko / SekoTV (SenseTime, Seko 3.0 2026-09)",
   "why": "SenseTime's agentic short-drama video platform (agents, infinite canvas, skills); its web app routes generation to third-party models (Seedance, MiniMax, Wan, Kling), so it is a wrapper under the inclusion rule. SenseTime still has no AV work in the gallery.",
   "link": "https://seko.sensetime.com/",
@@ -1910,6 +2270,46 @@
   "found_via": "seed",
   "status": "no_media",
   "batch": "china-av-2026-10"
+ },
+ {
+  "name": "GigaWorld-0 (2025-11) and GigaWorld-1 (2026-07), GigaAI",
+  "why": "Rechecked 2026-11-13: still only project-page clips, no official launch video (YouTube search empty); repos unchanged since July 2026. Overlaps agibot--ge-sim-2 and ace-robotics--kairos-3.",
+  "link": "https://open-gigaai.github.io/giga-world-1/",
+  "found_via": "agibot",
+  "status": "no_media",
+  "batch": "world-models-2026-11"
+ },
+ {
+  "name": "Game-Creation-Agents (Tencent, 2026-10-14)",
+  "why": "Below the salience bar as of 2026-11-13: 63 GitHub stars, no commits since 2026-10-17, no demo video; assets come from other companies' models.",
+  "link": "https://github.com/Tencent/Game-Creation-Agents",
+  "found_via": "tencent",
+  "status": "off_topic",
+  "batch": "world-models-2026-11"
+ },
+ {
+  "name": "NarrativeSteward (Tencent, 2026-09)",
+  "why": "Below the salience bar as of 2026-11-13: 8 GitHub stars, no citations, no HCI venue or video.",
+  "link": "https://github.com/Tencent/NarrativeSteward",
+  "found_via": "tencent",
+  "status": "off_topic",
+  "batch": "world-models-2026-11"
+ },
+ {
+  "name": "Genie Sim 3.0 (AgiBot, 2026-04)",
+  "why": "Added as agibot--genie-sim-3 (official AGIBOT CES 2026 video, arXiv 2601.02078).",
+  "link": "https://agibot-world.com/genie-sim/",
+  "found_via": "agibot",
+  "status": "duplicate",
+  "batch": "world-models-2026-11"
+ },
+ {
+  "name": "ShaderAgent (VAST, SIGGRAPH Asia 2026)",
+  "why": "Rechecked 2026-11-13: code, MatScorer weights and DOI 10.1145/3829340.3842164 are public, but there is no video and the repo has about 40 stars; procedural materials are a marginal fit.",
+  "link": "https://github.com/VAST-AI-Research/ShaderAgent",
+  "found_via": "tripo-ai",
+  "status": "no_media",
+  "batch": "spatial-2026-11"
  },
  {
   "name": "Robot world-action models from Chinese labs, June–October 2026: RynnWorld-4D / RynnWorld-Teleop (Alibaba DAMO), DreamX-Phi 1.0 (AMAP), AnyWorld (XPeng Robotics), Motus2 (Shengshu), UnifoLM-WLA-1.0 (Unitree), HWM-0 (Horizon Robotics), SYNWorld V0.5 (SynapX)",
@@ -1976,6 +2376,22 @@
   "batch": "china-worlds-2026-10"
  },
  {
+  "name": "Marionette (Alaya Lab, arXiv 2608.14530)",
+  "why": "Below the salience bar as of 2026-11-13: ~150 GitHub stars, no commits since 2026-09-05, overview video only on a personal channel; the idea is represented by zheng-hui-huang--programmable-world-model.",
+  "link": "https://alayalab.github.io/Marionette/",
+  "found_via": "alaya-lab",
+  "status": "off_topic",
+  "batch": "world-models-2026-11"
+ },
+ {
+  "name": "MultiWorldBench (Zhiying Guangnian Technology and Imperial College, arXiv 2610.11723)",
+  "why": "No uptake found by 2026-11-13; multiplayer consistency is now also addressed by CoCode-World (arXiv 2611.15602). Revisit only if other groups report results on it.",
+  "link": "https://arxiv.org/abs/2610.11723",
+  "found_via": "alaya-lab",
+  "status": "off_topic",
+  "batch": "world-models-2026-11"
+ },
+ {
   "name": "iVideoGPT (Tsinghua University, NeurIPS 2024, arXiv 2405.15223)",
   "why": "Early scalable interactive world model (compressive tokenization, autoregressive transformer) for robot manipulation and model-based RL; project page has only GIFs, no video.",
   "link": "https://thuml.github.io/iVideoGPT/",
@@ -2006,6 +2422,14 @@
   "found_via": "yixuan-zhu",
   "status": "off_topic",
   "batch": "china-worlds-2026-10"
+ },
+ {
+  "name": "PROWBench: Do Video Models Render What the Program Specifies? (Alaya Lab, arXiv 2610.02205)",
+  "why": "No comparisons of named systems by other groups found by 2026-11-13; similar state-tracking evaluations keep appearing (WorldProbe arXiv 2610.39721, WanderBench arXiv 2611.12557). Revisit if it becomes a reference benchmark.",
+  "link": "https://alaya-lab.github.io/PROWBench/",
+  "found_via": "alaya-lab",
+  "status": "off_topic",
+  "batch": "world-models-2026-11"
  },
  {
   "name": "Meta Horizon Create and Horizon Studio, agentic mobile-game creation (2026-09-24)",
@@ -2680,6 +3104,22 @@
   "batch": "interactive-2026-10"
  },
  {
+  "name": "Daydream Scope (open-source real-time video pipeline tool, 2025-10)",
+  "why": "Still 462 GitHub stars as of 2026-11-13 and the maker remains unclear (daydream.live and the daydreamlive GitHub organisation now describe a music lab); a runner for models already in the gallery (LongLive, StreamDiffusionV2, Krea Realtime), so below the bar.",
+  "link": "https://github.com/daydreamlive/scope",
+  "found_via": "akio-kodaira",
+  "status": "off_topic",
+  "batch": "video-2026-11"
+ },
+ {
+  "name": "LongLive-2.0 (NVIDIA, arXiv 2605.18739, 2026-05-17)",
+  "why": "Covered by shuai-yang-hkustgz--longlive: a status note (NVFP4 training and inference, open 5B checkpoints; the NVlabs/LongLive repo, 2.9k stars, now describes itself as long-video, world-model and world-action-model infrastructure) rather than a new work.",
+  "link": "https://nvlabs.github.io/LongLive/LongLive2/",
+  "found_via": "nvidia",
+  "status": "duplicate",
+  "batch": "video-2026-11"
+ },
+ {
   "name": "Captain Safari: A World Engine with Pose-Aligned 3D Memory (JHU, arXiv 2511.22815)",
   "why": "Pose-conditioned world engine retrieving from a persistent 3D memory; below the salience bar (12 HF upvotes, no venue), and revisit memory is covered by Wonder, WorldTrace and Matrix-Game 3.0.",
   "link": "https://johnson111788.github.io/open-safari/",
@@ -2726,6 +3166,14 @@
   "found_via": "krea",
   "status": "off_topic",
   "batch": "interactive-2026-10"
+ },
+ {
+  "name": "Niantic Spatial Gaussian splat relighting (beta, 2026-09-19)",
+  "why": "Covered in round 5 by niantic-spatial--scene-variation (relighting plus object interaction, 2026-11-10).",
+  "link": "https://radiancefields.com/niantic-spatial-launches-gaussian-splat-relighting",
+  "found_via": "niantic-spatial",
+  "status": "duplicate",
+  "batch": "spatial-2026-11"
  },
  {
   "name": "Zip-NeRF (Barron et al., ICCV 2023)",
@@ -3864,6 +4312,30 @@
   "batch": "video-2026-10b"
  },
  {
+  "name": "Runway Aleph 2.0",
+  "why": "2026-05-21 update of Aleph; covered in the Aleph entry.",
+  "link": "https://www.youtube.com/watch?v=8vAqhBxCxc0",
+  "found_via": "runway",
+  "status": "duplicate",
+  "batch": "video"
+ },
+ {
+  "name": "TaoMate-HD / TaoMate-R1 (Taobao Live AIGC, arXiv 2611.03394, 2611.14307)",
+  "why": "Streaming high-resolution audio-video digital humans that keep speaking as new text arrives (open preview weights); covered by the parallel avatars-2026-11 batch.",
+  "link": "https://taoliveaigc.github.io/TaoMate-HD/",
+  "found_via": "seed",
+  "status": "duplicate",
+  "batch": "video-2026-11"
+ },
+ {
+  "name": "Runway Praxis-1 (2026-07-19)",
+  "why": "Open-weight 'world action model' for robot control built on Runway's video pretraining; a policy rather than a generated environment; public release promised 'in the coming months'.",
+  "link": "https://runwayml.com/research/introducing-praxis-1",
+  "found_via": "runway",
+  "status": "off_topic",
+  "batch": "world-models-2026-10"
+ },
+ {
   "name": "Grok Imagine (xAI)",
   "why": "Frontier video model with audio that Google benchmarks Gemini Omni against; no official launch video found on YouTube, X post id not located.",
   "link": "https://x.ai/",
@@ -3900,14 +4372,6 @@
   "why": "First closed Wan releases with native audio (2025-09 preview, 2025-12-16); covered in the Wan 3.0 entry.",
   "link": "https://www.youtube.com/watch?v=Rq8gjZgV-jg",
   "found_via": "alibaba-tongyi",
-  "status": "duplicate",
-  "batch": "video"
- },
- {
-  "name": "Runway Aleph 2.0",
-  "why": "2026-05-21 update of Aleph; covered in the Aleph entry.",
-  "link": "https://www.youtube.com/watch?v=8vAqhBxCxc0",
-  "found_via": "runway",
   "status": "duplicate",
   "batch": "video"
  },
@@ -4312,14 +4776,6 @@
   "batch": "world-models-2026-10"
  },
  {
-  "name": "Runway Praxis-1 (2026-07-19)",
-  "why": "Open-weight 'world action model' for robot control built on Runway's video pretraining; a policy rather than a generated environment; public release promised 'in the coming months'.",
-  "link": "https://runwayml.com/research/introducing-praxis-1",
-  "found_via": "runway",
-  "status": "off_topic",
-  "batch": "world-models-2026-10"
- },
- {
   "name": "InternW0 (Shanghai AI Lab, arXiv 2609.27656)",
   "why": "Physical world model that jointly predicts video and continuous robot control; aimed at robot policy, not at environments people enter.",
   "link": "https://internrobotics.github.io/internw0/",
@@ -4520,6 +4976,14 @@
   "batch": "world-models-2026-10d"
  },
  {
+  "name": "ME-World: Multi-Agent Egocentric World Model with Fine-Grained Embodied Interaction (KAIST, arXiv 2610.12299)",
+  "why": "Below the salience bar as of 2026-11-13: academic paper without venue; multi-agent egocentric generation overlaps existing multiplayer world-model entries.",
+  "link": "https://cvlab-kaist.github.io/ME-World/",
+  "found_via": "seed",
+  "status": "off_topic",
+  "batch": "world-models-2026-11"
+ },
+ {
   "name": "AlayaVista: Streaming World Modeling from Panoramic States to Perspective Video (arXiv 2609.14462)",
   "why": "Below the salience bar: panoramic world state overlaps MoVerse and PanoWorld; Alaya Lab is represented by AlayaWorld and Alaya-EVOKE.",
   "link": "https://alaya-lab.github.io/AlayaVista/",
@@ -4534,6 +4998,62 @@
   "found_via": "decart",
   "status": "duplicate",
   "batch": "world-models-2026-10d"
+ },
+ {
+  "name": "Flow Equivariant World Models (ICML 2026, arXiv 2601.01075)",
+  "why": "Added as hansen-lillemark--flow-equivariant-world-models.",
+  "link": "https://flowequivariantworldmodels.github.io/",
+  "found_via": "xgen-labs",
+  "status": "duplicate",
+  "batch": "world-models-2026-11"
+ },
+ {
+  "name": "Remember to be Curious: Episodic Context and Persistent Worlds for 3D Exploration (arXiv 2605.22814)",
+  "why": "Off topic as of 2026-11-13: curiosity-driven RL exploration that uses online 3D reconstruction as the agent's memory; it does not generate situations, and has no venue.",
+  "link": "https://recuriosity.github.io/",
+  "found_via": "xgen-labs",
+  "status": "off_topic",
+  "batch": "world-models-2026-11"
+ },
+ {
+  "name": "Duo v1: A Reciprocal World Model for Full-Duplex Interaction (Ant Research, arXiv 2611.15131)",
+  "why": "Full-duplex generated character and scene; already added as ant-group--duo by the avatars-2026-11 batch (world-models angle: it frames intent as part of the world model).",
+  "link": "https://duo-v1.github.io/",
+  "found_via": "ant-group",
+  "status": "duplicate",
+  "batch": "world-models-2026-11"
+ },
+ {
+  "name": "Runway Praxis-1 open weights (Hugging Face, 2026-11-03 to 11-12)",
+  "why": "Runway's 27B world action model (predicts video and robot actions) is now public as open weights on Hugging Face (base, DROID, YAM and SO-101 variants, LeRobot formats); the earlier lead judged it a robot policy rather than a generated environment. Reconsider if the video-prediction side is used as a simulator.",
+  "link": "https://huggingface.co/runwayml/praxis-1-base",
+  "found_via": "runway",
+  "status": "off_topic",
+  "batch": "world-models-2026-11"
+ },
+ {
+  "name": "SpAItial Echo-3 and the SpAItial app (2026-10-27)",
+  "why": "Phone-capture-to-metric-3D world model, in the iOS app and Developer API; fits worlds-3d next to spaitial--echo-2, but only third-party videos were found (no official YouTube or project-page video on 2026-11-13). Added as a work by the spatial-2026-11 batch (official launch video found).",
+  "link": "https://www.spaitial.ai/blog/echo-3-release",
+  "found_via": "spaitial",
+  "status": "duplicate",
+  "batch": "world-models-2026-11"
+ },
+ {
+  "name": "X-World 1.6 (XPeng, arXiv 2611.00596)",
+  "why": "Technical report upgrading xpeng--x-world: finer traffic-semantics control, Virtual City models conditioned on 2D/3D references, better cross-camera consistency. A version update, not a new work; noted as a status change.",
+  "link": "https://arxiv.org/abs/2611.00596",
+  "found_via": "xpeng",
+  "status": "duplicate",
+  "batch": "world-models-2026-11"
+ },
+ {
+  "name": "World Labs Viewfinder and Chisel (Atlas tools, 2026-11-12)",
+  "why": "Atlas launch tools: Viewfinder (scene building and reconstruction from photos), Chisel (graybox scene shaping), Splats to Mesh, Relight and a Blender integration; part of the Atlas general release, covered as a status change of world-labs--atlas.",
+  "link": "https://www.worldlabs.ai/atlas",
+  "found_via": "world-labs",
+  "status": "duplicate",
+  "batch": "world-models-2026-11"
  },
  {
   "name": "PROWL-2 (Odyssey, 2026-10-01)",

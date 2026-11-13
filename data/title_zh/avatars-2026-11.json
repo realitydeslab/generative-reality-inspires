@@ -1,0 +1,18 @@
+{
+ "nuance-labs--nuplex-emma": {
+  "zh": "Nuplex 1.0 与 Emma",
+  "src": "keep"
+ },
+ "ant-group--duo": {
+  "zh": "Duo v1：面向全双工交互的互惠世界模型",
+  "src": "translated"
+ },
+ "kandinsky-lab--kandinsky-s2v": {
+  "zh": "Kandinsky S2V 1.0：音频驱动的虚拟人视频生成",
+  "src": "translated"
+ },
+ "alibaba-taobao--taomate": {
+  "zh": "TaoMate 实时音视频数字人",
+  "src": "translated"
+ }
+}

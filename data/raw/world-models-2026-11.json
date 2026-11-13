@@ -1,0 +1,529 @@
+{
+ "batch": "world-models-2026-11",
+ "creators": [
+  {
+   "id": "hansen-lillemark",
+   "name": "Hansen Jin Lillemark",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Researcher at Harvard and UC San Diego; first author of Flow Equivariant World Models",
+   "based": "Cambridge, MA, USA",
+   "bio": "Co-first author, with Benhao Huang, of Flow Equivariant World Models (ICML 2026), written with Fangneng Zhan, Yilun Du and T. Anderson Keller at Harvard.",
+   "why": "Works on world-model memory that keeps tracking parts of a scene that move while out of view.",
+   "disciplines": [
+    "ml"
+   ],
+   "links": {
+    "site": "https://flowequivariantworldmodels.github.io/",
+    "github": "https://github.com/hlillemark"
+   },
+   "role_zh": "哈佛大学与加州大学圣迭戈分校研究者，Flow Equivariant World Models 第一作者",
+   "bio_zh": "与 Benhao Huang 共同担任 Flow Equivariant World Models（ICML 2026）的第一作者，合作者包括哈佛大学的 Fangneng Zhan、Yilun Du 与 T. Anderson Keller。",
+   "why_zh": "研究世界模型的记忆：让模型在场景某部分移出视野后，仍能继续追踪它的变化。",
+   "based_zh": "美国马萨诸塞州剑桥",
+   "connected_to": [],
+   "discovered_via": "xgen-labs"
+  }
+ ],
+ "works": [
+  {
+   "id": "mbzuai-ifm--pan-2",
+   "creator_ids": [
+    "mbzuai-ifm"
+   ],
+   "title": "PAN 2",
+   "year": 2026,
+   "date": "2026-11-10",
+   "field": "world-models",
+   "sub": "general",
+   "also": [
+    "agents"
+   ],
+   "modalities": [
+    "flat-video"
+   ],
+   "inputs": [
+    "text",
+    "image"
+   ],
+   "timing": "offline",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "behavioral-plausibility",
+    "situational-reach",
+    "control"
+   ],
+   "kind": "model",
+   "description": "An open-weight world model from MBZUAI's Institute of Foundation Models: given a starting image and/or text and a sequence of actions written in plain language, it renders what happens as a video of up to 20 seconds, so an agent can preview the outcomes of candidate plans before acting. Code and the 29B diffusion weights were released under Apache 2.0 in November 2026; it is an action-to-outcome simulator, not a real-time playable world.",
+   "description_zh": "MBZUAI 基础模型研究院推出的开源权重世界模型：给定一张起始图像和/或一段文字，以及用自然语言写出的一串动作，它会把接下来发生的事生成为最长 20 秒的视频，让智能体在行动前预演不同计划的结果。代码与 290 亿参数的扩散模型权重于 2026 年 11 月以 Apache 2.0 许可发布；它模拟的是“动作到结果”，并不是可实时游玩的世界。",
+   "idea_en": "Lets anyone with a large GPU ask 'what happens if I do this, then this?' and watch an openly inspectable answer, though about two in three multi-step plans still drop a step.",
+   "idea_zh": "任何拥有大显存 GPU 的人都可以问“如果我先这样、再那样，会发生什么”，并看到一个可公开检查的回答；不过约三分之二的多步计划仍会漏掉某一步。",
+   "method": "Generative Latent Prediction: an external instruction-following LLM (the conceptual reasoner; Kimi K3 in the report, Claude Opus 5.5 or GPT-6 Astra also tested) rewrites the observation and actions into a timestamped, structured world-state caption, and a 29B MMDiT latent diffusion model trained from scratch, with a frozen Qwen3.5-9B text encoder and the Wan 2.2 VAE, renders that caption into video.",
+   "method_zh": "采用生成式潜在预测（GLP）架构：先由一个外部的指令型大语言模型（“概念推理器”，报告中主要用 Kimi K3，也测试了 Claude Opus 5.5 与 GPT-6 Astra）把观察与动作改写为带时间戳的结构化世界状态描述，再由一个从零训练的 290 亿参数 MMDiT 潜在扩散模型（配合冻结的 Qwen3.5-9B 文本编码器与 Wan 2.2 VAE）把这段描述渲染成视频。",
+   "specs": "29B diffusion backbone · 704×1248 · 24 fps · ~10 s default, up to 20 s · 50 sampling steps · ~58 GB bf16 + ~19 GB text encoder · Apache 2.0 · full-plan completion ~1 in 3 (developer-reported)",
+   "keywords": [
+    "world model",
+    "open weights",
+    "action-conditioned",
+    "simulative reasoning",
+    "GLP",
+    "MMDiT",
+    "MBZUAI",
+    "Apache 2.0"
+   ],
+   "video": {
+    "url": "https://huggingface.co/IFM/PAN2-TEST/resolve/main/assets/video.mp4"
+   },
+   "images": [
+    "https://huggingface.co/IFM/PAN2/resolve/main/assets/report/architecture.png"
+   ],
+   "source_url": "https://huggingface.co/IFM/PAN2",
+   "code_url": "https://github.com/ifm-ai/PAN2",
+   "collections": [
+    "trend-world-simulators",
+    "trend-open-weights"
+   ]
+  },
+  {
+   "id": "world-labs--frameboy",
+   "creator_ids": [
+    "world-labs"
+   ],
+   "title": "Frameboy (Atlas in real time)",
+   "year": 2026,
+   "date": "2026-11-05",
+   "field": "world-models",
+   "sub": "general",
+   "also": [
+    "worlds-3d"
+   ],
+   "modalities": [
+    "frame-stream"
+   ],
+   "inputs": [
+    "camera",
+    "image",
+    "multi-view"
+   ],
+   "timing": "real-time",
+   "access": [
+    "preview"
+   ],
+   "lenses": [
+    "responsiveness",
+    "persistence",
+    "authoring"
+   ],
+   "kind": "research",
+   "description": "A research-preview browser demo in which a speed-optimised variant of World Labs' Atlas world model streams newly generated frames from cloud GPUs at up to 15 fps while you steer the camera, through imagined worlds seeded from a single image or real landmarks reconstructed from multi-view photos. The same streaming mode was added as an overlay to Viewfinder, World Labs' scene-building app.",
+   "description_zh": "World Labs 发布的研究预览版浏览器演示：一个为速度优化的 Atlas 世界模型变体在云端 GPU 上运行，你操控镜头时，它以最高 15 fps 把新生成的画面推流到浏览器；可以游览由单张图片扩展出的想象世界，也可以游览用多视角照片重建的真实地标。同样的流式模式也加入了 World Labs 的场景搭建应用 Viewfinder，作为实时浏览叠加层。",
+   "idea_en": "Once generation keeps up with the camera, people stop planning shots and start exploring; World Labs notes it still needs expensive cloud GPUs.",
+   "idea_zh": "一旦生成速度跟得上镜头，人们就不再预先规划镜头，而是直接探索；World Labs 也承认目前仍需昂贵的云端 GPU。",
+   "method": "Autoregressive frame-by-frame novel-view generation with pixel-accurate camera control (Atlas), distilled and optimised for inference speed, with a spatial context of viewpoints that Atlas first generates around a seed image (or that come from a multi-view capture).",
+   "method_zh": "基于 Atlas 的自回归逐帧新视角生成，镜头控制精确到像素；模型经过蒸馏与推理加速优化，并以一组空间视点作为上下文——这些视点或由 Atlas 先围绕种子图像生成，或来自多视角拍摄。",
+   "specs": "up to 15 fps · cloud-GPU streaming to the browser · single image or multi-view capture as input",
+   "keywords": [
+    "world model",
+    "real-time",
+    "novel view synthesis",
+    "Atlas",
+    "research preview",
+    "browser",
+    "streaming",
+    "World Labs"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=m0LlkSEbAnI"
+   },
+   "images": [
+    "https://www.worldlabs.ai/images/blog/atlas-realtime-frameboy-daydream.jpg"
+   ],
+   "source_url": "https://www.worldlabs.ai/blog/atlas-realtime",
+   "collections": [
+    "trend-realtime",
+    "trend-world-simulators"
+   ]
+  },
+  {
+   "id": "xiaomi--auto-world-model-2",
+   "creator_ids": [
+    "xiaomi"
+   ],
+   "title": "Xiaomi Auto World Model 2.0",
+   "year": 2026,
+   "date": "2026-11-01",
+   "field": "world-models",
+   "sub": "simulation",
+   "modalities": [
+    "frame-stream"
+   ],
+   "inputs": [
+    "action",
+    "camera",
+    "spec"
+   ],
+   "timing": "real-time",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "persistence",
+    "control",
+    "situational-reach"
+   ],
+   "kind": "research",
+   "description": "Xiaomi's streaming world model for driving and robots: from initial camera views it generates one to seven synchronized camera feeds that respond to an edited ego trajectory, camera pose, robot actions or a scene layout, for closed-loop testing of driving and robot policies; demos show seven-camera driving rollouts of about 45 seconds.",
+   "description_zh": "小米面向自动驾驶与机器人的流式世界模型：从初始相机画面出发，生成 1 到 7 路同步相机视频，并响应修改后的自车轨迹、相机位姿、机器人动作或场景布局，用于驾驶和机器人策略的闭环测试；演示中有约 45 秒的七路相机驾驶推演。",
+   "idea_en": "Anchoring generation to a reconstructed 3D scene lets a driving simulator branch into alternative futures from a logged drive while the road and traffic stay where they were.",
+   "idea_zh": "把生成锚定在重建出的三维场景上，驾驶模拟器就能从一段真实行车记录分叉出不同的未来，同时道路与车流保持原位。",
+   "method": "A causal streaming video model with view-temporal attention and multi-view RoPE, trained in stages on 12.6M clips of general, driving, robot and rare-event data, distilled for fast long rollouts; WorldRec 2.0 reconstructs static and dynamic 3D Gaussians in one forward pass and feeds their renderings back as persistent scene context.",
+   "method_zh": "因果流式视频模型，采用视角-时间注意力与多视角旋转位置编码，在 1260 万条通用、驾驶、机器人与罕见事件片段上分阶段训练，并经蒸馏以实现快速长时推演；WorldRec 2.0 一次前向即可重建静态与动态三维高斯，并把其渲染结果作为持久的场景上下文回馈给生成模型。",
+   "specs": "1–7 camera views · 480p/540p · 12.6M training clips · ~45 s seven-view rollouts in demos · real-time support claimed",
+   "keywords": [
+    "driving world model",
+    "multi-view",
+    "closed-loop simulation",
+    "Gaussian splatting",
+    "causal",
+    "physical AI",
+    "Xiaomi"
+   ],
+   "video": {
+    "url": "https://xiaomiautoworldmodel.github.io/CausalWorldModel/media/m24.mp4"
+   },
+   "images": [
+    "https://xiaomiautoworldmodel.github.io/CausalWorldModel/figures/arch.jpg"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.01677",
+    "arxiv": "2611.01677",
+    "venue": "arXiv 2026",
+    "title": "Xiaomi Auto World Model 2.0: Causal World Models for Real-World Driving and Embodied Intelligence"
+   },
+   "source_url": "https://xiaomiautoworldmodel.github.io/CausalWorldModel/",
+   "collections": [
+    "trend-physical-ai",
+    "trend-explicit-3d"
+   ]
+  },
+  {
+   "id": "hansen-lillemark--flow-equivariant-world-models",
+   "creator_ids": [
+    "hansen-lillemark"
+   ],
+   "title": "Flow Equivariant World Models (FloWM)",
+   "year": 2026,
+   "date": "2026-01-03",
+   "field": "world-models",
+   "sub": "memory",
+   "modalities": [
+    "frame-stream"
+   ],
+   "inputs": [
+    "action"
+   ],
+   "timing": "turn-based",
+   "access": [
+    "open",
+    "research"
+   ],
+   "lenses": [
+    "persistence"
+   ],
+   "kind": "research",
+   "description": "A world-model memory from Harvard that keeps a spatial latent map of the scene and keeps moving its contents with the agent's own motion and with objects' inferred motion, so things that drift out of view are still where they should be when the agent looks back. Tested on 2D and 3D partially observed benchmarks, including a MiniWorld block world, against diffusion, memory-augmented and recurrent world models.",
+   "description_zh": "哈佛大学提出的世界模型记忆：它维护一张场景的空间潜在地图，并让地图内容随智能体自身运动和推断出的物体运动一起移动，因此移出视野的物体在智能体回头时仍在应在的位置。在包括 MiniWorld 方块世界在内的二维与三维部分可观测基准上，与扩散式、记忆增强式与循环式世界模型做了比较。",
+   "idea_en": "Memory for a changing world has to keep simulating what it cannot see; storing past views is not enough when the world keeps moving.",
+   "idea_zh": "面向变化世界的记忆，必须继续模拟它看不见的部分；当世界一直在动时，只存下过去的画面是不够的。",
+   "method": "A latent memory map that is equivariant to time-parameterised symmetries (flows): it is shifted by self-motion and by learned velocity channels for external objects at every step, and decoded into predicted observations; compared with DFoT, DFoT-SSM and RSSM baselines and used for downstream planning.",
+   "method_zh": "潜在记忆地图对以时间为参数的对称变换（流）保持等变：每一步都按自身运动和为外部物体学习的速度通道进行平移，再解码为预测观测；与 DFoT、DFoT-SSM、RSSM 等基线对比，并用于下游规划。",
+   "keywords": [
+    "world model",
+    "memory",
+    "partial observability",
+    "equivariance",
+    "out-of-view dynamics",
+    "ICML 2026"
+   ],
+   "video": {
+    "url": "https://flowequivariantworldmodels.github.io/static/videos/planning_rollouts/flowm_planning_rollout.mp4"
+   },
+   "images": [
+    "https://flowequivariantworldmodels.github.io/static/images/flowm_planning_final.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2601.01075",
+    "arxiv": "2601.01075",
+    "venue": "ICML 2026",
+    "title": "Flow Equivariant World Models: Structured Memory for Dynamic Environments"
+   },
+   "source_url": "https://flowequivariantworldmodels.github.io/",
+   "code_url": "https://github.com/hlillemark/flowm",
+   "collections": [
+    "ml-conf"
+   ]
+  },
+  {
+   "id": "agibot--genie-sim-3",
+   "creator_ids": [
+    "agibot"
+   ],
+   "title": "Genie Sim 3.0",
+   "year": 2026,
+   "date": "2026-01-06",
+   "field": "worlds-3d",
+   "sub": "layout",
+   "also": [
+    "world-models"
+   ],
+   "modalities": [
+    "scene-3d",
+    "splats"
+   ],
+   "inputs": [
+    "text",
+    "multi-view",
+    "spec"
+   ],
+   "timing": "offline",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "diversity",
+    "authoring",
+    "control"
+   ],
+   "kind": "open-source",
+   "description": "AgiBot's open simulation platform for humanoid and manipulation robots on NVIDIA Isaac Sim: you describe a scene in conversation and an LLM generates and varies the simulation scene, task instructions and evaluation settings in minutes, while real spaces can be rebuilt with Gaussian-splatting reconstruction. Shown at CES 2026 with 5,140 sim-ready assets, more than 10,000 hours of synthetic robot data and 100,000+ scenarios released openly.",
+   "description_zh": "智元机器人基于 NVIDIA Isaac Sim 的开源仿真平台，面向人形与操作机器人：用对话描述场景，大语言模型就能在几分钟内生成并变化仿真场景、任务指令与评测配置；真实空间则可通过高斯泼溅重建导入。在 CES 2026 上亮相，并开源了 5140 个可直接仿真的资产、超过 1 万小时的合成机器人数据和 10 万多个场景。",
+   "idea_en": "Turns 'describe the room and the task' into a generated, varied and scored test environment, the robot-training counterpart of authoring a study scenario in words.",
+   "idea_zh": "把“描述房间与任务”变成一个经过生成、可变化、可打分的测试环境，相当于机器人训练版的“用文字编写研究情境”。",
+   "method": "LLM-driven scene generation and generalisation over a library of validated assets, a 3DGS reconstruction pipeline combined with visual generation for realistic environments, automated data collection with error recovery, and a VLM-based auto-evaluation system; AgiBot reports a sim-to-real gap under 10%.",
+   "method_zh": "在经过验证的资产库上用大语言模型生成与泛化场景；用三维高斯泼溅重建结合视觉生成构建逼真环境；带错误恢复的自动数据采集；以及基于视觉语言模型的自动评测系统。智元报告仿真与真实测试结果的差异小于 10%。",
+   "specs": "5,140 sim-ready assets · 10,000+ h synthetic data · 200+ tasks · 100,000+ scenarios · sim-to-real gap <10% (developer-reported)",
+   "keywords": [
+    "robot simulation",
+    "LLM scene generation",
+    "Isaac Sim",
+    "Gaussian splatting",
+    "synthetic data",
+    "embodied AI",
+    "AgiBot",
+    "CES 2026"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=1M1WbQZnLvA"
+   },
+   "images": [
+    "https://raw.githubusercontent.com/AgibotTech/genie_sim/main/docs/banner.webp"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2601.02078",
+    "arxiv": "2601.02078",
+    "venue": "arXiv 2026",
+    "title": "Genie Sim 3.0 : A High-Fidelity Comprehensive Simulation Platform for Humanoid Robot"
+   },
+   "source_url": "https://agibot-world.com/genie-sim/",
+   "code_url": "https://github.com/AgibotTech/genie_sim",
+   "collections": [
+    "trend-physical-ai",
+    "trend-china-open",
+    "trend-open-weights"
+   ]
+  }
+ ],
+ "leads": [
+  {
+   "name": "ByteDance real-time 3D / spatial world model (Bloomberg report 2026-09-07)",
+   "why": "Still no official ByteDance, Seed or PICO announcement, model page or paper as of 2026-11-13 (web search and Seed GitHub/Hugging Face checked); the reported October launch did not happen publicly. Add when official.",
+   "link": "https://thenextweb.com/news/bytedance-spatial-video-world-model-zhang-yiming",
+   "found_via": "bytedance-seed",
+   "status": "open"
+  },
+  {
+   "name": "ByteDance real-time 3D world model (reported 2026-09-08)",
+   "why": "Same report as the Bloomberg lead; no official ByteDance source as of 2026-11-13.",
+   "link": "https://tech-insider.org/bytedance-real-time-3d-world-model-meta-google-2026/",
+   "found_via": "bytedance-seed",
+   "status": "open"
+  },
+  {
+   "name": "GigaWorld-0 (2025-11) and GigaWorld-1 (2026-07), GigaAI",
+   "why": "Rechecked 2026-11-13: still only project-page clips, no official launch video (YouTube search empty); repos unchanged since July 2026. Overlaps agibot--ge-sim-2 and ace-robotics--kairos-3.",
+   "link": "https://open-gigaai.github.io/giga-world-1/",
+   "found_via": "agibot",
+   "status": "no_media"
+  },
+  {
+   "name": "Game-Creation-Agents (Tencent, 2026-10-14)",
+   "why": "Below the salience bar as of 2026-11-13: 63 GitHub stars, no commits since 2026-10-17, no demo video; assets come from other companies' models.",
+   "link": "https://github.com/Tencent/Game-Creation-Agents",
+   "found_via": "tencent",
+   "status": "off_topic"
+  },
+  {
+   "name": "NarrativeSteward (Tencent, 2026-09)",
+   "why": "Below the salience bar as of 2026-11-13: 8 GitHub stars, no citations, no HCI venue or video.",
+   "link": "https://github.com/Tencent/NarrativeSteward",
+   "found_via": "tencent",
+   "status": "off_topic"
+  },
+  {
+   "name": "Genie Sim 3.0 (AgiBot, 2026-04)",
+   "why": "Added as agibot--genie-sim-3 (official AGIBOT CES 2026 video, arXiv 2601.02078).",
+   "link": "https://agibot-world.com/genie-sim/",
+   "found_via": "agibot",
+   "status": "duplicate"
+  },
+  {
+   "name": "GameHorizon (Tencent ARC, 2026-09)",
+   "why": "As of 2026-11-13: paper (arXiv 2609.25001), leaderboard and the GameHorizon-Annotator (released 2026-11-11) are out, but the benchmark and 5,000-hour dataset are still 'coming soon' and there is no video. Add when GameHorizon-Bench is released and used by others.",
+   "link": "https://github.com/TencentARC/GameHorizon",
+   "found_via": "tencent-arc",
+   "status": "open"
+  },
+  {
+   "name": "Marionette (Alaya Lab, arXiv 2608.14530)",
+   "why": "Below the salience bar as of 2026-11-13: ~150 GitHub stars, no commits since 2026-09-05, overview video only on a personal channel; the idea is represented by zheng-hui-huang--programmable-world-model.",
+   "link": "https://alayalab.github.io/Marionette/",
+   "found_via": "alaya-lab",
+   "status": "off_topic"
+  },
+  {
+   "name": "MultiWorldBench (Zhiying Guangnian Technology and Imperial College, arXiv 2610.11723)",
+   "why": "No uptake found by 2026-11-13; multiplayer consistency is now also addressed by CoCode-World (arXiv 2611.15602). Revisit only if other groups report results on it.",
+   "link": "https://arxiv.org/abs/2610.11723",
+   "found_via": "alaya-lab",
+   "status": "off_topic"
+  },
+  {
+   "name": "PROWBench: Do Video Models Render What the Program Specifies? (Alaya Lab, arXiv 2610.02205)",
+   "why": "No comparisons of named systems by other groups found by 2026-11-13; similar state-tracking evaluations keep appearing (WorldProbe arXiv 2610.39721, WanderBench arXiv 2611.12557). Revisit if it becomes a reference benchmark.",
+   "link": "https://alaya-lab.github.io/PROWBench/",
+   "found_via": "alaya-lab",
+   "status": "off_topic"
+  },
+  {
+   "name": "ME-World: Multi-Agent Egocentric World Model with Fine-Grained Embodied Interaction (KAIST, arXiv 2610.12299)",
+   "why": "Below the salience bar as of 2026-11-13: academic paper without venue; multi-agent egocentric generation overlaps existing multiplayer world-model entries.",
+   "link": "https://cvlab-kaist.github.io/ME-World/",
+   "found_via": "seed",
+   "status": "off_topic"
+  },
+  {
+   "name": "XGEN Dual Exam: Controlled Evaluation of Multimodal Agents and World Models (XGEN Labs blog, by 2026-09-24)",
+   "why": "Rechecked 2026-11-13: blog page unchanged, still no paper, dataset or code. Add if the benchmark is released.",
+   "link": "https://xgenlabs.ai/research/dual-exam/",
+   "found_via": "xgen-labs",
+   "status": "open"
+  },
+  {
+   "name": "XGEN-JING causal (autoregressive) model",
+   "why": "Still 'coming soon' on Hugging Face (README last updated 2026-10-29) and GitHub (last push 2026-10-15) as of 2026-11-13.",
+   "link": "https://huggingface.co/XGENlabs/XGEN-JING",
+   "found_via": "xgen-labs",
+   "status": "open"
+  },
+  {
+   "name": "XGEN Labs consumer product (beta planned November 2026; repo 'knoknok-demo')",
+   "why": "As of 2026-11-13 no public beta or product page; the pricing page is unchanged (effective 2026-10-15, 'beta testing planned for November 2026'); the 'Knoknok interactive prototype' repo (tressitian/knoknok-demo) was last pushed 2026-10-31. Check again in December 2026.",
+   "link": "https://xgenlabs.ai/legal/pricing.html",
+   "found_via": "xgen-labs",
+   "status": "open"
+  },
+  {
+   "name": "XGEN SHEN (agent component teased with DAO and JING)",
+   "why": "No release or description as of 2026-11-13.",
+   "link": "https://xgenlabs.ai/research/generative-world-simulation",
+   "found_via": "xgen-labs",
+   "status": "open"
+  },
+  {
+   "name": "Flow Equivariant World Models (ICML 2026, arXiv 2601.01075)",
+   "why": "Added as hansen-lillemark--flow-equivariant-world-models.",
+   "link": "https://flowequivariantworldmodels.github.io/",
+   "found_via": "xgen-labs",
+   "status": "duplicate"
+  },
+  {
+   "name": "Remember to be Curious: Episodic Context and Persistent Worlds for 3D Exploration (arXiv 2605.22814)",
+   "why": "Off topic as of 2026-11-13: curiosity-driven RL exploration that uses online 3D reconstruction as the agent's memory; it does not generate situations, and has no venue.",
+   "link": "https://recuriosity.github.io/",
+   "found_via": "xgen-labs",
+   "status": "off_topic"
+  },
+  {
+   "name": "Duo v1: A Reciprocal World Model for Full-Duplex Interaction (Ant Research, arXiv 2611.15131)",
+   "why": "Full-duplex generated character and scene; already added as ant-group--duo by the avatars-2026-11 batch (world-models angle: it frames intent as part of the world model).",
+   "link": "https://duo-v1.github.io/",
+   "found_via": "ant-group",
+   "status": "duplicate"
+  },
+  {
+   "name": "Runway Praxis-1 open weights (Hugging Face, 2026-11-03 to 11-12)",
+   "why": "Runway's 27B world action model (predicts video and robot actions) is now public as open weights on Hugging Face (base, DROID, YAM and SO-101 variants, LeRobot formats); the earlier lead judged it a robot policy rather than a generated environment. Reconsider if the video-prediction side is used as a simulator.",
+   "link": "https://huggingface.co/runwayml/praxis-1-base",
+   "found_via": "runway",
+   "status": "off_topic"
+  },
+  {
+   "name": "SpAItial Echo-3 and the SpAItial app (2026-10-27)",
+   "why": "Phone-capture-to-metric-3D world model, in the iOS app and Developer API; fits worlds-3d next to spaitial--echo-2, but only third-party videos were found (no official YouTube or project-page video on 2026-11-13). Added as a work by the spatial-2026-11 batch (official launch video found).",
+   "link": "https://www.spaitial.ai/blog/echo-3-release",
+   "found_via": "spaitial",
+   "status": "duplicate"
+  },
+  {
+   "name": "Huawei Cloud CloudRobo-WM1.2 embodied world model (launch scheduled 2026-11-16)",
+   "why": "Announced as Huawei Cloud's first Ascend-native embodied world model; online launch on 2026-11-16, nothing released yet.",
+   "link": "https://news.17173.com/content/11122026/193544787.shtml",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Baidu Apollo World (disclosed 2026-11-03)",
+   "why": "Omni-modal driving world model that simulates traffic participants as agents, used to validate Apollo Go; only Chinese media coverage, no official page, paper or video yet.",
+   "link": "https://www.leiphone.com/category/industrynews/NVxn28w1vAG2qbFy.html",
+   "found_via": "baidu",
+   "status": "open"
+  },
+  {
+   "name": "X-World 1.6 (XPeng, arXiv 2611.00596)",
+   "why": "Technical report upgrading xpeng--x-world: finer traffic-semantics control, Virtual City models conditioned on 2D/3D references, better cross-camera consistency. A version update, not a new work; noted as a status change.",
+   "link": "https://arxiv.org/abs/2611.00596",
+   "found_via": "xpeng",
+   "status": "duplicate"
+  },
+  {
+   "name": "WorldProbe: When Video World Models Fall Apart under Long-Horizon Spatial Exploration (arXiv 2610.39721)",
+   "why": "Diagnostic benchmark in which a goal-driven agent steers the camera online; 164 cases, 10 state-of-the-art models, 1,600+ rollouts. Add if adopted by model releases.",
+   "link": "https://arxiv.org/abs/2610.39721",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "PlayGen2: Learning Real-Time Playable Worlds with Explicit 3D State (arXiv 2611.07867)",
+   "why": "Real-time world model that keeps an occupancy grid and identity-indexed 3D entity states separate from neural rendering (code released); academic paper without venue, overlaps skywork--matrix-game-4 and the programmable-world entries.",
+   "link": "https://github.com/MajorDavidZhang/PlayGen-2",
+   "found_via": "tencent",
+   "status": "open"
+  },
+  {
+   "name": "BirdDreams (NVIDIA, arXiv 2611.14815)",
+   "why": "Autoregressive driving world model that generates perspective video together with a bird's-eye-view layout video, so surrounding traffic reacts without given trajectories; project page with videos. Candidate for world-models/simulation.",
+   "link": "https://research.nvidia.com/labs/sil/projects/birddreams/",
+   "found_via": "nvidia",
+   "status": "open"
+  },
+  {
+   "name": "World Labs Viewfinder and Chisel (Atlas tools, 2026-11-12)",
+   "why": "Atlas launch tools: Viewfinder (scene building and reconstruction from photos), Chisel (graybox scene shaping), Splats to Mesh, Relight and a Blender integration; part of the Atlas general release, covered as a status change of world-labs--atlas.",
+   "link": "https://www.worldlabs.ai/atlas",
+   "found_via": "world-labs",
+   "status": "duplicate"
+  }
+ ]
+}

@@ -1,0 +1,476 @@
+{
+ "batch": "avatars-2026-11",
+ "creators": [
+  {
+   "id": "nuance-labs",
+   "name": "Nuance Labs",
+   "name_zh": "",
+   "kind": "company",
+   "role": "Full-duplex audio-visual AI lab",
+   "based": "Seattle, USA",
+   "bio": "Seattle start-up founded by former Apple researchers Fangchang Ma, Edward Zhang and Karren Yang; it raised a $50M Series A led by Lightspeed in September 2026 and builds Nuplex, a full-duplex audio-visual model for video personas (not related to Nuance Communications).",
+   "why": "One of the first companies to ship a single model that listens, watches and answers as a talking face at the same time, rather than chaining speech recognition, a language model, speech synthesis and a lip-sync renderer.",
+   "disciplines": [
+    "ml",
+    "graphics"
+   ],
+   "links": {
+    "site": "https://nuancelabs.ai",
+    "youtube": "https://www.youtube.com/@NuanceLabs"
+   },
+   "role_zh": "全双工视听 AI 实验室",
+   "based_zh": "美国西雅图",
+   "bio_zh": "由前苹果研究人员Fangchang Ma、Edward Zhang 和 Karren Yang 在西雅图创办的初创公司；2026 年 9 月完成由 Lightspeed 领投的 5000 万美元 A 轮融资，开发面向视频角色的全双工视听模型 Nuplex（与 Nuance Communications 无关）。",
+   "why_zh": "最早推出这样一种模型的公司之一：用同一个模型同时倾听、观看并以说话的面孔回应，而不是把语音识别、大模型、语音合成和对口型渲染串联起来。",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "alibaba-taobao",
+   "name": "Alibaba Taobao & Tmall Group (TaoLive AIGC)",
+   "name_zh": "阿里巴巴淘天集团（淘宝直播 AIGC）",
+   "kind": "lab",
+   "role": "E-commerce livestreaming AI team of Alibaba",
+   "based": "Hangzhou, China",
+   "bio": "The TaoLive AIGC team of Alibaba's Taobao & Tmall Group develops digital-human models for livestream selling and releases the open TaoMate line of real-time audio-video digital-human models (2026).",
+   "why": "Livestream commerce is the largest deployed use of generated talking people in China, and this team publishes its streaming models with code and weights.",
+   "disciplines": [
+    "ml",
+    "graphics"
+   ],
+   "links": {
+    "github": "https://github.com/TaoLiveAIGC",
+    "huggingface": "https://huggingface.co/TaoLiveAIGC"
+   },
+   "role_zh": "阿里巴巴电商直播 AI 团队",
+   "based_zh": "中国杭州",
+   "bio_zh": "阿里巴巴淘天集团的淘宝直播 AIGC 团队为直播带货开发数字人模型，并开源了实时音视频数字人模型系列 TaoMate（2026）。",
+   "why_zh": "直播电商是中国生成式数字人规模最大的落地场景，而这个团队连同代码和权重一起公开其流式模型。",
+   "connected_to": [
+    "alibaba-tongyi"
+   ],
+   "discovered_via": "tavus"
+  }
+ ],
+ "works": [
+  {
+   "id": "nuance-labs--nuplex-emma",
+   "creator_ids": [
+    "nuance-labs"
+   ],
+   "title": "Nuplex 1.0 and Emma",
+   "year": 2026,
+   "date": "2026-11-09",
+   "field": "avatars",
+   "sub": "conversational",
+   "modalities": [
+    "avatar",
+    "speech"
+   ],
+   "inputs": [
+    "speech",
+    "video"
+   ],
+   "timing": "full-duplex",
+   "access": [
+    "product",
+    "preview"
+   ],
+   "lenses": [
+    "responsiveness",
+    "behavioral-plausibility",
+    "perceptual-realism"
+   ],
+   "kind": "model",
+   "description": "Emma is a video-chat persona that anyone can talk to in a browser with a microphone and optionally a camera, released on 2026-11-09 as the first persona of Nuance Labs' Nuplex 1.0 model; she listens, watches, speaks and changes expression at the same moment, and developers can build their own personas on the Nuplex beta API. Emma is English-only, 18+ and watermarked, and the beta forbids cloning real people.",
+   "description_zh": "Emma 是一个视频聊天角色，任何人只需浏览器和麦克风（摄像头可选）即可与她交谈；她于 2026-11-09 作为 Nuance Labs 的 Nuplex 1.0 模型的第一个角色发布，倾听、观看、说话和表情变化同时进行；开发者也可以通过 Nuplex 测试版 API 搭建自己的角色。Emma 仅支持英语、限 18 岁以上并带有可见水印，测试版禁止克隆真实人物。",
+   "idea_en": "A conversational partner whose face and voice come from one model that never stops listening, so reply timing, interruptions and expressions can be studied as one behaviour rather than as glued-together parts.",
+   "idea_zh": "对话伙伴的脸和声音来自同一个始终在听的模型，于是回应时机、打断和表情可以作为一个整体行为来研究，而不是拼接起来的几个部件。",
+   "method": "Nuance Labs describes Nuplex as an autoregressive model that predicts the next audio and visual tokens instead of the next word, sitting in front of a language model that it can hand longer tasks to; Emma's face, voice and mannerisms are licensed from and modelled on one actress.",
+   "method_zh": "据 Nuance Labs 介绍，Nuplex 是一个自回归模型，预测下一个音频和视觉 token 而不是下一个词，并位于语言模型之前，可以把较长的任务交给后者；Emma 的脸、声音和举止经授权取自一位女演员，并以她的表演为模型。",
+   "specs": "500 ms latency target · reply timing matched the original speaker in 89% of 1,785 test turns vs 35% for the next system (developer-reported)",
+   "keywords": [
+    "full-duplex",
+    "audio-visual foundation model",
+    "video persona",
+    "turn-taking",
+    "backchannel",
+    "research preview"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=XYa4RH1BwuY"
+   },
+   "images": [
+    "https://app.nuancelabs.ai/opengraph-image.png"
+   ],
+   "source_url": "https://app.nuancelabs.ai/try",
+   "collections": [
+    "trend-full-duplex",
+    "trend-realtime"
+   ]
+  },
+  {
+   "id": "ant-group--duo",
+   "creator_ids": [
+    "ant-group"
+   ],
+   "title": "Duo v1",
+   "year": 2026,
+   "date": "2026-11-11",
+   "field": "avatars",
+   "sub": "conversational",
+   "also": [
+    "world-models"
+   ],
+   "modalities": [
+    "avatar",
+    "speech",
+    "flat-video"
+   ],
+   "inputs": [
+    "speech",
+    "video",
+    "text"
+   ],
+   "timing": "full-duplex",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "responsiveness",
+    "reactivity",
+    "co-creation"
+   ],
+   "kind": "research",
+   "description": "Duo v1 from Ant Research (inclusionAI) is a 'reciprocal world model': a generated person on screen keeps watching and hearing the user through camera and microphone while answering in real time, and can be interrupted, take objects the user holds up, change the scene around them or play audio-visual games without mouse or keyboard. The technical report appeared on 2026-11-11 with demo films; code and weights were linked but not yet public as of 2026-11-13.",
+   "description_zh": "Duo v1 是蚂蚁研究院（inclusionAI）提出的“互惠世界模型”：屏幕上生成的人物通过摄像头和麦克风持续看着、听着用户，同时实时回应，可以被打断，能“接过”用户举起的物品、改变身边的场景，或者在不用鼠标键盘的情况下一起玩视听游戏。技术报告于 2026-11-11 发布并附演示视频；截至 2026-11-13，页面列出的代码和权重尚未公开。",
+   "idea_en": "Treats the other person as part of the world model: the same system decides when to join in and renders the joint audio-visual response, which makes a shared situation, not just a talking head.",
+   "idea_zh": "把“对方这个人”视为世界模型的一部分：同一个系统决定何时参与，并渲染出音视频一体的回应，构成的是一个共享情境，而不只是一个说话的头像。",
+   "method": "An autoregressive Intent module adapted from a Qwen multimodal language model decides, chunk by chunk, whether and how to participate, and a causal audio-visual diffusion transformer initialised from MiniMax weights renders synchronised speech and half- or full-body video in roughly 0.7 s chunks (17 frames at 24 fps) on a shared timeline, with dual rollout distillation against train-test drift.",
+   "method_zh": "一个由 Qwen 多模态大模型改造的自回归“意图”模块逐块决定是否以及如何参与，一个以 MiniMax 权重初始化的因果音视频扩散 Transformer 在共享时间轴上以约 0.7 秒的块（24 fps 下 17 帧）渲染同步的语音与半身或全身视频，并用双重 rollout 蒸馏缓解训练与推理的分布偏移。",
+   "specs": "24 fps · 17-frame chunks (~0.71 s) · 1536×576 or 1152×768",
+   "keywords": [
+    "reciprocal world model",
+    "full-duplex",
+    "audio-visual generation",
+    "interruption",
+    "co-presence",
+    "inclusionAI"
+   ],
+   "video": {
+    "url": "https://duo-v1.github.io/media/demo-final-03.mp4"
+   },
+   "images": [
+    "https://jianchengpan.space/duov1-homepage/assets/hero-conversation.jpg"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.15131",
+    "arxiv": "2611.15131",
+    "venue": "arXiv technical report 2026",
+    "title": "Duo: A Reciprocal World Model for Full-Duplex Interaction"
+   },
+   "source_url": "https://duo-v1.github.io/",
+   "collections": [
+    "trend-full-duplex",
+    "trend-world-simulators"
+   ]
+  },
+  {
+   "id": "kandinsky-lab--kandinsky-s2v",
+   "creator_ids": [
+    "kandinsky-lab"
+   ],
+   "title": "Kandinsky S2V 1.0",
+   "year": 2026,
+   "date": "2026-10-13",
+   "field": "avatars",
+   "sub": "portrait",
+   "modalities": [
+    "avatar",
+    "flat-video"
+   ],
+   "inputs": [
+    "image",
+    "speech",
+    "text"
+   ],
+   "timing": "offline",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "perceptual-realism",
+    "authoring"
+   ],
+   "kind": "model",
+   "description": "Kandinsky S2V 1.0 is an open speech-to-video family (Lite 2B and Pro 21B parameters) that turns one reference image, a speech track and a text prompt into long 25 fps video in which lips, expression, pose and gestures follow the speech, for people, cartoon characters and animals. The technical report came on 2026-10-13; full checkpoints, distilled variants, diffusers support and a Hugging Face demo are public under the MIT licence.",
+   "description_zh": "Kandinsky S2V 1.0 是一个开源语音生成视频模型系列（Lite 20 亿参数、Pro 210 亿参数），由一张参考图像、一段语音和一句文字提示生成 25 fps 的长视频，嘴唇、表情、姿态和手势都跟随语音，对真人、卡通角色和动物都适用。技术报告于 2026-10-13 发布；完整权重、蒸馏版本、diffusers 支持和 Hugging Face 演示均以 MIT 许可证公开。",
+   "idea_en": "A permissively licensed whole-body talking-person model with English and Russian training captions, so a lab can pin a version and script its own speaking characters offline.",
+   "idea_zh": "一个采用宽松许可证、驱动全身的说话人物模型，训练字幕覆盖英语和俄语，研究团队可以固定版本、离线编排自己的说话角色。",
+   "method": "A 3D diffusion transformer trained with flow matching in a frozen Hunyuan video VAE latent space, initialised from Kandinsky 5.0 Video, takes text and audio conditioning from one Qwen2.5-Omni model, adds a reference-aware three-scale visual memory and an area-adaptive face loss, and was trained on 1.17M single-speaker clips; pi-Flow distillation cuts Pro to 16 steps without guidance (5.4x faster).",
+   "method_zh": "在冻结的 Hunyuan 视频 VAE 潜空间中以流匹配训练的三维扩散 Transformer，从 Kandinsky 5.0 Video 初始化，由同一个 Qwen2.5-Omni 模型提供文本和音频条件，加入感知参考图的三尺度视觉记忆和按面积自适应的面部损失，在 117 万段单人说话片段上训练；pi-Flow 蒸馏让 Pro 版在无引导条件下只需 16 步（提速 5.4 倍）。",
+   "specs": "Lite 2B / Pro 21B · 25 fps · SD or HD · 5 s chunks for long speech · 48–80 GB GPU",
+   "keywords": [
+    "speech-to-video",
+    "talking avatar",
+    "open weights",
+    "MIT licence",
+    "Russian",
+    "co-speech gesture"
+   ],
+   "video": {
+    "url": "https://github.com/user-attachments/assets/8e8960ad-b68c-4f79-b560-13c4930d92cb"
+   },
+   "images": [
+    "https://kandinskyavatar.github.io/assets/architecture.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2610.19290",
+    "arxiv": "2610.19290",
+    "venue": "arXiv technical report 2026",
+    "title": "Kandinsky S2V 1.0: Audio-Driven Avatar Video Generation"
+   },
+   "source_url": "https://kandinskyavatar.github.io",
+   "code_url": "https://github.com/kandinskylab/kandinsky-s2v",
+   "collections": [
+    "trend-open-weights"
+   ]
+  },
+  {
+   "id": "alibaba-taobao--taomate",
+   "creator_ids": [
+    "alibaba-taobao"
+   ],
+   "title": "TaoMate",
+   "year": 2026,
+   "date": "2026-07-27",
+   "field": "avatars",
+   "sub": "conversational",
+   "also": [
+    "audio"
+   ],
+   "modalities": [
+    "avatar",
+    "speech"
+   ],
+   "inputs": [
+    "text",
+    "image"
+   ],
+   "timing": "real-time",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "persistence",
+    "responsiveness",
+    "perceptual-realism"
+   ],
+   "kind": "model",
+   "description": "TaoMate is an open real-time digital-human model from Alibaba's Taobao livestream team that generates a talking presenter's voice and video together, chunk by chunk, for hour-long streams, with an interactive browser demo in which new text can redirect what the presenter says. Its successors are TaoMate-H3 on MiniMax H3 (2026-09-08) and TaoMate-HD (2026-11-02), which renders 768p by refining coarse 480p chunks.",
+   "description_zh": "TaoMate 是阿里巴巴淘宝直播团队开源的实时数字人模型，逐块同时生成主播的声音和画面，可支撑长达一小时的直播，并附带交互式浏览器演示，新输入的文字可以随时改变主播接下来说的内容。后续版本有基于 MiniMax H3 的 TaoMate-H3（2026-09-08）和 TaoMate-HD（2026-11-02），后者先在 480p 生成粗略画面块，再细化到 768p。",
+   "idea_en": "A generated presenter that keeps the same face and voice for an hour while taking new instructions mid-sentence, the kind of stability a long training or role-play session needs.",
+   "idea_zh": "生成的主播能在一小时内保持同一张脸和同一副嗓音，并能在说话中途接受新指令，这正是长时间训练或角色扮演所需要的稳定性。",
+   "method": "An autoregressive joint audio-video diffusion model with anchor-guided memory that bridges the evolving stream state and the reference identity; TaoMate-HD adds a three-step progressive-resolution schedule (two 480p steps, one 768p step) with stage-local history and continuation training on its own rollouts.",
+   "method_zh": "自回归的音视频联合扩散模型，用锚点引导的记忆把不断演进的流状态与参考身份连接起来；TaoMate-HD 增加了三步渐进分辨率调度（两步 480p、一步 768p），每个阶段保留自己的历史，并用模型自身的生成结果做续写训练。",
+   "specs": "512×768 · 11.1 fps on one GPU (TaoMate) · TaoMate-HD 768p, 8.99 fps on 8×H20 · hour-long streams (developer-reported)",
+   "keywords": [
+    "joint audio-video generation",
+    "streaming digital human",
+    "livestream commerce",
+    "long-horizon memory",
+    "open weights",
+    "TaoMate-HD"
+   ],
+   "video": {
+    "url": "https://github.com/user-attachments/assets/4d2027de-49f2-433f-8c01-9345581640d5"
+   },
+   "images": [
+    "https://raw.githubusercontent.com/TaoLiveAIGC/TaoMate/main/assets/TaoMate_teaser.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2607.24359",
+    "arxiv": "2607.24359",
+    "venue": "arXiv 2026",
+    "title": "TaoMate: Anchor-Guided Memory Bridging Evolving and Reference States for Real-Time Audio-Video Digital Human Generation"
+   },
+   "source_url": "https://github.com/TaoLiveAIGC/TaoMate",
+   "code_url": "https://huggingface.co/TaoLiveAIGC/TaoMate",
+   "collections": [
+    "trend-realtime",
+    "trend-china-open",
+    "trend-native-audio"
+   ]
+  }
+ ],
+ "leads": [
+  {
+   "name": "Kandinsky S2V 1.0 (Sber Kandinsky Lab, 2026-10-13)",
+   "why": "Added in avatars-2026-11 as kandinsky-lab--kandinsky-s2v: full Lite and Pro checkpoints, GitHub inference code (2026-10-27) and a README demo video are public.",
+   "link": "https://arxiv.org/abs/2610.19290",
+   "found_via": "avatars",
+   "status": "duplicate"
+  },
+  {
+   "name": "X-Actor: Emotional and Expressive Long-Range Portrait Acting from Audio (ByteDance, 2025-08)",
+   "why": "Below salience bar: a research-only 2025 talking-head paper; ByteDance's audio-driven portrait line is represented by OmniHuman 1.5 / 2.0 and X-Streamer.",
+   "link": "https://byteaigc.github.io/X-Actor/",
+   "found_via": "bytedance-seed",
+   "status": "off_topic"
+  },
+  {
+   "name": "InterActHuman: Multi-Concept Human Animation with Layout-Aligned Audio Conditions (ByteDance, 2025-06)",
+   "why": "Below salience bar: research only and folded into the OmniHuman line, which is already in the gallery (OmniHuman 2.0, 2026-10-15).",
+   "link": "https://arxiv.org/abs/2506.09984",
+   "found_via": "bytedance-seed",
+   "status": "off_topic"
+  },
+  {
+   "name": "StableAvatar (Fudan et al., NeurIPS 2026)",
+   "why": "Below salience bar (rechecked 2026-11-13: 1.27k GitHub stars, no new release): infinite-length offline talking video is covered by InfiniteTalk, LongCat-Video-Avatar 1.5 and now Kandinsky S2V 1.0.",
+   "link": "https://francis-rings.github.io/StableAvatar",
+   "found_via": "shuyuan-tu",
+   "status": "off_topic"
+  },
+  {
+   "name": "OmniAvatar (Zhejiang University and Alibaba, 2025-06)",
+   "why": "Below salience bar (rechecked 2026-11-13: 1.87k stars, repo idle since 2025-08): open Wan-based audio-driven body video is covered by InfiniteTalk, Kandinsky S2V 1.0 and Kling Avatar 2.0.",
+   "link": "https://omni-avatar.github.io/",
+   "found_via": "alibaba-tongyi",
+   "status": "off_topic"
+  },
+  {
+   "name": "FantasyTalking (AMAP / Alibaba, ACM MM 2025)",
+   "why": "Below salience bar (rechecked 2026-11-13: 1.63k stars, no update since 2026-01): same overlap as OmniAvatar.",
+   "link": "https://fantasy-amap.github.io/fantasy-talking/",
+   "found_via": "amap",
+   "status": "off_topic"
+  },
+  {
+   "name": "HunyuanPortrait (Tencent Hunyuan, CVPR 2025)",
+   "why": "Below salience bar (363 stars): Tencent's avatar line is represented by HunyuanVideo-Avatar.",
+   "link": "https://github.com/Tencent-Hunyuan/HunyuanPortrait",
+   "found_via": "tencent-hunyuan",
+   "status": "off_topic"
+  },
+  {
+   "name": "X-Dub (Kling AI Research, 2026-03)",
+   "why": "Below salience bar: offline visual dubbing, not a conversational or immersive avatar; the KlingTeam/X-Dub repo no longer resolves as of 2026-11-13.",
+   "link": "https://hjrphoebus.github.io/X-Dub/",
+   "found_via": "kuaishou",
+   "status": "off_topic"
+  },
+  {
+   "name": "SentiAvatar (Renmin University GSAI and SentiPulse, 2026-04-03)",
+   "why": "Below salience bar (472 stars, no update since 2026-04): conversational 3D motion is covered by Motion-Omni and EchoAvatar.",
+   "link": "https://arxiv.org/abs/2604.02908",
+   "found_via": "tavus",
+   "status": "off_topic"
+  },
+  {
+   "name": "UneeQ Immersive Training platform (2026)",
+   "why": "Still no dated launch post or newsroom as of 2026-11-13 (uneeq.com/news 404); keep open until UneeQ publishes a dated announcement for the roleplay training product (official video WqcijGV-mX4).",
+   "link": "https://www.uneeq.com/",
+   "found_via": "tavus",
+   "status": "open"
+  },
+  {
+   "name": "Ojin (Journee Technologies): Oris 1.0, Human Presence and Human Portrait",
+   "why": "Rechecked 2026-11-13: ojin.ai loads but still has no blog, dated launch or official video; add when a dated Oris release or demo video appears.",
+   "link": "https://ojin.ai/",
+   "found_via": "tavus",
+   "status": "open"
+  },
+  {
+   "name": "Anam Avatar Benchmark (2026-10-16)",
+   "why": "Below salience bar: a vendor-run latency comparison that its own maker tops; it is cited in the anam--cara-4 entry, and independent latency benchmarks (e.g. StreamEval) carry more weight.",
+   "link": "https://anam.ai/tools/latency-benchmark",
+   "found_via": "anam",
+   "status": "off_topic"
+  },
+  {
+   "name": "Alibaba Cloud digital human application platform (public beta 2025-09)",
+   "why": "Below salience bar: an enterprise deployment console for digital-human video and livestreaming with no distinct model or real-time interaction claim; Alibaba's avatar models are represented by Wan-Streamer, LiveAnimate and TaoMate.",
+   "link": "https://help.aliyun.com/en/avatar/avatar-application/product-overview/product-release-announcement",
+   "found_via": "tavus",
+   "status": "off_topic"
+  },
+  {
+   "name": "NVIDIA ACE digital human blueprint (Tokkio)",
+   "why": "Rechecked 2026-11-13: no new dated release found; the ACE stack is represented by nvidia--audio2face-3d and nvidia--ace-kairos; add Tokkio only if NVIDIA posts a dated blueprint release with its own video.",
+   "link": "https://developer.nvidia.com/ace",
+   "found_via": "tavus",
+   "status": "open"
+  },
+  {
+   "name": "Akool and DeepBrain AI streaming / interactive avatars",
+   "why": "Rechecked 2026-11-13: Akool's live-avatar page now 404s and neither vendor has a dated launch or official model video; both resell interactive avatars without published models. Keep open only for a dated model launch.",
+   "link": "https://www.akool.com/",
+   "found_via": "tavus",
+   "status": "open"
+  },
+  {
+   "name": "SoulX-LiveAct (Soul AI Lab, 2026-03-16)",
+   "why": "Below salience bar (rechecked 2026-11-13: 1.24k stars, repo idle since 2026-06): Soul's streaming avatar line is represented by SoulX-FlashHead and SoulX-FlashTalk, and hour-scale real-time streams now also by TaoMate.",
+   "link": "https://github.com/Soul-AILab/SoulX-LiveAct",
+   "found_via": "soul-ai-lab",
+   "status": "off_topic"
+  },
+  {
+   "name": "TaoMate (Alibaba Taobao & Tmall Group, 2026-07-27)",
+   "why": "Added in avatars-2026-11 as alibaba-taobao--taomate (covers TaoMate-H3 and TaoMate-HD, 2026-11-02).",
+   "link": "https://github.com/TaoLiveAIGC/TaoMate",
+   "found_via": "tavus",
+   "status": "duplicate"
+  },
+  {
+   "name": "CyberVerse (Lynpoint, 2026-04)",
+   "why": "Below salience bar: an individual developer's (dsd2077) GPL agent framework that wires third-party avatar and speech models together over WebRTC, with screenshots but no model of its own (1.96k stars as of 2026-11-13).",
+   "link": "https://github.com/Lynpoint/CyberVerse",
+   "found_via": "tavus",
+   "status": "off_topic"
+  },
+  {
+   "name": "AvatarForcing (Zhejiang University and Kling Team, Kuaishou; arXiv 2603.14331, 2026-03)",
+   "why": "Below salience bar: streaming distillation of talking avatars is represented by alibaba-quark--live-avatar, soul-ai-lab--soulx-flashtalk, gavriel-habib--pixreenact and yu-han-meta--facegan; repo has moved and no new release as of 2026-11-13.",
+   "link": "https://cuiliyuan121.github.io/AvatarForcing/",
+   "found_via": "tavus",
+   "status": "off_topic"
+  },
+  {
+   "name": "Knot Forcing (Alibaba Tongyi HumanAIGC, arXiv 2512.21734, 2025-12-25)",
+   "why": "Below salience bar: same streaming-avatar cluster as AvatarForcing; real-time infinite portrait animation is now also covered by TaoMate and LiveAnimate.",
+   "link": "https://humanaigc.github.io/knot_forcing_demo_page/",
+   "found_via": "alibaba-tongyi",
+   "status": "off_topic"
+  },
+  {
+   "name": "JAVIS: Joint Audio-Visual Interaction and Streaming for Real-Time Conversational Agents (KAIST, arXiv 2610.22499, 2026-10-15)",
+   "why": "End-to-end streaming LLM with a joint head that drives speech and face from one representation, plus a 334-hour synthetic audio-visual dialogue corpus (JAVIS-Syn); no project page or video yet, and not full-duplex (listed as future work).",
+   "link": "https://arxiv.org/abs/2610.22499",
+   "found_via": "avatars",
+   "status": "no_media"
+  },
+  {
+   "name": "Perceived Agency During Agent-Avatar Control Transitions in Virtual Reality (arXiv 2611.12529, 2026-11)",
+   "why": "Within-subject VR study (N = 24) of whether users' sense that a virtual human is human- or computer-controlled updates when control switches mid-interaction; relevant to hybrid Wizard-of-Oz virtual humans; check for venue and video.",
+   "link": "https://arxiv.org/abs/2611.12529",
+   "found_via": "avatars",
+   "status": "open"
+  },
+  {
+   "name": "LiveX human-sized AI avatar kiosks (2026-11-03)",
+   "why": "Life-size conversational avatar kiosks for retail and airports; press coverage only, underlying avatar model and official video not checked.",
+   "link": "https://siliconangle.com/2026/11/03/livex-brings-engaging-ai-powered-intelligent-human-sized-avatar-kiosks-to-retail-and-airport-sites/",
+   "found_via": "avatars",
+   "status": "open"
+  },
+  {
+   "name": "FUHA: Compact Motion Embeddings for Feed-forward Unified Human Animation (arXiv 2611.07481, 2026-11)",
+   "why": "Real-time-capable feed-forward transformer that animates face, upper body or full body from a driver video via one learned motion embedding; check for project video and venue.",
+   "link": "https://arxiv.org/abs/2611.07481",
+   "found_via": "avatars",
+   "status": "open"
+  }
+ ]
+}

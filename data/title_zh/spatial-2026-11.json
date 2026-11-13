@@ -1,0 +1,18 @@
+{
+ "niantic-spatial--scene-variation": {
+  "zh": "Niantic Spatial 场景变体（泼溅重新打光与物体交互）",
+  "src": "translated"
+ },
+ "blender-foundation--blender-5-3-splats": {
+  "zh": "Blender 5.3 原生高斯泼溅",
+  "src": "translated"
+ },
+ "epic-games--unreal-splat-import": {
+  "zh": "UEFN 与虚幻引擎 5.9 高斯泼溅导入（实验性）",
+  "src": "translated"
+ },
+ "hao-yu-zju--splatanything": {
+  "zh": "SplatAnything（InfiniSplat v3）",
+  "src": "keep"
+ }
+}

@@ -1196,8 +1196,8 @@
         "persistence"
       ],
       "kind": "research",
-      "description": "LongLive (NVIDIA, MIT, HKUST (Guangzhou) and others, 2025-09) generates video in real time for up to four minutes while the user types new prompts mid-stream, with smooth transitions between them.",
-      "description_zh": "LongLive（NVIDIA、MIT、港科大（广州）等，2025 年 9 月）可实时生成最长 4 分钟的视频，用户能在生成过程中随时输入新提示，画面会平滑过渡。",
+      "description": "LongLive (NVIDIA, MIT, HKUST (Guangzhou) and others, 2025-09) generates video in real time for up to four minutes while the user types new prompts mid-stream, with smooth transitions between them. LongLive-2.0 (May 2026) added NVFP4 inference and open 5B checkpoints.",
+      "description_zh": "LongLive（NVIDIA、MIT、港科大（广州）等，2025 年 9 月）可实时生成最长 4 分钟的视频，用户能在生成过程中随时输入新提示，画面会平滑过渡。LongLive-2.0（2026 年 5 月）新增 NVFP4 推理和开源 5B 检查点。",
       "idea_en": "A running scene that changes when told to is the core of a directable situation.",
       "idea_zh": "一个正在进行、听指令就能改变的场景，是可导演情境的核心。",
       "method": "Frame-level autoregressive model with KV re-caching on prompt switches, streaming long tuning and short-window attention with a frame sink.",

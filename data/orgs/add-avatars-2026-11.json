@@ -1,0 +1,39 @@
+{
+ "batch": "add-avatars-2026-11",
+ "orgs": [
+  {
+   "id": "nuance-labs",
+   "name": "Nuance Labs",
+   "type": "ai-lab",
+   "themes": [
+    "virtual-humans",
+    "speech-audio"
+   ],
+   "fields": [
+    "avatars"
+   ],
+   "description": "Seattle start-up of former Apple researchers building Nuplex, a full-duplex audio-visual model; its first persona, Emma (2026-11-09), is a free browser video chat and the model is offered as a beta API.",
+   "description_zh": "由前苹果研究人员在西雅图创办的初创公司，开发全双工视听模型 Nuplex；其第一个角色 Emma（2026-11-09）可在浏览器中免费视频聊天，模型以测试版 API 形式开放。",
+   "known_for": [
+    "Nuplex 1.0 and Emma (2026)"
+   ],
+   "url": "https://app.nuancelabs.ai/try",
+   "links": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/watch?v=XYa4RH1BwuY"
+    }
+   ],
+   "image": "https://app.nuancelabs.ai/opengraph-image.png",
+   "based": "Seattle, US",
+   "based_zh": "美国西雅图",
+   "people": [
+    "Fangchang Ma",
+    "Edward Zhang",
+    "Karren Yang"
+   ],
+   "creator_id": "nuance-labs",
+   "found_via": "https://www.youtube.com/watch?v=XYa4RH1BwuY"
+  }
+ ]
+}

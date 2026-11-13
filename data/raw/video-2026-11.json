@@ -1,0 +1,618 @@
+{
+ "batch": "video-2026-11",
+ "creators": [
+  {
+   "id": "viggle",
+   "name": "Viggle",
+   "name_zh": "",
+   "kind": "company",
+   "role": "Controllable-video startup",
+   "based": "Toronto, Canada",
+   "bio": "Toronto company founded in 2023 that builds motion-controlled video models (Viggle-Animate, Remake) used through its Meme Maker app, PINOC motion capture and an API; it reports 50 million users.",
+   "why": "Its open character-swap and video-remake adapters let an agent recast people, objects and settings in existing footage while keeping the original motion, camera and soundtrack.",
+   "disciplines": [
+    "ml",
+    "media-art"
+   ],
+   "links": {
+    "site": "https://viggle.ai",
+    "huggingface": "https://huggingface.co/Viggle"
+   },
+   "role_zh": "可控视频初创公司",
+   "bio_zh": "成立于 2023 年的多伦多公司，开发以动作控制为核心的视频模型（Viggle-Animate、Remake），通过 Meme Maker 应用、PINOC 动作捕捉和 API 提供服务，自称拥有 5000 万用户。",
+   "why_zh": "它开源的角色替换与视频重制适配器，让智能体能在保留原有动作、镜头和配乐的前提下，替换现有影片中的人物、物体和场景。",
+   "based_zh": "加拿大多伦多",
+   "connected_to": [
+    "minimax"
+   ],
+   "discovered_via": "minimax"
+  },
+  {
+   "id": "video-rebirth",
+   "name": "Video Rebirth",
+   "name_zh": "",
+   "kind": "company",
+   "role": "Video foundation-model startup",
+   "based": "Singapore",
+   "bio": "Singapore company founded in late 2024 by Wei Liu, former chief AI scientist of Tencent Hunyuan; it makes the BACH video model and the open HyperFlow distillations of MiniMax H3.",
+   "why": "HyperFlow H3 Flash shows an open flagship audio-video model being compressed to a few steps that run in real time on a server and fit on consumer GPUs.",
+   "disciplines": [
+    "ml"
+   ],
+   "links": {
+    "site": "https://www.videorebirth.com",
+    "huggingface": "https://huggingface.co/VideoRebirthAI",
+    "github": "https://github.com/Video-Rebirth"
+   },
+   "role_zh": "视频基础模型初创公司",
+   "bio_zh": "2024 年底成立于新加坡，创始人刘威曾任腾讯混元首席 AI 科学家；公司开发 BACH 视频模型，并开源了 MiniMax H3 的 HyperFlow 蒸馏版本。",
+   "why_zh": "HyperFlow H3 Flash 表明，开源的旗舰音视频模型可以被压缩到几步采样：在服务器上实时运行，也能装进消费级显卡。",
+   "based_zh": "新加坡",
+   "connected_to": [
+    "minimax",
+    "nvidia"
+   ],
+   "discovered_via": "minimax"
+  },
+  {
+   "id": "yijie-jin",
+   "name": "Yijie Jin",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Researcher, DENG Lab, Shanghai Jiao Tong University",
+   "based": "Shanghai, China",
+   "bio": "Yijie Jin is first author of Wave Forcing (2026) in Zhijie Deng's lab at Shanghai Jiao Tong University, which works on efficient generative models.",
+   "why": "Wave Forcing co-designs training and multi-GPU execution so a streaming video model emits one chunk per forward round at well over 100 fps.",
+   "disciplines": [
+    "ml"
+   ],
+   "links": {
+    "github": "https://github.com/SJTU-DENG-Lab/WaveForcing",
+    "site": "https://sjtu-deng-lab.github.io/WaveForcing/"
+   },
+   "role_zh": "上海交通大学 DENG Lab 研究者",
+   "bio_zh": "Yijie Jin 是 Wave Forcing（2026）的第一作者，来自上海交通大学邓志杰的实验室，该实验室研究高效生成模型。",
+   "why_zh": "Wave Forcing 把训练与多 GPU 执行一起设计，让流式视频模型每轮前向计算输出一个片段，速度超过每秒 100 帧。",
+   "based_zh": "中国上海",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "suhyeon-lee",
+   "name": "Suhyeon Lee",
+   "name_zh": "",
+   "kind": "person",
+   "role": "PhD researcher, KAIST (with Adobe Research)",
+   "based": "Daejeon, South Korea",
+   "bio": "Suhyeon Lee is a PhD researcher in Jong Chul Ye's group at KAIST and first author of MoviEdit (2026), written with Adobe Research.",
+   "why": "MoviEdit carries one edit consistently across every cut of a long, multi-shot video, a step from clip editing to editing whole scenes.",
+   "disciplines": [
+    "ml",
+    "graphics"
+   ],
+   "links": {
+    "site": "https://multi-shot-edit.github.io/"
+   },
+   "role_zh": "KAIST 博士研究者（与 Adobe Research 合作）",
+   "bio_zh": "Suhyeon Lee 是 KAIST 叶钟哲（Jong Chul Ye）课题组的博士研究者，与 Adobe Research 合作完成的 MoviEdit（2026）的第一作者。",
+   "why_zh": "MoviEdit 能让同一处修改在长篇多镜头视频的每个镜头间保持一致，把编辑对象从单个片段推进到整段场景。",
+   "based_zh": "韩国大田",
+   "connected_to": [
+    "adobe"
+   ],
+   "discovered_via": "adobe"
+  },
+  {
+   "id": "yuxuan-bian",
+   "name": "Yuxuan Bian",
+   "name_zh": "",
+   "kind": "person",
+   "role": "PhD researcher, CUHK (with ByteDance)",
+   "based": "Hong Kong, China",
+   "bio": "Yuxuan Bian is a PhD researcher at The Chinese University of Hong Kong and first author of Video-As-Prompt (ICLR 2026), developed with ByteDance's Intelligent Creation team.",
+   "why": "Video-As-Prompt lets a single reference clip specify an effect, camera move, motion or style for a new video, without training a model per condition.",
+   "disciplines": [
+    "ml",
+    "graphics"
+   ],
+   "links": {
+    "site": "https://bytedance.github.io/Video-As-Prompt/",
+    "github": "https://github.com/bytedance/Video-As-Prompt"
+   },
+   "role_zh": "香港中文大学博士研究者（与字节跳动合作）",
+   "bio_zh": "Yuxuan Bian 是香港中文大学的博士研究者，与字节跳动智能创作团队合作完成的 Video-As-Prompt（ICLR 2026）的第一作者。",
+   "why_zh": "Video-As-Prompt 让一段参考视频就能指定新视频的特效、运镜、动作或风格，无需为每种条件单独训练模型。",
+   "based_zh": "中国香港",
+   "connected_to": [
+    "bytedance-seed"
+   ],
+   "discovered_via": "bytedance-seed"
+  }
+ ],
+ "works": [
+  {
+   "id": "pika--pika-h3-flex",
+   "creator_ids": [
+    "pika",
+    "minimax"
+   ],
+   "title": "Pika H3 Flex",
+   "year": 2026,
+   "date": "2026-10-29",
+   "field": "video",
+   "sub": "open",
+   "also": [],
+   "modalities": [
+    "flat-video",
+    "audio",
+    "speech"
+   ],
+   "inputs": [
+    "text",
+    "image",
+    "video"
+   ],
+   "timing": "offline",
+   "access": [
+    "open",
+    "api",
+    "product"
+   ],
+   "lenses": [
+    "authoring",
+    "perceptual-realism",
+    "control"
+   ],
+   "kind": "model",
+   "description": "Pika H3 Flex is Pika's post-trained version of MiniMax's open H3 model, released with open weights: it makes 5–15 s clips with synchronized stereo sound from text, keyframes or up to 12 image, video and audio references, edits existing video by reference or prompt, and exports separate audio stems. Pika reports a 15 s 768p clip in as little as 7 s, drafts at 480p or 768p and finishing up to 4K through its API.",
+   "description_zh": "Pika H3 Flex 是 Pika 在 MiniMax 开源模型 H3 基础上后训练得到的版本，并同样开放权重：它可根据文字、首尾帧或最多 12 个图像、视频和音频参考生成 5–15 秒、带同步立体声的视频，也能按参考或提示修改已有视频，并导出分轨音频。Pika 称 768p、15 秒的片段最快 7 秒即可生成，先以 480p 或 768p 出草稿，再通过 API 精修到最高 4K。",
+   "idea_en": "A flagship-class audio-video model that renders faster than its own playback and can be downloaded and pinned, so a lab can iterate on a scenario clip in seconds and still freeze the exact model version.",
+   "idea_zh": "一个旗舰级音视频模型，生成速度快过视频本身的播放时长，又能下载并锁定版本：实验室可以在几秒内反复修改情境片段，同时固定使用的确切模型。",
+   "method": "Two LoRA task adapters (FL2VA for text and first/last-frame conditioning, Ref2VA for multimodal references) on the roughly 31B MiniMax-H3 audio-video diffusion transformer, post-trained for six-step sampling without a separate distilled base.",
+   "method_zh": "在约 310 亿参数的 MiniMax-H3 音视频扩散 Transformer 上加装两个 LoRA 任务适配器（FL2VA 负责文字与首尾帧条件，Ref2VA 负责多模态参考），并经后训练实现六步采样。",
+   "specs": "5–15 s · 24 fps · 480p / 768p native, up to 4K via API · 6 sampling steps · up to 12 references (9 images, 3 videos, 3 audio) · stereo audio + stems · 15 s clip in ~7 s DiT time (developer-reported)",
+   "keywords": [
+    "MiniMax H3",
+    "open weights",
+    "joint audio-video",
+    "reference-to-video",
+    "few-step",
+    "audio stems",
+    "DesignArena"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=-R2ftjEOSX0"
+   },
+   "images": [
+    "https://pika.art/marketing/h3-flex/opengraph.jpg"
+   ],
+   "source_url": "https://pika.art/pika-h3-flex",
+   "code_url": "https://github.com/Pika-Labs/Pika-H3-Flex",
+   "collections": [
+    "trend-open-weights",
+    "trend-native-audio",
+    "trend-cost"
+   ]
+  },
+  {
+   "id": "viggle--viggle-remake",
+   "creator_ids": [
+    "viggle",
+    "minimax"
+   ],
+   "title": "Viggle Remake",
+   "year": 2026,
+   "date": "2026-10-22",
+   "field": "video",
+   "sub": "control",
+   "also": [
+    "agents"
+   ],
+   "modalities": [
+    "flat-video",
+    "audio"
+   ],
+   "inputs": [
+    "video",
+    "text",
+    "image"
+   ],
+   "timing": "offline",
+   "access": [
+    "open",
+    "product"
+   ],
+   "lenses": [
+    "authoring",
+    "control",
+    "diversity"
+   ],
+   "kind": "model",
+   "description": "Viggle Remake is an open set of video-to-video adapters for MiniMax H3 that recast people, swap outfits, add or remove objects and change weather, light, setting or style in existing footage while keeping its motion, camera and soundtrack. It is built to be driven by an AI agent through an MCP server: given a film and one sentence, the agent finds the cuts, paints keyframes, renders each window, checks the result and returns the whole remade video; it also runs in the Viggle app.",
+   "description_zh": "Viggle Remake 是一组基于 MiniMax H3 的开源视频到视频适配器，可在保留原片动作、镜头和配乐的同时，替换人物、更换服装、增删物体，或改变天气、光线、场景和风格。它专为由 AI 智能体通过 MCP 服务器调用而设计：给它一部影片和一句话，智能体会自动找出剪辑点、绘制关键帧、逐段渲染并自查，最后交回整部重制后的视频；也可以直接在 Viggle 应用里使用。",
+   "idea_en": "Recording one real performance and then regenerating who is in it, what they wear and where it happens gives matched stimulus variants whose timing and motion are identical by construction.",
+   "idea_zh": "只拍一次真实表演，再重新生成其中的人物、服装和地点，就能得到时间与动作天然完全一致的一组刺激材料变体。",
+   "method": "LoRA adapters (swap, edit) on the MiniMax-H3 diffusion transformer conditioned on the source video, a prompt and one to four painted keyframes, with an agent-facing MCP server that segments the film into shots and windows and renders them in sequence.",
+   "method_zh": "在 MiniMax-H3 扩散 Transformer 上训练替换与编辑两类 LoRA 适配器，以源视频、文字提示和一到四张绘制的关键帧为条件；面向智能体的 MCP 服务器先把影片切分为镜头和时间窗口，再依次渲染。",
+   "specs": "1280×736 up to 345 frames per window on one 32 GB GPU · multi-minute films via agent (101–116 s examples) · keeps source audio (developer-reported)",
+   "keywords": [
+    "video-to-video",
+    "character replacement",
+    "video editing",
+    "MiniMax H3",
+    "LoRA",
+    "MCP",
+    "agent-driven editing"
+   ],
+   "video": {
+    "url": "https://huggingface.co/Viggle/Viggle-Remake/resolve/main/examples/media/lala-land.mp4"
+   },
+   "images": [
+    "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Viggle/Viggle-Remake.png"
+   ],
+   "source_url": "https://huggingface.co/Viggle/Viggle-Remake",
+   "code_url": "https://huggingface.co/Viggle/Viggle-Remake",
+   "collections": [
+    "trend-open-weights"
+   ]
+  },
+  {
+   "id": "video-rebirth--hyperflow-h3-flash",
+   "creator_ids": [
+    "video-rebirth",
+    "minimax"
+   ],
+   "title": "HyperFlow H3 Flash",
+   "year": 2026,
+   "date": "2026-11-04",
+   "field": "video",
+   "sub": "open",
+   "also": [],
+   "modalities": [
+    "flat-video",
+    "audio"
+   ],
+   "inputs": [
+    "text",
+    "image",
+    "video"
+   ],
+   "timing": "offline",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "responsiveness",
+    "authoring",
+    "perceptual-realism"
+   ],
+   "kind": "model",
+   "description": "HyperFlow H3 Flash is Video Rebirth's compressed, few-step version of MiniMax H3: a 14B model that generates 5–15 s of video with 32 kHz stereo sound from text, first and last frames or up to 12 references in four to eight steps. Video Rebirth reports real-time 768p generation on four B200 GPUs with NVIDIA's SOL-H3 runtime and quantized files of about 9 GB that run on 24 GB consumer cards.",
+   "description_zh": "HyperFlow H3 Flash 是 Video Rebirth 推出的 MiniMax H3 压缩少步版本：这个 140 亿参数的模型可根据文字、首尾帧或最多 12 个参考，用 4 到 8 步生成 5–15 秒、带 32 kHz 立体声的视频。Video Rebirth 称，借助英伟达的 SOL-H3 运行时，它在 4 张 B200 上能实时生成 768p 视频，量化后约 9 GB 的文件也能在 24 GB 的消费级显卡上运行。",
+   "idea_en": "Once a flagship model is open, others can halve it and cut its steps until a sound-and-picture clip renders as fast as it plays; the same weights then serve both offline stimulus production and near-live use.",
+   "idea_zh": "旗舰模型一旦开源，其他团队就能把它缩小一半、削减采样步数，直到带声音的视频生成得和播放一样快；同一套权重既能离线制作刺激材料，也能接近实时地使用。",
+   "method": "Pruned and distilled MiniMax-H3 transformer (13.7B fl2va / 13.9B ref2va, under half of the ~31B original) sampled in 4, 6 or 8 steps without classifier-free guidance, released in INT8 and GGUF formats.",
+   "method_zh": "对 MiniMax-H3 Transformer 进行剪枝与蒸馏（fl2va 137 亿、ref2va 139 亿参数，不到原版约 310 亿的一半），无需无分类器引导，以 4、6 或 8 步采样，并提供 INT8 与 GGUF 格式。",
+   "specs": "13.7B / 13.9B · 5.2–15 s · 24 fps · 1344×768 · 32 kHz stereo · 4/6/8 steps · 5.2 s clip in 8.7 s on 4× B200, 92 s on RTX 5090 · real time on 4× B-series with SOL-H3 · Q4_K_M 9.1 GB (developer-reported)",
+   "keywords": [
+    "MiniMax H3",
+    "distillation",
+    "few-step",
+    "joint audio-video",
+    "GGUF",
+    "consumer GPU",
+    "SOL-H3"
+   ],
+   "video": {
+    "url": "https://static.bach.art/offical/images/video-rebirth/landing/hyperflow-flash/media/real-time-generation.mp4"
+   },
+   "images": [
+    "https://static.bach.art/offical/images/video-rebirth/landing/hyperflow-flash/x-share.jpg"
+   ],
+   "source_url": "https://www.videorebirth.com/lp/hyperflow-flash",
+   "code_url": "https://github.com/Video-Rebirth/hyperflow-h3-flash",
+   "collections": [
+    "trend-open-weights",
+    "trend-cost",
+    "trend-native-audio"
+   ]
+  },
+  {
+   "id": "yijie-jin--wave-forcing",
+   "creator_ids": [
+    "yijie-jin"
+   ],
+   "title": "Wave Forcing",
+   "year": 2026,
+   "date": "2026-10-31",
+   "field": "video",
+   "sub": "realtime",
+   "also": [],
+   "modalities": [
+    "frame-stream"
+   ],
+   "inputs": [
+    "text"
+   ],
+   "timing": "real-time",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "responsiveness",
+    "persistence"
+   ],
+   "kind": "research",
+   "description": "Wave Forcing is a streaming long-video method from Shanghai Jiao Tong University that keeps several chunks at staggered noise levels in flight across GPUs, so the model emits one finished chunk per forward round while still using multiple denoising steps. On Wan2.1-1.3B the authors report 134.8 fps end to end on eight H200s (7.07× one GPU), with quality comparable to Rolling Forcing and more motion on long videos.",
+   "description_zh": "Wave Forcing 是上海交通大学提出的流式长视频生成方法：它在多张 GPU 上同时处理多个处于不同噪声水平的片段，让模型在保留多步去噪的同时，每轮前向计算都输出一个完成的片段。作者在 Wan2.1-1.3B 上报告，8 张 H200 的端到端速度达到每秒 134.8 帧（单卡的 7.07 倍），画质与 Rolling Forcing 相当，长视频中的动态更丰富。",
+   "idea_en": "Real-time video no longer has to trade quality for speed by cutting to one denoising step: spreading the steps across GPUs as a pipeline gives multi-step quality at well above display frame rate.",
+   "idea_zh": "实时视频不必再靠砍到一步去噪来换速度：把多个去噪步骤像流水线一样分摊到多张 GPU 上，就能以远高于显示帧率的速度获得多步去噪的画质。",
+   "method": "Chunk-wise causal attention that reads earlier, cleaner chunks before their denoising is finished, a three-stage training recipe (mixed-noise denoising, motion supervision, causal adaptation on self-generated history) and a runtime (WaveRT) whose wave parallelism delivers K/V early and overlaps communication with compute.",
+   "method_zh": "采用分块因果注意力，在较早片段尚未完全去噪时就读取其更干净的状态；配合三阶段训练（混合噪声去噪、运动监督、基于自生成历史的因果适配），以及运行时 WaveRT，其波式并行可提前传递 K/V，并让通信与计算重叠。",
+   "specs": "147.6 DiT fps · 134.8 end-to-end fps on 8× H200 (4-step, Wan2.1-T2V-1.3B) · 7.07× single-GPU throughput · up to 2.53× over Ulysses / Ring parallelism (1.3B–14B)",
+   "keywords": [
+    "streaming video",
+    "autoregressive diffusion",
+    "pipeline parallelism",
+    "long video",
+    "Rolling Forcing",
+    "Wan2.1"
+   ],
+   "video": {
+    "url": "https://sjtu-deng-lab.github.io/WaveForcing/static/videos/demo/wf10-p003.mp4"
+   },
+   "images": [
+    "https://sjtu-deng-lab.github.io/WaveForcing/static/images/paper/qual_reading.jpg"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.00859",
+    "arxiv": "2611.00859",
+    "venue": "arXiv preprint",
+    "title": "Wave Forcing: Towards Speed-of-Light Streaming Video Generation"
+   },
+   "source_url": "https://sjtu-deng-lab.github.io/WaveForcing/",
+   "code_url": "https://github.com/SJTU-DENG-Lab/WaveForcing",
+   "collections": [
+    "trend-realtime"
+   ]
+  },
+  {
+   "id": "suhyeon-lee--moviedit",
+   "creator_ids": [
+    "suhyeon-lee",
+    "adobe"
+   ],
+   "title": "MoviEdit",
+   "year": 2026,
+   "date": "2026-11-02",
+   "field": "video",
+   "sub": "control",
+   "also": [],
+   "modalities": [
+    "flat-video"
+   ],
+   "inputs": [
+    "video",
+    "text",
+    "image"
+   ],
+   "timing": "offline",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "persistence",
+    "authoring",
+    "control"
+   ],
+   "kind": "research",
+   "description": "MoviEdit, from Adobe Research and KAIST, edits long multi-shot videos from one text or image instruction, such as replacing a character or changing a costume, and keeps the change consistent across cuts, viewpoints and scenes. The authors report it beats open-source editors and is on par with commercial frontier models, and they release MoviEdit-Bench for evaluating multi-shot editing.",
+   "description_zh": "MoviEdit 由 Adobe Research 与 KAIST 提出，只需一条文字或图像指令（例如替换角色或更换服装），就能编辑长篇多镜头视频，并让这一修改在镜头切换、视角变化和场景转换之间保持一致。作者称其效果优于开源编辑模型、与商用前沿模型相当，并发布了用于评估多镜头编辑的 MoviEdit-Bench。",
+   "idea_en": "Editing a whole cut-together scene in one pass, instead of shot by shot, keeps a changed character or object the same in every shot, which matters when a variant has to stay controlled across a full scenario.",
+   "idea_zh": "一次编辑整段剪辑好的场景，而不是逐个镜头修改，能让被替换的角色或物体在每个镜头里保持一致；当一个情境变体需要在整段剧情中保持受控时，这一点很重要。",
+   "method": "Cascaded bidirectional-autoregressive design: a lightweight bidirectional stage drafts a globally coherent edit on a spatiotemporally compressed representation, then an autoregressive stage propagates and refines it over the full video; trained on 87K automatically generated paired edits from multi-view, real multi-shot and generated footage.",
+   "method_zh": "级联的双向-自回归结构：先由轻量双向模型在时空压缩表示上生成全局一致的编辑草稿，再由自回归模型把它传播到整段视频并精修；训练数据为从多视角素材、真实多镜头视频和生成视频中自动构建的 8.7 万对编辑样本。",
+   "specs": "87K paired multi-shot editing videos · text- and image-guided editing · MoviEdit-Bench",
+   "keywords": [
+    "video editing",
+    "multi-shot",
+    "long-form",
+    "character replacement",
+    "benchmark",
+    "Adobe Research"
+   ],
+   "video": {
+    "url": "https://multi-shot-edit.github.io/asset/media/hero/man-child-subway-quad.mp4"
+   },
+   "images": [
+    "https://multi-shot-edit.github.io/asset/media/intro/feature-2-edit.jpg"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.02737",
+    "arxiv": "2611.02737",
+    "venue": "arXiv preprint",
+    "title": "MoviEdit: Long-form Multi-Shot Video Editing Made Easy"
+   },
+   "source_url": "https://multi-shot-edit.github.io/",
+   "code_url": "https://github.com/adobe-research/MoviEdit-Bench"
+  },
+  {
+   "id": "yuxuan-bian--video-as-prompt",
+   "creator_ids": [
+    "yuxuan-bian",
+    "bytedance-seed"
+   ],
+   "title": "Video-As-Prompt",
+   "year": 2025,
+   "date": "2025-10-23",
+   "field": "video",
+   "sub": "control",
+   "also": [],
+   "modalities": [
+    "flat-video"
+   ],
+   "inputs": [
+    "video",
+    "image",
+    "text"
+   ],
+   "timing": "offline",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "control",
+    "authoring",
+    "diversity"
+   ],
+   "kind": "model",
+   "description": "Video-As-Prompt (ByteDance and CUHK, ICLR 2026) uses a reference video as the prompt: a new subject inherits the reference clip's effect, camera move, motion or style, such as a Hitchcock zoom or a character transformation, in one unified model instead of one model per effect. Weights are released on CogVideoX and Wan2.1 backbones together with VAP-Data, 100K paired videos across 100 semantic conditions.",
+   "description_zh": "Video-As-Prompt（字节跳动与香港中文大学，ICLR 2026）把一段参考视频当作提示词：新主体会继承参考片段中的特效、运镜、动作或风格（例如希区柯克变焦或角色变身），全部由一个统一模型完成，而不必为每种特效单独训练。模型权重基于 CogVideoX 与 Wan2.1 发布，同时开放了涵盖 100 种语义条件、10 万对视频的 VAP-Data。",
+   "idea_en": "Showing the model an example clip is a faster way to specify a camera move or event than describing it in words, and the same reference can be reused to keep that manipulation identical across conditions.",
+   "idea_zh": "给模型看一段示例视频，比用文字描述更快地指定一种运镜或事件；同一段参考还能重复使用，让这一操控在不同实验条件下保持一致。",
+   "method": "A plug-and-play Mixture-of-Transformers expert attached to a frozen video diffusion transformer reads the reference video in context, with a temporally biased position embedding that avoids false frame-to-frame correspondences.",
+   "method_zh": "在冻结的视频扩散 Transformer 上外挂一个即插即用的 Mixture-of-Transformers 专家，以上下文方式读取参考视频，并用带时间偏置的位置编码避免错误的逐帧对应。",
+   "specs": "100K paired videos · 100 semantic conditions · CogVideoX-I2V-5B and Wan2.1-I2V-14B variants · 38.7% user preference (paper)",
+   "keywords": [
+    "semantic control",
+    "reference video",
+    "in-context generation",
+    "Mixture-of-Transformers",
+    "ICLR 2026",
+    "VAP-Data"
+   ],
+   "video": {
+    "url": "https://bytedance.github.io/Video-As-Prompt/videos/application/same_ref_img_diff_ref_video_multi_kind/ours/vidu_hitchcock_zoom--man-19--man-1007.mp4"
+   },
+   "images": [
+    "https://bytedance.github.io/Video-As-Prompt/method.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2510.20888",
+    "arxiv": "2510.20888",
+    "venue": "ICLR 2026",
+    "title": "Video-As-Prompt: Unified Semantic Control for Video Generation"
+   },
+   "source_url": "https://bytedance.github.io/Video-As-Prompt/",
+   "code_url": "https://github.com/bytedance/Video-As-Prompt",
+   "collections": [
+    "ml-conf",
+    "trend-open-weights"
+   ]
+  }
+ ],
+ "leads": [
+  {
+   "name": "Seedance 2.5 tech report",
+   "why": "Still no technical report for Seedance 2.5 as of 2026-11-13 (Hugging Face paper search lists only Seedance 1.0, 1.5 pro and 2.0); add the paper to bytedance-seed--seedance-2-5 when it appears.",
+   "link": "https://seed.bytedance.com/en/seedance2_5",
+   "found_via": "bytedance-seed",
+   "status": "open"
+  },
+  {
+   "name": "Video-As-Prompt: Unified Semantic Control for Video Generation (ByteDance, ICLR 2026)",
+   "why": "Added in round 5 as yuxuan-bian--video-as-prompt.",
+   "link": "https://bytedance.github.io/Video-As-Prompt/",
+   "found_via": "bytedance-seed",
+   "status": "duplicate"
+  },
+  {
+   "name": "NAVA: Native Audio-Visual Alignment for Generation (Baidu ERNIE team, 2026-05-29)",
+   "why": "Now listed as NeurIPS 2026, but still 230 GitHub stars as of 2026-11-13 and covered by shuyuan-tu--prism, Ovi and the open MiniMax H3 derivatives (pika--pika-h3-flex); below the salience bar.",
+   "link": "https://ernie-research.github.io/NAVA/",
+   "found_via": "baidu",
+   "status": "off_topic"
+  },
+  {
+   "name": "LongLive-2.0 (NVIDIA, arXiv 2605.18739, 2026-05-17)",
+   "why": "Covered by shuai-yang-hkustgz--longlive: a status note (NVFP4 training and inference, open 5B checkpoints; the NVlabs/LongLive repo, 2.9k stars, now describes itself as long-video, world-model and world-action-model infrastructure) rather than a new work.",
+   "link": "https://nvlabs.github.io/LongLive/LongLive2/",
+   "found_via": "nvidia",
+   "status": "duplicate"
+  },
+  {
+   "name": "Daydream Scope (open-source real-time video pipeline tool, 2025-10)",
+   "why": "Still 462 GitHub stars as of 2026-11-13 and the maker remains unclear (daydream.live and the daydreamlive GitHub organisation now describe a music lab); a runner for models already in the gallery (LongLive, StreamDiffusionV2, Krea Realtime), so below the bar.",
+   "link": "https://github.com/daydreamlive/scope",
+   "found_via": "akio-kodaira",
+   "status": "off_topic"
+  },
+  {
+   "name": "BytePlus Dramagic (2026-09-20, beta)",
+   "why": "Still request-only beta as of 2026-11-13 with no public pricing or named models; a short-drama production workflow wrapped around ByteDance models, not a model or research work.",
+   "link": "https://www.youtube.com/watch?v=zogExlWbX_c",
+   "found_via": "volcano-engine",
+   "status": "off_topic"
+  },
+  {
+   "name": "DreamX-Creator 1.0 (AMAP / Alibaba, 2026-09-03)",
+   "why": "319 GitHub stars as of 2026-11-13 and no new release; open joint audio-video generation at this scale is covered by shuyuan-tu--prism and pika--pika-h3-flex.",
+   "link": "https://github.com/AMAP-ML/DreamX-Creator",
+   "found_via": "amap",
+   "status": "off_topic"
+  },
+  {
+   "name": "Alibaba next-generation video model (announced for November 2026)",
+   "why": "Alibaba said at the Apsara Conference (2026-09-22) that a longer, more controllable, story-level video model would ship in November; not on Model Studio or the Wan Hugging Face page as of 2026-11-13. Add when released.",
+   "link": "https://finance.sina.com.cn/roll/2026-09-22/doc-inissitf7078050.shtml",
+   "found_via": "alibaba-tongyi",
+   "status": "open"
+  },
+  {
+   "name": "Open-H3-Regenerate-2K (NVIDIA Sana / Sol-Engine team, 2026-10-26)",
+   "why": "Open three-step MiniMax-H3 refiner that regenerates a 768p H3 draft at 2560×1440 (about 22 s per 5 s clip on one B200), released as an open replacement for MiniMax's closed H3-Regenerate-2K API; over 900k downloads. A refiner rather than a generator: candidate status note for nvidia--streamrender-h3 or minimax--h3.",
+   "link": "https://nvlabs.github.io/Sana/Open-H3-Regenerate-2K/",
+   "found_via": "nvidia",
+   "status": "open"
+  },
+  {
+   "name": "Runway Aleph 2.0 (2026-05)",
+   "why": "In-context video editing upgrade to runway--aleph: 1080p, clips up to 30 s, edits applied across multiple shots and an image preview before generating; API model id aleph2. Missed by earlier rounds; candidate status note for runway--aleph or a separate work.",
+   "link": "https://runwayml.com/product/aleph-2",
+   "found_via": "runway",
+   "status": "open"
+  },
+  {
+   "name": "Decart Lucy 2.5 (2026-08)",
+   "why": "Decart's real-time video-to-video model following decart--lucy-2 (official video 93BXo13mFWk, 'This is Live AI | Introducing: Lucy 2.5'); not in the gallery. Check date and specs, then add or attach to decart--lucy-2.",
+   "link": "https://www.youtube.com/watch?v=93BXo13mFWk",
+   "found_via": "decart",
+   "status": "open"
+  },
+  {
+   "name": "Few-Step Streaming Video Generation via Condition Shifting (APEX, Tsinghua / Shengshu, arXiv 2611.14033)",
+   "why": "Removes the separate fake-score network from DMD-style streaming distillation, evaluated on 180 s Vidu S2-Avatar videos; a training refinement for shengshu--vidu-s2 rather than a new system.",
+   "link": "https://arxiv.org/abs/2611.14033",
+   "found_via": "shengshu",
+   "status": "open"
+  },
+  {
+   "name": "WorldCast: World-Consistent Character Video Generation with Large-Angle Camera Control (arXiv 2610.33135)",
+   "why": "Character video under large orbit and dolly camera moves via a back-projected point cloud, with the CLACT dataset; 69 GitHub stars, no lab of note yet.",
+   "link": "https://pixctrol.github.io/WorldCast/",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "OmniShowcase (KAIST, arXiv 2610.35684)",
+   "why": "Subject-consistent video from multi-view reference images with explicit 3D structure along arbitrary camera paths; a candidate for video/control if it gains traction.",
+   "link": "https://justin4ai.github.io/OmniShowcase/",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "TaoMate-HD / TaoMate-R1 (Taobao Live AIGC, arXiv 2611.03394, 2611.14307)",
+   "why": "Streaming high-resolution audio-video digital humans that keep speaking as new text arrives (open preview weights); covered by the parallel avatars-2026-11 batch.",
+   "link": "https://taoliveaigc.github.io/TaoMate-HD/",
+   "found_via": "seed",
+   "status": "duplicate"
+  },
+  {
+   "name": "Runway Praxis-1 (2026-11-11)",
+   "why": "Open-weight (Apache-2.0) 27B world action model that predicts video and robot actions together; belongs to world-models (physical AI), not video.",
+   "link": "https://runwayml.com/news/company-news/praxis-1-is-now-available",
+   "found_via": "runway",
+   "status": "open"
+  }
+ ]
+}

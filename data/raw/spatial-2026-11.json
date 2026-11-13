@@ -1,0 +1,919 @@
+{
+ "batch": "spatial-2026-11",
+ "creators": [
+  {
+   "id": "blender-foundation",
+   "name": "Blender Foundation",
+   "kind": "company",
+   "role": "Non-profit steward of Blender, the open-source 3D creation suite",
+   "based": "Amsterdam, Netherlands",
+   "bio": "The Blender Foundation and Blender Institute coordinate development of Blender, the free and open-source 3D suite for modelling, animation, simulation and rendering used by studios, schools and hobbyists.",
+   "why": "When Blender reads and renders Gaussian splats natively, captured and generated splat scenes enter the most widely used free 3D tool without plug-ins.",
+   "disciplines": [
+    "graphics",
+    "media-art"
+   ],
+   "links": {
+    "site": "https://www.blender.org",
+    "youtube": "https://www.youtube.com/@BlenderOfficial",
+    "x": "https://x.com/Blender"
+   },
+   "role_zh": "开源三维创作软件 Blender 的非营利管理机构",
+   "based_zh": "荷兰阿姆斯特丹",
+   "bio_zh": "Blender 基金会与 Blender 研究所负责协调 Blender 的开发。Blender 是免费开源的三维套件，涵盖建模、动画、模拟与渲染，被工作室、学校和爱好者广泛使用。",
+   "why_zh": "Blender 原生读取并渲染高斯泼溅后，扫描得到或模型生成的泼溅场景无需插件就能进入最常用的免费三维工具。",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "sperid-labs",
+   "name": "Speridlabs (Sperid)",
+   "kind": "company",
+   "role": "Spatial AI start-up building 3D foundation models",
+   "based": "Madrid, Spain",
+   "bio": "Sperid began by capturing museums as navigable Gaussian-splat worlds; its research arm Speridlabs builds foundation models for 3D reconstruction and generation, including the Iris image models and the Idol image-to-splat model.",
+   "why": "Released Idol, an open-weight model that turns one image into a full Gaussian-splat object in seconds on a consumer GPU.",
+   "disciplines": [
+    "ml",
+    "graphics"
+   ],
+   "links": {
+    "site": "https://speridlabs.com",
+    "github": "https://github.com/speridlabs",
+    "huggingface": "https://huggingface.co/speridlabs"
+   },
+   "role_zh": "研发三维基础模型的空间智能初创公司",
+   "based_zh": "西班牙马德里",
+   "bio_zh": "Sperid 最初把博物馆扫描成可漫游的高斯泼溅世界；其研究部门 Speridlabs 开发用于三维重建与生成的基础模型，包括 Iris 图像模型和 Idol 图像转泼溅模型。",
+   "why_zh": "发布了开放权重的 Idol，可在消费级 GPU 上几秒内把一张图像变成完整的高斯泼溅物体。",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "hao-yu-zju",
+   "name": "Hao Yu",
+   "kind": "person",
+   "role": "PhD researcher, Zhejiang University State Key Lab of CAD&CG (ZJU3DV)",
+   "based": "Hangzhou, China",
+   "bio": "Hao Yu is first author of SplatAnything (InfiniSplat v3), written with Tencent Hunyuan researchers and Sida Peng's group at Zhejiang University.",
+   "why": "SplatAnything makes feed-forward Gaussian-splat reconstruction hold up across objects, rooms, streets and aerial views with one model.",
+   "disciplines": [
+    "graphics",
+    "ml"
+   ],
+   "links": {
+    "site": "https://ritianyu.github.io/",
+    "github": "https://github.com/ritianyu",
+    "huggingface": "https://huggingface.co/ritianyu"
+   },
+   "role_zh": "浙江大学 CAD&CG 国家重点实验室（ZJU3DV）博士研究者",
+   "based_zh": "中国杭州",
+   "bio_zh": "Hao Yu 是 SplatAnything（InfiniSplat v3）的第一作者，该工作由腾讯混元研究者与浙江大学彭思达课题组合作完成。",
+   "why_zh": "SplatAnything 让同一个前馈高斯泼溅重建模型在物体、房间、街道和航拍场景中都能稳定工作。",
+   "connected_to": [
+    "zju3dv",
+    "tencent-hunyuan"
+   ],
+   "discovered_via": "zju3dv"
+  },
+  {
+   "id": "jinhyeok-choi",
+   "name": "Jinhyeok Choi",
+   "kind": "person",
+   "role": "Researcher, KAIST AI (Seungryong Kim's lab)",
+   "based": "Seoul, South Korea",
+   "bio": "Jinhyeok Choi is co-first author, with JoungBin Lee, of L3G-World, from Seungryong Kim's computer-vision lab at KAIST AI.",
+   "why": "L3G-World gives a streaming world generator a compact 3D Gaussian memory, so revisited places stay consistent at interactive frame rates.",
+   "disciplines": [
+    "graphics",
+    "ml"
+   ],
+   "links": {
+    "site": "https://wlsguur.github.io/",
+    "github": "https://github.com/cvlab-kaist"
+   },
+   "role_zh": "KAIST AI 研究者（Seungryong Kim 实验室）",
+   "based_zh": "韩国首尔",
+   "bio_zh": "Jinhyeok Choi 与 JoungBin Lee 并列为 L3G-World 的第一作者，该工作来自 KAIST AI 的 Seungryong Kim 计算机视觉实验室。",
+   "why_zh": "L3G-World 为流式世界生成器配上紧凑的三维高斯记忆，让重访的地点在可交互帧率下保持一致。",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "jeff-tan",
+   "name": "Jeff Tan",
+   "kind": "person",
+   "role": "Researcher, Stanford University (Jiajun Wu's lab)",
+   "based": "Stanford, CA, USA",
+   "bio": "Jeff Tan is first author of DyCraft, written with colleagues at Stanford University and the University of Cambridge, including Shangzhe Wu and Jiajun Wu.",
+   "why": "DyCraft shows how coding agents can author minute-long, physically coherent animated 3D scenes rather than single static rooms.",
+   "disciplines": [
+    "graphics",
+    "ml"
+   ],
+   "links": {
+    "site": "https://dy-craft.github.io/"
+   },
+   "role_zh": "斯坦福大学研究者（吴佳俊实验室）",
+   "based_zh": "美国加州斯坦福",
+   "bio_zh": "Jeff Tan 是 DyCraft 的第一作者，合作者来自斯坦福大学和剑桥大学，包括 Shangzhe Wu 和吴佳俊。",
+   "why_zh": "DyCraft 展示了编程智能体如何创作长达一分钟、物理上连贯的三维动画场景，而不只是单个静态房间。",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "xinhang-liu",
+   "name": "Xinhang Liu",
+   "kind": "person",
+   "role": "Researcher, HKUST and ByteDance Seed",
+   "based": "Hong Kong, China",
+   "bio": "Xinhang Liu is first author of Trace Anything, written with Yuxi Xiao, Donny Y. Chen, Jiashi Feng, Yu-Wing Tai, Chi-Keung Tang and Bingyi Kang (HKUST and ByteDance Seed).",
+   "why": "Trace Anything turns any video into dense 3D trajectories in one forward pass, a compact 4D representation of how a scene moves.",
+   "disciplines": [
+    "graphics",
+    "ml"
+   ],
+   "links": {
+    "site": "https://trace-anything.github.io/",
+    "youtube": "https://www.youtube.com/watch?v=J6y5l2E6qjA"
+   },
+   "role_zh": "香港科技大学与字节跳动 Seed 研究者",
+   "based_zh": "中国香港",
+   "bio_zh": "Xinhang Liu 是 Trace Anything 的第一作者，合作者包括 Yuxi Xiao、Donny Y. Chen、冯佳时、戴宇荣、邓智强和 Bingyi Kang（香港科技大学与字节跳动 Seed）。",
+   "why_zh": "Trace Anything 一次前向推理就能把任意视频变成稠密的三维轨迹，是描述场景如何运动的紧凑 4D 表示。",
+   "connected_to": [
+    "bytedance-seed"
+   ],
+   "discovered_via": "bytedance-seed"
+  },
+  {
+   "id": "arvore",
+   "name": "ARVORE Immersive Experiences",
+   "kind": "studio",
+   "role": "VR game and immersive-experience studio",
+   "based": "São Paulo, Brazil",
+   "bio": "ARVORE is the studio behind the Pixel Ripped VR trilogy, Yuki and The Boys: Trigger Warning; with Fabula Rasa it moved into story experiences driven by LLM characters.",
+   "why": "Fabula Rasa is one of the first festival-awarded VR experiences whose whole plot is improvised by LLM characters in spoken conversation.",
+   "disciplines": [
+    "games",
+    "media-art"
+   ],
+   "links": {
+    "site": "https://arvore.io",
+    "youtube": "https://www.youtube.com/@ARVOREImmersive"
+   },
+   "role_zh": "VR 游戏与沉浸式体验工作室",
+   "based_zh": "巴西圣保罗",
+   "bio_zh": "ARVORE 是 VR 三部曲《Pixel Ripped》、《Yuki》和《The Boys: Trigger Warning》的开发工作室；通过《Fabula Rasa》转向由大语言模型角色驱动的叙事体验。",
+   "why_zh": "《Fabula Rasa》是最早获得电影节奖项、整段剧情由大语言模型角色在语音对话中即兴展开的 VR 体验之一。",
+   "connected_to": [],
+   "discovered_via": "seed"
+  }
+ ],
+ "works": [
+  {
+   "id": "spaitial--echo-3",
+   "creator_ids": [
+    "spaitial"
+   ],
+   "title": "Echo-3",
+   "year": 2026,
+   "date": "2026-10-27",
+   "field": "spatial-4d",
+   "sub": "capture-tools",
+   "also": [
+    "worlds-3d"
+   ],
+   "modalities": [
+    "splats",
+    "mesh",
+    "scene-3d"
+   ],
+   "inputs": [
+    "video",
+    "multi-view"
+   ],
+   "timing": "offline",
+   "access": [
+    "product",
+    "api"
+   ],
+   "lenses": [
+    "perceptual-realism",
+    "situational-reach",
+    "authoring"
+   ],
+   "kind": "model",
+   "description": "SpAItial's third world model reconstructs a metric-scale Gaussian-splat scene from a few minutes of iPhone walkthrough, filling in surfaces the capture missed, and exports splats, meshes, depth and a floor plan. It launched with a SpAItial iPhone app and, from 2026-11-11, an API open to every developer account.",
+   "description_zh": "SpAItial 的第三代世界模型可以从几分钟的 iPhone 走查拍摄中重建真实尺度的高斯泼溅场景，并补全拍摄时遗漏的表面，可导出泼溅、网格、深度和平面图。它随 SpAItial iPhone 应用一同发布，2026-11-11 起 API 向所有开发者账户开放。",
+   "idea_en": "Treats reconstruction as generation, so a quick phone pass of a real room can become a complete, measurable 3D copy rather than a scan full of holes.",
+   "idea_zh": "把重建当作生成来做，用手机快速扫一遍真实房间，就能得到完整、可测量的三维副本，而不是满是空洞的扫描结果。",
+   "method": "Captured frames (with ARKit poses and LiDAR where available) anchor a learned prior of how real spaces look; the model reconstructs observed regions and generatively completes unobserved ones at metric scale, processed in the cloud in 30 minutes to 2 hours.",
+   "method_zh": "以拍摄帧（以及可用时的 ARKit 位姿和 LiDAR）为锚点，结合模型学到的真实空间先验：已观察区域按真实尺度重建，未观察区域则以生成方式补全；云端处理耗时 30 分钟到 2 小时。",
+   "specs": "1–5,000 frames per capture · metric scale · SPZ / SOG / PLY + mesh · 900 credits + 1 per frame (API)",
+   "keywords": [
+    "SpAItial",
+    "phone capture",
+    "metric reconstruction",
+    "generative completion",
+    "Gaussian splatting",
+    "API"
+   ],
+   "video": {
+    "url": "https://img.spaitial.ai/public/echo3-launch.mp4"
+   },
+   "images": [
+    "https://spaitial.ai/echo3-wordmark-banner.jpg"
+   ],
+   "source_url": "https://spaitial.ai/blog/echo-3-release",
+   "collections": [
+    "trend-explicit-3d",
+    "trend-grounded"
+   ]
+  },
+  {
+   "id": "niantic-spatial--scene-variation",
+   "creator_ids": [
+    "niantic-spatial"
+   ],
+   "title": "Niantic Spatial scene variation (splat relighting and object interaction)",
+   "year": 2026,
+   "date": "2026-11-10",
+   "field": "spatial-4d",
+   "sub": "capture-tools",
+   "also": [
+    "infra"
+   ],
+   "modalities": [
+    "splats",
+    "scene-3d"
+   ],
+   "inputs": [
+    "multi-view",
+    "spec"
+   ],
+   "timing": "offline",
+   "access": [
+    "preview"
+   ],
+   "lenses": [
+    "control",
+    "diversity",
+    "situational-reach"
+   ],
+   "kind": "platform",
+   "description": "Two beta features that turn one captured Gaussian-splat environment into many variants: relighting (2026-09) changes sun, sky and weather on the splats, and object interaction (2026-11-10) separates movable objects with collision data and estimated physics so they can be moved or removed in simulation. As of November 2026 both are piloted by customers on Niantic Spatial's Deploy and Enterprise tiers, not offered as a self-service API.",
+   "description_zh": "两项测试功能，把一个扫描得到的高斯泼溅环境变成许多变体：重新打光（2026 年 9 月）可改变泼溅场景的阳光、天空和天气；物体交互（2026-11-10）把可移动物体分离出来，并附上碰撞数据和估计的物理属性，使其能在仿真中被移动或移除。截至 2026 年 11 月，两项功能由 Niantic Spatial Deploy 与 Enterprise 层级客户试用，尚未作为自助 API 提供。",
+   "idea_en": "Lets one real place be re-staged under different light and furniture layouts while staying recognisably the same, a cheap way to vary conditions systematically.",
+   "idea_zh": "让同一个真实地点在不同光照和家具布局下被重新布置，同时仍可一眼认出是同一处，是系统地改变实验条件的低成本做法。",
+   "method": "Relighting recomputes per-Gaussian spherical harmonics against the aligned mesh with precomputed radiance transfer; object interaction detects candidate objects, extracts and cleans them, and represents each separately with collision geometry and simplified physical properties, exported to OpenUSD simulators.",
+   "method_zh": "重新打光借助对齐网格与预计算辐射传输，重新计算每个高斯的球谐系数；物体交互先识别候选物体，再提取、清理，并把每个物体单独表示，附带碰撞几何与简化的物理属性，导出到 OpenUSD 仿真器。",
+   "keywords": [
+    "Niantic Spatial",
+    "relighting",
+    "object interaction",
+    "scene variation",
+    "sim-to-real",
+    "OpenUSD"
+   ],
+   "video": {
+    "url": "https://storage.googleapis.com/nianticspatial-web-cdn/spatialplatform/uploads/7d35c6e9876e6b5ae11003d529117429bd71fde8.mp4"
+   },
+   "images": [
+    "https://storage.googleapis.com/nianticspatial-web-cdn/spatialplatform/uploads/a8a9ac9692c329f7feb86ae3ba46afc5111f6675.png"
+   ],
+   "source_url": "https://www.nianticspatial.com/blog/introducing-object-interaction",
+   "collections": [
+    "trend-explicit-3d",
+    "trend-physical-ai"
+   ]
+  },
+  {
+   "id": "blender-foundation--blender-5-3-splats",
+   "creator_ids": [
+    "blender-foundation"
+   ],
+   "title": "Blender 5.3 native Gaussian splats",
+   "year": 2026,
+   "date": "2026-11-10",
+   "field": "infra",
+   "sub": "engines",
+   "also": [
+    "spatial-4d"
+   ],
+   "modalities": [
+    "splats",
+    "scene-3d"
+   ],
+   "inputs": [
+    "multi-view"
+   ],
+   "timing": "offline",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "authoring",
+    "perceptual-realism"
+   ],
+   "kind": "open-source",
+   "description": "Blender 5.3 imports 3D Gaussian splats natively from PLY, SPZ (up to version 4), USD and glTF and renders them in Workbench, EEVEE and Cycles, where splats appear in reflections and indirect light. Export is not yet supported, and the release notes call performance and relighting rudimentary.",
+   "description_zh": "Blender 5.3 可原生导入 PLY、SPZ（最高第 4 版）、USD 和 glTF 格式的三维高斯泼溅，并在 Workbench、EEVEE 和 Cycles 中渲染；在 Cycles 中，泼溅会出现在反射和间接光照里。目前还不支持导出，发布说明也称其性能和重新打光功能仍较初步。",
+   "idea_en": "Puts captured or generated splat worlds into the default free 3D tool, so they can be combined with meshes, lights and cameras to build stimuli without custom code.",
+   "idea_zh": "把扫描或生成的泼溅世界放进默认的免费三维工具，可与网格、灯光和摄像机组合来制作实验刺激，无需自写代码。",
+   "method": "Splats are stored as a new point-cloud type with scale, rotation and radiance (colour, opacity, spherical harmonics) attributes; EEVEE and Workbench rasterise them with dithered transparency, Cycles ray-traces the point of maximum opacity, and Geometry Nodes gains Import SPZ and Set Point Cloud Type nodes.",
+   "method_zh": "泼溅被存为新的点云类型，带有缩放、旋转与辐射（颜色、不透明度、球谐）属性；EEVEE 和 Workbench 用抖动透明度栅格化，Cycles 沿光线寻找不透明度最大的点进行追踪；几何节点新增“导入 SPZ”和“设置点云类型”节点。",
+   "keywords": [
+    "Blender",
+    "Gaussian splatting",
+    "SPZ",
+    "OpenUSD",
+    "Cycles",
+    "EEVEE",
+    "open source"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=pvUy69I_Xuk"
+   },
+   "source_url": "https://developer.blender.org/docs/release_notes/5.3/",
+   "code_url": "https://projects.blender.org/blender/blender",
+   "collections": [
+    "trend-explicit-3d"
+   ]
+  },
+  {
+   "id": "epic-games--unreal-splat-import",
+   "creator_ids": [
+    "epic-games"
+   ],
+   "title": "Gaussian splat import in UEFN and Unreal Engine 5.9 (experimental)",
+   "year": 2026,
+   "date": "2026-11-03",
+   "field": "infra",
+   "sub": "engines",
+   "also": [
+    "spatial-4d"
+   ],
+   "modalities": [
+    "splats",
+    "scene-3d"
+   ],
+   "inputs": [
+    "multi-view"
+   ],
+   "timing": "real-time",
+   "access": [
+    "product"
+   ],
+   "lenses": [
+    "authoring",
+    "perceptual-realism"
+   ],
+   "kind": "platform",
+   "description": "Epic added experimental Gaussian splat import to the Unreal Editor for Fortnite (UEFN 43.00, 2026-11-03), rendering PLY and SPZ captures natively on every UEFN platform including mobile, and listed the same feature, with Niagara integration, for the Unreal Engine 5.9 MegaJam Preview (2026-11-09). Until then Unreal relied on third-party splat plug-ins.",
+   "description_zh": "Epic 在 Fortnite 虚幻编辑器（UEFN 43.00，2026-11-03）中加入实验性的高斯泼溅导入，PLY 与 SPZ 扫描可在包括移动端在内的所有 UEFN 平台上原生渲染；同一功能（含 Niagara 集成）也列入了虚幻引擎 5.9 MegaJam 预览版（2026-11-09）的路线图。此前虚幻引擎只能依靠第三方泼溅插件。",
+   "idea_en": "Real captured places can now be dropped into a game engine that reaches phones and consoles, making photoreal settings for interactive scenarios a drag-and-drop step.",
+   "idea_zh": "真实地点的扫描如今可以直接拖进覆盖手机和游戏机的游戏引擎，让交互情境中的照片级场景变成一步拖放操作。",
+   "method": "An engine-side Gaussian Splat plug-in imports PLY/SPZ assets from the Content Browser and renders them on a native optimised path; splats can be driven by Niagara, Unreal's particle and effects system.",
+   "method_zh": "引擎内置的高斯泼溅插件从内容浏览器导入 PLY/SPZ 资产，并以原生优化管线渲染；泼溅可由虚幻引擎的粒子与特效系统 Niagara 驱动。",
+   "keywords": [
+    "Unreal Engine",
+    "UEFN",
+    "Fortnite",
+    "Gaussian splatting",
+    "SPZ",
+    "Niagara",
+    "third-party video"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=V88H3VgCp4g"
+   },
+   "images": [
+    "https://framerusercontent.com/images/jJd1vGrfMFpERFa4aXKcCtEhJA.png?width=1920&height=1080"
+   ],
+   "source_url": "https://dev.epicgames.com/documentation/fortnite/43-00-fortnite-ecosystem-updates-and-release-notes?lang=en-US",
+   "collections": [
+    "trend-explicit-3d"
+   ]
+  },
+  {
+   "id": "sperid-labs--idol",
+   "creator_ids": [
+    "sperid-labs"
+   ],
+   "title": "Idol",
+   "year": 2026,
+   "date": "2026-10-28",
+   "field": "assets",
+   "sub": "objects",
+   "also": [
+    "spatial-4d"
+   ],
+   "modalities": [
+    "splats"
+   ],
+   "inputs": [
+    "image"
+   ],
+   "timing": "offline",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "authoring",
+    "perceptual-realism"
+   ],
+   "kind": "model",
+   "description": "An open-weight (Apache-2.0) model that turns one photo, render or generated image of an object into a 3D Gaussian splat of 32,768 to about one million Gaussians, including the sides the image never showed, in under two seconds on a consumer GPU. It drew more than 2,000 likes on Hugging Face within two weeks.",
+   "description_zh": "一个开放权重（Apache-2.0）模型：把一张物体的照片、渲染图或生成图变成由 32,768 到约一百万个高斯组成的三维高斯泼溅，连图像中看不到的侧面也一并生成；在消费级 GPU 上不到两秒即可完成。发布两周内在 Hugging Face 获得超过 2,000 个点赞。",
+   "idea_en": "Makes splat props as cheap as images: any object a scenario needs can be pictured and turned into a view-consistent 3D asset almost instantly.",
+   "idea_zh": "让泼溅道具像图片一样便宜：情境需要的任何物体，只要有一张图，几乎立刻就能变成多视角一致的三维资产。",
+   "method": "A 370M-parameter diffusion transformer conditioned on DINOv3 and FLUX.2-VAE image features generates a latent that a 288M-parameter decoder turns into Gaussians at a chosen level of detail, after automatic background removal.",
+   "method_zh": "自动去除背景后，一个 3.7 亿参数的扩散 Transformer 以 DINOv3 和 FLUX.2 VAE 图像特征为条件生成潜变量，再由 2.88 亿参数的解码器按指定细节层级解码为高斯。",
+   "specs": "0.66B parameters · 32,768–1,048,576 Gaussians · <2 s · 7.2 GB VRAM",
+   "keywords": [
+    "image-to-3D",
+    "Gaussian splatting",
+    "open weights",
+    "Apache-2.0",
+    "single image",
+    "Speridlabs"
+   ],
+   "video": {
+    "url": "https://speridlabs.com/assets/research/idol/reel.mp4"
+   },
+   "images": [
+    "https://speridlabs.com/og?path=/research/idol"
+   ],
+   "source_url": "https://speridlabs.com/research/idol",
+   "code_url": "https://github.com/speridlabs/idol-sdk",
+   "collections": [
+    "trend-explicit-3d",
+    "trend-feed-forward",
+    "trend-open-weights"
+   ]
+  },
+  {
+   "id": "meshy--meshy-n1",
+   "creator_ids": [
+    "meshy"
+   ],
+   "title": "Meshy N1",
+   "year": 2026,
+   "date": "2026-11-03",
+   "field": "assets",
+   "sub": "objects",
+   "modalities": [
+    "mesh"
+   ],
+   "inputs": [
+    "text",
+    "image"
+   ],
+   "timing": "offline",
+   "access": [
+    "product",
+    "api"
+   ],
+   "lenses": [
+    "perceptual-realism",
+    "authoring"
+   ],
+   "kind": "model",
+   "description": "Meshy's first native texturing model paints a 3D model's texture directly in 3D instead of projecting several generated 2D views onto the surface, avoiding the doubled edges and colour bleeding of projection texturing. Meshy reports it as the fastest texturer it tested and the cleanest on its own stylised-game-asset benchmark.",
+   "description_zh": "Meshy 首个原生贴图模型直接在三维空间中为模型生成纹理，而不是把多张生成的二维视图投影到表面上，从而避免投影贴图常见的双重边缘与颜色渗色。Meshy 称它是其测试中速度最快的贴图模型，并在自建的风格化游戏资产基准上纹理最干净。",
+   "idea_en": "Textures that hold up from every angle matter in immersive scenes, where people walk around objects and look at them closely.",
+   "idea_zh": "在沉浸式场景中，人会绕着物体走、凑近看，因此纹理必须从任何角度看都经得起检验。",
+   "method": "Colour is generated natively on the 3D surface rather than via multi-view image generation and back-projection; cleanliness is scored by counting doubled colour edges in renders from 26 directions (Meshy's Texture Cleanliness metric).",
+   "method_zh": "颜色直接在三维表面上生成，而不是先生成多视角图像再反投影；纹理干净程度通过统计 26 个方向渲染图中的双重颜色边缘来评分（Meshy 自定的 Texture Cleanliness 指标）。",
+   "keywords": [
+    "Meshy",
+    "AI texturing",
+    "native 3D texture",
+    "game assets",
+    "PBR"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=TQl_SOP5d0o"
+   },
+   "images": [
+    "https://cdn.meshy.ai/landing-assets/blog/meshy-n1-texture/native-texture-cover.webp"
+   ],
+   "source_url": "https://www.meshy.ai/blog/meshy-n1-texture",
+   "api_url": "https://docs.meshy.ai"
+  },
+  {
+   "id": "hao-yu-zju--splatanything",
+   "creator_ids": [
+    "hao-yu-zju",
+    "zju3dv",
+    "tencent-hunyuan"
+   ],
+   "title": "SplatAnything (InfiniSplat v3)",
+   "year": 2026,
+   "date": "2026-11-05",
+   "field": "spatial-4d",
+   "sub": "feed-forward",
+   "modalities": [
+    "splats",
+    "scene-3d"
+   ],
+   "inputs": [
+    "image",
+    "multi-view"
+   ],
+   "timing": "offline",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "situational-reach",
+    "perceptual-realism"
+   ],
+   "kind": "model",
+   "description": "A feed-forward model from Zhejiang University and Tencent Hunyuan that predicts a 3D Gaussian-splat scene from a few unposed images in seconds and keeps working across objects, indoor rooms, street scenes and aerial views. Weights, code and a Hugging Face demo are public; it succeeds InfiniSplat v2.",
+   "description_zh": "浙江大学与腾讯混元提出的前馈模型，可在几秒内从少量无位姿图像预测出三维高斯泼溅场景，并在物体、室内房间、街景和航拍场景中都能稳定工作。权重、代码和 Hugging Face 演示均已公开；它是 InfiniSplat v2 的后续版本。",
+   "idea_en": "One reconstruction model for any scale means a lab can turn a handful of photos of a desk, a room or a street into a splat scene without choosing a specialised tool.",
+   "idea_zh": "一个模型通吃各种尺度，意味着实验室只需几张照片，就能把一张桌子、一个房间或一条街变成泼溅场景，而不必挑选专用工具。",
+   "method": "Gaussian Spacing Normalization (GSNorm) canonicalises a robust scene-level statistic of the spacing between neighbouring Gaussian centres, instead of a radial-distance statistic, so Gaussian-scale targets stay consistent across scene scales and camera set-ups.",
+   "method_zh": "高斯间距归一化（GSNorm）用相邻高斯中心间距的稳健场景级统计量来做规范化，取代基于径向距离的统计量，使高斯尺度的监督目标在不同场景尺度和相机配置下保持一致。",
+   "keywords": [
+    "feed-forward 3DGS",
+    "InfiniSplat",
+    "GSNorm",
+    "Zhejiang University",
+    "Tencent Hunyuan",
+    "open weights",
+    "no official video"
+   ],
+   "images": [
+    "https://raw.githubusercontent.com/zju3dv/SplatAnything/main/assets/readme/demo.gif",
+    "https://zju3dv.github.io/SplatAnything/images/method/pipeline_1.jpg"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.08264",
+    "arxiv": "2611.08264",
+    "venue": "arXiv 2026",
+    "title": "SplatAnything: Gaussian Spacing Normalization for Feed-forward 3DGS across Arbitrary Scenes"
+   },
+   "source_url": "https://zju3dv.github.io/SplatAnything/",
+   "code_url": "https://github.com/zju3dv/SplatAnything",
+   "collections": [
+    "trend-feed-forward",
+    "trend-open-weights",
+    "trend-china-open"
+   ]
+  },
+  {
+   "id": "jinhyeok-choi--l3g-world",
+   "creator_ids": [
+    "jinhyeok-choi"
+   ],
+   "title": "L3G-World",
+   "year": 2026,
+   "date": "2026-10-29",
+   "field": "worlds-3d",
+   "sub": "explorable",
+   "also": [
+    "world-models"
+   ],
+   "modalities": [
+    "frame-stream",
+    "splats"
+   ],
+   "inputs": [
+    "image",
+    "text",
+    "camera"
+   ],
+   "timing": "real-time",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "persistence",
+    "responsiveness"
+   ],
+   "kind": "research",
+   "description": "A KAIST world generator that streams video of an endless scene from one image, a prompt and a camera path while building a latent 3D Gaussian memory of what it has shown, so places look the same when revisited. The authors report real-time generation at 9 fps with far fewer 3D primitives than earlier 3D-memory methods.",
+   "description_zh": "KAIST 提出的世界生成器：根据一张图像、一段提示词和一条镜头路径，持续生成无尽场景的视频，同时为已展示的内容构建潜空间三维高斯记忆，使重访的地点保持原样。作者报告可以 9 fps 实时生成，所需三维基元远少于以往的三维记忆方法。",
+   "idea_en": "Gives a video world model a map that grows with the space explored rather than with time spent, a route to worlds that remember where things are.",
+   "idea_zh": "为视频世界模型配上一张随探索范围而非时长增长的“地图”，是通向记得东西在哪里的世界的一条路径。",
+   "method": "A memory updater spawns and refines Gaussians that store VAE latents, rendered directly into the latent space of a video diffusion transformer that generates the next chunk autoregressively, avoiding RGB rendering and re-encoding.",
+   "method_zh": "记忆更新器生成并修正存储 VAE 潜变量的高斯，这些高斯被直接渲染到视频扩散 Transformer 的潜空间中，用于自回归生成下一段视频，从而省去 RGB 渲染与重新编码。",
+   "specs": "9 fps · 38.6× fewer 3D primitives · 359× faster memory rendering (vs. prior 3D-memory baseline)",
+   "keywords": [
+    "world generation",
+    "3D memory",
+    "latent Gaussians",
+    "spatial consistency",
+    "KAIST",
+    "real-time"
+   ],
+   "video": {
+    "url": "https://cvlab-kaist.github.io/L3G-World/assets/teaser/teaser_v6.mp4"
+   },
+   "images": [
+    "https://raw.githubusercontent.com/cvlab-kaist/L3G-World/main/assets/teaser.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2610.40614",
+    "arxiv": "2610.40614",
+    "venue": "arXiv 2026",
+    "title": "L3G-World: Real-Time Infinite World Generation with Latent 3D Gaussian Memory"
+   },
+   "source_url": "https://cvlab-kaist.github.io/L3G-World/",
+   "code_url": "https://github.com/cvlab-kaist/L3G-World",
+   "collections": [
+    "trend-realtime",
+    "trend-explicit-3d",
+    "trend-world-simulators"
+   ]
+  },
+  {
+   "id": "jeff-tan--dycraft",
+   "creator_ids": [
+    "jeff-tan"
+   ],
+   "title": "DyCraft",
+   "year": 2026,
+   "date": "2026-10-29",
+   "field": "spatial-4d",
+   "sub": "generative-4d-scenes",
+   "also": [
+    "agents"
+   ],
+   "modalities": [
+    "dynamic-4d",
+    "scene-3d",
+    "motion"
+   ],
+   "inputs": [
+    "text"
+   ],
+   "timing": "offline",
+   "access": [
+    "research",
+    "open"
+   ],
+   "lenses": [
+    "behavioral-plausibility",
+    "authoring",
+    "control"
+   ],
+   "kind": "research",
+   "description": "A Stanford and Cambridge agentic system in which coding agents author minute-long animated 3D scenes in Blender from a text prompt, such as a humanoid robot scrambling eggs or movers carrying a piano upstairs. On 24 long-horizon tasks it produced far fewer interpenetrations and floating objects than a plain GPT-6 coding agent and was preferred by human raters in over 70% of pairwise comparisons.",
+   "description_zh": "斯坦福大学与剑桥大学提出的智能体系统：编程智能体根据文字提示，在 Blender 中创作长达一分钟的三维动画场景，例如人形机器人炒鸡蛋、搬运工抬钢琴上楼。在 24 个长时程任务上，它产生的穿模和悬空物体远少于普通 GPT-6 编程智能体，在两两比较中超过 70% 的情况下被人类评分者选中。",
+   "idea_en": "Storyboarding turns long animation into checkable steps, so generated events in a 3D scene can be scripted, inspected and replayed rather than hoped for.",
+   "idea_zh": "用分镜把长动画拆成可检查的步骤，使三维场景中生成的事件可以被编排、检查和回放，而不是全凭运气。",
+   "method": "The agent expands the prompt into a plan, builds a static scene, then creates a 3D storyboard of key poses, each a static scene it can verify; motion between verified start and end states is authored with dedicated motion tools, all as executable Blender code.",
+   "method_zh": "智能体先把提示扩展为计划并搭建静态场景，再制作关键姿态的三维分镜（每帧都是可单独验证的静态场景），然后用专门的动作工具在经过验证的起止状态之间编写运动，全部以可执行的 Blender 代码实现。",
+   "keywords": [
+    "4D scene generation",
+    "coding agents",
+    "Blender",
+    "storyboard",
+    "long-horizon animation",
+    "Stanford"
+   ],
+   "video": {
+    "url": "https://dy-craft.github.io/teaser/dycraft_teaser.mp4"
+   },
+   "images": [
+    "https://dy-craft.github.io/teaser/dycraft_teaser.jpg"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2610.40754",
+    "arxiv": "2610.40754",
+    "venue": "arXiv 2026",
+    "title": "DyCraft: An Agentic System for Long-Horizon 4D Scene Generation"
+   },
+   "source_url": "https://dy-craft.github.io/",
+   "collections": [
+    "trend-4d-generation",
+    "trend-agents-in-worlds"
+   ]
+  },
+  {
+   "id": "xinhang-liu--trace-anything",
+   "creator_ids": [
+    "xinhang-liu",
+    "bytedance-seed"
+   ],
+   "title": "Trace Anything",
+   "year": 2025,
+   "date": "2025-10-15",
+   "field": "spatial-4d",
+   "sub": "dynamic",
+   "modalities": [
+    "dynamic-4d"
+   ],
+   "inputs": [
+    "video"
+   ],
+   "timing": "offline",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "persistence",
+    "perceptual-realism"
+   ],
+   "kind": "model",
+   "description": "A ByteDance Seed and HKUST model that turns any video into a trajectory field: for every pixel in every frame it predicts a continuous 3D path over time in a single forward pass. It supports motion forecasting, goal-conditioned manipulation and spatio-temporal fusion; code is Apache-2.0 and weights CC BY-NC.",
+   "description_zh": "字节跳动 Seed 与香港科技大学提出的模型，把任意视频变成“轨迹场”：一次前向推理即可为每一帧的每个像素预测一条随时间连续变化的三维路径。它可用于运动预测、目标条件下的操控和时空融合；代码采用 Apache-2.0 许可，权重采用 CC BY-NC 许可。",
+   "idea_en": "Represents a moving scene as where every point goes, a compact 4D layer that could let generated or captured events be measured, edited and replayed.",
+   "idea_zh": "用“每个点去了哪里”来表示动态场景，这种紧凑的 4D 表示可以让生成或拍摄的事件被测量、编辑和回放。",
+   "method": "A feed-forward network predicts B-spline control points per pixel, giving its 3D position at any query time; trained on large-scale 4D data including a new synthetic data platform, without iterative optimisation or auxiliary estimators.",
+   "method_zh": "前馈网络为每个像素预测 B 样条控制点，从而给出其在任意查询时刻的三维位置；在包括新合成数据平台在内的大规模 4D 数据上训练，无需迭代优化或辅助估计器。",
+   "keywords": [
+    "trajectory field",
+    "4D reconstruction",
+    "point tracking",
+    "feed-forward",
+    "ByteDance Seed",
+    "HKUST"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=J6y5l2E6qjA"
+   },
+   "images": [
+    "https://trace-anything.github.io/static/images/teaser.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2510.13802",
+    "arxiv": "2510.13802",
+    "venue": "arXiv 2025",
+    "title": "Trace Anything: Representing Any Video in 4D via Trajectory Fields"
+   },
+   "source_url": "https://trace-anything.github.io/",
+   "code_url": "https://github.com/ByteDance-Seed/TraceAnything",
+   "collections": [
+    "trend-4d-media",
+    "trend-feed-forward",
+    "trend-china-open"
+   ]
+  },
+  {
+   "id": "arvore--fabula-rasa",
+   "creator_ids": [
+    "arvore"
+   ],
+   "title": "Fabula Rasa",
+   "year": 2026,
+   "date": "2026-03",
+   "field": "genxr",
+   "sub": "narrative",
+   "also": [
+    "agents"
+   ],
+   "modalities": [
+    "dialogue",
+    "speech",
+    "vr-scenario"
+   ],
+   "inputs": [
+    "speech",
+    "body"
+   ],
+   "timing": "turn-based",
+   "access": [
+    "product"
+   ],
+   "lenses": [
+    "co-creation",
+    "reactivity",
+    "diversity"
+   ],
+   "kind": "experience",
+   "description": "A comic medieval VR experience in which the player, caged above a monster pit, must talk nine townsfolk into pleading their case to the king; the characters listen and answer aloud through LLMs, so the player's invented crimes and arguments shape a different story each run. It won the XR Experience Audience Award at SXSW 2026 and Best of Tech at Filmgate Interactive 2026; ARVORE set the Meta Quest release for 2026-12-03.",
+   "description_zh": "一部喜剧风格的中世纪 VR 体验：玩家被关在怪物坑上方的笼子里，必须说服九位镇民去向国王求情；这些角色通过大语言模型倾听并开口回应，玩家自己编造的罪名和说辞会让每一局的故事都不相同。它获得 SXSW 2026 XR 体验观众奖和 Filmgate Interactive 2026 最佳技术奖；ARVORE 将 Meta Quest 版发布日期定为 2026-12-03。",
+   "idea_en": "A social-persuasion situation with nine distinct characters that improvise around whatever the participant says, close to a ready-made testbed for studying influence and pleading in VR.",
+   "idea_zh": "一个包含九个性格各异角色的社交说服情境，角色会围绕参与者说的任何内容即兴回应，几乎是研究 VR 中影响与求情行为的现成测试平台。",
+   "method": "Hand-built VR characters and town are driven at runtime by LLM dialogue with speech recognition and synthesis instead of branching scripts; ARVORE worked with improv comedians to shape character prompts, and costumes change how NPCs react.",
+   "method_zh": "人工制作的 VR 角色和小镇在运行时由大语言模型对话驱动（配合语音识别与合成），取代分支脚本；ARVORE 请即兴喜剧演员参与塑造角色提示词，玩家的服装也会改变 NPC 的反应。",
+   "keywords": [
+    "LLM NPCs",
+    "improv",
+    "VR narrative",
+    "SXSW 2026",
+    "Meta Quest",
+    "persuasion"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=0gRww2VjHWU"
+   },
+   "images": [
+    "https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/size/w1200/2026/10/fabula-rasa-header.png"
+   ],
+   "source_url": "https://arvore.io/games/fabula-rasa",
+   "collections": [
+    "trend-agents-in-worlds"
+   ],
+   "exhibited": [
+    "SXSW 2026 XR Experience Audience Award",
+    "Filmgate Interactive 2026 Best of Tech"
+   ]
+  }
+ ],
+ "leads": [
+  {
+   "name": "PICO Space Pro (Project Swan) headset",
+   "why": "Still unreleased as of 2026-11-13: after the cancelled 2026-09-02 Beijing event the headset cleared the FCC, but PICO has announced no price, date or product page (Q4 2026 target). Add on launch as an infra/devices work.",
+   "link": "https://roadtovr.com/pico-vision-pro-competitor-delayed-cancelled-event/",
+   "found_via": "pico",
+   "status": "open"
+  },
+  {
+   "name": "Trace Anything: Representing Any Video in 4D via Trajectory Fields (ByteDance Seed, ICLR 2026)",
+   "why": "Added in round 5 as xinhang-liu--trace-anything (official video by the first author, open code).",
+   "link": "https://trace-anything.github.io/",
+   "found_via": "bytedance-seed",
+   "status": "duplicate"
+  },
+  {
+   "name": "SplatFlux (Zhejiang University and Ant Group, arXiv 2610.28257)",
+   "why": "Rechecked 2026-11-13: still arXiv v1 only, no project page, code or video. Revisit when a project page appears.",
+   "link": "https://arxiv.org/abs/2610.28257",
+   "found_via": "zju3dv",
+   "status": "open"
+  },
+  {
+   "name": "ShaderAgent (VAST, SIGGRAPH Asia 2026)",
+   "why": "Rechecked 2026-11-13: code, MatScorer weights and DOI 10.1145/3829340.3842164 are public, but there is no video and the repo has about 40 stars; procedural materials are a marginal fit.",
+   "link": "https://github.com/VAST-AI-Research/ShaderAgent",
+   "found_via": "tripo-ai",
+   "status": "no_media"
+  },
+  {
+   "name": "Niantic Spatial Gaussian splat relighting (beta, 2026-09-19)",
+   "why": "Covered in round 5 by niantic-spatial--scene-variation (relighting plus object interaction, 2026-11-10).",
+   "link": "https://radiancefields.com/niantic-spatial-launches-gaussian-splat-relighting",
+   "found_via": "niantic-spatial",
+   "status": "duplicate"
+  },
+  {
+   "name": "Beyond Conversations: Spatially-Anchored Previews for Intent Disambiguation in LLM-Assisted Geometry Editing in VR (Chen et al., 2026)",
+   "why": "Rechecked 2026-11-13: arXiv v1 still marked 'Under review', no venue or video. Add if it is published.",
+   "link": "https://arxiv.org/abs/2607.23201",
+   "found_via": "junlong-chen",
+   "status": "open"
+  },
+  {
+   "name": "Hy-Nomas: Towards Free-form Interactive World Generation (Tencent Hunyuan, arXiv 2610.36729)",
+   "why": "8B video world model with free-form text instructions and camera control across turns; top Hugging Face paper of 2026-10-28 (112 upvotes), GitHub ~580 stars. For the world-models batch.",
+   "link": "https://arxiv.org/abs/2610.36729",
+   "found_via": "tencent-hunyuan",
+   "status": "open"
+  },
+  {
+   "name": "Wizard: Manipulate Any World in Real Time via Agentic Control (Tencent, arXiv 2610.40339)",
+   "why": "Agentic game world model with real-time character control that generalises zero-shot; project page with videos. For the world-models batch.",
+   "link": "https://wyzardwu.github.io/wizard",
+   "found_via": "tencent-hunyuan",
+   "status": "open"
+  },
+  {
+   "name": "Frontier3DBench: Benchmarking Coding Agents for 3D Creation (arXiv 2611.09017)",
+   "why": "145 tasks over objects, scenes and interactive open worlds, 11 agent-harness configurations; too new to judge uptake. Candidate for infra/benchmarks.",
+   "link": "https://arxiv.org/abs/2611.09017",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Holo4D: Holistic 4D Reconstruction as Geometric Control for Video Diffusion (Oxford, NeurIPS 2026)",
+   "why": "Video reshooting from new camera paths guided by a feed-forward 4D trajectory scaffold; project page with videos. Candidate for spatial-4d/dynamic.",
+   "link": "https://nirvanalan.github.io/projects/holo4d/",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "StereoSplat: Metric-Scale Novel View Synthesis via Stereo-Grounded Gaussian Splatting (Meta, NeurIPS 2026)",
+   "why": "Feed-forward metric-scale 3DGS from calibrated stereo pairs, weights on Hugging Face (CC BY-NC, 2026-11-03). Relevant to headset passthrough capture; low uptake so far.",
+   "link": "https://vladimiryugay.github.io/stereosplat/",
+   "found_via": "meta",
+   "status": "open"
+  },
+  {
+   "name": "Parallel Domain PD Forma (4D reconstruction for simulation, 2026-11-04)",
+   "why": "Turns raw driving, drone and indoor capture logs into replayable 4D simulation environments on its 4D Geometric Foundation Model; no representation, pricing or availability published.",
+   "link": "https://radiancefields.com/parallel-domain-launches-pd-forma-for-4d-reconstruction",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Android XR glasses from Warby Parker and Gentle Monster (Samsung / Google, ship 2026-12-10)",
+   "why": "Pre-orders opened 2026-11-12; reported as camera-and-audio glasses without a display, so a weak fit for immersion. Add as infra/devices only if a display model ships.",
+   "link": "https://www.roadtovr.com/feed/",
+   "found_via": "google",
+   "status": "open"
+  },
+  {
+   "name": "Roblox Scene Generator",
+   "why": "Previewed at RDC 2026 as a one-prompt full 3D scene model 'later in 2026'; not released as of 2026-11-13.",
+   "link": "https://about.roblox.com/newsroom/2026/07/build-without-limits-on-roblox",
+   "found_via": "roblox",
+   "status": "open"
+  }
+ ]
+}

@@ -1,0 +1,566 @@
+{
+ "batch": "audio-2026-11",
+ "creators": [
+  {
+   "id": "boson-ai",
+   "name": "Boson AI",
+   "name_zh": "",
+   "kind": "company",
+   "role": "Voice and audio AI company (Higgs models)",
+   "based": "Santa Clara, USA",
+   "bio": "Boson AI was founded in 2023 by Alex Smola and Mu Li and builds the Higgs family of speech, audio and avatar models plus an agent platform, with teams in Santa Clara, Toronto and Barrie.",
+   "why": "Its Higgs Realtime Duplex (2026) is one of the first commercial full-duplex models that also renders its own face and keeps working on tasks while it talks.",
+   "disciplines": [
+    "ml",
+    "speech"
+   ],
+   "links": {
+    "site": "https://www.boson.ai/",
+    "github": "https://github.com/boson-ai",
+    "huggingface": "https://huggingface.co/bosonai"
+   },
+   "role_zh": "语音与音频人工智能公司（Higgs 系列模型）",
+   "bio_zh": "Boson AI 由 Alex Smola 与李沐于 2023 年创立，开发 Higgs 系列语音、音频与虚拟人模型以及智能体平台，团队分布在圣克拉拉、多伦多和巴里。",
+   "why_zh": "它的 Higgs Realtime Duplex（2026）是最早一批既能全双工对话、又能实时渲染自己面孔、还能边聊边在后台干活的商用模型之一。",
+   "based_zh": "美国圣克拉拉",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "yusheng-dai",
+   "name": "Yusheng Dai",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Researcher in audio-visual generation (Monash University)",
+   "based": "Melbourne, Australia",
+   "bio": "Yusheng Dai is a researcher at Monash University (also affiliated with ShengShu Technology) working on video-to-audio generation; first author of LiveFoley (2026), with collaborators from Tampere University, Nanjing University, Alibaba and Tsinghua.",
+   "why": "LiveFoley turns streaming video-to-audio into a sound engine that any game engine, headset or camera feed can drive.",
+   "disciplines": [
+    "speech",
+    "ml"
+   ],
+   "links": {
+    "github": "https://github.com/dalision"
+   },
+   "role_zh": "音视频生成研究者（莫纳什大学）",
+   "bio_zh": "Yusheng Dai 是莫纳什大学的研究者（同时隶属生数科技），研究视频生成音频；他是 LiveFoley（2026）的第一作者，合作者来自坦佩雷大学、南京大学、阿里巴巴和清华大学。",
+   "why_zh": "LiveFoley 把流式视频配音变成一个声音引擎，游戏引擎、头显或摄像头画面都可以直接驱动它。",
+   "based_zh": "澳大利亚墨尔本",
+   "connected_to": [
+    "shengshu"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "heartmula",
+   "name": "HeartMuLa team",
+   "name_zh": "",
+   "kind": "lab",
+   "role": "Open-source music foundation model project",
+   "based": "China",
+   "bio": "The team publishing as 'HeartMuLa Teams' released an open music suite in January 2026: an audio-text alignment model, a 12.5 Hz music codec, a lyric transcriber and the HeartMuLa song generator, distributed on GitHub, Hugging Face and ModelScope under Apache 2.0. The paper does not state an institutional affiliation.",
+   "why": "It provides an open, version-pinnable alternative to Suno-class song generation for research soundtracks.",
+   "disciplines": [
+    "speech",
+    "ml"
+   ],
+   "links": {
+    "site": "https://heartmula.github.io/",
+    "github": "https://github.com/HeartMuLa",
+    "huggingface": "https://huggingface.co/HeartMuLa"
+   },
+   "role_zh": "开源音乐基础模型项目",
+   "bio_zh": "以“HeartMuLa Teams”署名的团队于 2026 年 1 月发布了一套开源音乐模型：音频与文本对齐模型、12.5 Hz 音乐编解码器、歌词识别模型，以及 HeartMuLa 歌曲生成模型，以 Apache 2.0 许可在 GitHub、Hugging Face 和魔搭发布。论文未注明所属机构。",
+   "why_zh": "它为研究用配乐提供了一个可固定版本的开源方案，能力对标 Suno 一类的歌曲生成。",
+   "based_zh": "中国",
+   "connected_to": [],
+   "discovered_via": "seed"
+  }
+ ],
+ "works": [
+  {
+   "id": "boson-ai--higgs-realtime-duplex",
+   "creator_ids": [
+    "boson-ai"
+   ],
+   "title": "Higgs Realtime Duplex",
+   "year": 2026,
+   "date": "2026-11-05",
+   "field": "audio",
+   "sub": "duplex-speech",
+   "also": [
+    "avatars",
+    "agents"
+   ],
+   "modalities": [
+    "speech",
+    "avatar",
+    "dialogue"
+   ],
+   "inputs": [
+    "speech",
+    "video",
+    "text"
+   ],
+   "timing": "full-duplex",
+   "access": [
+    "preview"
+   ],
+   "lenses": [
+    "responsiveness",
+    "reactivity",
+    "behavioral-plausibility"
+   ],
+   "kind": "model",
+   "description": "Boson AI's first full-duplex omni model listens to your voice and watches your camera or shared screen while it speaks and shows a face of its own rendered in sync with its voice. Boson's demos show it saying 'mm-hm', answering before the speaker finishes, stopping when cut off, staying quiet while a driver orders at a drive-thru, and calling tools or a larger model in the background without pausing the conversation; the API is waitlist-only as of November 2026.",
+   "description_zh": "这是 Boson AI 的第一个全双工全模态模型：它在说话的同时听你的声音、看你的摄像头或共享屏幕，并实时渲染一张与声音同步的面孔。Boson 的演示中，它会说“嗯嗯”，在对方说完之前接话，被打断时停下，司机在得来速窗口点餐时保持沉默，还能在后台调用工具或更大的模型而不中断对话；截至 2026 年 11 月，API 仍需排队申请。",
+   "idea_en": "A conversational partner that knows which remarks are addressed to it, and keeps talking while it works, is what a multi-person generated scene needs from its characters.",
+   "idea_zh": "一个能分辨哪些话是对它说的、并且一边干活一边继续交谈的对话者，正是多人生成情境里的角色所需要的。",
+   "method": "A 45B mixture-of-experts front model trained on about 2 trillion tokens of text, audio and video slices every input and output stream (user voice and video, tool results, its own voice, face and background work) into 160 ms chunks on one timeline, and makes asynchronous calls to a backend model and tools.",
+   "method_zh": "一个 450 亿参数的混合专家前端模型，在约 2 万亿个文本、音频与视频词元上训练，把所有输入输出流（用户的声音与视频、工具结果、它自己的声音、面孔和后台工作）切成 160 毫秒的片段放在同一条时间线上，并异步调用后端模型与工具。",
+   "specs": "45B MoE front model · 160 ms chunks · ~2T training tokens (developer claims)",
+   "keywords": [
+    "full-duplex",
+    "omni model",
+    "talking face",
+    "backchannel",
+    "asynchronous tool use",
+    "addressee detection"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=vclcTznkNjM"
+   },
+   "images": [
+    "https://www.boson.ai/images/blog/higgs-realtime-duplex/cover-v2.png"
+   ],
+   "source_url": "https://www.boson.ai/blog/higgs-realtime-duplex",
+   "api_url": "https://www.boson.ai/api-waitlist",
+   "collections": [
+    "trend-full-duplex",
+    "trend-omni"
+   ]
+  },
+  {
+   "id": "fish-audio--live-3",
+   "creator_ids": [
+    "fish-audio"
+   ],
+   "title": "Live 3",
+   "year": 2026,
+   "date": "2026-11-10",
+   "field": "audio",
+   "sub": "duplex-speech",
+   "also": [
+    "agents"
+   ],
+   "modalities": [
+    "speech",
+    "dialogue"
+   ],
+   "inputs": [
+    "speech"
+   ],
+   "timing": "full-duplex",
+   "access": [
+    "api",
+    "product"
+   ],
+   "lenses": [
+    "responsiveness",
+    "behavioral-plausibility"
+   ],
+   "kind": "model",
+   "description": "Fish Audio's full-duplex voice model for phone and web agents keeps listening while it speaks: it says 'mm-hmm' or repeats digits while a caller reads out a number in chunks, carries on when the caller only says 'yeah', stops for a real interruption, and waits through self-corrections such as 'two pizzas... no, three'. It is English-only at launch and available on the Fish Agent Platform, by API and on-premises.",
+   "description_zh": "Fish Audio 面向电话与网页智能体的全双工语音模型，说话时一直在听：来电者分段报号码时，它会说“嗯嗯”或复述数字；对方只说“对”时它继续讲；真正被打断时它停下；对方自我纠正（“两个披萨……不，三个”）时它会等对方说完。发布时仅支持英语，可通过 Fish Agent 平台、API 和本地部署使用。",
+   "idea_en": "Turn-taking learned from real conversations rather than silence thresholds lets a simulated interlocutor tolerate the hesitations and corrections real participants produce.",
+   "idea_zh": "从真实对话中学到的轮流发言方式（而不是靠静音阈值），能让模拟对话者容忍真实参与者的犹豫与改口。",
+   "method": "A single speech model trained on real human conversations decides at each moment whether to acknowledge, wait, respond or stop, replacing the separate voice-activity and end-of-turn rules of a cascaded pipeline; Fish Audio reports response decisions in as little as 186 ms.",
+   "method_zh": "一个在真实人类对话上训练的语音模型，随时决定是回应信号、等待、作答还是停下，取代级联流程中单独的语音活动检测与轮次结束规则；Fish Audio 称最快 186 毫秒就能作出回应决定。",
+   "specs": "English only · decision latency from 186 ms (developer claim)",
+   "keywords": [
+    "full-duplex",
+    "turn-taking",
+    "backchannel",
+    "voice agent",
+    "telephony"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=oItmrzDM9lk"
+   },
+   "images": [
+    "https://public-platform.r2.fish.audio/media/blog-images/da9099ac575e4398b179d85bb24197a4"
+   ],
+   "source_url": "https://fish.audio/blog/introducing-live-3/",
+   "collections": [
+    "trend-full-duplex"
+   ]
+  },
+  {
+   "id": "elevenlabs--eleven-realtime",
+   "creator_ids": [
+    "elevenlabs"
+   ],
+   "title": "Eleven Realtime",
+   "year": 2026,
+   "date": "2026-10-19",
+   "field": "audio",
+   "sub": "duplex-speech",
+   "also": [
+    "agents"
+   ],
+   "modalities": [
+    "speech",
+    "dialogue"
+   ],
+   "inputs": [
+    "speech"
+   ],
+   "timing": "turn-based",
+   "access": [
+    "api",
+    "product"
+   ],
+   "lenses": [
+    "responsiveness",
+    "authoring"
+   ],
+   "kind": "platform",
+   "description": "ElevenLabs' speech-to-speech family for voice agents: v1 Mini for natural conversation with assistants, tutors and characters, and v1 Max, which reasons before answering, for multi-step tool use. One model choice replaces separate transcription, turn-taking, LLM and voice settings; it rolled out from 19 October 2026 and reached every ElevenAgents workspace on 2 November, with an OpenAI Realtime-compatible API.",
+   "description_zh": "ElevenLabs 面向语音智能体的语音到语音模型系列：v1 Mini 用于助手、家教和角色之类的自然对话，v1 Max 先推理再回答，适合多步工具调用。选一个模型即可取代分别配置的转写、轮流发言、LLM 与语音；它从 2026 年 10 月 19 日开始逐步上线，11 月 2 日向所有 ElevenAgents 工作区开放，并提供与 OpenAI Realtime 兼容的 API。",
+   "idea_en": "The largest voice vendor now sells one tuned speech-to-speech package instead of a pipeline to assemble, which makes a lab's voice-agent condition easier to set up but harder to inspect.",
+   "idea_zh": "最大的语音厂商如今出售一个整体调好的语音到语音套件，而不是需要自行拼装的流程：实验室搭建语音智能体条件更容易，但也更难检查内部。",
+   "method": "Speech recognition, turn-taking, an LLM and ElevenLabs voices tuned end-to-end as one served system (likely still staged internally); Max adds a reasoning step before speaking.",
+   "method_zh": "把语音识别、轮流发言、LLM 与 ElevenLabs 声音作为一个服务系统端到端调优（内部很可能仍分阶段）；Max 在开口前增加推理步骤。",
+   "specs": "Time to first audio: Mini 620 ms, Max 570 ms · Full-Duplex-Bench 95.8% (Mini) · Big Bench Audio 98.8% (Max) (developer claims)",
+   "keywords": [
+    "speech-to-speech",
+    "voice agent",
+    "ElevenAgents",
+    "OpenAI Realtime compatible",
+    "interruption handling"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=bwZ82ef77Y8"
+   },
+   "images": [
+    "https://eleven-public-cdn.elevenlabs.io/payloadcms/dsoehvhxwtw-Open-Graph-Image.webp"
+   ],
+   "source_url": "https://elevenlabs.io/realtime",
+   "api_url": "https://elevenlabs.io/docs/eleven-agents/customization/realtime-models",
+   "collections": [
+    "trend-full-duplex"
+   ]
+  },
+  {
+   "id": "elevenlabs--sfx-v3",
+   "creator_ids": [
+    "elevenlabs"
+   ],
+   "title": "SFX v3",
+   "year": 2026,
+   "date": "2026-11-02",
+   "field": "audio",
+   "sub": "sound",
+   "modalities": [
+    "audio"
+   ],
+   "inputs": [
+    "text"
+   ],
+   "timing": "offline",
+   "access": [
+    "api",
+    "product"
+   ],
+   "lenses": [
+    "perceptual-realism",
+    "authoring"
+   ],
+   "kind": "model",
+   "description": "ElevenLabs' third text-to-sound-effects model, available to every workspace from 2 November 2026: it follows prompts with several instructions more closely, handles prompts that include music or vocals, clips less on high frequencies, and can render seamless loops. It is the default in ElevenLabs' Sound Effects, Studio and Flows tools and supplies the effects added by Video to Music; v2 is retired on 1 March 2027.",
+   "description_zh": "ElevenLabs 的第三代文本生成音效模型，自 2026 年 11 月 2 日起向所有工作区开放：它更准确地执行包含多条指令的提示，能处理带音乐或人声的提示，高频削波更少，还能生成无缝循环。它是 ElevenLabs 音效、Studio 与 Flows 工具的默认模型，也为 Video to Music 添加的音效提供支持；v2 将于 2027 年 3 月 1 日下线。",
+   "idea_en": "Loopable ambience and layered effects from a sentence let a small team score an entire virtual environment, though with a closed model whose versions expire on the vendor's schedule.",
+   "idea_zh": "一句话就能生成可循环的环境声与分层音效，小团队也能为整个虚拟环境配声；但这是封闭模型，版本按厂商的时间表下线。",
+   "method": "Proprietary text-to-audio generator served by API (model id eleven_text_to_sound_v3) with a loop option; architecture not disclosed.",
+   "method_zh": "通过 API 提供的专有文本生成音频模型（模型 ID 为 eleven_text_to_sound_v3），带循环选项；架构未公开。",
+   "keywords": [
+    "sound effects",
+    "text-to-audio",
+    "foley",
+    "ambience",
+    "looping"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=O4662zuKj2A"
+   },
+   "images": [
+    "https://eleven-public-cdn.elevenlabs.io/payloadcms/vemqqy7citb-OG%20Image%20SFX.webp"
+   ],
+   "source_url": "https://elevenlabs.io/sound-effects",
+   "api_url": "https://elevenlabs.io/docs/changelog",
+   "collections": []
+  },
+  {
+   "id": "yusheng-dai--livefoley",
+   "creator_ids": [
+    "yusheng-dai"
+   ],
+   "title": "LiveFoley",
+   "year": 2026,
+   "date": "2026-11-04",
+   "field": "audio",
+   "sub": "sound",
+   "also": [
+    "genxr",
+    "world-models"
+   ],
+   "modalities": [
+    "audio"
+   ],
+   "inputs": [
+    "video"
+   ],
+   "timing": "real-time",
+   "access": [
+    "open",
+    "research"
+   ],
+   "lenses": [
+    "responsiveness",
+    "perceptual-realism",
+    "situational-reach"
+   ],
+   "kind": "research",
+   "description": "A streaming video-to-audio 'sound engine' that generates synchronized foley from any live pixel stream, such as game-engine renders, AR/VR footage or a camera feed, rather than from its own video generator. The authors report 156 ms end-to-end latency on one A800 GPU with temporal alignment matching offline models, and stable long-form output on game and headset footage.",
+   "description_zh": "一个流式视频生成音频的“声音引擎”，可以根据任意实时画面流（游戏引擎渲染、AR/VR 画面或摄像头画面）生成同步拟音，而不依赖自己的视频生成器。作者报告在单张 A800 GPU 上端到端延迟为 156 毫秒，时间对齐与离线模型相当，在游戏和头显画面上也能稳定生成长时音频。",
+   "idea_en": "Sound can be generated for whatever a participant is seeing right now, so a game-engine or world-model scene no longer needs a hand-built sound library for every event.",
+   "idea_zh": "可以为参与者此刻看到的任何画面实时生成声音，游戏引擎或世界模型场景不再需要为每个事件手工准备音效库。",
+   "method": "Causal autoregressive diffusion: a Trailing Sliding Window turns non-causal segment encoders (such as Synchformer) into streaming modules with 0.08 s look-ahead, a local diffusion transformer head denoises each audio patch with past context, and a variable-hop framework trades latency for quality per scene.",
+   "method_zh": "因果自回归扩散：用“尾随滑动窗口”把非因果的片段级编码器（如 Synchformer）转成仅需 0.08 秒前瞻的流式模块，局部扩散 Transformer 头借助历史上下文为每个音频片段去噪，可变步长框架按场景在延迟与质量之间权衡。",
+   "specs": "156 ms end-to-end latency (1× A800) · 0.08 s visual look-ahead · DeSync 0.48 vs 0.47 offline",
+   "keywords": [
+    "video-to-audio",
+    "streaming",
+    "foley",
+    "real-time sound",
+    "game engine",
+    "AR/VR",
+    "Monash University"
+   ],
+   "video": {
+    "url": "https://dalision.github.io/livefoley-page/static/videos/overview/livefoley_demo.mp4"
+   },
+   "images": [
+    "https://dalision.github.io/livefoley-page/static/videos/overview/livefoley_demo_poster.jpg"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.05988",
+    "arxiv": "2611.05988",
+    "venue": "arXiv preprint",
+    "title": "LiveFoley: Dynamic Real-Time Video-to-Audio Generation for Immersive Interactive Worlds"
+   },
+   "source_url": "https://dalision.github.io/livefoley-page/",
+   "code_url": "https://github.com/dalision/livefoley",
+   "collections": [
+    "trend-native-audio",
+    "trend-realtime"
+   ]
+  },
+  {
+   "id": "heartmula--heartmula",
+   "creator_ids": [
+    "heartmula"
+   ],
+   "title": "HeartMuLa",
+   "year": 2026,
+   "date": "2026-01-14",
+   "field": "audio",
+   "sub": "sound",
+   "modalities": [
+    "audio"
+   ],
+   "inputs": [
+    "text",
+    "speech"
+   ],
+   "timing": "offline",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "authoring",
+    "control",
+    "diversity"
+   ],
+   "kind": "model",
+   "description": "An open family of music foundation models whose HeartMuLa generator writes full songs with vocals, up to six minutes long, from style tags, lyrics and an optional reference track, and can set a different style for each section (intro, verse, chorus). The suite also includes the HeartCodec music tokenizer, a lyric transcriber and an audio-text alignment model, all under Apache 2.0 (3.8k GitHub stars by November 2026).",
+   "description_zh": "一组开源音乐基础模型，其中 HeartMuLa 生成模型可根据风格标签、歌词和可选的参考曲目写出带人声的完整歌曲，最长六分钟，还能为每个段落（前奏、主歌、副歌）分别指定风格。整套模型还包括 HeartCodec 音乐编解码器、歌词识别模型和音频文本对齐模型，均采用 Apache 2.0 许可（截至 2026 年 11 月 GitHub 星标 3.8k）。",
+   "idea_en": "Section-by-section style control in a model a lab can run and pin lets music in a study be varied deliberately rather than rerolled from a closed service.",
+   "idea_zh": "一个实验室能自己运行、固定版本、并能逐段控制风格的模型，让研究中的音乐可以被有意地变化，而不是从封闭服务里反复抽签。",
+   "method": "An LLM-based generator (3B global backbone plus a 300M local decoder) predicts tokens of a 12.5 Hz music codec whose flow-matching decoder (~1.5B) reconstructs audio, with reinforcement learning to tighten style and tag control; the authors report that a 7B version improves further (not yet released).",
+   "method_zh": "基于大语言模型的生成器（30 亿参数全局主干加 3 亿参数局部解码器）预测 12.5 Hz 音乐编解码器的词元，由约 15 亿参数的流匹配解码器还原音频，并用强化学习加强风格与标签控制；作者称 7B 版本效果更好（尚未发布）。",
+   "specs": "3B + 300M generator · 12.5 Hz codec · songs up to 6 min · Apache 2.0",
+   "keywords": [
+    "song generation",
+    "music codec",
+    "lyrics-to-song",
+    "open weights",
+    "Apache 2.0",
+    "project-page video"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=QebE-jVc0Ic"
+   },
+   "images": [
+    "https://heartmula.github.io/static/images/overview.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2601.10547",
+    "arxiv": "2601.10547",
+    "venue": "arXiv preprint",
+    "title": "HeartMuLa: A Family of Open Sourced Music Foundation Models"
+   },
+   "source_url": "https://heartmula.github.io/",
+   "code_url": "https://github.com/HeartMuLa/heartlib",
+   "collections": [
+    "trend-open-weights",
+    "trend-china-open"
+   ]
+  }
+ ],
+ "leads": [
+  {
+   "name": "Duo v1: Reciprocal World Model for full-duplex interaction (Ant Research, 2026-11-11)",
+   "why": "Full-duplex audio-visual character-and-scene model (arXiv 2611.15131); already added in round 5 as ant-group--duo by both the avatars and world-models batches (they collide on that id); speech is central but no backchannels are described, so timing real-time.",
+   "link": "https://duo-v1.github.io/",
+   "found_via": "ant-group",
+   "status": "duplicate"
+  },
+  {
+   "name": "Fun-Audio-Chat 8B (Alibaba Tongyi, 2025-12-23)",
+   "why": "Rechecked 2026-11-13: repo moved to QwenAudio/Fun-Audio-Chat (about 1.0k stars), still no official video; turn-based voice chat already represented by Kimi-Audio, Step-Audio 2 and Qwen3-Omni, so kept below the salience bar.",
+   "link": "https://github.com/QwenAudio/Fun-Audio-Chat",
+   "found_via": "alibaba-tongyi",
+   "status": "off_topic"
+  },
+  {
+   "name": "Ming-3.0-tts (Ant Group inclusionAI, 2026-10)",
+   "why": "Rechecked 2026-11-13: 572 GitHub stars after four weeks, last push 2026-11-02, no demo video. Revisit in January 2027: add if an official video appears or uptake passes about 1.5k stars.",
+   "link": "https://github.com/inclusionAI/Ming-3.0-tts",
+   "found_via": "ant-group",
+   "status": "open"
+  },
+  {
+   "name": "Step-Audio-EditX (StepFun, 2025-10-29)",
+   "why": "Rechecked 2026-11-13: about 1.0k stars, no commits since April 2026 and only third-party videos; expressive speech editing is covered by AuK and Step-Audio 2, so kept below the salience bar.",
+   "link": "https://github.com/stepfun-ai/Step-Audio-EditX",
+   "found_via": "stepfun",
+   "status": "off_topic"
+  },
+  {
+   "name": "GLM-4-Voice (2024-10) and GLM-TTS (2025-12) (Zhipu AI)",
+   "why": "Rechecked 2026-11-13: GLM-4-Voice (3.2k stars, no commits since December 2024) still has no official video on YouTube, only QuickTime clips in the README; GLM-TTS (1.1k stars) overlaps CosyVoice and Qwen3-TTS. Not added.",
+   "link": "https://github.com/zai-org/GLM-4-Voice",
+   "found_via": "zhipu-ai",
+   "status": "no_media"
+  },
+  {
+   "name": "Index-Echo S2ST / S2TT (Bilibili IndexTeam, 2026-09-28)",
+   "why": "Rechecked 2026-11-13: about 410 downloads for the 9B S2ST model and no demo video; the team's follow-up Index-Translate-Omni (2026-11-04) adds speech recognition and speech-to-text translation but no speech output. Kept below the salience bar.",
+   "link": "https://huggingface.co/IndexTeam/Index-Echo-S2ST-9B",
+   "found_via": "bilibili",
+   "status": "off_topic"
+  },
+  {
+   "name": "Xiaomi MiMo-V2-TTS and MiMo-V2.5-TTS series (2026)",
+   "why": "Rechecked 2026-11-13: MiMo-V2-TTS launched 2026-03-18 as an API model (page with audio samples, no video, no weights); the MiMo-V2.5-TTS series is listed on mimo.xiaomi.com but its page returns 404, and only third-party videos exist.",
+   "link": "https://mimo.xiaomi.com/mimo-v2-tts",
+   "found_via": "xiaomi",
+   "status": "no_media"
+  },
+  {
+   "name": "BayLing-Duplex (ICT, Chinese Academy of Sciences, 2026-06-12)",
+   "why": "Rechecked 2026-11-13: 100 stars, no commits since June; turn-based under the gallery rule (no backchannels) and overlaps D2 and Realtime-Venus, so kept below the salience bar.",
+   "link": "https://github.com/BayLing-Models/BayLing-Duplex",
+   "found_via": "zhipu-ai",
+   "status": "off_topic"
+  },
+  {
+   "name": "HeartMuLa (open music foundation models, 2026-01-15)",
+   "why": "Added in round 5 as heartmula--heartmula.",
+   "link": "https://heartmula.github.io/",
+   "found_via": "seed",
+   "status": "duplicate"
+  },
+  {
+   "name": "Seed-VC (Plachtaa, 2024-09)",
+   "why": "Rechecked 2026-11-13: 3.9k stars but no commits since April 2025; real-time voice conversion is covered by RVC, so kept below the salience bar.",
+   "link": "https://github.com/Plachtaa/seed-vc",
+   "found_via": "rvc-boss",
+   "status": "off_topic"
+  },
+  {
+   "name": "DeepL Aure (DeepL, 2026-11-11)",
+   "why": "Voice translation model behind DeepL Voice that carries the speaker's tone, pace and emphasis into the translated speech in their own voice (8 languages). Only an audio-sample page and third-party videos; add if DeepL posts an official video.",
+   "link": "https://www.deepl.com/en/press-release/aure-voice-ai-model",
+   "found_via": "seed",
+   "status": "no_media"
+  },
+  {
+   "name": "Hy-SimulMT 30B-A3B (Tencent Hunyuan, 2026-10-22)",
+   "why": "Open (Apache 2.0) simultaneous interpretation model in 36 languages, reportedly with cloned-voice output; check the model card and any demo video against Seed LiveInterpret 2.0 next round.",
+   "link": "https://huggingface.co/tencent/Hy-SimulMT-30B-A3B",
+   "found_via": "tencent-hunyuan",
+   "status": "open"
+  },
+  {
+   "name": "InteractionBench (He et al., 2026-11-02)",
+   "why": "Benchmark scoring timing, spoken-task accuracy, whisper and volume control, and grounding across GPT-Live, GPT-Realtime, Gemini Live, Moshi, PersonaPlex and Freeze-Omni (arXiv 2611.02430); add as a dataset if a public harness or project page appears.",
+   "link": "https://arxiv.org/abs/2611.02430",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Apriel Voice 27B Preview (ServiceNow, 2026-10-29)",
+   "why": "Open speech-language model built on Gemma 4 that answers and calls tools directly from speech (arXiv 2610.40738); speech in, text out, so it generates no voice.",
+   "link": "https://arxiv.org/abs/2610.40738",
+   "found_via": "seed",
+   "status": "off_topic"
+  },
+  {
+   "name": "Phonic-1 (Phonic, 2026-10-29) and Rime Prism (Rime, 2026-10-28)",
+   "why": "Enterprise speech-to-speech models for call-centre agents; turn-based and below the salience bar next to GPT-Live, Eleven Realtime and Fish Audio Live 3.",
+   "link": "https://phonic.ai/blog/phonic-1",
+   "found_via": "seed",
+   "status": "off_topic"
+  },
+  {
+   "name": "LFM3-Audio-2B and LFM3-Omni-2B (Liquid AI, 2026-10-27)",
+   "why": "Small open-weight speech models for laptops and edge devices (LFM3-Audio GGUF about 160k downloads in two weeks); check for interleaved or duplex speech output and an official video next round.",
+   "link": "https://www.liquid.ai/blog/lfm3",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Meta Muse Voice (Muse Realtime Voice, 2026-11-05)",
+   "why": "US rollout of real-time voice and avatar video chat in the Muse app; covered by meta--muse-realtime-avatar (status edit).",
+   "link": "https://about.fb.com/news/2026/11/introducing-muse-ai-voice-expressive-avatars/",
+   "found_via": "meta",
+   "status": "duplicate"
+  },
+  {
+   "name": "Voice Remixing for Gemini 3.8 Flash TTS (Google, 2026-11-04)",
+   "why": "Text-instructed editing of an existing voice (age, pitch, energy, timbre, accent); a feature of google-deepmind--gemini-3-8-flash-tts (status edit).",
+   "link": "https://aistudio.google.com/docs/voice-remixing",
+   "found_via": "google-deepmind",
+   "status": "duplicate"
+  },
+  {
+   "name": "Hume Audio Decision API (Hume, 2026-11-02)",
+   "why": "Waitlist API that answers developer-defined questions about audio; analysis, not generation; Hume's EVI and Octave APIs closed on 2026-11-13.",
+   "link": "https://www.hume.ai/blog/introducing-hume-audio-decision-api",
+   "found_via": "hume-ai",
+   "status": "off_topic"
+  }
+ ]
+}

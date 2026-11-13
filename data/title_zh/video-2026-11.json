@@ -1,0 +1,26 @@
+{
+ "pika--pika-h3-flex": {
+  "zh": "Pika H3 Flex",
+  "src": "keep"
+ },
+ "viggle--viggle-remake": {
+  "zh": "Viggle Remake",
+  "src": "keep"
+ },
+ "video-rebirth--hyperflow-h3-flash": {
+  "zh": "HyperFlow H3 Flash",
+  "src": "keep"
+ },
+ "yijie-jin--wave-forcing": {
+  "zh": "Wave Forcing：逼近极限速度的流式视频生成",
+  "src": "translated"
+ },
+ "suhyeon-lee--moviedit": {
+  "zh": "MoviEdit：轻松编辑长篇多镜头视频",
+  "src": "translated"
+ },
+ "yuxuan-bian--video-as-prompt": {
+  "zh": "Video-As-Prompt：以视频为提示的统一语义控制",
+  "src": "translated"
+ }
+}

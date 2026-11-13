@@ -875,8 +875,8 @@
     "control"
    ],
    "kind": "model",
-   "description": "OpenAI's production speech-to-speech model for the Realtime API, released with remote MCP tools, image input and SIP phone calling. It follows spoken style instructions such as 'speak quickly and empathetically', switches languages mid-sentence, and adds the voices Cedar and Marin.",
-   "description_zh": "OpenAI 面向 Realtime API 的生产级语音到语音模型，同时推出远程 MCP 工具、图像输入与 SIP 电话呼叫。它能遵循“说快一点、带点同理心”这类语气指令，在一句话中切换语言，并新增 Cedar 与 Marin 两种声音。",
+   "description": "OpenAI's production speech-to-speech model for the Realtime API, released with remote MCP tools, image input and SIP phone calling. It follows spoken style instructions such as 'speak quickly and empathetically', switches languages mid-sentence, and adds the voices Cedar and Marin. OpenAI has deprecated it in favour of gpt-realtime-2.1; it shuts down on 20 January 2027.",
+   "description_zh": "OpenAI 面向 Realtime API 的生产级语音到语音模型，同时推出远程 MCP 工具、图像输入与 SIP 电话呼叫。它能遵循“说快一点、带点同理心”这类语气指令，在一句话中切换语言，并新增 Cedar 与 Marin 两种声音。OpenAI 已将其弃用，由 gpt-realtime-2.1 取代，将于 2027 年 1 月 20 日停止服务。",
    "idea_en": "Made instructible, tool-using voice agents an off-the-shelf API: a scenario author can define a phone-call character in a system prompt.",
    "idea_zh": "让可被指令控制、会调用工具的语音智能体成为现成 API：情境作者可以在系统提示里定义一个电话中的角色。",
    "method": "One speech-to-speech model served over WebRTC, WebSocket or SIP; turns are segmented by server or semantic voice-activity detection with barge-in.",
@@ -2081,8 +2081,8 @@
     "control"
    ],
    "kind": "model",
-   "description": "ElevenLabs' music model that generates studio-grade songs with or without vocals from a prompt, with section-by-section editing and multilingual lyrics; ElevenLabs says it is cleared for commercial use through licensing deals with music rights holders. Music v2 and Music v2.5 (11 September 2026) followed.",
-   "description_zh": "ElevenLabs 的音乐模型，可根据提示生成录音室品质、带或不带人声的歌曲，支持按段落编辑和多语言歌词；ElevenLabs 表示，通过与音乐版权方的授权合作，它可用于商业用途。之后推出了 Music v2 和 Music v2.5（2026 年 9 月 11 日）。",
+   "description": "ElevenLabs' music model that generates studio-grade songs with or without vocals from a prompt, with section-by-section editing and multilingual lyrics; ElevenLabs says it is cleared for commercial use through licensing deals with music rights holders. Music v2 and Music v2.5 (11 September 2026) followed. The original music_v1 model is deprecated and will be removed on 31 January 2027.",
+   "description_zh": "ElevenLabs 的音乐模型，可根据提示生成录音室品质、带或不带人声的歌曲，支持按段落编辑和多语言歌词；ElevenLabs 表示，通过与音乐版权方的授权合作，它可用于商业用途。之后推出了 Music v2 和 Music v2.5（2026 年 9 月 11 日）。最初的 music_v1 模型已弃用，将于 2027 年 1 月 31 日下线。",
    "idea_en": "Licensed, editable music generation reduces rights risk for stimuli that will be published with a study.",
    "idea_zh": "经授权、可编辑的音乐生成，降低了随研究一同发表的刺激材料的版权风险。",
    "method": "Text-to-music model with structure-level control over sections, lyrics and style (architecture unpublished).",
