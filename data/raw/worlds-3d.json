@@ -7,8 +7,8 @@
    "kind": "company",
    "role": "Spatial-intelligence AI company (Marble, Atlas)",
    "role_zh": "空间智能 AI 公司（Marble、Atlas）",
-   "bio": "Founded in 2024 by Fei-Fei Li, Justin Johnson, Christoph Lassner and Ben Mildenhall to build large world models. It shipped Marble in 2025, the World API in January 2026 and the Atlas world model in September 2026; on 2026-09-28 it signed an agreement to join AMD, expected to close by the end of 2026.",
-   "bio_zh": "由李飞飞、Justin Johnson、Christoph Lassner 与 Ben Mildenhall 于 2024 年创立，目标是构建“大世界模型”。2025 年推出 Marble，2026 年 1 月开放 World API，2026 年 9 月发布 Atlas 世界模型；2026 年 9 月 28 日签署协议并入 AMD，预计 2026 年底完成交割。",
+   "bio": "Founded in 2024 by Fei-Fei Li, Justin Johnson, Christoph Lassner and Ben Mildenhall to build large world models. It shipped Marble in 2025, the World API in January 2026 and the Atlas world model in September 2026; on 2026-09-28 it signed an agreement to join AMD, and AMD completed the acquisition on 2026-11-16, with Fei-Fei Li becoming AMD's executive vice president and chief scientist.",
+   "bio_zh": "由李飞飞、Justin Johnson、Christoph Lassner 与 Ben Mildenhall 于 2024 年创立，目标是构建“大世界模型”。2025 年推出 Marble，2026 年 1 月开放 World API，2026 年 9 月发布 Atlas 世界模型；2026 年 9 月 28 日签署协议并入 AMD，AMD 于 2026 年 11 月 16 日完成收购，李飞飞出任 AMD 执行副总裁兼首席科学家。",
    "why": "Its products turn text, photos and video into persistent Gaussian-splat worlds that can be exported, walked through in a headset and reused.",
    "why_zh": "它的产品把文字、照片和视频变成持久的高斯泼溅世界，可以导出、戴头显漫游并重复使用。",
    "disciplines": [
@@ -923,8 +923,8 @@
     "perceptual-realism"
    ],
    "kind": "product",
-   "description": "World Labs' world-generation product: text, one or more photos, a video or a coarse 3D layout become a persistent 3D world that can be edited, expanded, stitched with others and exported as Gaussian splats, meshes or video. Beta from 2025-09-16, generally available from 2025-11-12; Marble 1.1 and 1.1 Plus (larger worlds) followed in 2026, and the World API opened it to developers on 2026-01-21.",
-   "description_zh": "World Labs 的世界生成产品：文字、一张或多张照片、一段视频或粗略的三维布局，都能变成持久的三维世界，可以编辑、扩展、与其他世界拼接，并导出为高斯泼溅、网格或视频。2025 年 9 月 16 日开放测试，11 月 12 日全面上线；2026 年推出 Marble 1.1 与可生成更大世界的 1.1 Plus，并于 2026 年 1 月 21 日通过 World API 向开发者开放。",
+   "description": "World Labs' world-generation product: text, one or more photos, a video or a coarse 3D layout become a persistent 3D world that can be edited, expanded, stitched with others and exported as Gaussian splats, meshes or video. Beta from 2025-09-16, generally available from 2025-11-12; Marble 1.1 and 1.1 Plus (larger worlds) followed in 2026, and the World API opened it to developers on 2026-01-21. In November 2026 World Labs announced that Marble and its API will be discontinued on 2027-01-08 (plan changes and credit purchases end 2026-12-08; world files stay downloadable at their direct links until 2027-02-28) and pointed users to Atlas, a separate product with its own accounts and API.",
+   "description_zh": "World Labs 的世界生成产品：文字、一张或多张照片、一段视频或粗略的三维布局，都能变成持久的三维世界，可以编辑、扩展、与其他世界拼接，并导出为高斯泼溅、网格或视频。2025 年 9 月 16 日开放测试，11 月 12 日全面上线；2026 年推出 Marble 1.1 与可生成更大世界的 1.1 Plus，并于 2026 年 1 月 21 日通过 World API 向开发者开放。2026 年 11 月，World Labs 宣布 Marble 及其 API 将于 2027-01-08 停止服务（2026-12-08 起停止变更套餐和购买点数；世界文件的直链可下载至 2027-02-28），并引导用户转向 Atlas——一款账户与 API 都独立的新产品。",
    "idea_en": "A researcher can author a whole set from a prompt or a few photos and then keep, version and reload exactly the same world for every participant.",
    "idea_zh": "研究者可以用一句提示词或几张照片搭出整个场景，之后为每位参与者保存、版本化并重新加载完全相同的世界。",
    "method": "A proprietary multimodal world model generates a 3D Gaussian-splat world (with optional mesh extraction) from the inputs; a layout editor (Chisel) separates coarse 3D structure from visual style, and worlds render on web, mobile and VR through World Labs' open-source Spark renderer.",

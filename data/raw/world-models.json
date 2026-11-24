@@ -957,8 +957,8 @@
         "co-creation"
       ],
       "kind": "product",
-      "description": "A Google Labs web prototype, powered by Genie 3, Nano Banana Pro and Gemini, where Google AI Ultra subscribers sketch a world and character from text and images, explore it in first or third person, remix others' worlds and download the result; sessions are capped at 60 seconds.",
-      "description_zh": "Google Labs 推出的网页原型，由 Genie 3、Nano Banana Pro 与 Gemini 驱动：Google AI Ultra 订阅用户用文字和图像勾勒世界与角色，以第一或第三人称探索，可改编他人的世界并下载视频；每次体验限时 60 秒。",
+      "description": "A Google Labs web prototype, powered by Genie 3, Nano Banana Pro and Gemini, where Google AI Ultra subscribers sketch a world and character from text and images, explore it in first or third person, remix others' worlds and download the result; sessions were capped at 60 seconds at launch and, since the 2026-11-18 update that added Genie 4, run up to 3 minutes with Genie 3.",
+      "description_zh": "Google Labs 推出的网页原型，由 Genie 3、Nano Banana Pro 与 Gemini 驱动：Google AI Ultra 订阅用户用文字和图像勾勒世界与角色，以第一或第三人称探索，可改编他人的世界并下载视频；上线时每次体验限时 60 秒，2026-11-18 的更新加入 Genie 4 后，使用 Genie 3 时最长可达 3 分钟。",
       "idea_en": "Puts a real-time world model in front of paying users for the first time: authoring a world now takes a sentence and a picture, but a session ends after a minute.",
       "idea_zh": "首次把实时世界模型交到付费用户手中：创作一个世界只需一句话加一张图，但体验一分钟就会结束。",
       "method": "Nano Banana Pro renders a preview image the user can edit ('world sketching'), Gemini likely handles prompt understanding, and Genie 3 then generates the path ahead in real time from the user's movement and camera input.",

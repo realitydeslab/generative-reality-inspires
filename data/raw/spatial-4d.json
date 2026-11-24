@@ -4102,8 +4102,8 @@
         "control"
       ],
       "kind": "open-source",
-      "description": "SuperSplat is PlayCanvas's free, open-source browser editor for Gaussian splats, plus a hosting site, for cleaning, cropping, combining and publishing splat scenes; version 3.0 (September 2026) was rebuilt on WebGPU.",
-      "description_zh": "SuperSplat 是 PlayCanvas 推出的免费开源浏览器高斯泼溅编辑器及托管网站，用于清理、裁剪、合并和发布泼溅场景；3.0 版（2026 年 9 月）基于 WebGPU 重建。",
+      "description": "SuperSplat is PlayCanvas's free, open-source browser editor for Gaussian splats, plus a hosting site, for cleaning, cropping, combining and publishing splat scenes; version 3.0 (September 2026) was rebuilt on WebGPU, and version 3.9 (2026-11-17) loads GSAF 4D splat files as timeline sequences.",
+      "description_zh": "SuperSplat 是 PlayCanvas 推出的免费开源浏览器高斯泼溅编辑器及托管网站，用于清理、裁剪、合并和发布泼溅场景；3.0 版（2026 年 9 月）基于 WebGPU 重建，3.9 版（2026-11-17）可把 GSAF 格式的 4D 泼溅文件载入为时间轴序列。",
       "idea_en": "The common place where captured splats are cleaned and shared, which makes it part of most capture pipelines.",
       "idea_zh": "捕捉得到的泼溅通常在这里被清理与分享，因此它是大多数捕捉流程的一部分。",
       "method": "A web app on the PlayCanvas engine edits PLY/SOG splats with selection tools and exports compressed formats for viewers and engines.",
@@ -4149,8 +4149,8 @@
         "situational-reach"
       ],
       "kind": "open-source",
-      "description": "Spark is World Labs' open-source Gaussian splat renderer for three.js; Spark 2.0 (April 2026) streams worlds of over 100 million splats into an ordinary web page. On 28 September 2026 AMD agreed to acquire World Labs (closing expected by the end of 2026); Spark remains MIT-licensed.",
-      "description_zh": "Spark 是 World Labs 面向 three.js 的开源高斯泼溅渲染器；Spark 2.0（2026 年 4 月）可把超过 1 亿个泼溅的世界流式加载进普通网页。2026 年 9 月 28 日，AMD 同意收购 World Labs（预计 2026 年底完成交割）；Spark 仍采用 MIT 许可证。",
+      "description": "Spark is World Labs' open-source Gaussian splat renderer for three.js; Spark 2.0 (April 2026) streams worlds of over 100 million splats into an ordinary web page. On 28 September 2026 AMD agreed to acquire World Labs (the acquisition closed on 2026-11-16); Spark remains MIT-licensed.",
+      "description_zh": "Spark 是 World Labs 面向 three.js 的开源高斯泼溅渲染器；Spark 2.0（2026 年 4 月）可把超过 1 亿个泼溅的世界流式加载进普通网页。2026 年 9 月 28 日，AMD 同意收购 World Labs（收购已于 2026-11-16 完成）；Spark 仍采用 MIT 许可证。",
       "idea_en": "Lets captured or generated splat worlds be wrapped in web interactions, the cheapest route to putting them in front of study participants.",
       "idea_zh": "让捕捉或生成的泼溅世界可以包上网页交互，这是把它们呈现给研究参与者的最省成本的途径。",
       "method": "A three.js renderer with GPU sorting, level of detail and streaming, plus programmable per-splat effects for editing and animation.",

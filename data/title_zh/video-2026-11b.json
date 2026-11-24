@@ -1,0 +1,22 @@
+{
+ "pika--pika-enact": {
+  "zh": "Pika Enact",
+  "src": "keep"
+ },
+ "black-forest-labs--flux-3-video": {
+  "zh": "FLUX 3 Video",
+  "src": "keep"
+ },
+ "gene-chou--fastframes": {
+  "zh": "FastFrames",
+  "src": "keep"
+ },
+ "yanke-song--pixvid": {
+  "zh": "PixVid：回到像素——把潜空间视频扩散模型搬到像素空间",
+  "src": "translated"
+ },
+ "yifan-wang-hkust--decoupage": {
+  "zh": "Découpage：长篇多镜头视频生成中的导演式音画控制",
+  "src": "translated"
+ }
+}

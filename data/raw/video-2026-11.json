@@ -504,7 +504,7 @@
  "leads": [
   {
    "name": "Seedance 2.5 tech report",
-   "why": "Still no technical report for Seedance 2.5 as of 2026-11-13 (Hugging Face paper search lists only Seedance 1.0, 1.5 pro and 2.0); add the paper to bytedance-seed--seedance-2-5 when it appears.",
+   "why": "Rechecked 2026-11-24: still no technical report for Seedance 2.5 (arXiv search lists none); add the paper to bytedance-seed--seedance-2-5 when it appears.",
    "link": "https://seed.bytedance.com/en/seedance2_5",
    "found_via": "bytedance-seed",
    "status": "open"
@@ -553,7 +553,7 @@
   },
   {
    "name": "Alibaba next-generation video model (announced for November 2026)",
-   "why": "Alibaba said at the Apsara Conference (2026-09-22) that a longer, more controllable, story-level video model would ship in November; not on Model Studio or the Wan Hugging Face page as of 2026-11-13. Add when released.",
+   "why": "Rechecked 2026-11-24: Alibaba said at the Apsara Conference (2026-09-22) that a longer, more controllable, story-level video model would ship in November; the Model Studio release list (last updated 2026-11-23) shows no new Wan or HappyHorse video model and the Wan-AI Hugging Face page has nothing new. Add when released.",
    "link": "https://finance.sina.com.cn/roll/2026-09-22/doc-inissitf7078050.shtml",
    "found_via": "alibaba-tongyi",
    "status": "open"

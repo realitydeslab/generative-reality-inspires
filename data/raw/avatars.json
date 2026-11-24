@@ -1635,8 +1635,8 @@
     "responsiveness"
    ],
    "kind": "model",
-   "description": "Raven-1 is Tavus' multimodal perception model for live conversation: it fuses the user's tone, facial expression, gaze, posture and hesitation into running natural-language descriptions that the agent's LLM reads, so a flat 'fine' and a cheerful 'fine' lead to different replies.",
-   "description_zh": "Raven-1 是 Tavus 用于实时对话的多模态感知模型：它把用户的语气、面部表情、视线、姿态和迟疑融合成持续更新的自然语言描述供智能体的大模型读取，于是语气平淡的“还行”和愉快的“还行”会得到不同的回应。",
+   "description": "Raven-1 is Tavus' multimodal perception model for live conversation: it fuses the user's tone, facial expression, gaze, posture and hesitation into running natural-language descriptions that the agent's LLM reads, so a flat 'fine' and a cheerful 'fine' lead to different replies. Raven-2 (2026-10-23, opt-in) processes camera and screen about three times faster, keeps a searchable history of what it has seen during the call, so the agent can refer back to something no longer visible, and lets the agent speak up about what it sees when the user goes quiet.",
+   "description_zh": "Raven-1 是 Tavus 用于实时对话的多模态感知模型：它把用户的语气、面部表情、视线、姿态和迟疑融合成持续更新的自然语言描述供智能体的大模型读取，于是语气平淡的“还行”和愉快的“还行”会得到不同的回应。Raven-2（2026-10-23，需手动启用）处理摄像头和屏幕画面的速度约为原来的三倍，并保留通话中所见内容的可检索记录，智能体因此可以提到已经不在画面中的东西，还能在用户沉默时主动说出它看到的情况。",
    "idea_en": "Perception of the human becomes a separate, swappable model whose outputs could be logged as a record of what the agent 'saw'.",
    "idea_zh": "对人的感知成为一个可单独替换的模型，其输出可以记录下来，作为智能体“看到了什么”的日志。",
    "method": "Unified audio-visual fusion producing LLM-readable descriptions rather than emotion labels, with rolling updates so context is never more than about 300 ms stale.",

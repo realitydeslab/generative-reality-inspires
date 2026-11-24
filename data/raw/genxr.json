@@ -1879,9 +1879,9 @@
    ],
    "paper": {
     "url": "https://arxiv.org/abs/2603.24591",
-    "doi": "",
+    "doi": "10.1145/3822517.3848668",
     "arxiv": "2603.24591",
-    "venue": "arXiv 2026",
+    "venue": "ACM VRST 2026",
     "title": "Vibe Coding XR: Accelerating AI + XR Prototyping with XR Blocks and Gemini"
    },
    "source_url": "https://xrblocks.github.io/",

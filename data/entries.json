@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-13",
+ "generated": "2026-11-24",
  "taxonomy": {
   "fields": [
    {
@@ -714,8 +714,8 @@
     "type": "trend",
     "en": "From video models to world simulators",
     "zh": "从视频模型到世界模拟器",
-    "desc_en": "Action-conditioned models generate the next moment as you move. Genie 3 (2025) holds a world together for minutes; Project Genie opened to subscribers in 2026 with 60-second generations. Independent 2026 benchmarks find that no model keeps memory reliably over 10–60 s of play, and that objects stay frozen while out of view instead of changing (WRBench, 23 models). In 2026 builders began moving the world itself out of the video model: Roblox Reality, Meshy's Mora, NVIDIA's StreamRender-H3, AlayaRenderer and XGEN's DAO keep rules and shared state in an engine and use a video model only to paint each view, and NVIDIA shipped that split in a game as DLSS 5 (2026-09-01).",
-    "desc_zh": "以动作为条件的模型随你的移动生成下一刻。Genie 3（2025）能让世界在几分钟内保持一致；Project Genie 于 2026 年向订阅用户开放，每次生成限 60 秒。2026 年的独立基准发现，没有模型能在 10–60 秒的游玩中可靠地保持记忆，而且物体离开视野后会被“冻结”，不会随时间变化（WRBench，评测 23 个模型）。2026 年，开发者开始把“世界”本身移出视频模型：Roblox Reality、Meshy 的 Mora、NVIDIA 的 StreamRender-H3、AlayaRenderer 与 XGEN 的 DAO 都把规则和共享状态放在引擎里，只用视频模型绘制每个视角的画面；NVIDIA 已在上市游戏中以 DLSS 5（2026-09-01）采用这种分工。",
+    "desc_en": "Action-conditioned models generate the next moment as you move. Genie 3 (2025) holds a world together for minutes; Project Genie opened to subscribers in 2026 with 60-second generations, extended to 3 minutes on 2026-11-18, when Genie 4 also arrived there; a day later Genie 4 reached the Gemini API with sessions capped at 120 s. Independent 2026 benchmarks find that no model keeps memory reliably over 10–60 s of play, and that objects stay frozen while out of view instead of changing (WRBench, 23 models). In 2026 builders began moving the world itself out of the video model: Roblox Reality, Meshy's Mora, NVIDIA's StreamRender-H3, AlayaRenderer and XGEN's DAO keep rules and shared state in an engine and use a video model only to paint each view, and NVIDIA shipped that split in a game as DLSS 5 (2026-09-01). In November 2026 the renderer side became downloadable: Ant Group's Code World Model 2.0 is an open-weight streaming model that turns an engine's proxy video into finished frames.",
+    "desc_zh": "以动作为条件的模型随你的移动生成下一刻。Genie 3（2025）能让世界在几分钟内保持一致；Project Genie 于 2026 年向订阅用户开放，每次生成限 60 秒，2026-11-18 起延长到 3 分钟，Genie 4 也在同一天进入 Project Genie；一天后 Genie 4 登陆 Gemini API，单次会话上限 120 秒。2026 年的独立基准发现，没有模型能在 10–60 秒的游玩中可靠地保持记忆，而且物体离开视野后会被“冻结”，不会随时间变化（WRBench，评测 23 个模型）。2026 年，开发者开始把“世界”本身移出视频模型：Roblox Reality、Meshy 的 Mora、NVIDIA 的 StreamRender-H3、AlayaRenderer 与 XGEN 的 DAO 都把规则和共享状态放在引擎里，只用视频模型绘制每个视角的画面；NVIDIA 已在上市游戏中以 DLSS 5（2026-09-01）采用这种分工。2026 年 11 月，负责绘制的一侧也有了可下载的模型：蚂蚁集团的 Code World Model 2.0 是开源权重的流式模型，把引擎输出的代理视频变成成品画面。",
     "url": "",
     "gap_en": "Single 2D streams only (no stereo or 6DoF), minutes of persistence at best, no programmatic access to Genie, and Google, Runway and World Labs publish no per-minute price (Decart's driving-only Oasis 3 Preview costs $0.02/s). The first live benchmark, StreamEval (2026-10-20, 37 systems), scores the best world generator at 33.4/100 and finds that models rarely carry out text requests made mid-session.",
     "gap_zh": "只有单路二维视频流（没有立体或六自由度），持久性最多几分钟，Genie 没有程序化接口，Google、Runway 和 World Labs 都没有公布按分钟计的价格（Decart 仅限驾驶场景的 Oasis 3 预览版为每秒 0.02 美元）。首个实时基准 StreamEval（2026-10-20，评测 37 个系统）中，最好的世界生成模型只得 33.4/100，模型也很少执行会话中途提出的文字请求。",
@@ -740,8 +740,8 @@
     "type": "trend",
     "en": "Worlds you can keep: explicit 3D output",
     "zh": "可以保存的世界：显式三维输出",
-    "desc_en": "Generated worlds exported as Gaussian splats or meshes that persist, open in game engines and headsets, and can be logged and controlled: Marble and the World API, the open HY-World 2.0, Atlas, and a ratified glTF format for splats.",
-    "desc_zh": "以高斯泼溅或网格导出的生成世界：可以长期保存，能在游戏引擎和头显中打开，也便于记录与控制——Marble 与 World API、开源的 HY-World 2.0、Atlas，以及已获批准的高斯泼溅 glTF 格式。",
+    "desc_en": "Generated worlds exported as Gaussian splats or meshes that persist, open in game engines and headsets, and can be logged and controlled: Marble and the World API (to be discontinued on 2027-01-08), the open HY-World 2.0, Atlas, and a ratified glTF format for splats.",
+    "desc_zh": "以高斯泼溅或网格导出的生成世界：可以长期保存，能在游戏引擎和头显中打开，也便于记录与控制——Marble 与 World API（将于 2027-01-08 停止服务）、开源的 HY-World 2.0、Atlas，以及已获批准的高斯泼溅 glTF 格式。",
     "url": "",
     "gap_en": "Exported worlds are static (people, weather and events must be added with an engine or agents), lighting is baked, scale is arbitrary, and image metrics miss floaters that stand out in stereo.",
     "gap_zh": "导出的世界是静态的（人物、天气和事件需借助引擎或智能体添加），光照是烘焙的，尺度不确定，而图像质量指标会漏掉在立体观看时才明显的漂浮伪影。",
@@ -753,8 +753,8 @@
     "type": "trend",
     "en": "Full-duplex audio-visual humans",
     "zh": "全双工的视听虚拟人",
-    "desc_en": "Agents that listen while they speak, and now show a face: full-duplex voice became a product in 2026 (the GPT-Live-1 API at $0.05/min, Gemini 3.8 Live, ByteDance's Seeduplex in the Doubao app from 2026-04-09), and Tavus Griffin generates a talking face video-to-video while it listens.",
-    "desc_zh": "边听边说、如今还能露脸的智能体：全双工语音在 2026 年成为产品（GPT-Live-1 API 每分钟 0.05 美元、Gemini 3.8 Live，以及自 2026-04-09 起用于豆包 App 的字节跳动 Seeduplex），Tavus Griffin 则能边听边以视频到视频的方式生成说话的面孔。",
+    "desc_en": "Agents that listen while they speak, and now show a face: full-duplex voice became a product in 2026 (the GPT-Live-1 API at $0.05/min, Gemini 3.8 Live, ByteDance's Seeduplex in the Doubao app from 2026-04-09), open-weight full-duplex speech models followed (Haru-4B and Sophon-Realtime, November 2026), and Tavus Griffin generates a talking face video-to-video while it listens.",
+    "desc_zh": "边听边说、如今还能露脸的智能体：全双工语音在 2026 年成为产品（GPT-Live-1 API 每分钟 0.05 美元、Gemini 3.8 Live，以及自 2026-04-09 起用于豆包 App 的字节跳动 Seeduplex），开源权重的全双工语音模型随后出现（Haru-4B 与 Sophon-Realtime，2026 年 11 月），Tavus Griffin 则能边听边以视频到视频的方式生成说话的面孔。",
     "url": "",
     "gap_en": "All render a flat 2D face and none drives a 3D body in shared space; turn-taking decisions are not exported as logs; 'human-likeness' figures come from developer-run studies. As of 2026-10-26 every generally available avatar product is turn-based with barge-in; only Griffin-Lite (preview) and research systems are full-duplex. The only cross-vendor test (run by Anam, a competitor, 2026-10-16) measured median replies of 1.24–2.10 s, against vendor claims of 100–600 ms.",
     "gap_zh": "它们都只呈现平面的二维面孔，没有一个能在共享空间中驱动三维身体；轮流发言的决策不会导出为日志；“像真人”的数据来自开发者自己做的研究。截至 2026-10-26，所有正式上市的虚拟人产品都是可打断的轮流对话，只有 Griffin-Lite（预览版）和研究系统是全双工。唯一的跨厂商测试（由竞争者 Anam 于 2026-10-16 进行）测得回复延迟中位数为 1.24–2.10 秒，而厂商宣称的是 100–600 毫秒。",
@@ -896,8 +896,8 @@
     "type": "trend",
     "en": "Cheaper seconds, gated real time",
     "zh": "每秒成本下降，实时仍受限",
-    "desc_en": "A second of generated video fell from $0.75 (Veo 3, 2025) to $0.05–0.40 (Veo 3.1 tiers, 2026) and live voice costs cents per minute. Real-time worlds are only starting to get prices: Decart's Oasis 3 Preview costs $0.02/s for driving scenes, while Google, Runway and World Labs publish none.",
-    "desc_zh": "生成一秒视频的价格从 0.75 美元（Veo 3，2025）降到 0.05–0.40 美元（Veo 3.1 各档，2026），实时语音每分钟只需几美分。实时世界才刚开始有价格：Decart 的 Oasis 3 预览版驾驶场景每秒 0.02 美元，而 Google、Runway 和 World Labs 都没有公布价格。",
+    "desc_en": "A second of generated video fell from $0.75 (Veo 3, 2025) to $0.05–0.40 (Veo 3.1 tiers, 2026) and live voice costs cents per minute. Real-time worlds are starting to get prices: Decart's Oasis 3 Preview costs $0.02/s for driving scenes and Genie 4 on the Gemini API about $0.10/s with audio (2026-11-19), while Runway publishes none.",
+    "desc_zh": "生成一秒视频的价格从 0.75 美元（Veo 3，2025）降到 0.05–0.40 美元（Veo 3.1 各档，2026），实时语音每分钟只需几美分。实时世界开始有了价格：Decart 的 Oasis 3 预览版驾驶场景每秒 0.02 美元，Gemini API 上的 Genie 4 每秒约 0.10 美元（含音频，2026-11-19），而 Runway 仍未公布价格。",
     "url": "",
     "gap_en": "At list prices (Oct 2026), a 10-minute 720p stimulus costs about $30–60 (Veo 3.1 Lite / Fast), a 30-minute full-duplex voice session about $0.70–1.50, and 30 minutes of Oasis 3 about $36, but only for driving scenes; a general-purpose real-time world cannot be bought at a published price.",
     "gap_zh": "按 2026 年 10 月标价估算：10 分钟 720p 刺激视频约需 30–60 美元（Veo 3.1 Lite / Fast），30 分钟全双工语音约 0.7–1.5 美元，30 分钟 Oasis 3 约 36 美元（仅限驾驶场景）；通用的实时生成世界则没有公开价格可买。",
@@ -909,8 +909,8 @@
     "type": "trend",
     "en": "Consolidation and platform risk",
     "zh": "行业整合与平台风险",
-    "desc_en": "World-model startups raised billions and began merging into chip and platform companies in 2026 (World Labs into AMD), while a flagship video service, Sora, shut down within a year.",
-    "desc_zh": "2026 年，世界模型初创公司融资数十亿美元，并开始并入芯片与平台公司（World Labs 并入 AMD）；同时，旗舰视频服务 Sora 不到一年就关停了。",
+    "desc_en": "World-model startups raised billions and began merging into chip and platform companies in 2026 (AMD completed its acquisition of World Labs on 2026-11-16; Deepgram is acquiring Daily), while services disappear on short notice: Sora shut down within a year, and World Labs will switch off Marble and its API on 2027-01-08.",
+    "desc_zh": "2026 年，世界模型初创公司融资数十亿美元，并开始并入芯片与平台公司（AMD 于 2026-11-16 完成对 World Labs 的收购；Deepgram 正在收购 Daily）；同时，服务可能在短时间内消失：Sora 不到一年就关停，World Labs 也将于 2027-01-08 关停 Marble 及其 API。",
     "url": "",
     "gap_en": "A study built on a startup's or lab's API may outlive the API: archive stimuli, prompts and model ids, and prefer open weights for anything that must be re-run.",
     "gap_zh": "基于初创公司或实验室 API 的研究，可能比这个 API 活得更久：请存档刺激材料、提示词与模型版本，凡需重跑的部分尽量使用开源权重。",
@@ -1036,18 +1036,19 @@
    {
     "name": "Genie 3 / Project Genie (+ Street View) · Genie 4",
     "org": "Google DeepMind",
-    "status_en": "Project Genie: 60 s generations for Google AI Ultra ($200/month), no API. Genie 4 (2026-10-27): research preview for trusted testers; waitlist for Project Genie and early Gemini API partners",
-    "status_zh": "Project Genie：每次生成 60 秒，需 Google AI Ultra（每月 200 美元），无 API。Genie 4（2026-10-27）：面向受信测试者的研究预览；Project Genie 与 Gemini API 早期合作方需加入候补名单",
+    "status_en": "Genie 4 in Project Genie for eligible Google AI Ultra subscribers since 2026-11-18 (waitlist for AI Pro), and on the Gemini API and AI Studio since 2026-11-19: 720p / 24 fps with stereo audio, about $0.10/s, sessions capped at 120 s. Genie 3 runs in Project Genie now last up to 3 minutes",
+    "status_zh": "Genie 4 自 2026-11-18 起向符合条件的 Google AI Ultra 订阅用户开放（AI Pro 需加入候补名单），自 2026-11-19 起可通过 Gemini API 与 AI Studio 使用：720p、24 帧、立体声，每秒约 0.10 美元，单次会话上限 120 秒。Project Genie 中的 Genie 3 单次生成现可达 3 分钟",
     "access": [
-     "product"
+     "product",
+     "api"
     ],
-    "url": "https://deepmind.google/blog/simulate-real-world-places-with-project-genie-and-street-view/"
+    "url": "https://deepmind.google/blog/genie-4-is-now-available/"
    },
    {
-    "name": "Gemini Omni 1.1 Flash",
+    "name": "Gemini Omni 1.2 Flash",
     "org": "Google DeepMind",
-    "status_en": "Generally available on the Gemini API (2026-08-27); about $0.10/s at 720p",
-    "status_zh": "已在 Gemini API 正式发布（2026-08-27）；720p 约每秒 0.10 美元",
+    "status_en": "1.2 Flash generally available on the Gemini API since 2026-11-05: 15 s clips, extendable to 30 s, video output priced 30% lower; requests to 1.1 Flash route to it from 2026-12-03",
+    "status_zh": "1.2 Flash 自 2026-11-05 起在 Gemini API 正式发布：单段 15 秒，可延长到 30 秒，视频输出价格降低 30%；自 2026-12-03 起，对 1.1 Flash 的请求将转到 1.2",
     "access": [
      "api"
     ],
@@ -1103,9 +1104,9 @@
    },
    {
     "name": "Atlas",
-    "org": "World Labs (joining AMD)",
-    "status_en": "Early access (2026-09-01)",
-    "status_zh": "抢先体验（2026-09-01）",
+    "org": "World Labs (AMD)",
+    "status_en": "Early access (2026-09-01); AMD completed its acquisition of World Labs on 2026-11-16",
+    "status_zh": "抢先体验（2026-09-01）；AMD 已于 2026-11-16 完成对 World Labs 的收购",
     "access": [
      "preview"
     ],
@@ -1114,13 +1115,13 @@
    {
     "name": "Marble + World API",
     "org": "World Labs",
-    "status_en": "Product; public API since 2026-01-21",
-    "status_zh": "产品；公开 API 自 2026-01-21 起提供",
+    "status_en": "Being discontinued: purchases end 2026-12-08, Marble and its API shut down 2027-01-08, files downloadable until 2027-02-28; users are pointed to Atlas",
+    "status_zh": "即将停止服务：2026-12-08 停止购买，Marble 及其 API 于 2027-01-08 关停，文件可下载至 2027-02-28；官方引导用户转向 Atlas",
     "access": [
      "product",
      "api"
     ],
-    "url": "https://www.worldlabs.ai/blog/announcing-the-world-api"
+    "url": "https://docs.worldlabs.ai/discontinuation"
    },
    {
     "name": "Spark 2.0",
@@ -1177,8 +1178,8 @@
    {
     "name": "Seedance 2.0 / 2.5",
     "org": "ByteDance Seed",
-    "status_en": "2.0 released 2026-02-12; 2.5 (2026-07-31) makes 30 s of joint audio-video per pass, with a draft mode from 2026-09-22 and a 4K tier from 2026-10-23; app and BytePlus API",
-    "status_zh": "2.0 于 2026-02-12 发布；2.5（2026-07-31）单次生成 30 秒音视频，2026-09-22 加入草稿模式，2026-10-23 推出 4K 档；提供应用与 BytePlus API",
+    "status_en": "2.0 released 2026-02-12; 2.5 (2026-07-31) makes 30 s of joint audio-video per pass, with a draft mode from 2026-09-22 and a 4K tier from 2026-10-23 and a cheaper Flash tier (480p / 720p) from November 2026; app and BytePlus API",
+    "status_zh": "2.0 于 2026-02-12 发布；2.5（2026-07-31）单次生成 30 秒音视频，2026-09-22 加入草稿模式，2026-10-23 推出 4K 档，2026 年 11 月新增更便宜的 Flash 档（480p / 720p）；提供应用与 BytePlus API",
     "access": [
      "product",
      "api"
@@ -2053,7 +2054,7 @@
    "based": "London, UK",
    "based_zh": "英国伦敦",
    "name_zh": "谷歌 DeepMind",
-   "work_count": 42
+   "work_count": 43
   },
   {
    "id": "tsinghua-fib-lab",
@@ -2152,7 +2153,7 @@
    "name_zh": "英伟达",
    "based": "Santa Clara, CA, US",
    "based_zh": "美国加州圣克拉拉",
-   "work_count": 43
+   "work_count": 45
   },
   {
    "id": "guanzhi-wang",
@@ -2966,7 +2967,7 @@
    "why_zh": "让玩家在游戏进行中就能生成三维内容，平台日活用户以千万计。",
    "based_zh": "美国圣马特奥",
    "discovered_via": "seed",
-   "work_count": 6
+   "work_count": 7
   },
   {
    "id": "luma-ai",
@@ -3045,7 +3046,7 @@
    "why_zh": "多项三维与视频内容生成基础方法的出处。",
    "based_zh": "美国山景城",
    "discovered_via": "seed",
-   "work_count": 28
+   "work_count": 29
   },
   {
    "id": "meta",
@@ -3812,7 +3813,7 @@
    "why_zh": "Realtime-Venus 是一类开源对话模型的代表：边说边听，并把任务交给后台执行。",
    "based_zh": "中国杭州",
    "discovered_via": "seed",
-   "work_count": 5
+   "work_count": 7
   },
   {
    "id": "cheng-kuang-chang",
@@ -3964,6 +3965,82 @@
    "work_count": 1
   },
   {
+   "id": "higurashi",
+   "links": {
+    "site": "https://www.higurashi.ai/",
+    "github": "https://github.com/higurashi-ai",
+    "huggingface": "https://huggingface.co/higurashi-ai"
+   },
+   "connected_to": [],
+   "name": "higurashi",
+   "kind": "company",
+   "role": "Speech foundation model company",
+   "based": "Tokyo, Japan",
+   "bio": "higurashi (registered as DubGuild Inc., established in October 2024, with a name change to higurashi Inc. in progress) is a Tokyo company that researches and develops speech foundation models; it released the open full-duplex model Haru-4B in November 2026.",
+   "why": "Haru-4B is an open, multilingual full-duplex base model trained on real conversations that a lab can fine-tune and run on a laptop.",
+   "disciplines": [
+    "speech",
+    "ml"
+   ],
+   "role_zh": "语音基础模型公司",
+   "bio_zh": "higurashi（注册名为 DubGuild Inc.，成立于 2024 年 10 月，正在更名为 higurashi Inc.）是一家位于东京的公司，研发语音基础模型；2026 年 11 月发布了开源全双工模型 Haru-4B。",
+   "why_zh": "Haru-4B 是一个开源、多语言、用真实对话训练的全双工基础模型，实验室可以微调它，并在笔记本电脑上运行。",
+   "based_zh": "日本东京",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "adventists-ai",
+   "links": {
+    "site": "https://www.adventists.ai/",
+    "github": "https://github.com/adventists-ai",
+    "huggingface": "https://huggingface.co/adventists-ai"
+   },
+   "connected_to": [],
+   "name": "Adventists AI",
+   "kind": "company",
+   "role": "Voice agent company (Sophon-Realtime, DuplexJev)",
+   "based": "Melbourne, Australia; Shenzhen and Shanghai, China",
+   "bio": "Adventists AI builds voice-agent software and models for AI companion devices and apps, with offices in Melbourne, Shenzhen and Shanghai. In autumn 2026 it open-sourced the DuplexJev speech-decision models and the Sophon-Realtime full-duplex voice model family under Apache 2.0.",
+   "why": "Sophon-Realtime gives labs an open, self-hostable full-duplex voice model with an OpenAI Realtime-compatible interface.",
+   "disciplines": [
+    "speech",
+    "ml"
+   ],
+   "role_zh": "语音智能体公司（Sophon-Realtime、DuplexJev）",
+   "bio_zh": "Adventists AI 为 AI 陪伴设备和应用开发语音智能体软件与模型，在墨尔本、深圳和上海设有办公室。2026 年秋，它以 Apache 2.0 许可开源了语音决策模型 DuplexJev 和全双工语音模型系列 Sophon-Realtime。",
+   "why_zh": "Sophon-Realtime 让实验室拥有一个可自行部署的开源全双工语音模型，接口与 OpenAI Realtime 兼容。",
+   "based_zh": "澳大利亚墨尔本；中国深圳、上海",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "zyphra",
+   "links": {
+    "site": "https://www.zyphra.com/",
+    "x": "https://x.com/ZyphraAI",
+    "github": "https://github.com/Zyphra",
+    "huggingface": "https://huggingface.co/Zyphra"
+   },
+   "connected_to": [],
+   "name": "Zyphra",
+   "kind": "company",
+   "role": "AI company (ZONOS speech models, Zyphra Cloud)",
+   "based": "San Francisco, USA",
+   "bio": "Zyphra is a California AI company that publishes open models and runs the Zyphra Cloud inference service; its ZONOS text-to-speech line reached ZONOS2 (an 8B mixture-of-experts model) and, in November 2026, the 100M-active-parameter ZONOS3-Mini.",
+   "why": "ZONOS3-Mini puts controllable, cloned character voices on phones, laptops and browser tabs under an Apache 2.0 license.",
+   "disciplines": [
+    "speech",
+    "ml"
+   ],
+   "role_zh": "人工智能公司（ZONOS 语音模型、Zyphra Cloud）",
+   "bio_zh": "Zyphra 是一家加州人工智能公司，发布开源模型并运营推理服务 Zyphra Cloud；它的 ZONOS 语音合成系列先有 ZONOS2（80 亿参数的混合专家模型），2026 年 11 月又推出活跃参数仅 1 亿的 ZONOS3-Mini。",
+   "why_zh": "ZONOS3-Mini 以 Apache 2.0 许可，把可控、可克隆的角色声音放到了手机、笔记本电脑和浏览器标签页里。",
+   "based_zh": "美国旧金山",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
    "id": "kyutai",
    "links": {
     "site": "https://kyutai.org",
@@ -3988,7 +4065,7 @@
    "why_zh": "它做出了第一个公开发布的全双工语音模型 Moshi，以及被后来许多语音模型沿用的 Mimi 编解码器。",
    "based_zh": "法国巴黎",
    "discovered_via": "seed",
-   "work_count": 4
+   "work_count": 5
   },
   {
    "id": "sesame",
@@ -4825,6 +4902,30 @@
    "work_count": 1
   },
   {
+   "id": "uneeq",
+   "links": {
+    "site": "https://www.uneeq.com",
+    "youtube": "https://www.youtube.com/@UneeQ"
+   },
+   "connected_to": [],
+   "name": "Uneeq",
+   "kind": "company",
+   "role": "Digital-human company for enterprise roleplay training",
+   "based": "Austin, USA",
+   "bio": "Digital-human company headquartered in Austin, Texas, led by CEO Danny Tomsett, with teams in the USA, Canada, Portugal, Japan, Australia and New Zealand; its Immersive Training Platform lets employees rehearse sales, customer-service and leadership conversations with real-time rendered 3D characters animated by its Synanim system.",
+   "why": "A long-running maker of rendered (not video-generated) conversational digital humans that now sells them as practice partners for difficult workplace conversations, the commercial form of virtual-human training.",
+   "disciplines": [
+    "graphics",
+    "medicine"
+   ],
+   "role_zh": "面向企业角色扮演培训的数字人公司",
+   "based_zh": "美国奥斯汀",
+   "bio_zh": "总部位于美国得克萨斯州奥斯汀的数字人公司，首席执行官为 Danny Tomsett，在美国、加拿大、葡萄牙、日本、澳大利亚和新西兰设有团队；其 Immersive Training Platform 让员工与实时渲染的三维角色演练销售、客服和领导力对话，角色由自研动画系统 Synanim 驱动。",
+   "why_zh": "长期制作渲染式（而非视频生成式）对话数字人的公司，如今把它们作为练习困难职场对话的陪练出售，是虚拟人培训的商业形态。",
+   "discovered_via": "tavus",
+   "work_count": 1
+  },
+  {
    "id": "tavus",
    "links": {
     "site": "https://www.tavus.io",
@@ -4869,7 +4970,7 @@
    "discovered_via": "seed",
    "based": "Los Angeles, USA",
    "based_zh": "美国洛杉矶",
-   "work_count": 2
+   "work_count": 3
   },
   {
    "id": "synthesia",
@@ -5034,7 +5135,7 @@
    "based": "Cupertino, USA",
    "based_zh": "美国库比蒂诺",
    "name_zh": "苹果",
-   "work_count": 6
+   "work_count": 8
   },
   {
    "id": "kuaishou",
@@ -6238,6 +6339,211 @@
    "why_zh": "在视频模型评估依赖的主观评分之外，补充了一种隐性的、行为层面的感知真实感测量。",
    "based": "Lund, Sweden",
    "based_zh": "瑞典隆德",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "pengfei-zhang-cupl",
+   "links": {},
+   "connected_to": [],
+   "name": "Pengfei Zhang",
+   "kind": "person",
+   "role": "Researcher at China University of Political Science and Law",
+   "bio": "Author of a 2026 randomized controlled trial in Police Quarterly that followed officers for a year after VR de-escalation training.",
+   "why": "Measured transfer from a VR training room to real police encounters with body-worn camera footage, the evidence most VR training studies lack.",
+   "disciplines": [
+    "social-science"
+   ],
+   "role_zh": "中国政法大学研究者",
+   "bio_zh": "2026 年发表于 Police Quarterly 的一项随机对照试验的作者，该研究在 VR 缓和冲突训练之后对警员进行了一年的跟踪。",
+   "why_zh": "用执法记录仪影像测量了训练从 VR 训练室到真实执法现场的迁移，这正是多数 VR 训练研究缺少的证据。",
+   "based": "Beijing, China",
+   "based_zh": "中国北京",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "chang-hoon-lee",
+   "links": {},
+   "connected_to": [],
+   "name": "Chang Hoon Lee",
+   "kind": "person",
+   "role": "Researcher and producer at the New Content Academy, Korea Creative Content Agency (KOCCA)",
+   "bio": "Led a three-person team that built an installation joining a film, a navigable 3D space and an LLM chatbot, and wrote it up with presence theorist Kwan Min Lee (NTU Singapore).",
+   "why": "Proposes treating presence as something that changes shape across the stages of one experience, which is how generated experiences that mix media will have to be evaluated.",
+   "disciplines": [
+    "media-art",
+    "behavioral"
+   ],
+   "role_zh": "韩国文化产业振兴院（KOCCA）新内容学院研究者、制作人",
+   "bio_zh": "带领三人团队制作了一件把电影、可漫游三维空间与大语言模型聊天机器人连在一起的装置，并与临场感理论学者 Kwan Min Lee（新加坡南洋理工大学）合作撰文分析。",
+   "why_zh": "提出把临场感看作在一次体验的不同阶段中不断变形的东西；混合多种媒介的生成式体验正需要这样来评估。",
+   "based": "Seoul, South Korea",
+   "based_zh": "韩国首尔",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "arash-javanbakht",
+   "links": {},
+   "connected_to": [],
+   "name": "Arash Javanbakht",
+   "kind": "person",
+   "role": "Psychiatrist at the Stress, Trauma, and Anxiety Research Clinic, Wayne State University",
+   "bio": "Ran randomized trials of augmented reality exposure therapy for spider and dog phobia on HoloLens and developed ExpandXR, an AR exposure platform whose characters can be driven by AI role-play agents.",
+   "why": "Brings generated social encounters into the clinic room as AR characters, with the therapist present and in control of the dose.",
+   "disciplines": [
+    "medicine",
+    "behavioral"
+   ],
+   "role_zh": "韦恩州立大学压力、创伤与焦虑研究诊所精神科医生",
+   "bio_zh": "曾在 HoloLens 上开展针对蜘蛛与犬类恐惧症的增强现实暴露疗法随机试验，并开发了 ExpandXR：一个角色可由 AI 角色扮演智能体驱动的 AR 暴露平台。",
+   "why_zh": "把生成的社交情境以 AR 角色的形式带进诊室，治疗师在场并控制暴露剂量。",
+   "based": "Detroit, USA",
+   "based_zh": "美国底特律",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "jin-zhou-gmu",
+   "links": {},
+   "connected_to": [],
+   "name": "Jin Zhou",
+   "kind": "person",
+   "role": "Researcher at George Mason University",
+   "bio": "First author, with Jie Li, Abdallah El Ali, Bo Han and Songqing Chen, of an ISMAR 2026 study of how gender cues shape the experience of harassment in social VR.",
+   "why": "Stages harassment by virtual characters under controlled gender conditions, a situation that cannot ethically be staged with real people.",
+   "disciplines": [
+    "hci",
+    "behavioral"
+   ],
+   "role_zh": "乔治梅森大学研究者",
+   "bio_zh": "与 Jie Li、Abdallah El Ali、Bo Han、Songqing Chen 合作，ISMAR 2026 一项关于性别线索如何影响社交 VR 中骚扰体验的研究的第一作者。",
+   "why_zh": "在受控的性别条件下让虚拟角色实施骚扰行为，这是无法用真人合乎伦理地布置的情境。",
+   "based": "Fairfax, USA",
+   "based_zh": "美国费尔法克斯",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "giacomo-vallasciani",
+   "links": {},
+   "connected_to": [],
+   "name": "Giacomo Vallasciani",
+   "kind": "person",
+   "role": "Researcher at the University of Bologna",
+   "bio": "First author of the ISMAR 2026 VRdrobe study, with Pasquale Cascarano, Riccardo Bovo, Daniele Giunchi, Gustavo Marfia and colleagues.",
+   "why": "Separates two levers of AI persuasion in VR: giving the agent a speaking body, and multiplying the agents.",
+   "disciplines": [
+    "hci"
+   ],
+   "role_zh": "博洛尼亚大学研究者",
+   "bio_zh": "ISMAR 2026 VRdrobe 研究的第一作者，合作者包括 Pasquale Cascarano、Riccardo Bovo、Daniele Giunchi、Gustavo Marfia 等。",
+   "why_zh": "区分了 VR 中 AI 说服力的两个杠杆：让智能体拥有会说话的身体，以及增加智能体的数量。",
+   "based": "Bologna, Italy",
+   "based_zh": "意大利博洛尼亚",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "shaira-berg",
+   "links": {},
+   "connected_to": [],
+   "name": "Shaira Berg",
+   "kind": "person",
+   "role": "Researcher in psychiatry and behavioral neuroscience, University of Texas at Austin and University of Cambridge",
+   "bio": "First author, with Paul Fletcher, Trevor Robbins and Amy Milton, of a 2026 framework paper on cinematic, game-engine VR scenarios as experimental tools in behavioral neuroscience.",
+   "why": "Names the three things an immersive experiment has to deliver: control, ecological validity and clinical relatability.",
+   "disciplines": [
+    "behavioral",
+    "medicine"
+   ],
+   "role_zh": "得克萨斯大学奥斯汀分校与剑桥大学精神病学与行为神经科学研究者",
+   "bio_zh": "与 Paul Fletcher、Trevor Robbins、Amy Milton 合作，2026 年一篇把电影级游戏引擎 VR 情境用作行为神经科学实验工具的框架论文的第一作者。",
+   "why_zh": "点明了沉浸式实验必须做到的三件事：可控性、生态效度与临床相关性。",
+   "based": "Austin, USA",
+   "based_zh": "美国奥斯汀",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "matthew-flathers",
+   "links": {},
+   "connected_to": [],
+   "name": "Matthew Flathers",
+   "kind": "person",
+   "role": "Researcher at the Division of Digital Psychiatry, Beth Israel Deaconess Medical Center",
+   "bio": "First author, with John Torous and colleagues, of a JMIR study that audited how OpenAI's Sora 2 depicts depression through its app and its API.",
+   "why": "Showed that the product layer around a video model, not only the model, decides what a generated scene of a mental state looks like.",
+   "disciplines": [
+    "medicine",
+    "behavioral"
+   ],
+   "role_zh": "贝斯以色列女执事医疗中心数字精神病学部研究者",
+   "bio_zh": "与 John Torous 等人合作，JMIR 一项审查 OpenAI 的 Sora 2 如何通过应用与 API 呈现抑郁的研究的第一作者。",
+   "why_zh": "表明决定“生成的心理状态场景长什么样”的不只是视频模型本身，还有包在模型外面的产品层。",
+   "based": "Boston, USA",
+   "based_zh": "美国波士顿",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "pawel-kobylinski",
+   "links": {},
+   "connected_to": [],
+   "name": "Paweł Kobyliński",
+   "kind": "person",
+   "role": "Researcher at the National Information Processing Institute (OPI PIB)",
+   "bio": "First author of VRrec, an open-source recorder of VR head, hand and body tracking published in Behavior Research Methods in 2026.",
+   "why": "Lets behavioral researchers log movement in any off-the-shelf PC VR application without writing code.",
+   "disciplines": [
+    "behavioral",
+    "hci"
+   ],
+   "role_zh": "波兰国家信息处理研究所（OPI PIB）研究者",
+   "bio_zh": "VRrec 的第一作者；这是一款记录 VR 头部、手部与身体追踪数据的开源工具，2026 年发表于 Behavior Research Methods。",
+   "why_zh": "让行为研究者无需编程，就能在任何现成的 PC VR 应用中记录动作数据。",
+   "based": "Warsaw, Poland",
+   "based_zh": "波兰华沙",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "orit-shaer",
+   "links": {},
+   "connected_to": [],
+   "name": "Orit Shaer",
+   "kind": "person",
+   "role": "HCI researcher at Wellesley College",
+   "bio": "First author of a 2026 comparison of group ideation with generative AI on a shared canvas and in a VR workspace.",
+   "why": "Compares the same AI-supported group task on a flat canvas and in an immersive room, with the platforms as people actually get them.",
+   "disciplines": [
+    "hci"
+   ],
+   "role_zh": "韦尔斯利学院人机交互研究者",
+   "bio_zh": "2026 年一项比较共享画布与 VR 工作空间中生成式 AI 辅助小组构思的研究的第一作者。",
+   "why_zh": "在平面画布与沉浸式房间里比较同一项 AI 辅助的小组任务，用的是人们实际能拿到的平台。",
+   "based": "Wellesley, USA",
+   "based_zh": "美国韦尔斯利",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "koichi-toida",
+   "links": {},
+   "connected_to": [],
+   "name": "Koichi Toida",
+   "kind": "person",
+   "role": "First author of a 2026 study of stereoscopic 180° immersive video",
+   "bio": "First author, with Shinnosuke Furuya, Shimpei Miura, Yuki Kobayashi and Shingo Meguro, of a two-week follow-up comparison of immersive and 2D video.",
+   "why": "Follows the effect of an immersive viewing for two weeks and counts what people did afterwards, not only what they felt in the headset.",
+   "disciplines": [
+    "behavioral",
+    "hci"
+   ],
+   "role_zh": "2026 年一项立体 180° 沉浸式视频研究的第一作者",
+   "bio_zh": "与 Shinnosuke Furuya、Shimpei Miura、Yuki Kobayashi、Shingo Meguro 合作，一项对沉浸式视频与 2D 视频进行两周随访比较的研究的第一作者。",
+   "why_zh": "把一次沉浸式观看的效果追踪了两周，并统计人们事后做了什么，而不只是在头显里的感受。",
    "discovered_via": "seed",
    "work_count": 1
   },
@@ -8562,6 +8868,26 @@
    "work_count": 1
   },
   {
+   "id": "junlong-chen",
+   "links": {},
+   "connected_to": [],
+   "name": "Junlong Chen",
+   "kind": "person",
+   "role": "PhD researcher, Department of Engineering, University of Cambridge",
+   "based": "Cambridge, UK",
+   "bio": "Works with Per Ola Kristensson on LLM-assisted editing of immersive scenes.",
+   "why": "Quantified how often LLM scene editors misreport their own edits and how rarely users notice.",
+   "disciplines": [
+    "hci"
+   ],
+   "role_zh": "剑桥大学工程系博士研究者",
+   "bio_zh": "与 Per Ola Kristensson 合作研究大语言模型辅助的沉浸式场景编辑。",
+   "why_zh": "量化了大语言模型场景编辑器错误报告自身操作的频率，以及用户察觉的程度有多低。",
+   "based_zh": "英国剑桥",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
    "id": "duotun-wang",
    "links": {},
    "connected_to": [],
@@ -9314,7 +9640,7 @@
    "why_zh": "把生成模型搬进 AR 镜头与眼镜：端侧实时图像生成，以及在镜头内生成三维物体的 Snap3D API。",
    "based_zh": "美国加州圣莫尼卡",
    "discovered_via": "seed",
-   "work_count": 9
+   "work_count": 10
   },
   {
    "id": "naisha-agarwal",
@@ -10620,6 +10946,53 @@
    "work_count": 1
   },
   {
+   "id": "asu-nem",
+   "links": {
+    "site": "https://open4dgs.asunemlabs.com/",
+    "github": "https://github.com/ASU-NEM-Labs"
+   },
+   "connected_to": [],
+   "name": "ASU Narrative and Emerging Media Program",
+   "kind": "lab",
+   "role": "Graduate program and lab for immersive storytelling at Arizona State University",
+   "based": "Arizona State University, USA",
+   "bio": "The Narrative and Emerging Media (NEM) program is part of Arizona State University's Sidney Poitier New American Film School and is directed by its founder, the immersive journalist Nonny de la Peña. Its lab builds and teaches volumetric capture and spatial storytelling.",
+   "why": "By releasing its 4D Gaussian splatting capture pipeline as open source, it gives schools, theatre groups and small labs a way to record human performance volumetrically without a broadcast-grade stage.",
+   "disciplines": [
+    "media-art",
+    "graphics"
+   ],
+   "role_zh": "亚利桑那州立大学的沉浸式叙事研究生项目与实验室",
+   "based_zh": "美国亚利桑那州立大学",
+   "bio_zh": "叙事与新兴媒体（NEM）项目隶属于亚利桑那州立大学 Sidney Poitier 新美国电影学院，由创办人、沉浸式新闻先行者 Nonny de la Peña 主持。其实验室从事体积捕捉与空间叙事的制作和教学。",
+   "why_zh": "它把自己的 4D 高斯泼溅拍摄流程开源，让学校、剧团和小型实验室不必依赖广播级影棚，也能以体积视频记录真人表演。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "parallel-domain",
+   "links": {
+    "site": "https://paralleldomain.com"
+   },
+   "connected_to": [],
+   "name": "Parallel Domain",
+   "kind": "company",
+   "role": "Synthetic data and sensor-simulation company for autonomy",
+   "based": "San Francisco, USA",
+   "bio": "Founded in 2017, with teams in San Francisco, Karlsruhe and Vancouver, Parallel Domain builds synthetic data and camera, lidar and radar simulation for training and testing the perception systems of autonomous vehicles, drones and robots.",
+   "why": "Its Replica products turn recorded real-world logs into controllable 4D test environments, the same real-to-sim step that grounded generated situations need.",
+   "disciplines": [
+    "robotics",
+    "graphics"
+   ],
+   "role_zh": "面向自动驾驶与机器人的合成数据和传感器仿真公司",
+   "based_zh": "美国旧金山",
+   "bio_zh": "成立于 2017 年，团队分布在旧金山、卡尔斯鲁厄和温哥华。Parallel Domain 提供合成数据以及相机、激光雷达和毫米波雷达仿真，用于训练和测试自动驾驶汽车、无人机与机器人的感知系统。",
+   "why_zh": "它的 Replica 产品把录下的真实行驶日志变成可控的 4D 测试环境，这正是“以真实为锚”的生成情境所需要的从真实到仿真的一步。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
    "id": "chuhan-zhang",
    "links": {},
    "connected_to": [
@@ -10662,7 +11035,7 @@
    "based": "Shanghai, CN",
    "based_zh": "中国上海",
    "discovered_via": "seed",
-   "work_count": 5
+   "work_count": 6
   },
   {
    "id": "ruijie-zhu",
@@ -10735,14 +11108,14 @@
    "name": "Volinga",
    "kind": "company",
    "role": "Gaussian splatting tools for virtual production",
-   "bio": "Spanish company spun out of the Arquimea Research Center; it launched an Unreal Engine NeRF plugin in January 2023, moved to Gaussian splats later that year and sells a training suite plus an Unreal renderer.",
+   "bio": "Spanish company spun out of the Arquimea Research Center; it launched an Unreal Engine NeRF plugin in January 2023, moved to Gaussian splats later that year and sold a training suite plus an Unreal renderer. In November 2026 it announced that licence sales end on 2026-12-01 as its technology moves into Arquimea AI, the group's division for autonomous systems.",
    "why": "Brings captured static and moving splats into the engine and LED-volume pipelines where scenes are authored.",
    "disciplines": [
     "graphics",
     "media-art"
    ],
    "role_zh": "面向虚拟制片的高斯泼溅工具公司",
-   "bio_zh": "从 Arquimea 研究中心分拆出来的西班牙公司，2023 年 1 月推出 Unreal Engine 的 NeRF 插件，同年转向高斯泼溅，现销售训练套件与 Unreal 渲染器。",
+   "bio_zh": "从 Arquimea 研究中心分拆出来的西班牙公司，2023 年 1 月推出 Unreal Engine 的 NeRF 插件，同年转向高斯泼溅，此前销售训练套件与 Unreal 渲染器。2026 年 11 月，公司宣布许可证销售将于 2026-12-01 终止，技术并入集团旗下面向自主系统的 Arquimea AI。",
    "why_zh": "把捕捉得到的静态与动态泼溅带进引擎和 LED 虚拟制片流程，也就是场景被创作的地方。",
    "based": "Canary Islands, ES",
    "based_zh": "西班牙加那利群岛",
@@ -13196,6 +13569,111 @@
    "work_count": 1
   },
   {
+   "id": "black-forest-labs",
+   "links": {
+    "site": "https://bfl.ai",
+    "x": "https://x.com/bfl_ai",
+    "youtube": "https://www.youtube.com/@blackforestlabs-ai",
+    "github": "https://github.com/black-forest-labs",
+    "huggingface": "https://huggingface.co/black-forest-labs"
+   },
+   "connected_to": [
+    "fal"
+   ],
+   "name": "Black Forest Labs",
+   "kind": "company",
+   "role": "Generative media lab, maker of the FLUX models",
+   "based": "Freiburg, Germany",
+   "bio": "Black Forest Labs was founded in 2024 by Robin Rombach, Andreas Blattmann and Patrick Esser, researchers behind Stable Diffusion; it makes the FLUX image models and, since 2026, FLUX 3, one model family for image, video, audio and robot actions.",
+   "why": "FLUX 3 Video brings a lab known for open image models into audio-video generation, with 20-second clips through a versioned API and an open-weight variant announced.",
+   "disciplines": [
+    "ml"
+   ],
+   "role_zh": "生成式媒体实验室，FLUX 系列模型的开发者",
+   "based_zh": "德国弗莱堡",
+   "bio_zh": "Black Forest Labs 由 Stable Diffusion 背后的研究者 Robin Rombach、Andreas Blattmann 和 Patrick Esser 于 2024 年创立，开发 FLUX 图像模型；2026 年起推出 FLUX 3，用同一个模型家族覆盖图像、视频、音频和机器人动作。",
+   "why_zh": "FLUX 3 Video 让这家以开源图像模型闻名的实验室进入音视频生成：通过带版本号的 API 提供 20 秒片段，并已预告开源权重版本。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "gene-chou",
+   "links": {
+    "site": "https://genechou.com/",
+    "github": "https://github.com/apple-aiml-research/ml-fastframes"
+   },
+   "connected_to": [
+    "apple"
+   ],
+   "name": "Gene Chou",
+   "kind": "person",
+   "role": "PhD researcher, Cornell University (work done at Apple)",
+   "based": "United States",
+   "bio": "Gene Chou is a Cornell University PhD researcher and first author of FastFrames (2026), written at Apple with Guandao Yang, Lars Mescheder, Stephan Richter and Vladlen Koltun.",
+   "why": "FastFrames shows where the latency of streaming video models really goes, and removes enough of it for an open model to answer each input in under 50 ms.",
+   "disciplines": [
+    "ml",
+    "graphics"
+   ],
+   "role_zh": "康奈尔大学博士研究者（工作完成于 Apple）",
+   "based_zh": "美国",
+   "bio_zh": "Gene Chou 是康奈尔大学的博士研究者，FastFrames（2026）的第一作者；该工作在 Apple 完成，合作者包括 Guandao Yang、Lars Mescheder、Stephan Richter 和 Vladlen Koltun。",
+   "why_zh": "FastFrames 查清了流式视频模型的延迟究竟花在哪里，并把它削减到开源模型能在 50 毫秒内回应每次输入的程度。",
+   "discovered_via": "apple",
+   "work_count": 1
+  },
+  {
+   "id": "yanke-song",
+   "links": {
+    "site": "https://yankeesong.github.io/"
+   },
+   "connected_to": [
+    "roblox",
+    "xun-huang"
+   ],
+   "name": "Yanke Song",
+   "kind": "person",
+   "role": "Researcher, Roblox",
+   "based": "San Mateo, USA",
+   "bio": "Yanke Song is a researcher at Roblox and first author of Back to Pixels (PixVid, 2026), written with Xun Huang's group.",
+   "why": "PixVid removes the video VAE from a pretrained video model, so each frame can be conditioned and answered on its own, a requirement for interactive generation.",
+   "disciplines": [
+    "ml"
+   ],
+   "role_zh": "Roblox 研究者",
+   "based_zh": "美国圣马特奥",
+   "bio_zh": "Yanke Song 是 Roblox 的研究者，与 Xun Huang 团队合作完成的 Back to Pixels（PixVid，2026）的第一作者。",
+   "why_zh": "PixVid 去掉了预训练视频模型中的视频 VAE，让每一帧都能单独接受条件并单独输出，这是交互式生成的前提。",
+   "discovered_via": "xun-huang",
+   "work_count": 1
+  },
+  {
+   "id": "yifan-wang-hkust",
+   "links": {
+    "site": "https://wyf0824.github.io/decoupage/",
+    "github": "https://github.com/wyf0824"
+   },
+   "connected_to": [
+    "ant-group"
+   ],
+   "name": "Yifan Wang",
+   "kind": "person",
+   "role": "Researcher, HKUST (with Ant Group)",
+   "based": "Hong Kong, China",
+   "bio": "Yifan Wang is a researcher at The Hong Kong University of Science and Technology and Ant Group, and first author of Découpage (2026) with Qifeng Chen and Yujun Shen.",
+   "why": "Découpage lets a screenplay set picture cuts and dialogue timing separately, so a generated scene can show the listener while the speaker is heard.",
+   "disciplines": [
+    "ml",
+    "graphics"
+   ],
+   "role_zh": "香港科技大学研究者（与蚂蚁集团合作）",
+   "based_zh": "中国香港",
+   "bio_zh": "Yifan Wang 是香港科技大学与蚂蚁集团的研究者，与陈启峰、沈宇军合作完成的 Découpage（2026）的第一作者。",
+   "why_zh": "Découpage 让剧本分别设定画面剪辑点和对白时间，生成的场景因此可以在听到说话人声音的同时拍到倾听者。",
+   "discovered_via": "ant-group",
+   "work_count": 1
+  },
+  {
    "id": "minimax",
    "links": {
     "site": "https://www.minimax.io",
@@ -13263,7 +13741,7 @@
    "why_zh": "较早为普通创作者而非影视公司设计视频生成的例子。",
    "based_zh": "美国帕洛阿尔托",
    "discovered_via": "seed",
-   "work_count": 3
+   "work_count": 4
   },
   {
    "id": "midjourney",
@@ -14377,7 +14855,7 @@
    "why_zh": "推动可玩的实时世界模型降低服务成本。",
    "based_zh": "中国",
    "discovered_via": "seed",
-   "work_count": 1
+   "work_count": 2
   },
   {
    "id": "yang-zhou-youku",
@@ -14592,7 +15070,7 @@
    "why_zh": "其“Yan 团队”展示了 1080p、60 fps 的游戏模拟，以及可用文字编辑的世界。",
    "based_zh": "中国深圳",
    "discovered_via": "tencent-hunyuan",
-   "work_count": 3
+   "work_count": 4
   },
   {
    "id": "pixverse",
@@ -16037,6 +16515,1184 @@
    ]
   },
   {
+   "id": "asu-nem--open4dgs",
+   "creator_ids": [
+    "asu-nem"
+   ],
+   "title": "Open4DGS",
+   "year": 2026,
+   "date": "2026-11",
+   "field": "spatial-4d",
+   "sub": "volumetric",
+   "modalities": [
+    "dynamic-4d",
+    "splats"
+   ],
+   "inputs": [
+    "multi-view",
+    "video"
+   ],
+   "timing": "offline",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "authoring",
+    "perceptual-realism"
+   ],
+   "kind": "open-source",
+   "description": "An open-source pipeline from Arizona State University's Narrative and Emerging Media program, with code written by Contrast Media Labs, that turns footage from an array of ordinary cameras such as GoPros or Sony action cameras into 4D Gaussian-splat video of human performance, viewable from any angle at 60 fps. It needs no genlocked, global-shutter rig: the software estimates each camera's timing offset and rolling-shutter readout itself.",
+   "description_zh": "亚利桑那州立大学叙事与新兴媒体项目发布的开源流程，代码由 Contrast Media Labs 编写：用 GoPro、Sony 运动相机等普通相机阵列拍摄的素材，可以生成真人表演的 4D 高斯泼溅视频，以 60 fps 从任意角度观看。它不需要硬件同步、全局快门的专业阵列，各相机的时间偏移和卷帘快门读出时间都由软件自行估计。",
+   "idea_en": "Moves volumetric capture of real people from proprietary stages to a rack of consumer cameras and free code, so a small lab can record its own actors as 4D assets.",
+   "idea_zh": "把真人体积捕捉从封闭的专业影棚搬到一排消费级相机加免费代码上，小型实验室也能把自己的演员录成 4D 资产。",
+   "method": "Seven stages: frame extraction and timecode alignment, COLMAP calibration, foreground matting, a solver that estimates sub-frame offsets and rolling-shutter readout from epipolar flow between camera pairs, point matching across cameras and time, then training of a dynamic Gaussian model (based on TRiGS) with extra keyframes for fast motion and temporal chunks for long takes; it exports a timeline file plus per-frame PLY for Blender, Unreal Engine and WebGL viewers.",
+   "method_zh": "共七个阶段：抽帧并按时间码对齐、COLMAP 标定、前景抠像、根据相机对之间的对极光流估计亚帧时间偏移与卷帘快门读出时间的求解器、跨相机与跨时间的点匹配，最后训练动态高斯模型（基于 TRiGS），对快速运动加密关键帧，对长镜头分时间段处理；导出时间轴文件和逐帧 PLY，供 Blender、Unreal Engine 和 WebGL 查看器使用。",
+   "specs": "60 fps free-viewpoint playback · no hardware genlock · MIT (core) and AGPL-3.0 (training) · tested on Ubuntu 24.04 with an RTX 3090",
+   "keywords": [
+    "4D Gaussian splatting",
+    "volumetric video",
+    "multi-camera sync",
+    "rolling shutter",
+    "Nonny de la Peña",
+    "open source"
+   ],
+   "video": {
+    "url": "https://open4dgs.asunemlabs.com/static/videos/banner_video.mp4",
+    "platform": "mp4",
+    "id": "https://open4dgs.asunemlabs.com/static/videos/banner_video.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "images": [
+    "https://open4dgs.asunemlabs.com/static/images/hero-poster.jpg"
+   ],
+   "source_url": "https://open4dgs.asunemlabs.com/",
+   "code_url": "https://github.com/ASU-NEM-Labs/open4dgs-core",
+   "collections": [
+    "trend-4d-media",
+    "trend-explicit-3d"
+   ],
+   "paper": {},
+   "also": [],
+   "title_zh": "Open4DGS：开源 4D 高斯泼溅体积视频流程",
+   "disciplines": [
+    "graphics",
+    "media-art"
+   ]
+  },
+  {
+   "id": "koichi-toida--immersive-video-effects-persist",
+   "creator_ids": [
+    "koichi-toida"
+   ],
+   "title": "Immersive Video Effects Persist Beyond Exposure: From Psychological Closeness to Self-Initiated Behaviour in a Two-Week Comparison with 2D Video",
+   "year": 2026,
+   "date": "2026-11-22",
+   "field": "behavioral",
+   "sub": "social-psych",
+   "modalities": [
+    "immersive-video"
+   ],
+   "inputs": [],
+   "timing": "scripted",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "perceptual-realism",
+    "behavioral-plausibility"
+   ],
+   "kind": "study",
+   "description": "84 participants watched either a live-action stereoscopic 180° video or a 2D video and were followed for two weeks. Psychological closeness to the people in the video stayed higher in the immersive group for up to 7 days and was still above baseline at 14 days; among participants who completed both follow-ups, 45.9% of the immersive group met the authors' criterion for early self-initiated engagement, against 13.2% of the 2D group.",
+   "description_zh": "84 名参与者观看实拍的立体 180° 视频或 2D 视频，并被跟踪两周。沉浸组对视频中人物的心理亲近感在长达 7 天内都高于 2D 组，到第 14 天仍高于基线；在完成两次随访的参与者中，沉浸组有 45.9% 达到作者设定的“早期自发参与”标准，2D 组为 13.2%。",
+   "idea_en": "The effect of an immersive encounter can outlast the headset by days and show up in what people then choose to do, so studies of generated situations should schedule follow-ups.",
+   "idea_zh": "一次沉浸式相遇的效果可以在摘下头显后持续数天，并体现在人们随后选择去做的事情上；因此对生成情境的研究应当安排随访。",
+   "method": "Between-groups comparison (immersive video vs 2D video, N = 84) with psychological measures before and immediately after viewing and at about 3, 7 and 14 days, plus self-reported self-initiated behavior during follow-up. Preprint, not yet peer reviewed.",
+   "method_zh": "组间比较（沉浸式视频与 2D 视频，N = 84），在观看前、观看后即刻以及约 3、7、14 天时测量心理指标，并在随访期间收集自我报告的自发行为。预印本，尚未经同行评议。",
+   "specs": "N = 84 · follow-ups at about 3, 7 and 14 days · 45.9% vs 13.2%",
+   "keywords": [
+    "immersive video",
+    "stereoscopic 180°",
+    "psychological closeness",
+    "presence",
+    "longitudinal follow-up",
+    "preprint"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.29647",
+    "doi": "",
+    "arxiv": "2611.29647",
+    "venue": "arXiv preprint, 2026",
+    "title": "Immersive Video Effects Persist Beyond Exposure: From Psychological Closeness to Self-Initiated Behaviour in a Two-Week Comparison with 2D Video"
+   },
+   "source_url": "https://arxiv.org/abs/2611.29647",
+   "video": {},
+   "images": [],
+   "also": [],
+   "title_zh": "沉浸式视频的效果在观看后依然持续：与 2D 视频的两周比较，从心理亲近感到自发行为",
+   "disciplines": [
+    "behavioral",
+    "hci"
+   ]
+  },
+  {
+   "id": "kyutai--aura",
+   "creator_ids": [
+    "kyutai"
+   ],
+   "title": "AURA: AUdio-dRiven streaming Avatar",
+   "year": 2026,
+   "date": "2026-11-20",
+   "field": "avatars",
+   "sub": "portrait",
+   "modalities": [
+    "avatar",
+    "flat-video"
+   ],
+   "inputs": [
+    "image",
+    "speech"
+   ],
+   "timing": "real-time",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "responsiveness",
+    "perceptual-realism",
+    "control"
+   ],
+   "kind": "model",
+   "description": "AURA turns one portrait image and a live speech stream into a talking-head video chunk by chunk, needing only the audio of the current chunk rather than seconds of look-ahead. Kyutai released it on 2026-11-20 with code, the weights of both sizes (non-commercial licences) and a 30K-video synthetic dataset; AURA 1.3B streams 576p in real time on one H100, and a public demo pairs it with Kyutai's cascaded voice system Unmute so that visitors can talk to the face.",
+   "description_zh": "AURA 把一张人像和实时语音流逐块变成说话人像视频，只需要当前这一块的音频，不必预先看到几秒之后的语音。Kyutai 于 2026-11-20 发布，同时公开代码、两个规模的权重（非商用许可）和一个 3 万条视频的合成数据集；AURA 1.3B 在单张 H100 上实时输出 576p，公开演示把它与 Kyutai 的级联语音系统 Unmute 接在一起，访客可以直接与这张脸对话。",
+   "idea_en": "A streaming face that a lab can download and pin: any voice agent's audio can be given a talking head on one GPU, with constant memory however long the conversation runs.",
+   "idea_zh": "一张实验室可以下载并锁定版本的流式人脸：任何语音智能体的音频都能在单张 GPU 上配上说话的头像，对话再长，内存占用也保持不变。",
+   "method": "Four-step causal students distilled from 50-step bidirectional speech-to-video teachers built on Wan 2.1 (1.3B) and TalkVerse / Wan 2.2 (5B): the student is first trained to match the teacher's trajectories under a chunk-wise causal attention mask, then refined with Distribution Matching Distillation; a rolling KV cache keeps the first chunk as an identity anchor plus the most recent chunk.",
+   "method_zh": "从 50 步的双向语音生视频教师模型蒸馏出 4 步的因果学生模型，教师分别基于 Wan 2.1（1.3B）和 TalkVerse / Wan 2.2（5B）：先在按块的因果注意力掩码下让学生匹配教师的去噪轨迹，再用分布匹配蒸馏（DMD）精修；滚动 KV 缓存只保留第一块作为身份锚点和最近的一块。",
+   "specs": "AURA 1.3B: 576p · 16 fps playback · 20.7 fps on 1× H100 (23× its teacher) · CC BY-NC 4.0 | AURA 5B: 720p · 25 fps playback · 9.7 fps on 1× H100 · Snap non-commercial licence",
+   "keywords": [
+    "streaming avatar",
+    "talking head",
+    "causal distillation",
+    "DMD",
+    "KV cache",
+    "open weights",
+    "Unmute"
+   ],
+   "video": {
+    "url": "https://github.com/user-attachments/assets/de813f1c-0836-4c17-9851-096e8dfcbdd9",
+    "platform": "mp4",
+    "id": "https://github.com/user-attachments/assets/de813f1c-0836-4c17-9851-096e8dfcbdd9",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "images": [
+    "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/kyutai/AURA-1.3B.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.26540",
+    "arxiv": "2611.26540",
+    "venue": "BMVC 2026",
+    "title": "AURA: AUdio-dRiven streaming Avatar"
+   },
+   "source_url": "https://kyutai.org/blog/2026-11-20-aura/",
+   "code_url": "https://github.com/kyutai-labs/aura",
+   "collections": [
+    "trend-realtime",
+    "trend-open-weights"
+   ],
+   "also": [],
+   "title_zh": "AURA：音频驱动的流式数字人",
+   "disciplines": [
+    "ml",
+    "speech"
+   ]
+  },
+  {
+   "id": "seedleap--zing-1-0",
+   "creator_ids": [
+    "seedleap"
+   ],
+   "title": "Zing-1.0",
+   "year": 2026,
+   "date": "2026-11-20",
+   "field": "world-models",
+   "sub": "game",
+   "modalities": [
+    "frame-stream"
+   ],
+   "inputs": [
+    "action",
+    "text",
+    "spec"
+   ],
+   "timing": "real-time",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "control",
+    "persistence",
+    "authoring"
+   ],
+   "kind": "research",
+   "description": "Seedleap.ai's second world system, described in a technical report and a demo site: a coding agent writes a small executable game (rules, goals, physics, scoring) with the WorldKit engine, the engine resolves each player input and outputs a plain proxy video, and a streaming video model paints the player's view from that proxy, a text prompt and reference images. The site shows timed challenges with win and loss conditions and several players sharing one world, each with their own view; no weights or public demo had been released as of November 2026.",
+   "description_zh": "涌跃智能（Seedleap.ai）的第二代世界系统，以技术报告和演示网站的形式发布：编程智能体用 WorldKit 引擎写出一个可执行的小游戏（规则、目标、物理与计分），引擎负责结算玩家的每一次输入并输出朴素的代理画面，流式视频模型再依据代理画面、文字提示和参考图画出玩家看到的画面。网站展示了有时限、有胜负的挑战，以及多名玩家各自以自己的视角进入同一个世界；截至 2026 年 11 月，尚未发布权重或公开试玩。",
+   "idea_en": "Rules, scores and where things are live in ordinary code, so outcomes are exact and repeatable, and the video model only decides how the world looks; the developers note that the picture can still drift locally from the engine's geometry over long sessions.",
+   "idea_zh": "规则、得分和物体的位置都写在普通代码里，因此结果精确且可复现，视频模型只决定世界看起来的样子；开发者也指出，长时间运行后，画面仍可能在局部偏离引擎中的几何。",
+   "method": "Controllable Rendering: WorldKit gives coding agents authoring tools and reusable character, camera and control components for building executable proxy worlds; the renderer adapts MiniMax-H3 to block-causal autoregressive generation with incremental decoding and is distilled to a few denoising steps per block; an interaction runtime routes player actions to the engine and accepts prompt and reference changes during play.",
+   "method_zh": "提出“可控渲染”：WorldKit 为编程智能体提供创作工具以及可复用的角色、镜头与控制组件，用来搭建可执行的代理世界；渲染器把 MiniMax-H3 改造为块因果自回归生成并增量解码，再蒸馏到每块只需几步去噪；交互运行时把玩家操作送入引擎，并支持在游玩过程中更换提示词和参考图。",
+   "specs": "832×480 · 23.82 fps steady state · DiT on one H200, encoding and decoding on one H100 each · StreamEval 57.86 (instruction editing) / 54.06 (reference editing) (developer-reported)",
+   "keywords": [
+    "world model",
+    "game engine",
+    "coding agent",
+    "WorldKit",
+    "controllable rendering",
+    "proxy video",
+    "multiplayer",
+    "MiniMax-H3",
+    "real-time"
+   ],
+   "video": {
+    "url": "https://zing-cdn.loopit.me/media/snow-dragon.mp4",
+    "platform": "mp4",
+    "id": "https://zing-cdn.loopit.me/media/snow-dragon.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "images": [
+    "https://zing-cdn.loopit.me/media/snow-dragon.jpg",
+    "https://zing-cdn.loopit.me/media/louvre.jpg"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.27336",
+    "arxiv": "2611.27336",
+    "venue": "arXiv 2026",
+    "title": "Zing-1.0: A Playable World System Built on Controllable Rendering"
+   },
+   "source_url": "https://zing.loopit.me/",
+   "collections": [
+    "trend-world-simulators",
+    "trend-realtime"
+   ],
+   "also": [],
+   "disciplines": [
+    "games",
+    "ml"
+   ]
+  },
+  {
+   "id": "apple--depth-pro-2",
+   "creator_ids": [
+    "apple"
+   ],
+   "title": "Depth Pro 2",
+   "year": 2026,
+   "date": "2026-11-19",
+   "field": "worlds-3d",
+   "sub": "image-to-scene",
+   "also": [
+    "spatial-4d"
+   ],
+   "modalities": [
+    "image"
+   ],
+   "inputs": [
+    "image",
+    "video"
+   ],
+   "timing": "offline",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "perceptual-realism",
+    "responsiveness"
+   ],
+   "kind": "model",
+   "description": "Apple's second monocular depth model estimates the distance of every pixel in metres for photos, whole videos or a live camera feed at the input's full resolution, with depth that stays sharp at object edges and steady from frame to frame. Inference code and four model sizes were released in November 2026; the weights are licensed for non-commercial research only, and Core ML exports and a Mac live-camera demo are included.",
+   "description_zh": "Apple 的第二代单目深度模型：对照片、整段视频或实时摄像头画面，在输入的原始分辨率下估计每个像素以米为单位的距离，物体边缘保持锐利，帧与帧之间保持稳定。推理代码和四种规模的模型于 2026 年 11 月发布；权重仅许可用于非商业研究，并附带 Core ML 导出版本和 Mac 实时摄像头演示。",
+   "idea_en": "Metric depth that no longer flickers on video makes ordinary footage usable as geometry: the first step from a clip, not just a photo, to a spatial scene.",
+   "idea_zh": "视频上不再闪烁的真实尺度深度，让普通影像可以直接当作几何来用：从一段视频（而不只是一张照片）走向空间场景的第一步。",
+   "method": "A multi-view transformer ingests one or several frames, alternating attention within each frame and across frames after its first third, and a DPT decoder predicts an inverse depth map per frame; video is processed in overlapping 16-frame clips, or frame by frame from the preceding 15 frames for live use. Apple reports better boundary sharpness, temporal consistency and metric accuracy than prior single-frame and multi-frame methods.",
+   "method_zh": "多视图 Transformer 同时接收一帧或多帧，在前三分之一的层之后交替进行帧内与跨帧注意力，再由 DPT 解码器为每帧预测逆深度图；视频按相互重叠的 16 帧片段处理，实时场景下则根据此前 15 帧逐帧预测。Apple 报告称，它在边界锐度、时间一致性和度量精度上均优于此前的单帧与多帧方法。",
+   "specs": "4 sizes: S 24M · B 97M · L 334M · H+ 872M parameters · native-resolution input (2K–4K demos) · 16-frame clips, 4-frame overlap",
+   "keywords": [
+    "monocular depth",
+    "metric depth",
+    "video depth",
+    "temporal consistency",
+    "Core ML",
+    "Apple"
+   ],
+   "video": {
+    "url": "https://apple-aiml-research.github.io/ml-depth-pro-2/assets/videos/hero/monkeys/wipe_720.mp4",
+    "platform": "mp4",
+    "id": "https://apple-aiml-research.github.io/ml-depth-pro-2/assets/videos/hero/monkeys/wipe_720.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "images": [
+    "https://apple-aiml-research.github.io/ml-depth-pro-2/assets/preview.jpg"
+   ],
+   "paper": {
+    "title": "Depth Pro 2: Sharp and Temporally Consistent Metric Monocular Depth",
+    "venue": "arXiv 2026",
+    "arxiv": "2611.26603",
+    "url": "https://arxiv.org/abs/2611.26603"
+   },
+   "source_url": "https://apple-aiml-research.github.io/ml-depth-pro-2/",
+   "code_url": "https://github.com/apple-aiml-research/ml-depth-pro-2",
+   "collections": [
+    "trend-open-weights"
+   ],
+   "disciplines": [
+    "graphics",
+    "hci"
+   ]
+  },
+  {
+   "id": "snap--easy-lens-cli",
+   "creator_ids": [
+    "snap"
+   ],
+   "title": "Easy Lens CLI",
+   "year": 2026,
+   "date": "2026-11-18",
+   "field": "genxr",
+   "sub": "platform",
+   "also": [
+    "agents"
+   ],
+   "modalities": [
+    "scene-3d",
+    "image"
+   ],
+   "inputs": [
+    "text",
+    "spec"
+   ],
+   "timing": "turn-based",
+   "access": [
+    "product"
+   ],
+   "lenses": [
+    "authoring"
+   ],
+   "kind": "platform",
+   "description": "A command-line tool that lets AI coding assistants such as Claude Code, Codex and Cursor build Snapchat Lenses from a plain-language description: the assistant pulls from more than 100 AR building blocks and more than 50 AI asset generators, renders preview videos, sends the Lens to a phone for testing and publishes it. Snap released it on 2026-11-18, free with a Snapchat account, for Mac, Windows and Linux.",
+   "description_zh": "一款命令行工具，让 Claude Code、Codex、Cursor 等 AI 编程助手根据自然语言描述制作 Snapchat Lens：助手可调用 100 多个 AR 构件和 50 多个 AI 资产生成器，渲染预览视频，把 Lens 发送到手机上测试并发布。Snap 于 2026-11-18 发布该工具，凭 Snapchat 账号免费使用，支持 Mac、Windows 与 Linux。",
+   "idea_en": "AR authoring becomes a task you hand to a general coding agent: the platform supplies building blocks, generators and a test loop instead of an editor.",
+   "idea_zh": "AR 创作变成一项可以交给通用编程智能体的任务：平台提供的不再是编辑器，而是构件、生成器和测试回路。",
+   "method": "A CLI exposes Snap's Easy Lens prompt-to-Lens pipeline to third-party coding agents, which assemble AR building blocks, call asset generators, fix build errors and publish through the same content checks and Lens review as other Easy Lens output.",
+   "method_zh": "通过命令行把 Snap 的 Easy Lens“提示生成 Lens”流程开放给第三方编程智能体，由它们组装 AR 构件、调用资产生成器、修复构建错误，并经过与其他 Easy Lens 作品相同的内容检查和 Lens 审核后发布。",
+   "specs": "100+ AR building blocks · 50+ AI asset generators · Mac / Windows / Linux",
+   "keywords": [
+    "Snapchat Lenses",
+    "coding agents",
+    "AR authoring",
+    "Easy Lens",
+    "Web Lens",
+    "Lens+"
+   ],
+   "video": {
+    "url": "https://videos.ctfassets.net/o1znirz7lzo4/7AVLxfbROdtlHHI09r4HBL/31efdc2d59360f6d923d8aa5285b054a/Easy_Lens_CLI_Announcement.mp4",
+    "platform": "mp4",
+    "id": "https://videos.ctfassets.net/o1znirz7lzo4/7AVLxfbROdtlHHI09r4HBL/31efdc2d59360f6d923d8aa5285b054a/Easy_Lens_CLI_Announcement.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "images": [
+    "https://images.ctfassets.net/o1znirz7lzo4/fphr3p0s1POyuUGDk6PWK/d5246d980be77d99793155193b4d08d7/Easy_Lens_CLI_16x9.jpg"
+   ],
+   "source_url": "https://newsroom.snap.com/introducing-easy-lens-cli",
+   "api_url": "https://easylens.snapchat.com/cli",
+   "paper": {},
+   "disciplines": [
+    "hci",
+    "ml"
+   ]
+  },
+  {
+   "id": "pika--pika-enact",
+   "creator_ids": [
+    "pika"
+   ],
+   "title": "Pika Enact",
+   "year": 2026,
+   "date": "2026-11-18",
+   "field": "video",
+   "sub": "realtime",
+   "also": [
+    "agents",
+    "avatars"
+   ],
+   "modalities": [
+    "frame-stream",
+    "speech",
+    "audio"
+   ],
+   "inputs": [
+    "speech",
+    "sketch",
+    "camera"
+   ],
+   "timing": "real-time",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "reactivity",
+    "co-creation",
+    "responsiveness"
+   ],
+   "kind": "research",
+   "description": "Pika Enact is a research preview of a live-streaming version of Pika H3 Flex that generates video and sound in sub-second chunks while a person directs the scene: dragging actors or objects to new positions with the mouse as the video plays, typing or speaking notes to the characters, who answer in character and remember the notes, and steering the camera through a running scene. Calling \"Action\" turns a rehearsal into one continuous take; Pika says it is not available to consumers as of November 2026.",
+   "description_zh": "Pika Enact 是 Pika H3 Flex 实时流式版本的研究预览：它以不到一秒的片段持续生成画面和声音，人可以同时“导戏”——在视频播放时用鼠标把演员或物体拖到新位置，用文字或语音给角色提意见（角色会以角色身份回应并记住这些意见），还能在场景进行中操控镜头。喊一声“Action”，排练内容就会重新拍成一条连贯的镜头。Pika 表示，截至 2026 年 11 月它尚未向普通用户开放。",
+   "idea_en": "A generated scene becomes something you rehearse with rather than prompt: the characters hear a spoken note, reply, and replay the beat while the picture keeps running, which is close to the loop a role-play trainer or an experimenter needs.",
+   "idea_zh": "生成的场景不再是“写提示再等结果”，而是可以一起排练的对象：角色听到口头意见后会回应，并在画面不中断的情况下重演这一段，这已接近角色扮演训练或实验操控所需要的循环。",
+   "method": "Few-step causal audio-video students distilled from Pika H3 Flex with self-forcing distribution matching distillation and a sliding key-value cache; mouse states and a grab heatmap condition live staging (trained on synthetic drag pairs), a script language model turns notes into structured beats for acting, and a 3D motion proxy from Blender guides camera control.",
+   "method_zh": "用自强制（self-forcing）分布匹配蒸馏把 Pika H3 Flex 蒸馏成少步因果音视频模型，并配合滑动键值缓存；实时走位以鼠标状态和抓取热力图为条件（用合成的拖拽数据对训练），表演部分由脚本语言模型把导演意见转成结构化的“节拍”，镜头控制则由来自 Blender 的三维运动代理引导。",
+   "specs": "0.7 s chunks (0.17 s low-latency) · staging responds in < 0.4 s on H100 · generation 1.5–1.8× faster than playback · camera mode 640×480 @ 24 fps on 8× B300 (developer-reported)",
+   "keywords": [
+    "interactive video",
+    "live direction",
+    "real-time audio-video",
+    "Pika H3 Flex",
+    "self-forcing",
+    "drag control",
+    "camera control",
+    "agentic characters",
+    "research preview"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=wPANJO-EaCw",
+    "platform": "youtube",
+    "id": "wPANJO-EaCw",
+    "thumbnail": "https://i.ytimg.com/vi/wPANJO-EaCw/maxresdefault.jpg",
+    "embeddable": true
+   },
+   "images": [
+    "https://cdn.pika.art/v2/creation/cms/notion/3d4def814b639f561d66a26a482e3b70.webp"
+   ],
+   "source_url": "https://pika.art/blog/pika-enact",
+   "collections": [
+    "trend-realtime",
+    "trend-agents-in-worlds"
+   ],
+   "paper": {},
+   "disciplines": [
+    "media-art",
+    "ml"
+   ]
+  },
+  {
+   "id": "google-deepmind--project-genie-genie-4",
+   "creator_ids": [
+    "google-deepmind",
+    "google"
+   ],
+   "title": "Project Genie with Genie 4, the Project Genie agent and a community gallery",
+   "year": 2026,
+   "date": "2026-11-18",
+   "field": "world-models",
+   "sub": "general",
+   "also": [
+    "agents"
+   ],
+   "modalities": [
+    "frame-stream",
+    "audio"
+   ],
+   "inputs": [
+    "text",
+    "image",
+    "action"
+   ],
+   "timing": "real-time",
+   "access": [
+    "product",
+    "preview"
+   ],
+   "lenses": [
+    "authoring",
+    "co-creation",
+    "reactivity"
+   ],
+   "kind": "product",
+   "description": "The November 2026 update of Google's Project Genie web app, rolling out to eligible Google AI Ultra subscribers: Genie 4 joins the model picker, so a person can type a prompt while walking through a world to change the weather, drop in a character or redirect the action, with generated sound and dialogue; a Project Genie agent builds a world's look and background score from a conversation; and a gallery lets people publish, explore and remix worlds. Genie 3 stays available with runs of up to 3 minutes, 360° panorama seeding and chained worlds; Google AI Pro members can join a waitlist.",
+   "description_zh": "Google 的 Project Genie 网页应用在 2026 年 11 月的更新，面向符合条件的 Google AI Ultra 订阅用户逐步开放：模型选择器里加入了 Genie 4，人可以一边在世界中行走一边输入提示词，改变天气、放进一个角色或让情节转向，并带有生成的声音与对白；新的 Project Genie 智能体通过对话为世界搭建视觉风格和背景配乐；新增的社区画廊让人发布、探索并改编彼此的世界。Genie 3 仍可选用，单次体验最长 3 分钟，可用 360° 全景图作为起点，并能把多个世界串联起来；Google AI Pro 会员可加入候补名单。",
+   "idea_en": "Authoring a generated world becomes a conversation, and the result can be published for others to enter and remix; Google still lists camera latency, intricate physical interactions, audio precision and long-term scene permanence as open problems.",
+   "idea_zh": "创作一个生成的世界变成了一场对话，成品还能发布出来供他人进入和改编；不过 Google 仍把镜头延迟、复杂的物理交互、音频精度和场景的长期恒常性列为尚未解决的问题。",
+   "method": "The Project Genie agent orchestrates Google's multimodal models to produce a world's opening visuals and a background score, Genie 4 or Genie 3 then generates the world in real time from movement and typed prompts, and a Gemini model can watch the session, offer suggestion chips for where to go next or trigger in-world events; all video and audio carry SynthID watermarks.",
+   "method_zh": "Project Genie 智能体调度 Google 的多模态模型，生成世界的开场画面和背景配乐；随后由 Genie 4 或 Genie 3 根据移动操作和输入的提示词实时生成世界；Gemini 模型可以在一旁观察体验过程，给出下一步去向的建议，或自动触发世界中的事件；所有视频与音频都带有 SynthID 水印。",
+   "specs": "Genie 3 runs up to 3 min per generation (up from 60 s) · 360° panorama grounding · world chaining · Google AI Ultra rollout, Google AI Pro waitlist (developer-reported)",
+   "keywords": [
+    "world model",
+    "Project Genie",
+    "Genie 4",
+    "Genie 3",
+    "authoring agent",
+    "community gallery",
+    "remix",
+    "native audio",
+    "Google AI Ultra",
+    "SynthID"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=EDp4IoAUsXY",
+    "platform": "youtube",
+    "id": "EDp4IoAUsXY",
+    "thumbnail": "https://i.ytimg.com/vi/EDp4IoAUsXY/maxresdefault.jpg",
+    "embeddable": true
+   },
+   "images": [
+    "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/resized_ProjectGenie_Thumbnail_v02.width-1300.png"
+   ],
+   "source_url": "https://deepmind.google/blog/genie-4-is-now-available/",
+   "api_url": "https://labs.google/projectgenie",
+   "collections": [
+    "trend-world-simulators",
+    "trend-realtime",
+    "trend-native-audio"
+   ],
+   "paper": {},
+   "title_zh": "Project Genie：接入 Genie 4、Project Genie 智能体与社区画廊",
+   "disciplines": [
+    "graphics",
+    "ml"
+   ]
+  },
+  {
+   "id": "heygen--avatar-6",
+   "creator_ids": [
+    "heygen"
+   ],
+   "title": "Avatar 6",
+   "year": 2026,
+   "date": "2026-11-17",
+   "field": "avatars",
+   "sub": "portrait",
+   "modalities": [
+    "avatar",
+    "flat-video"
+   ],
+   "inputs": [
+    "image",
+    "speech",
+    "text"
+   ],
+   "timing": "offline",
+   "access": [
+    "product",
+    "api"
+   ],
+   "lenses": [
+    "perceptual-realism",
+    "behavioral-plausibility",
+    "authoring"
+   ],
+   "kind": "model",
+   "description": "Avatar 6 is HeyGen's audio-driven avatar model, released on 2026-11-17 as the successor to Avatar V: from one photo, and optionally a short recording of the person as an identity reference, it generates a talking video whose gestures follow the meaning of the script (pointing, counting, a hand on the heart) or a written motion prompt, at up to 2K and with no fixed length limit. It can put two speakers in one frame and regenerate only the edited words of an existing recording; it runs in the HeyGen app and on the API in a Quality and a Turbo version.",
+   "description_zh": "Avatar 6 是 HeyGen 的音频驱动数字人模型，2026-11-17 发布，接替 Avatar V：只需一张照片（可再加一小段本人录像作为身份参考），就能生成说话视频，手势会跟随台词的含义（指向、数数、手放在胸口），也可以用文字动作提示来指定；分辨率最高 2K，时长没有固定上限。它还能让两位说话人同框对话，或只重新生成已有录像中被修改的词；可在 HeyGen 应用和 API 中使用，分为 Quality 和 Turbo 两个版本。",
+   "idea_en": "A pre-rendered person whose gestures can be scripted word by word, so a stimulus video of the same speaker can be varied in wording or body language while everything else stays fixed; HeyGen's own test still finds raters pick the real recording 57.8% of the time.",
+   "idea_zh": "预先生成的人物，手势可以逐词编排：同一位说话人的刺激视频可以只改措辞或肢体语言，其余保持不变；HeyGen 自己的测试中，评审仍有 57.8% 的时候能选出真实录像。",
+   "method": "HeyGen describes it as an audio-driven model that takes a reference photo or footage plus speech audio and an optional motion prompt; the public report gives evaluations rather than architecture: ratings on six criteria against nine commercial avatar products, side-by-side preference against Seedance 2.5, Wan 3.0 and Kling 4.0, and a real-versus-generated test in which raters picked Avatar 6 as the real clip 42.2% of the time (which HeyGen reports as 84.4% indistinguishable).",
+   "method_zh": "HeyGen 称它是音频驱动模型，输入参考照片或录像、语音音频和可选的动作提示；公开报告给出的是评测而不是架构：与九款商用数字人产品在六项指标上的评分，与 Seedance 2.5、Wan 3.0、Kling 4.0 的并排偏好比较，以及真假辨别测试——评审有 42.2% 的时候把 Avatar 6 选为真实片段（HeyGen 据此称“84.4% 无法区分”）。",
+   "specs": "2880×1620 native, export 1080p or 2K · 25–28 min continuous videos shown · overall rating 4.00 vs 3.68 for the next product · picked as real 42.2% side by side (all developer-reported)",
+   "keywords": [
+    "audio-driven",
+    "talking avatar",
+    "motion prompt",
+    "multi-speaker",
+    "talking video editing",
+    "consent check"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=8ZVeOsIFUPg",
+    "platform": "youtube",
+    "id": "8ZVeOsIFUPg",
+    "thumbnail": "https://i.ytimg.com/vi/8ZVeOsIFUPg/maxresdefault.jpg",
+    "embeddable": true
+   },
+   "images": [
+    "https://cdn.sanity.io/images/pdhqcmb1/production/2789b327ede1f3ba3e222d14a268b2289cd05296-3840x2160.png?fit=max&fm=png"
+   ],
+   "source_url": "https://www.heygen.com/research/avatar-6-model",
+   "api_url": "https://developers.heygen.com/docs/models/avatar-6",
+   "paper": {},
+   "also": [],
+   "disciplines": [
+    "graphics",
+    "ml"
+   ]
+  },
+  {
+   "id": "ant-group--code-world-model-2",
+   "creator_ids": [
+    "ant-group"
+   ],
+   "title": "Code World Model 2.0 (Invoker-Render)",
+   "year": 2026,
+   "date": "2026-11-17",
+   "field": "world-models",
+   "sub": "game",
+   "modalities": [
+    "frame-stream"
+   ],
+   "inputs": [
+    "video",
+    "image",
+    "text"
+   ],
+   "timing": "real-time",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "control",
+    "persistence",
+    "perceptual-realism"
+   ],
+   "kind": "model",
+   "description": "An open-weight streaming renderer from Ant Group's Inclusion AI with Westlake and Zhejiang universities: an upstream engine or program keeps the world state and emits a plain proxy video (wireframes, boxes, masks, skeletons or shaded geometry), and Invoker-Render turns it into finished video using one reference image for the look and a text prompt. The team shows a gamepad-driven racing session and one continuous 30-minute generation; weights and inference code were released in November 2026, and the default deployment uses eight GPUs.",
+   "description_zh": "蚂蚁集团 Inclusion AI 与西湖大学、浙江大学发布的开源权重流式渲染器：由上游的引擎或程序维护世界状态，输出朴素的代理视频（线框、方框、遮罩、骨架或带明暗的几何体），Invoker-Render 再依据一张决定外观的参考图和一段文字，把它渲染成成品视频。团队展示了用手柄驾驶的赛车体验和一段连续 30 分钟的生成；权重与推理代码已于 2026 年 11 月发布，默认部署需要八块 GPU。",
+   "idea_en": "A lab can now download the 'painter' half of an engine-plus-video-model world and drive it from its own simulator, with layout, motion and camera fixed by code; training code and data are not released.",
+   "idea_zh": "“引擎加视频模型”式世界中负责“作画”的那一半，实验室现在可以直接下载，并用自己的模拟器来驱动，布局、运动和镜头都由代码确定；训练代码与数据尚未公开。",
+   "method": "A bidirectional creation model and a causal four-step streaming model share one conditioning interface (structural proxy, appearance reference, text) on a MiniMax-H3 backbone, trained on about 200 hours of aligned multi-granularity data; Progressive Forcing first distils a causal predictor on real histories and then trains on the model's own continuous rollouts, and each chunk reads a fixed appearance anchor plus a bounded window of recent history.",
+   "method_zh": "双向的创作模型与因果的四步流式模型共用同一套条件接口（结构代理、外观参考、文字），以 MiniMax-H3 为骨干，在约 200 小时对齐的多粒度数据上训练；Progressive Forcing 先在真实历史上蒸馏出因果预测器，再转到模型自身的连续生成结果上训练；每个片段读取固定的外观锚点和一段有限长度的近期历史。",
+   "specs": "33.12B parameters · ~132.5 GB FP32 · 1344×768 first image, 24 fps proxy timeline · 4 steps per chunk · 8 GPUs by default · 30-min continuous rollout shown · Apache 2.0 and CC BY-NC 4.0 terms",
+   "keywords": [
+    "world model",
+    "generative renderer",
+    "visual proxy",
+    "open weights",
+    "streaming",
+    "Progressive Forcing",
+    "MiniMax-H3",
+    "SGLang",
+    "Ant Group"
+   ],
+   "video": {
+    "url": "https://www.inclusion-ai.org/CodeWorldModel/media/showcase-v1/clips/promo-grand-prix.mp4",
+    "platform": "mp4",
+    "id": "https://www.inclusion-ai.org/CodeWorldModel/media/showcase-v1/clips/promo-grand-prix.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "images": [
+    "https://raw.githubusercontent.com/inclusionAI/CodeWorldModel/master/assets/teaser.jpg"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.22925",
+    "arxiv": "2611.22925",
+    "venue": "arXiv 2026",
+    "title": "Code World Model 2.0: Towards Infinite Controllable Video Generation"
+   },
+   "source_url": "https://www.inclusion-ai.org/CodeWorldModel/",
+   "code_url": "https://github.com/inclusionAI/CodeWorldModel",
+   "collections": [
+    "trend-world-simulators",
+    "trend-open-weights",
+    "trend-china-open",
+    "trend-realtime"
+   ],
+   "also": [],
+   "disciplines": [
+    "ml",
+    "speech"
+   ]
+  },
+  {
+   "id": "gene-chou--fastframes",
+   "creator_ids": [
+    "gene-chou",
+    "apple"
+   ],
+   "title": "FastFrames",
+   "year": 2026,
+   "date": "2026-11-17",
+   "field": "video",
+   "sub": "realtime",
+   "also": [
+    "world-models"
+   ],
+   "modalities": [
+    "frame-stream"
+   ],
+   "inputs": [
+    "text",
+    "action"
+   ],
+   "timing": "real-time",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "responsiveness",
+    "reactivity"
+   ],
+   "kind": "model",
+   "description": "FastFrames is a pair of open autoregressive video diffusion models from Apple that generate 480p video frame by frame fast enough to respond to input: the 1.3B FastFrames-S takes 36 ms per frame on one B200 GPU and the 14B FastFrames-L 45 ms on eight. The release also applies the same optimizations to the LingBot world model, for a reported 16× speedup in keyboard-driven camera control; weights and code are public under Apple's research license.",
+   "description_zh": "FastFrames 是 Apple 开源的一对自回归视频扩散模型，能以足够快的速度逐帧生成 480p 视频，从而及时回应输入：13 亿参数的 FastFrames-S 在单张 B200 上每帧耗时 36 毫秒，140 亿参数的 FastFrames-L 在 8 张 B200 上每帧 45 毫秒。发布内容还把同样的优化用在世界模型 LingBot 上，据称让键盘控制的镜头漫游提速 16 倍；权重和代码以 Apple 的研究许可公开。",
+   "idea_en": "More than half of a streaming video model's delay sits in parts usually treated as fixed, the VAE decoder and the cache update; replacing them brings an open model under the 50 ms per response that interaction needs.",
+   "idea_zh": "流式视频模型一半以上的延迟出在通常被当作固定环节的部分——VAE 解码和缓存更新；把它们换掉，开源模型就能达到交互所需的每次响应 50 毫秒以内。",
+   "method": "Two-step autoregressive diffusion transformers based on Wan2.1 in which a lightweight pixel decoder replaces VAE decoding and a small refinement step replaces full key-value cache updates, with systems optimizations of the sampler found by profiling the whole inference pipeline.",
+   "method_zh": "基于 Wan2.1 的两步自回归扩散 Transformer：用轻量的像素解码器取代 VAE 解码，用一个小的修正步骤取代完整的键值缓存更新，并根据对整条推理流程的性能剖析，对采样过程做系统级优化。",
+   "specs": "832×480 · 16 fps output · FastFrames-S 1.3B: 36 ms per frame (28 responses/s) on 1× B200 · FastFrames-L 14B: 45 ms (22 responses/s) on 8× B200 · 2 sampling steps · 16× faster LingBot 1.3B (developer-reported)",
+   "keywords": [
+    "autoregressive video diffusion",
+    "interactive latency",
+    "open weights",
+    "Wan2.1",
+    "KV cache",
+    "pixel decoder",
+    "LingBot",
+    "camera control"
+   ],
+   "video": {
+    "url": "https://apple-aiml-research.github.io/ml-fastframes/static/videos/interactive/fastframes_demo_923.mp4",
+    "platform": "mp4",
+    "id": "https://apple-aiml-research.github.io/ml-fastframes/static/videos/interactive/fastframes_demo_923.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "images": [
+    "https://apple-aiml-research.github.io/ml-fastframes/static/posters/interactive/fastframes_demo_923.webp"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.23226",
+    "arxiv": "2611.23226",
+    "venue": "arXiv preprint",
+    "title": "FastFrames: Video Generation at Interactive Latency"
+   },
+   "source_url": "https://apple-aiml-research.github.io/ml-fastframes/",
+   "code_url": "https://github.com/apple-aiml-research/ml-fastframes",
+   "collections": [
+    "trend-realtime",
+    "trend-open-weights"
+   ],
+   "disciplines": [
+    "graphics",
+    "hci",
+    "ml"
+   ]
+  },
+  {
+   "id": "chang-hoon-lee--presence-dynamics",
+   "creator_ids": [
+    "chang-hoon-lee"
+   ],
+   "title": "Presence dynamics across film, virtual space, and social chatbot in an interactive installation",
+   "year": 2026,
+   "date": "2026-11-17",
+   "field": "behavioral",
+   "sub": "theory",
+   "also": [
+    "genxr"
+   ],
+   "modalities": [
+    "dialogue",
+    "vr-scenario"
+   ],
+   "inputs": [
+    "text",
+    "action"
+   ],
+   "lenses": [
+    "behavioral-plausibility",
+    "co-creation"
+   ],
+   "kind": "paper",
+   "description": "A hypothesis-and-theory article built on an installation that tells one story in three stages: a projected film of about 6.5 minutes, a 3D space visitors walk through as avatars, and a messenger chat with a protagonist played by a large language model. The authors propose 'presence dynamics', the path presence traces across such a multi-stage experience, and state three testable propositions about stage order, the changing weight of physical, social and self presence, and recurring elements (such as a musical motif) that cushion breaks at transitions.",
+   "description_zh": "一篇“假说与理论”文章，以一件用三个阶段讲述同一个故事的装置为基础：约 6.5 分钟的投影电影、观众以化身行走其中的三维空间，以及与由大语言模型扮演的主角进行的即时通讯式聊天。作者提出“临场感动态”：临场感在这种多阶段体验中走过的轨迹，并给出三个可检验的命题，分别关于阶段顺序、物理、社会与自我临场感权重的变化，以及能缓冲过渡处中断的重复元素（如音乐动机）。",
+   "idea_en": "A generated experience that moves between watching, walking and talking should be judged by how presence changes across the stages, not by one peak or average score.",
+   "idea_zh": "在观看、行走与交谈之间切换的生成式体验，应当按临场感在各阶段之间如何变化来评判，而不是看一个峰值或平均分。",
+   "method": "Practice-led case analysis of a 2025 production (Unreal Engine space, LLM-based chatbot, an attachment-style reading of each visitor's chat) read through presence theory and the Media Equation; the only data are showcase ratings from 90 evaluators at a KOCCA exhibition, which the authors say are not a controlled study.",
+   "method_zh": "以实践为先导的个案分析：2025 年的一件作品（Unreal Engine 空间、基于大语言模型的聊天机器人，以及根据每位观众的聊天所做的依恋类型解读），用临场感理论与媒体等同理论加以解读；仅有的数据是 KOCCA 展示会上 90 名评审的评分，作者说明这不是受控研究。",
+   "specs": "3 stages · about 10 min per visit · showcase ratings n = 90",
+   "keywords": [
+    "presence",
+    "social presence",
+    "breaks in presence",
+    "multi-stage media",
+    "LLM chatbot",
+    "Kwan Min Lee",
+    "KOCCA"
+   ],
+   "images": [
+    "https://www.frontiersin.org/files/Articles/1925936/xml-images/frvir-07-1925936-g005.webp",
+    "https://www.frontiersin.org/files/Articles/1925936/xml-images/frvir-07-1925936-g007.webp"
+   ],
+   "paper": {
+    "doi": "10.3389/frvir.2026.1925936",
+    "venue": "Frontiers in Virtual Reality 7, 2026",
+    "url": "https://doi.org/10.3389/frvir.2026.1925936",
+    "title": "Presence dynamics across film, virtual space, and social chatbot in an interactive installation"
+   },
+   "source_url": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.1925936/full",
+   "video": {},
+   "title_zh": "一件交互装置中跨越电影、虚拟空间与社交聊天机器人的临场感动态",
+   "disciplines": [
+    "behavioral",
+    "media-art"
+   ]
+  },
+  {
+   "id": "shanghai-ai-lab--pi4",
+   "creator_ids": [
+    "shanghai-ai-lab"
+   ],
+   "title": "π⁴ (Pi4)",
+   "year": 2026,
+   "date": "2026-11-17",
+   "field": "spatial-4d",
+   "sub": "feed-forward",
+   "modalities": [
+    "scene-3d",
+    "dynamic-4d"
+   ],
+   "inputs": [
+    "image",
+    "video"
+   ],
+   "timing": "offline",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "authoring",
+    "control"
+   ],
+   "kind": "model",
+   "description": "π⁴ is the successor to π³ from Shanghai AI Laboratory: one feed-forward model that takes a single image, an unordered photo set or a video, with no camera calibration, and returns dense geometry, camera poses and metric scale together with 2D and 3D point tracks and masks of moving objects. Code, weights and a Hugging Face demo are public under a non-commercial licence (CC BY-NC 4.0).",
+   "description_zh": "π⁴ 是上海人工智能实验室继 π³ 之后的新模型：同一个前馈模型接收单张图像、无序照片集或一段视频，无需相机标定，即可输出稠密几何、相机位姿和真实尺度，并同时给出二维与三维点轨迹以及运动物体的掩码。代码、权重和 Hugging Face 演示均已公开，采用非商业许可（CC BY-NC 4.0）。",
+   "idea_en": "Geometry and motion come out of one pass, so an ordinary video can be turned into a moving 3D record of who and what moved where, without a separate tracker.",
+   "idea_zh": "几何与运动在一次前向推理中同时得到，一段普通视频就能变成一份会动的三维记录，看得出谁、什么东西移到了哪里，不必另接跟踪器。",
+   "method": "A shared backbone feeds a geometry branch and a geometry-conditioned motion branch; the motion branch predicts image-space correspondences that are lifted into 3D with the reconstructed geometry of the target view. The authors report the best average rank on their geometry benchmarks with about 0.5B parameters.",
+   "method_zh": "共享骨干网络之上接一个几何分支和一个以几何为条件的运动分支；运动分支预测图像空间的对应关系，再借助目标视角的重建几何提升到三维。作者报告称，模型以约 5 亿参数在其几何评测中取得最佳平均排名。",
+   "specs": "~0.5B parameters · trained with up to 64 views, runs on thousands of images · CC BY-NC 4.0",
+   "keywords": [
+    "feed-forward reconstruction",
+    "4D perception",
+    "point tracking",
+    "camera pose",
+    "metric scale",
+    "Shanghai AI Lab"
+   ],
+   "video": {
+    "url": "https://yyfz.github.io/pi4/assets/demos/anna/local.mp4",
+    "platform": "mp4",
+    "id": "https://yyfz.github.io/pi4/assets/demos/anna/local.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "images": [
+    "https://yyfz.github.io/pi4/assets/demos/anna/poster.webp"
+   ],
+   "paper": {
+    "title": "π⁴: A Foundation Model for 4D Scene Geometry and Motion",
+    "venue": "arXiv 2026",
+    "arxiv": "2611.23144",
+    "url": "https://arxiv.org/abs/2611.23144"
+   },
+   "source_url": "https://yyfz.github.io/pi4",
+   "code_url": "https://github.com/yyfz/Pi4",
+   "collections": [
+    "trend-feed-forward",
+    "trend-open-weights"
+   ],
+   "also": [],
+   "title_zh": "π⁴（Pi4）",
+   "disciplines": [
+    "graphics",
+    "ml"
+   ]
+  },
+  {
+   "id": "orit-shaer--co-ideation-planar-immersive",
+   "creator_ids": [
+    "orit-shaer"
+   ],
+   "title": "Human-AI Co-Ideation Across Socio-Technical Configurations: An Interactional Analysis of Planar and Immersive Workspaces",
+   "year": 2026,
+   "date": "2026-11-16",
+   "field": "behavioral",
+   "sub": "genai-research",
+   "also": [
+    "genxr"
+   ],
+   "modalities": [
+    "dialogue"
+   ],
+   "inputs": [
+    "text",
+    "body"
+   ],
+   "timing": "turn-based",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "co-creation",
+    "authoring"
+   ],
+   "kind": "study",
+   "description": "Fourteen all-women triads (42 participants) ran a structured ideation task, alone first, then with generative AI, then converging as a group, on one of two commercial platforms: the Miro canvas with text-based AI, or the Noda VR workspace where short AI outputs sit in the shared space. VR gave more spatial presence and more balanced roles during convergence, at the cost of higher physical demand and a group that explored freely but fragmented; AI ideas ran about 3 words in VR against about 21 on the canvas, and in neither platform could the group see who had invoked the AI.",
+   "description_zh": "14 个全女性三人小组（共 42 人）在两个商用平台之一完成结构化构思任务：先独立构思，再借助生成式 AI 扩展，最后小组收敛。平台分别是带文字 AI 的 Miro 画布，和把简短 AI 输出放进共享空间的 Noda VR 工作空间。VR 带来更强的空间临场感，收敛阶段的角色分配更均衡，代价是更高的体力负荷，以及小组虽能自由探索却变得分散；VR 中 AI 生成的想法约 3 个词，画布上约 21 个词，而两个平台都无法让小组看到是谁调用了 AI。",
+   "idea_en": "Putting generative AI into a shared immersive room changes the group as much as the ideas: space invites exploration and splits attention, and AI contributions stay invisible unless the system shows who asked.",
+   "idea_zh": "把生成式 AI 放进共享的沉浸式房间，对小组的改变不亚于对想法的改变：空间鼓励探索，也分散注意力；除非系统显示是谁提出了请求，否则 AI 的贡献是不可见的。",
+   "method": "Comparative study of two deployed platforms (Miro and Noda) in which spatial mediation, modality and AI output format vary together; analysis of collaboration patterns from video, selection of AI-generated ideas, perceived idea quality, workload, presence and lexical features of the ideas.",
+   "method_zh": "对两个已上线平台（Miro 与 Noda）的比较研究，其中空间中介、交互模态与 AI 输出格式是一并变化的；分析视频中的协作模式、对 AI 生成想法的采纳、感知的想法质量、工作负荷、临场感以及想法的词汇特征。",
+   "specs": "14 triads · 42 participants · Miro vs Noda",
+   "keywords": [
+    "group ideation",
+    "generative AI",
+    "collaborative VR",
+    "Noda",
+    "Miro",
+    "presence",
+    "preprint"
+   ],
+   "images": [
+    "https://arxiv.org/html/2611.21125v1/graphics/AI_Brain_Noda_Steps.jpg",
+    "https://arxiv.org/html/2611.21125v1/graphics/fig7_noda_subtask2_arrangement.jpg"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.21125",
+    "doi": "",
+    "arxiv": "2611.21125",
+    "venue": "arXiv preprint, 2026",
+    "title": "Human-AI Co-Ideation Across Socio-Technical Configurations: An Interactional Analysis of Planar and Immersive Workspaces"
+   },
+   "source_url": "https://arxiv.org/abs/2611.21125",
+   "collections": [
+    "trend-genai-behavioral"
+   ],
+   "video": {},
+   "title_zh": "不同社会技术配置下的人机共同构思：平面与沉浸式工作空间的互动分析",
+   "disciplines": [
+    "hci"
+   ]
+  },
+  {
+   "id": "yifan-wang-hkust--decoupage",
+   "creator_ids": [
+    "yifan-wang-hkust",
+    "ant-group"
+   ],
+   "title": "Découpage: Directorial Audio-Visual Control for Long Multi-Shot Video Generation",
+   "year": 2026,
+   "date": "2026-11-13",
+   "field": "video",
+   "sub": "control",
+   "also": [],
+   "modalities": [
+    "flat-video",
+    "speech",
+    "audio"
+   ],
+   "inputs": [
+    "text",
+    "spec"
+   ],
+   "timing": "offline",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "control",
+    "authoring",
+    "behavioral-plausibility"
+   ],
+   "kind": "research",
+   "description": "Découpage, from HKUST and Ant Group, generates 15- to 60-second multi-shot scenes with dialogue from a screenplay that specifies when the camera cuts, who speaks and what is heard. Picture and sound follow separate timelines, so a line can continue across a cut to the listener, pauses stay silent and a listener who is on screen does not move their lips.",
+   "description_zh": "Découpage 由香港科技大学与蚂蚁集团提出：给它一份写明何时切镜头、谁在说话、能听到什么的剧本，它就能生成 15 到 60 秒、带对白的多镜头场景。画面和声音各有独立的时间线，因此一句台词可以跨过剪辑点延续到倾听者的镜头，停顿处保持安静，出现在画面里的倾听者也不会跟着动嘴。",
+   "idea_en": "Who is seen and who is heard are scripted separately, so a generated conversation can hold on the listener's reaction while the other person talks, the footage that studies of social interaction most often need.",
+   "idea_zh": "“看见谁”和“听见谁”分开写进剧本：生成的对话可以在一方说话时停留在倾听者的反应上，而这正是社会互动研究最常需要的画面。",
+   "method": "A joint audio-video diffusion model with dual-schedule temporal cross-attention over independently bounded visual and audio tracks tied to persistent character identities, plus a lip-sync mechanism that cuts the route from speech to facial motion when the speaker is off screen.",
+   "method_zh": "在音视频联合扩散模型中加入双时间表的时序交叉注意力，让各自独立划分的画面轨和声音轨都绑定到固定的角色身份上；另有一个口型同步机制，在说话人不在画面内时切断语音对面部动作的驱动。",
+   "specs": "15–60 s · 7–8 shots in the 60 s examples · multi-character dialogue with J- and L-cuts (author-reported)",
+   "keywords": [
+    "multi-shot video",
+    "screenplay-driven",
+    "joint audio-video",
+    "dialogue",
+    "J-cut",
+    "L-cut",
+    "lip-sync control",
+    "long video"
+   ],
+   "video": {
+    "url": "https://wyf0824.github.io/decoupage/supplementary/assets/videos/long-trumpet-deal.mp4",
+    "platform": "mp4",
+    "id": "https://wyf0824.github.io/decoupage/supplementary/assets/videos/long-trumpet-deal.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "images": [
+    "https://wyf0824.github.io/decoupage/assets/trumpet.jpg"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.18866",
+    "arxiv": "2611.18866",
+    "venue": "arXiv preprint",
+    "title": "Découpage: Directorial Audio-Visual Control for Long Multi-Shot Video Generation"
+   },
+   "source_url": "https://wyf0824.github.io/decoupage/",
+   "collections": [
+    "trend-native-audio"
+   ],
+   "title_zh": "Découpage：长篇多镜头视频生成中的导演式音画控制",
+   "disciplines": [
+    "graphics",
+    "ml",
+    "speech"
+   ]
+  },
+  {
+   "id": "higurashi--haru-4b",
+   "creator_ids": [
+    "higurashi"
+   ],
+   "title": "Haru-4B",
+   "year": 2026,
+   "date": "2026-11-13",
+   "field": "audio",
+   "sub": "duplex-speech",
+   "also": [
+    "agents"
+   ],
+   "modalities": [
+    "speech",
+    "dialogue"
+   ],
+   "inputs": [
+    "speech",
+    "text"
+   ],
+   "timing": "full-duplex",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "responsiveness",
+    "behavioral-plausibility",
+    "control"
+   ],
+   "kind": "model",
+   "description": "An open (Apache 2.0) full-duplex spoken dialogue base model from the Tokyo company higurashi: it listens and speaks at the same time in nine main languages, with backchannels and overlapping speech, and takes its character from a text card and its voice from a 3-second-to-3-minute reference clip. The repository includes a web demo, a native macOS app and a vLLM-Omni plugin; higurashi releases it as a pretrained base for research and says the 4B backbone limits the quality of its answers.",
+   "description_zh": "东京公司 higurashi 发布的开源（Apache 2.0）全双工语音对话基础模型：它在九种主要语言中边听边说，会发出回应信号，也会与对方话语重叠；角色由一张文字卡片设定，声音由一段 3 秒到 3 分钟的参考音频设定。代码库附带网页演示、原生 macOS 应用和 vLLM-Omni 插件；higurashi 把它定位为供研究使用的预训练基础模型，并说明 40 亿参数的骨干限制了回答质量。",
+   "idea_en": "Conversational timing can be learned from 13 million hours of separated real conversations rather than scripted or synthetic turns, and the result runs on a laptop where a lab can pin and fine-tune it.",
+   "idea_zh": "对话的节奏可以从 1300 万小时经过分离的真实对话中学到，而不必依靠脚本或合成的轮次；成果能在笔记本电脑上运行，实验室可以固定版本并微调。",
+   "method": "A Qwen3.5-4B language model receives the user's audio latent, its own previous audio latent and its previous text token summed into one position every 133 ms (7.5 Hz), and an MLP head with one-step MeanFlow sampling emits the next 64-dimensional continuous audio latent; pretraining used over 40 million hours of speech, including 13 million hours of mono conversations split into two channels by the team's FastDialogueSidon model.",
+   "method_zh": "Qwen3.5-4B 语言模型每 133 毫秒（7.5 Hz）接收一个位置的输入，由用户音频潜变量、模型上一帧音频潜变量和上一个文本词元相加而成；一个 MLP 头用单步 MeanFlow 采样输出下一个 64 维连续音频潜变量。预训练用了 4000 多万小时语音，其中 1300 万小时是用团队的 FastDialogueSidon 模型把单声道对话分离成双声道得到的。",
+   "specs": "4B (Qwen3.5-4B backbone) · 7.5 Hz, 133 ms frames · ~65 ms end-to-end on an M1 Max MacBook plus up to 133 ms framing (developer claim) · 9 main languages · ~12 GB GPU memory · Apache 2.0",
+   "keywords": [
+    "full-duplex",
+    "open weights",
+    "continuous audio latents",
+    "MeanFlow",
+    "backchannel",
+    "multilingual",
+    "on-device"
+   ],
+   "video": {
+    "url": "https://www.higurashi.ai/haru4b/investment-caption-en.mp4",
+    "platform": "mp4",
+    "id": "https://www.higurashi.ai/haru4b/investment-caption-en.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "images": [
+    "https://blog.higurashi.ai/ogp/melte-haru4b.png"
+   ],
+   "source_url": "https://blog.higurashi.ai/melte/haru4b/",
+   "code_url": "https://github.com/higurashi-ai/Haru",
+   "collections": [
+    "trend-full-duplex",
+    "trend-open-weights"
+   ],
+   "paper": {},
+   "disciplines": [
+    "ml",
+    "speech"
+   ]
+  },
+  {
+   "id": "yanke-song--pixvid",
+   "creator_ids": [
+    "yanke-song",
+    "roblox"
+   ],
+   "title": "Back to Pixels: Lifting Latent Video Diffusion into Pixel Space",
+   "year": 2026,
+   "date": "2026-11-12",
+   "field": "video",
+   "sub": "realtime",
+   "also": [
+    "world-models"
+   ],
+   "modalities": [
+    "flat-video"
+   ],
+   "inputs": [
+    "text",
+    "video"
+   ],
+   "timing": "offline",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "responsiveness",
+    "control",
+    "perceptual-realism"
+   ],
+   "kind": "research",
+   "description": "PixVid, from Roblox, fine-tunes a pretrained latent video model (Wan2.1-14B) to generate every frame directly in pixels, with no video VAE. The authors report quality comparable to the original model after 20,000 training iterations, video at twice the resolution for the same number of tokens per frame, depth-conditioned editing that stays aligned under fast motion, and a response to each action at the very next frame.",
+   "description_zh": "PixVid 来自 Roblox：它对预训练的潜空间视频模型（Wan2.1-14B）进行微调，使其不再经过视频 VAE，而是直接以像素生成每一帧。作者报告，训练 2 万步后画质即可与原模型相当；在每帧 token 数不变的情况下分辨率提高一倍；以深度为条件的编辑在快速运动下仍保持对齐；每个动作在紧接着的下一帧就能得到回应。",
+   "idea_en": "The video VAE groups several frames into one latent, so a model can only be conditioned, and can only answer, a few frames at a time; dropping it gives per-frame control and next-frame response, which interactive worlds need.",
+   "idea_zh": "视频 VAE 把几帧压成一个潜变量，模型因此只能每隔几帧接受一次条件、给出一次回应；去掉它，就得到逐帧控制和下一帧响应，而这正是可交互世界所需要的。",
+   "method": "Keeps the diffusion transformer, replaces the VAE encoder with a linear pixel patch embedding initialized by pixel-latent alignment and the decoder with a causal convolutional detailer head, and trains with clean-video prediction and a much larger noise shift.",
+   "method_zh": "保留扩散 Transformer，把 VAE 编码器换成线性的像素分块嵌入（通过像素与潜变量的对齐来初始化），把解码器换成因果卷积的细节头，并改为预测干净视频、使用大得多的噪声偏移来训练。",
+   "specs": "fine-tuned from Wan2.1-14B · ~1.3M training clips, 20K iterations · 1664×960 at the token count of 832×480 · per-frame conditioning and response (author-reported)",
+   "keywords": [
+    "pixel-space diffusion",
+    "video VAE",
+    "Wan2.1",
+    "per-frame control",
+    "interactive video",
+    "depth-conditioned editing",
+    "Roblox"
+   ],
+   "video": {
+    "url": "https://chenshuo20.github.io/PixVid/media/video/pixvid_teaser.mp4",
+    "platform": "mp4",
+    "id": "https://chenshuo20.github.io/PixVid/media/video/pixvid_teaser.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.17336",
+    "arxiv": "2611.17336",
+    "venue": "arXiv preprint",
+    "title": "Back to Pixels: Lifting Latent Video Diffusion into Pixel Space"
+   },
+   "source_url": "https://chenshuo20.github.io/PixVid/",
+   "collections": [
+    "trend-realtime"
+   ],
+   "images": [],
+   "title_zh": "PixVid：回到像素——把潜空间视频扩散模型搬到像素空间",
+   "disciplines": [
+    "games",
+    "graphics",
+    "ml"
+   ]
+  },
+  {
    "id": "ant-group--duo",
    "creator_ids": [
     "ant-group"
@@ -16112,6 +17768,133 @@
    ]
   },
   {
+   "id": "pengfei-zhang-cupl--vr-deescalation-field-rct",
+   "creator_ids": [
+    "pengfei-zhang-cupl"
+   ],
+   "title": "Beyond the Training Room: An RCT of Virtual Reality De-escalation Training on Field Behavioral Outcomes and Citizen Complaints",
+   "year": 2026,
+   "date": "2026-11-10",
+   "field": "behavioral",
+   "sub": "training",
+   "modalities": [
+    "vr-scenario"
+   ],
+   "inputs": [
+    "body",
+    "speech"
+   ],
+   "timing": "scripted",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "situational-reach",
+    "control"
+   ],
+   "kind": "study",
+   "description": "A randomized controlled trial in a municipal public security bureau in central China assigned 480 officers to VR de-escalation training or to traditional scenario-based training matched in content, duration, objectives and debriefing. Over the following 12 months blind coders rated 5,259 body-worn camera recordings of real encounters: VR-trained officers showed more de-escalation behavior (d = 0.38) and a 20% lower documented use-of-force rate, while the difference in public complaints (16.9% vs 21.2%) was not statistically reliable.",
+   "description_zh": "在中国中部某市公安局开展的随机对照试验：480 名警员被分配到 VR 缓和冲突训练，或内容、时长、目标与复盘都相同的传统情景训练。此后 12 个月里，盲评编码员对 5,259 段真实执法的执法记录仪录像评分：接受 VR 训练的警员表现出更多缓和行为（d = 0.38），有记录的武力使用率低 20%；公众投诉的差异（16.9% 对 21.2%）在统计上并不可靠。",
+   "idea_en": "Evidence that practice in a virtual situation can change conduct in real ones for a year, and that the effect gets smaller and less certain the further the outcome sits from the trained behavior.",
+   "idea_zh": "有证据表明，在虚拟情境中的练习可以在一年内改变真实情境中的行为；而结果指标离被训练的行为越远，效应就越小、越不确定。",
+   "method": "Randomized controlled trial with a content-matched active control; modified intention-to-treat sample n = 457, standard errors clustered by training session; outcomes were blind-coded de-escalation behavior in body-worn camera footage, documented use of force (IRR = 0.80, 95% CI 0.66–0.97, adjusted for workload and prior force) and public complaints (OR = 0.76, 95% CI 0.47–1.22), compared across four three-month intervals.",
+   "method_zh": "随机对照试验，对照组为内容匹配的传统训练；修正意向治疗样本 n = 457，标准误按训练场次聚类；结果指标为执法记录仪录像中经盲评编码的缓和行为、有记录的武力使用（IRR = 0.80，95% CI 0.66–0.97，已校正工作量与既往武力使用）以及公众投诉（OR = 0.76，95% CI 0.47–1.22），并按四个三个月区间比较。",
+   "specs": "480 officers randomized · n = 457 analysed · 5,259 body-camera recordings · 12 months · d = 0.38",
+   "keywords": [
+    "police training",
+    "de-escalation",
+    "randomized controlled trial",
+    "body-worn camera",
+    "training transfer",
+    "use of force",
+    "Police Quarterly"
+   ],
+   "paper": {
+    "doi": "10.1177/10986111261507260",
+    "venue": "Police Quarterly, 2026",
+    "url": "https://doi.org/10.1177/10986111261507260",
+    "title": "Beyond the Training Room: An RCT of Virtual Reality De-escalation Training on Field Behavioral Outcomes and Citizen Complaints"
+   },
+   "source_url": "https://doi.org/10.1177/10986111261507260",
+   "video": {},
+   "images": [],
+   "also": [],
+   "title_zh": "走出训练室：VR 缓和冲突训练对现场行为结果与公众投诉影响的随机对照试验",
+   "disciplines": [
+    "social-science"
+   ]
+  },
+  {
+   "id": "nvidia--birddreams",
+   "creator_ids": [
+    "nvidia"
+   ],
+   "title": "BirdDreams",
+   "year": 2026,
+   "date": "2026-11-10",
+   "field": "world-models",
+   "sub": "simulation",
+   "modalities": [
+    "flat-video"
+   ],
+   "inputs": [
+    "image",
+    "camera"
+   ],
+   "timing": "offline",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "behavioral-plausibility",
+    "control",
+    "situational-reach"
+   ],
+   "kind": "research",
+   "description": "A driving world model from NVIDIA's Spatial Intelligence Lab and KAIST that, from a single camera image, generates the driving video together with a schematic bird's-eye-view video of the road and vehicles. Given an ego path in metres, such as an aggressive cut-in or running a red light, it follows the path while predicting how the surrounding traffic reacts, without being handed the other vehicles' future trajectories or an HD map; a paper and project page are public, with no code or weights as of November 2026.",
+   "description_zh": "NVIDIA 空间智能实验室与 KAIST 提出的驾驶世界模型：只需一张车载相机图像，就同时生成行车视频和一段示意性的鸟瞰图视频，画出道路与车辆。给定以米为单位的自车轨迹（比如强行加塞或闯红灯），它会沿这条轨迹行驶，并预测周围车辆如何反应，不需要事先提供其他车辆的未来轨迹或高精地图；论文与项目页已公开，截至 2026 年 11 月未发布代码或权重。",
+   "idea_en": "Other road users become part of what the model predicts instead of a script it is given, so a risky manoeuvre can be tried and the reaction watched; the evidence so far is the authors' own metrics and a 25-person preference study.",
+   "idea_zh": "其他交通参与者不再是事先给定的脚本，而是模型预测的一部分，于是可以尝试一个危险的操作并观察对方的反应；目前的证据只有作者自己的指标和一项 25 人的偏好评测。",
+   "method": "Two video diffusion transformers, one for perspective video and one for a metric-scale schematic BEV rendered from scene annotations, are joined by joint attention and generate autoregressively; for ego control, the latest BEV frame is translated and rotated along the input trajectory and used as a soft condition.",
+   "method_zh": "两个视频扩散 Transformer 分别生成透视视频和由场景标注渲染出的、具有固定米制比例的示意鸟瞰图，二者通过联合注意力相连并自回归生成；控制自车时，把最新一帧鸟瞰图沿输入轨迹平移、旋转，作为软条件。",
+   "specs": "ego-trajectory ADE 3.83 m vs 5.88 m for an OmniDreams-based baseline (PhysicalAI-AV) · minADE 6.15 m vs 7.76 m without ego input · human study: 25 participants, 375 pairwise judgments (developer-reported)",
+   "keywords": [
+    "driving world model",
+    "bird's-eye view",
+    "reactive traffic",
+    "ego trajectory control",
+    "autoregressive",
+    "video diffusion",
+    "NVIDIA",
+    "KAIST"
+   ],
+   "video": {
+    "url": "https://research.nvidia.com/labs/sil/projects/birddreams/assets/videos/reactive-merge.mp4",
+    "platform": "mp4",
+    "id": "https://research.nvidia.com/labs/sil/projects/birddreams/assets/videos/reactive-merge.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "images": [
+    "https://research.nvidia.com/labs/sil/projects/birddreams/assets/images/birddreams-social-card.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.14815",
+    "arxiv": "2611.14815",
+    "venue": "arXiv 2026",
+    "title": "BirdDreams: Joint Perspective and BEV Video Generation for a Plausible, Reactive Driving World Model"
+   },
+   "source_url": "https://research.nvidia.com/labs/sil/projects/birddreams/",
+   "collections": [
+    "trend-physical-ai"
+   ],
+   "also": [],
+   "disciplines": [
+    "games",
+    "ml"
+   ]
+  },
+  {
    "id": "blender-foundation--blender-5-3-splats",
    "creator_ids": [
     "blender-foundation"
@@ -16173,6 +17956,69 @@
    "disciplines": [
     "graphics",
     "media-art"
+   ]
+  },
+  {
+   "id": "uneeq--gen3-digital-humans",
+   "creator_ids": [
+    "uneeq"
+   ],
+   "title": "Gen3 Digital Humans",
+   "year": 2026,
+   "date": "2026-11-10",
+   "field": "avatars",
+   "sub": "avatar-3d",
+   "also": [
+    "behavioral"
+   ],
+   "modalities": [
+    "avatar",
+    "speech",
+    "dialogue"
+   ],
+   "inputs": [
+    "speech"
+   ],
+   "timing": "real-time",
+   "access": [
+    "product"
+   ],
+   "lenses": [
+    "responsiveness",
+    "behavioral-plausibility",
+    "situational-reach"
+   ],
+   "kind": "product",
+   "description": "Gen3 is the third generation of Uneeq's rendered 3D digital humans, launched on 2026-11-10 inside its Immersive Training Platform, where employees rehearse sales, customer-service and leadership conversations with an AI character in the browser. Uneeq says the characters now process what the learner says while it is being said, so they can be interrupted mid-sentence and change expression before the learner has finished, with ten times the expressive range of the previous generation; 35 new stock characters roll out through the end of 2026.",
+   "description_zh": "Gen3 是 Uneeq 渲染式三维数字人的第三代，2026-11-10 在其 Immersive Training Platform 中上线；员工在浏览器里与 AI 角色演练销售、客服和领导力对话。Uneeq 称角色现在能在学员说话的同时处理其话语，因此可以在句中被打断，并在学员说完之前就改变表情，表现力范围是上一代的十倍；35 个新的预设角色将在 2026 年底前陆续上线。",
+   "idea_en": "Roleplay training with a rendered, not video-generated, partner: the character's reactions while the learner is still talking are the selling point, which is the listening behaviour that behavioral research on virtual humans has long asked for; the claims are the vendor's and no latency figure is published.",
+   "idea_zh": "与渲染式（而非视频生成式）陪练进行角色扮演培训：卖点是学员还在说话时角色就有反应，这正是虚拟人行为研究长期想要的倾听行为；这些说法来自厂商，且未公布具体延迟数字。",
+   "method": "Uneeq describes two proprietary parts: Context Streaming (patent pending), which reads the learner's speech and emotional cues as they arrive, and Synanim, its animation system, which turns them into micro-expressions, weight shifts and vocal changes; the characters are rendered in real time with ray-traced lighting, global illumination and strand-based hair and streamed to the web, and customers can connect a self-hosted LLM.",
+   "method_zh": "Uneeq 介绍了两个自研部分：Context Streaming（专利申请中）在学员说话时即时读取其话语和情绪线索；动画系统 Synanim 把这些线索转成微表情、重心变化和声音变化。角色以光线追踪光照、全局光照和发丝级头发实时渲染，并以流媒体方式传到网页，客户也可以接入自托管的大模型。",
+   "keywords": [
+    "roleplay training",
+    "rendered digital human",
+    "Context Streaming",
+    "Synanim",
+    "interruption",
+    "enterprise L&D"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=wg_gTdPiQQI",
+    "platform": "youtube",
+    "id": "wg_gTdPiQQI",
+    "thumbnail": "https://i.ytimg.com/vi/wg_gTdPiQQI/maxresdefault.jpg",
+    "embeddable": true
+   },
+   "images": [
+    "https://cdn.prod.website-files.com/63a5141427f93656e3af9e76/6af128d458d40ae886a06606_Uneeq%20Launches%20Gen3%20Digital%20Humans%2C%20Bringing%20Social%20Presence%20to%20Enterprise%20Training%20%20(1).png"
+   ],
+   "source_url": "https://www.uneeq.com/blog/uneeq-launches-gen3-digital-humans",
+   "paper": {},
+   "title_zh": "Gen3 数字人",
+   "disciplines": [
+    "graphics",
+    "medicine"
    ]
   },
   {
@@ -16375,6 +18221,66 @@
    ]
   },
   {
+   "id": "arash-javanbakht--ai-mixed-reality-child-psychiatry",
+   "creator_ids": [
+    "arash-javanbakht"
+   ],
+   "title": "AI and mixed reality in child and adolescent psychiatry: where we were, where we are, and where we are headed",
+   "year": 2026,
+   "date": "2026-11-09",
+   "field": "behavioral",
+   "sub": "clinical",
+   "also": [
+    "genxr"
+   ],
+   "modalities": [
+    "avatar",
+    "dialogue",
+    "behavior"
+   ],
+   "inputs": [
+    "speech",
+    "surroundings"
+   ],
+   "lenses": [
+    "situational-reach",
+    "adaptation"
+   ],
+   "kind": "paper",
+   "description": "A Perspective that traces augmented reality exposure therapy from laboratory systems for simple phobias, through randomized trials on commercial headsets, to platforms where generative AI agents animate spatially mapped characters. The author's ExpandXR platform lets a therapist place any of more than 100 AR characters in the clinic room and give one an AI role-play 'brain': a stranger making small talk, a judgmental colleague, a job interviewer. The paper argues AR fits young patients better than VR, notes that every AR exposure trial so far enrolled adults, and lists risks specific to minors.",
+   "description_zh": "一篇观点文章，回顾增强现实暴露疗法的发展：从针对简单恐惧症的实验室系统，到商用头显上的随机试验，再到由生成式 AI 智能体驱动空间定位角色的平台。作者的 ExpandXR 平台让治疗师把 100 多个 AR 角色中的任何一个放进诊室，并给它装上 AI 角色扮演“大脑”：闲聊的陌生人、挑剔的同事、面试官。文章认为 AR 比 VR 更适合青少年患者，指出迄今所有 AR 暴露试验招募的都是成人，并列出未成年人特有的风险。",
+   "idea_en": "Generated social encounters can be dosed inside the patient's real room with the clinician watching, but for children and adolescents the evidence base is still empty.",
+   "idea_zh": "生成的社交情境可以在患者所处的真实房间里、在临床医生的注视下按剂量呈现；但对儿童和青少年而言，证据基础仍是空白。",
+   "method": "Narrative perspective by a clinician-developer: history of AR exposure therapy, a description of ExpandXR (preset graded scenarios, a character and prop library, AI role-play agents), and an analysis of risks for minors, including AI-facilitated avoidance, engagement-optimized models that validate distorted threat appraisals, cultural and developmental bias, and assent and data governance. ExpandXR is patented and licensed by Wayne State University.",
+   "method_zh": "由兼任开发者的临床医生撰写的叙述性观点：AR 暴露疗法的历史、对 ExpandXR 的介绍（预设的分级情境、角色与道具库、AI 角色扮演智能体），以及对未成年人风险的分析，包括 AI 助长回避、以提高使用黏性为目标的模型认可扭曲的威胁评估、文化与发育偏差，以及知情同意与数据治理。ExpandXR 的专利与许可归韦恩州立大学所有。",
+   "keywords": [
+    "augmented reality exposure therapy",
+    "ExpandXR",
+    "adolescents",
+    "social anxiety",
+    "PTSD",
+    "AI role-play characters",
+    "perspective"
+   ],
+   "paper": {
+    "doi": "10.3389/frcha.2026.1960707",
+    "venue": "Frontiers in Child and Adolescent Psychiatry 5, 2026",
+    "url": "https://doi.org/10.3389/frcha.2026.1960707",
+    "title": "AI and mixed reality in child and adolescent psychiatry: where we were, where we are, and where we are headed"
+   },
+   "source_url": "https://www.frontiersin.org/journals/child-and-adolescent-psychiatry/articles/10.3389/frcha.2026.1960707/full",
+   "collections": [
+    "trend-genai-behavioral"
+   ],
+   "video": {},
+   "images": [],
+   "title_zh": "儿童与青少年精神病学中的 AI 与混合现实：过去、现在与未来",
+   "disciplines": [
+    "behavioral",
+    "medicine"
+   ]
+  },
+  {
    "id": "nuance-labs--nuplex-emma",
    "creator_ids": [
     "nuance-labs"
@@ -16501,6 +18407,149 @@
    "disciplines": [
     "behavioral",
     "hci"
+   ]
+  },
+  {
+   "id": "zyphra--zonos3-mini",
+   "creator_ids": [
+    "zyphra"
+   ],
+   "title": "ZONOS3-Mini",
+   "year": 2026,
+   "date": "2026-11-09",
+   "field": "audio",
+   "sub": "voice",
+   "modalities": [
+    "speech"
+   ],
+   "inputs": [
+    "text",
+    "speech"
+   ],
+   "timing": "real-time",
+   "access": [
+    "open",
+    "api"
+   ],
+   "lenses": [
+    "authoring",
+    "perceptual-realism",
+    "control"
+   ],
+   "kind": "model",
+   "description": "Zyphra's compact open (Apache 2.0) text-to-speech model: it clones a voice from a short sample or designs one by age, accent and vocal texture, lets the author steer emotion, pace and delivery down to single words, and speaks 43 languages. It streams in real time on phones and laptops, including inside a browser tab through WebGPU with no server, and is also served on Zyphra Cloud.",
+   "description_zh": "Zyphra 的小型开源（Apache 2.0）语音合成模型：它能从一小段样本克隆声音，也能按年龄、口音和音色设计声音，创作者可以把情绪、语速和表达方式细调到单个词，支持 43 种语言。它在手机和笔记本电脑上实时流式合成，包括通过 WebGPU 直接在浏览器标签页里运行、无需服务器，也可在 Zyphra Cloud 上调用。",
+   "idea_en": "Expressive, cloned character voices no longer need a GPU server or a vendor API: they can run inside the headset, phone or web page that hosts the experience.",
+   "idea_zh": "有表现力、可克隆的角色声音不再需要 GPU 服务器或厂商 API：它们可以直接运行在承载体验的头显、手机或网页里。",
+   "method": "A sparse mixture-of-experts transformer with 100M active and 800M total parameters, trained on 112 H100 GPUs for 2.5 days; word-level delivery control comes from monitoring alignment attention heads during streaming and from a separate edit model, with runtimes for WebGPU, SGLang, vLLM and GGML.",
+   "method_zh": "稀疏混合专家 Transformer，活跃参数 1 亿、总参数 8 亿，用 112 块 H100 训练 2.5 天；词级表达控制依靠在流式生成时监测对齐注意力头，以及一个单独的编辑模型；提供 WebGPU、SGLang、vLLM 与 GGML 运行时。",
+   "specs": "100M active / 800M total parameters · 43 languages · time to first audio <150 ms in the browser on an M3 MacBook Air, <570 ms on a Pixel 9 (developer claims) · Apache 2.0",
+   "keywords": [
+    "text-to-speech",
+    "voice cloning",
+    "voice design",
+    "on-device",
+    "WebGPU",
+    "mixture of experts",
+    "third-party video"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=sjYxVEkQyN0",
+    "platform": "youtube",
+    "id": "sjYxVEkQyN0",
+    "thumbnail": "https://i.ytimg.com/vi/sjYxVEkQyN0/maxresdefault.jpg",
+    "embeddable": true
+   },
+   "images": [
+    "https://cdn.sanity.io/images/6pyafx7r/production/c4f7e31f9d0ad18bdd83895f31e848555d044963-2400x1256.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.16525",
+    "arxiv": "2611.16525",
+    "venue": "arXiv 2026",
+    "title": "ZONOS3-Mini Technical Report"
+   },
+   "source_url": "https://www.zyphra.com/our-work/zonos3-mini",
+   "api_url": "https://cloud.zyphra.com/models/zyphra/ZONOS3-Mini",
+   "code_url": "https://github.com/Zyphra/ZONOS3-Mini",
+   "collections": [
+    "trend-open-weights"
+   ],
+   "also": [],
+   "disciplines": [
+    "ml",
+    "speech"
+   ]
+  },
+  {
+   "id": "adventists-ai--sophon-realtime",
+   "creator_ids": [
+    "adventists-ai"
+   ],
+   "title": "Sophon-Realtime v1",
+   "year": 2026,
+   "date": "2026-11-08",
+   "field": "audio",
+   "sub": "duplex-speech",
+   "also": [
+    "agents"
+   ],
+   "modalities": [
+    "speech",
+    "dialogue"
+   ],
+   "inputs": [
+    "speech",
+    "text"
+   ],
+   "timing": "full-duplex",
+   "access": [
+    "open",
+    "api"
+   ],
+   "lenses": [
+    "responsiveness",
+    "behavioral-plausibility",
+    "reactivity"
+   ],
+   "kind": "model",
+   "description": "An open (Apache 2.0) full-duplex voice model family from Adventists AI: it keeps listening while it speaks, stops when cut off, reacts to the speaker's tone (hesitation, emphasis, sarcasm, laughter) and adds laughs, sighs and breaths to its own voice. Three 32B builds (Tag, Flash, E2E) each serve from one 80 GB GPU; releases in the following ten days added zero-shot voice cloning, a hosted OpenAI Realtime-compatible API, a gateway that speaks the GPT-Live protocol and hands lookups to a backend model, and 4B builds for a 24 GB GPU or a 16 GB Mac.",
+   "description_zh": "Adventists AI 开源（Apache 2.0）的全双工语音模型系列：它说话时一直在听，被打断就停下，能听出对方的语气（犹豫、强调、讽刺、笑声），自己的声音里也会带上笑声、叹气和呼吸。三个 320 亿参数的版本（Tag、Flash、E2E）各用一块 80 GB 显卡即可提供服务；之后十天的更新又加入了零样本声音克隆、与 OpenAI Realtime 兼容的托管 API、一个使用 GPT-Live 协议并把查询交给后端模型的网关，以及可在 24 GB 显卡或 16 GB Mac 上运行的 40 亿参数版本。",
+   "idea_en": "A self-hosted voice partner that reacts to how something is said, not only to the words, lets a lab script and log emotionally responsive characters without sending participant audio to a vendor.",
+   "idea_zh": "一个可自行部署、不仅听内容还听语气的语音对话者，让实验室能设定并记录有情绪回应的角色，而不必把参与者的音频交给厂商。",
+   "method": "One 32B speech language model (the team's DuplexJev) listens continuously, decides when to take or yield the turn and drafts a reply with sound tags while the user is still talking; a separate speech stage voices it, either an expressive tag-following speech model (Tag), a lighter one (Flash) or a 350M talker that generates continuous voice vectors directly (E2E).",
+   "method_zh": "一个 320 亿参数的语音语言模型（团队自研的 DuplexJev）持续倾听，决定何时接话或让出话轮，并在用户还在说话时起草带声音标签的回复；随后由独立的语音阶段把它说出来：可以是按标签表演的高表现力语音模型（Tag）、更轻量的语音模型（Flash），或直接生成连续声音向量的 3.5 亿参数说话模块（E2E）。",
+   "specs": "32B and 4B builds · first audio ~0.25 s (E2E), 0.31 s (Flash), ~0.6 s (Tag) · 16–40 concurrent users per 80 GB GPU · VoiceBench 82.8 · Big Bench Audio 81.8% · Full-Duplex-Bench v3 Pass@1 48% (self-run developer claims)",
+   "keywords": [
+    "full-duplex",
+    "open weights",
+    "paralinguistics",
+    "non-verbal sounds",
+    "voice cloning",
+    "OpenAI Realtime compatible",
+    "tool calling"
+   ],
+   "video": {
+    "url": "https://www.adventists.ai/media/sophon-realtime/clone_v11_en.mp4",
+    "platform": "mp4",
+    "id": "https://www.adventists.ai/media/sophon-realtime/clone_v11_en.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "images": [
+    "https://huggingface.co/adventists-ai/Sophon-Realtime-v1/resolve/main/assets/banner_v1_en.png"
+   ],
+   "source_url": "https://github.com/adventists-ai/sophon-realtime",
+   "api_url": "https://api.adventists.ai/console/docs",
+   "code_url": "https://huggingface.co/adventists-ai/Sophon-Realtime-v1",
+   "collections": [
+    "trend-full-duplex",
+    "trend-open-weights"
+   ],
+   "paper": {},
+   "disciplines": [
+    "ml",
+    "speech"
    ]
   },
   {
@@ -16853,6 +18902,73 @@
    "disciplines": [
     "ml",
     "speech"
+   ]
+  },
+  {
+   "id": "parallel-domain--pd-forma",
+   "creator_ids": [
+    "parallel-domain"
+   ],
+   "title": "PD Forma",
+   "year": 2026,
+   "date": "2026-11-04",
+   "field": "spatial-4d",
+   "sub": "dynamic",
+   "also": [
+    "infra"
+   ],
+   "modalities": [
+    "dynamic-4d",
+    "splats",
+    "scene-3d"
+   ],
+   "inputs": [
+    "multi-view",
+    "spec"
+   ],
+   "timing": "offline",
+   "access": [
+    "product"
+   ],
+   "lenses": [
+    "control",
+    "diversity",
+    "situational-reach"
+   ],
+   "kind": "platform",
+   "description": "Parallel Domain's platform turns a customer's raw driving, drone or indoor capture logs into 'PD Replicas': Gaussian-splat reconstructions in which moving vehicles are separate actors with their own 3D boxes and trajectories, so a recorded scene can be replayed exactly or varied. Each Replica comes with a quality report scored against the source footage, can be re-rendered under other weather and light, and is published into the PD Sim camera, lidar and radar simulator. It is sold to enterprise customers, with no public pricing.",
+   "description_zh": "Parallel Domain 的平台把客户的原始行车、无人机或室内采集日志变成“PD Replica”：以高斯泼溅重建的场景，其中运动的车辆被拆成独立的角色，各自带有三维包围盒和轨迹，因此录下的场景既能原样回放，也能加以改动。每个 Replica 都附带一份与原始画面逐帧比对打分的质量报告，可以在其他天气和光照下重新渲染，并发布到 PD Sim 的相机、激光雷达和毫米波雷达仿真器中。产品面向企业客户销售，未公开定价。",
+   "idea_en": "A real incident becomes a repeatable experiment: keep the reconstructed place fixed, then change what the other agents do or what the weather is.",
+   "idea_zh": "一次真实事件变成可重复的实验：保持重建出的地点不变，只改变其他参与者的行为或天气。",
+   "method": "Logs are packaged and validated with an SDK or CLI, reconstructed overnight in a staged cloud pipeline that extracts dynamic agents from the static scene, scored per camera with PSNR and LPIPS against the input frames, and published to PD Sim once quality gates pass; several logs can be fused into one large Replica.",
+   "method_zh": "日志先用 SDK 或命令行工具打包并校验，再由分阶段的云端流程在一夜之间完成重建，把动态目标从静态场景中分离出来；随后按相机逐一计算相对输入帧的 PSNR 与 LPIPS，通过质量门槛后发布到 PD Sim；多段日志可以融合成一个大型 Replica。",
+   "specs": "driving, drone and indoor presets · cloudy / dawn / dusk / rain / snow / sunny variants · camera, lidar and radar output",
+   "keywords": [
+    "real-to-sim",
+    "4D reconstruction",
+    "autonomous driving",
+    "sensor simulation",
+    "Gaussian splatting",
+    "scene variation"
+   ],
+   "video": {
+    "url": "https://marketing.cdn.paralleldomain.com/videos/pd_replica_gen_optimized.mp4",
+    "platform": "mp4",
+    "id": "https://marketing.cdn.paralleldomain.com/videos/pd_replica_gen_optimized.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "source_url": "https://paralleldomain.com/resources/pd-forma-launch",
+   "collections": [
+    "trend-physical-ai",
+    "trend-explicit-3d"
+   ],
+   "images": [],
+   "paper": {},
+   "title_zh": "PD Forma：把采集日志变成可仿真的 4D 场景",
+   "disciplines": [
+    "graphics",
+    "robotics"
    ]
   },
   {
@@ -17533,6 +19649,83 @@
    ]
   },
   {
+   "id": "tencent--wizard",
+   "creator_ids": [
+    "tencent"
+   ],
+   "title": "Wizard",
+   "year": 2026,
+   "date": "2026-10-29",
+   "field": "world-models",
+   "sub": "game",
+   "also": [
+    "agents"
+   ],
+   "modalities": [
+    "frame-stream"
+   ],
+   "inputs": [
+    "image",
+    "text",
+    "action"
+   ],
+   "timing": "real-time",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "co-creation",
+    "control",
+    "reactivity"
+   ],
+   "kind": "research",
+   "description": "A game world model from Tencent with NUS and NTU researchers in which a player starts from one image and changes the game while playing: typed 'spells' raise platforms or split the ground, a creature turns into another, and a boss appears and fights by its own rules. The game state is kept explicitly and a causal video model paints it at a reported 20 fps; code, weights and training data were released in November 2026 under a research-only licence.",
+   "description_zh": "腾讯与新加坡国立大学、南洋理工大学的研究者提出的游戏世界模型：玩家从一张图出发，边玩边改游戏——输入“咒语”就能升起平台或让地面裂开，一个生物可以变成另一个，首领会出现并按自己的规则战斗。游戏状态被显式保存，由因果视频模型把它画出来，据称可达 20 fps；代码、权重与训练数据已于 2026 年 11 月发布，许可仅限研究使用。",
+   "idea_en": "Shows that typed instructions can rewrite a generated game's geometry, characters and fight mechanics mid-play when agents edit an explicit state and the video model only renders it; each new scene needs a setup stage of under five minutes.",
+   "idea_zh": "让智能体去修改显式的游戏状态、视频模型只负责渲染，输入的指令就能在游玩途中改写生成游戏的地形、角色和战斗机制；每个新场景需要一个不到五分钟的准备阶段。",
+   "method": "A setup stage reconstructs scene geometry and rigs a skeleton for each character; during play, agents turn instructions into programs over geometric operators and track positions, poses, health and cooldowns, and render the state as a visual proxy that conditions a causal video model built on Wan2.2-TI2V-5B and distilled to two denoising steps, with character-aware masking and a world-anchored scene map as spatial memory.",
+   "method_zh": "准备阶段重建场景几何，并为每个角色绑定骨架；游玩时，智能体把指令转成由几何算子组成的程序，跟踪位置、姿态、生命值与冷却时间，并把状态渲染成视觉代理，作为条件输入基于 Wan2.2-TI2V-5B、蒸馏到两步去噪的因果视频模型；另有按角色自适应的遮罩和锚定世界坐标的场景地图充当空间记忆。",
+   "specs": "20 fps with 2 denoising steps · Wan2.2-TI2V-5B base · dataset of 805 scenes and 178 characters · setup under 5 min · second GPU for online world maintenance · research-only licence (developer-reported)",
+   "keywords": [
+    "world model",
+    "game",
+    "agentic control",
+    "visual proxy",
+    "skeleton",
+    "real-time",
+    "open weights",
+    "Wan 2.2",
+    "Tencent"
+   ],
+   "video": {
+    "url": "https://wyzardwu.github.io/wizard/assets/v/trailer.mp4",
+    "platform": "mp4",
+    "id": "https://wyzardwu.github.io/wizard/assets/v/trailer.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "images": [
+    "https://raw.githubusercontent.com/YeyingLab/Wizard/main/assets/overview.webp"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2610.40339",
+    "arxiv": "2610.40339",
+    "venue": "arXiv 2026",
+    "title": "Wizard: Manipulate Any World in Real Time via Agentic Control"
+   },
+   "source_url": "https://wyzardwu.github.io/wizard/",
+   "code_url": "https://github.com/YeyingLab/Wizard",
+   "collections": [
+    "trend-world-simulators",
+    "trend-open-weights",
+    "trend-china-open"
+   ],
+   "disciplines": [
+    "games",
+    "ml"
+   ]
+  },
+  {
    "id": "danqing-shi--gaze-realism-ai-video",
    "creator_ids": [
     "danqing-shi"
@@ -17692,8 +19885,8 @@
     "authoring"
    ],
    "kind": "model",
-   "description": "SpAItial's third world model reconstructs a metric-scale Gaussian-splat scene from a few minutes of iPhone walkthrough, filling in surfaces the capture missed, and exports splats, meshes, depth and a floor plan. It launched with a SpAItial iPhone app and, from 2026-11-11, an API open to every developer account.",
-   "description_zh": "SpAItial 的第三代世界模型可以从几分钟的 iPhone 走查拍摄中重建真实尺度的高斯泼溅场景，并补全拍摄时遗漏的表面，可导出泼溅、网格、深度和平面图。它随 SpAItial iPhone 应用一同发布，2026-11-11 起 API 向所有开发者账户开放。",
+   "description": "SpAItial's third world model reconstructs a metric-scale Gaussian-splat scene from a few minutes of iPhone walkthrough, filling in surfaces the capture missed, and exports splats, meshes, depth and a floor plan. It launched with a SpAItial iPhone app and, from 2026-11-11, an API open to every developer account; later in November the API added merging of up to eight captures of one space into a single world and an endpoint returning the reconstructed camera pose of every frame.",
+   "description_zh": "SpAItial 的第三代世界模型可以从几分钟的 iPhone 走查拍摄中重建真实尺度的高斯泼溅场景，并补全拍摄时遗漏的表面，可导出泼溅、网格、深度和平面图。它随 SpAItial iPhone 应用一同发布，2026-11-11 起 API 向所有开发者账户开放；11 月稍晚，API 新增把同一空间最多八次拍摄合并为一个世界的功能，以及返回每一帧重建相机位姿的接口。",
    "idea_en": "Treats reconstruction as generation, so a quick phone pass of a real room can become a complete, measurable 3D copy rather than a scan full of holes.",
    "idea_zh": "把重建当作生成来做，用手机快速扫一遍真实房间，就能得到完整、可测量的三维副本，而不是满是空洞的扫描结果。",
    "method": "Captured frames (with ARKit poses and LiDAR where available) anchor a learned prior of how real spaces look; the model reconstructs observed regions and generatively completes unobserved ones at metric scale, processed in the cloud in 30 minutes to 2 hours.",
@@ -17753,7 +19946,8 @@
    ],
    "timing": "real-time",
    "access": [
-    "preview"
+    "product",
+    "api"
    ],
    "lenses": [
     "perceptual-realism",
@@ -17761,13 +19955,13 @@
     "responsiveness"
    ],
    "kind": "model",
-   "description": "Google DeepMind's fourth Genie world model (announced 2026-10-27) generates a photoreal world in real time that a person explores with keyboard and camera controls and changes mid-session with text, such as new weather or a new person, while the same model generates the ambient sound, music and characters' speech; people in the scene move, react and talk back. As of October 2026 it is a research preview for trusted testers, with Project Genie (Google AI Ultra) and early-access Gemini API and AI Studio partners announced next, behind a waitlist.",
-   "description_zh": "Google DeepMind 的第四代 Genie 世界模型（2026-10-27 发布）可实时生成照片级逼真的世界：人用键盘和镜头控制在其中探索，并能在体验中途用文字改变世界，比如换天气或加入一个人；同一个模型还会生成环境声、音乐和角色的对白，场景里的人会移动、作出反应并开口回应。截至 2026 年 10 月，它是面向受信测试者的研究预览，官方宣布接下来将开放给 Project Genie（Google AI Ultra 订阅）以及 Gemini API 和 AI Studio 的早期合作方，需先加入候补名单。",
+   "description": "Google DeepMind's fourth Genie world model (announced 2026-10-27) generates a photoreal world in real time that a person explores with keyboard and camera controls and changes mid-session with text, such as new weather or a new person, while the same model generates the ambient sound, music and characters' speech; people in the scene move, react and talk back. After a research preview for trusted testers, it reached eligible Google AI Ultra subscribers in Project Genie on 2026-11-18 and developers on the paid tier of the Gemini API (Interactions API) and Google AI Studio on 2026-11-19, at about US$0.10 per second of generated world with sessions capped at 120 seconds.",
+   "description_zh": "Google DeepMind 的第四代 Genie 世界模型（2026-10-27 发布）可实时生成照片级逼真的世界：人用键盘和镜头控制在其中探索，并能在体验中途用文字改变世界，比如换天气或加入一个人；同一个模型还会生成环境声、音乐和角色的对白，场景里的人会移动、作出反应并开口回应。在面向受信测试者的研究预览之后，它于 2026-11-18 在 Project Genie 中向符合条件的 Google AI Ultra 订阅用户开放，并于 2026-11-19 通过 Gemini API（Interactions API）付费层和 Google AI Studio 向开发者开放，生成的世界约每秒 0.10 美元，单次会话上限 120 秒。",
    "idea_en": "Puts moving, speaking people and their sound inside a world you can steer live, and hands the plot to a language model that watches the frames; DeepMind still reports that details and object permanence drift over longer sessions.",
    "idea_zh": "把会动、会说话的人和他们的声音放进一个可以实时操控的世界，并把剧情交给一个盯着画面的语言模型；但 DeepMind 也承认，体验时间一长，细节和物体恒常性仍会漂移。",
-   "method": "Built on the Gemini family: Gemini Omni anchors appearance and behaviour, and Gemini 3.8 Flash runs in the loop, rewriting the user's text prompts to fit the scene, breaking goals into steps, checking incoming frames for each step and steering the world between inputs; DeepMind calls this an early step towards hybrid world models and publishes no architecture, resolution or frame rate.",
-   "method_zh": "建立在 Gemini 系列之上：Gemini Omni 让外观与行为贴近真实世界，Gemini 3.8 Flash 则在回路中运行，把用户的文字提示改写成适合当前场景的指令，把目标拆成步骤，检查新生成的画面是否完成了每一步，并在两次输入之间引导世界演进；DeepMind 称这是迈向“混合世界模型”的早期一步，未公布架构、分辨率或帧率。",
-   "specs": "real-time · native audio (ambience, music, dialogue) · text steering mid-session · Gemini 3.8 Flash in the loop · SynthID on video and audio · resolution, fps and session length not published",
+   "method": "Built on the Gemini family: Gemini Omni anchors appearance and behaviour, and Gemini 3.8 Flash runs in the loop, rewriting the user's text prompts to fit the scene, breaking goals into steps, checking incoming frames for each step and steering the world between inputs; DeepMind calls this an early step towards hybrid world models and publishes no architecture; the API documentation (November 2026) describes frames generated over a rolling temporal window, with no persistent 3D scene.",
+   "method_zh": "建立在 Gemini 系列之上：Gemini Omni 让外观与行为贴近真实世界，Gemini 3.8 Flash 则在回路中运行，把用户的文字提示改写成适合当前场景的指令，把目标拆成步骤，检查新生成的画面是否完成了每一步，并在两次输入之间引导世界演进；DeepMind 称这是迈向“混合世界模型”的早期一步，未公布架构；API 文档（2026 年 11 月）说明画面是在一个滚动的时间窗口上生成的，并不维护持久的三维场景。",
+   "specs": "1280×720 · 24 fps · 48 kHz stereo audio · keys respond in ~0.2–0.5 s, text events in ~1–2 s · sessions capped at 120 s, stability may degrade past 60–90 s · ~US$0.10/s on the Gemini API (API documentation, 2026-11) · Gemini 3.8 Flash in the loop · SynthID on video and audio",
    "keywords": [
     "world model",
     "real-time",
@@ -17789,6 +19983,7 @@
     "https://lh3.googleusercontent.com/i7iotPkcMbMubxRzAdriO5wsIsowROonBvjLNnmPbOaRgEb1k4LKTBqay5VrcPpZi0R4il_bYCCsPYQ0Gy_-XbAw66azAGEfE-E6_9Izz5apP0BMJVE=w1200-h630-n-nu-rw"
    ],
    "source_url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
+   "api_url": "https://ai.google.dev/gemini-api/docs/genie",
    "collections": [
     "trend-world-simulators",
     "trend-native-audio",
@@ -19365,7 +21560,7 @@
    ],
    "paper": {
     "url": "https://arxiv.org/abs/2610.19998",
-    "doi": "",
+    "doi": "10.1145/3830398.3830534",
     "arxiv": "2610.19998",
     "venue": "UIST 2026",
     "title": "ShadAR: Real-time Prompting On-demand Visual Augmentation in Augmented Reality"
@@ -20656,6 +22851,128 @@
    ]
   },
   {
+   "id": "jin-zhou-gmu--harassment-gendered-embodiment-vr",
+   "creator_ids": [
+    "jin-zhou-gmu"
+   ],
+   "title": "Harassment Isn't Virtual When it Feels Real: Understanding Emotional Impact of Gendered Embodiment in VR",
+   "year": 2026,
+   "date": "2026-10-07",
+   "field": "behavioral",
+   "sub": "social-psych",
+   "modalities": [
+    "vr-scenario",
+    "behavior"
+   ],
+   "inputs": [
+    "body"
+   ],
+   "timing": "scripted",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "situational-reach",
+    "control"
+   ],
+   "kind": "study",
+   "description": "In a custom Unity social VR environment, 46 participants were approached by non-player characters presenting as female, male or gender-neutral that enacted seven predefined harassment behaviors, taken from a prior survey of 61 respondents. Participants rated their discomfort after each interaction and were interviewed afterwards; the authors report that avatar gender, harasser gender and participant gender all shaped how the harassment was perceived.",
+   "description_zh": "在一个用 Unity 定制的社交 VR 环境中，46 名参与者遇到呈现为女性、男性或中性的非玩家角色，这些角色实施七种预先设定的骚扰行为（来自此前一项 61 人的问卷调查）。参与者在每次互动后评定不适程度，事后接受访谈；作者报告，化身性别、骚扰者性别与参与者性别都会影响人们对骚扰的感受。",
+   "idea_en": "Harassment can be staged repeatably with virtual harassers while the gender of the body you wear and of the harasser is varied, something no field study can do.",
+   "idea_zh": "可以用虚拟骚扰者可重复地呈现骚扰情境，同时变换你所“穿”的身体和骚扰者的性别，这是任何现场研究都做不到的。",
+   "method": "Mixed-methods user study, N = 46: scripted NPC harassers in a Unity social VR scene, seven behaviors per participant, a 5-point discomfort rating after each interaction and post-study interviews; avatar gender, harasser gender and participant gender as factors.",
+   "method_zh": "混合方法用户研究，N = 46：Unity 社交 VR 场景中的脚本化 NPC 骚扰者，每位参与者经历七种行为，每次互动后进行 5 点不适评分，研究结束后访谈；以化身性别、骚扰者性别与参与者性别为因素。",
+   "specs": "N = 46 · 7 harassment behaviors · prior survey n = 61",
+   "keywords": [
+    "social VR",
+    "harassment",
+    "gender",
+    "embodiment",
+    "avatar",
+    "ISMAR 2026",
+    "George Mason University"
+   ],
+   "paper": {
+    "doi": "10.1109/ismar70079.2026.00086",
+    "venue": "IEEE ISMAR 2026",
+    "url": "https://doi.org/10.1109/ismar70079.2026.00086",
+    "title": "Harassment Isn't Virtual When it Feels Real: Understanding Emotional Impact of Gendered Embodiment in VR"
+   },
+   "source_url": "https://doi.org/10.1109/ismar70079.2026.00086",
+   "video": {},
+   "images": [],
+   "also": [],
+   "title_zh": "感觉真实时，骚扰就不是虚拟的：理解 VR 中性别化具身的情绪影响",
+   "disciplines": [
+    "behavioral",
+    "hci"
+   ]
+  },
+  {
+   "id": "giacomo-vallasciani--vrdrobe-agent-persuasion",
+   "creator_ids": [
+    "giacomo-vallasciani"
+   ],
+   "title": "Inside the VRdrobe: How AI Agent Embodiment and Plurality Shape Persuasion in Virtual Outfit Selection",
+   "year": 2026,
+   "date": "2026-10-07",
+   "field": "behavioral",
+   "sub": "genai-research",
+   "also": [
+    "agents"
+   ],
+   "modalities": [
+    "dialogue",
+    "avatar",
+    "speech"
+   ],
+   "inputs": [
+    "speech",
+    "text"
+   ],
+   "timing": "turn-based",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "behavioral-plausibility",
+    "control"
+   ],
+   "kind": "study",
+   "description": "In VRdrobe, a VR try-on system, a person picks an outfit and then AI agents give persuasive recommendations for a different one, as a single text chat, several chats, one speaking avatar or several avatars. Speaking avatars raised perceived social presence, having several agents raised perceived persuasion, and both lengthened decision time; actual changes of outfit followed a weaker pattern that leaned toward plurality.",
+   "description_zh": "在 VR 试衣系统 VRdrobe 中，人先选好一套服装，随后 AI 智能体给出劝说性的推荐，试图让他换一套：形式分别是单个文字聊天、多个聊天、一个会说话的化身或多个化身。会说话的化身提高了感知到的社会临场感，多个智能体提高了感知到的说服力，两者都延长了决策时间；实际更换服装的行为模式较弱，更偏向于受智能体数量影响。",
+   "idea_en": "Feeling that someone is there and being persuaded are separate outcomes: a body adds presence, numbers add pressure, and what people report shifts more clearly than what they choose.",
+   "idea_zh": "“感到有人在场”和“被说服”是两种不同的结果：身体增加临场感，数量增加压力，而人们的自我报告比他们的实际选择变化得更明显。",
+   "method": "2 × 2 design crossing agent form (text chat vs speaking avatar) with plurality (single vs multiple agents) in a VR try-on task; measures were behavioral revision of the chosen outfit, perceived persuasion, social presence, decision time and workload.",
+   "method_zh": "在 VR 试衣任务中交叉智能体形式（文字聊天/会说话的化身）与数量（单个/多个）的 2 × 2 设计；测量对所选服装的行为修改、感知说服力、社会临场感、决策时间与工作负荷。",
+   "specs": "4 conditions: single chat · multi chat · single avatar · multi avatar",
+   "keywords": [
+    "AI persuasion",
+    "embodied agents",
+    "multiple agents",
+    "social presence",
+    "virtual try-on",
+    "ISMAR 2026",
+    "University of Bologna"
+   ],
+   "paper": {
+    "doi": "10.1109/ismar70079.2026.00078",
+    "venue": "IEEE ISMAR 2026",
+    "url": "https://doi.org/10.1109/ismar70079.2026.00078",
+    "title": "Inside the VRdrobe: How AI Agent Embodiment and Plurality Shape Persuasion in Virtual Outfit Selection"
+   },
+   "source_url": "https://doi.org/10.1109/ismar70079.2026.00078",
+   "collections": [
+    "trend-genai-behavioral"
+   ],
+   "video": {},
+   "images": [],
+   "title_zh": "走进 VRdrobe：AI 智能体的具身形式与数量如何影响虚拟选衣中的说服",
+   "disciplines": [
+    "hci"
+   ]
+  },
+  {
    "id": "google--playground-unity-spark",
    "creator_ids": [
     "google",
@@ -21929,6 +24246,62 @@
    "disciplines": [
     "ml",
     "speech"
+   ]
+  },
+  {
+   "id": "pawel-kobylinski--vrrec",
+   "creator_ids": [
+    "pawel-kobylinski"
+   ],
+   "title": "VRrec",
+   "year": 2026,
+   "date": "2026-09-30",
+   "field": "behavioral",
+   "sub": "theory",
+   "also": [
+    "infra"
+   ],
+   "modalities": [
+    "motion"
+   ],
+   "inputs": [
+    "body"
+   ],
+   "timing": "real-time",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "control"
+   ],
+   "kind": "open-source",
+   "description": "An open-source tool for PC VR that runs in the background of any third-party VR application and records head, hand and optional body-tracker positions and rotations to plain text, with manual event markers. It needs no coding, so researchers can run studies in off-the-shelf VR content; it does not read in-app events or object states, and the authors note limits for designs that need millisecond timing.",
+   "description_zh": "一款面向 PC VR 的开源工具，在任意第三方 VR 应用的后台运行，把头部、手部和可选的身体追踪器的位置与旋转记录为纯文本，并支持手动事件标记。它无需编程，研究者可以直接用现成的 VR 内容开展研究；它读取不到应用内的事件或物体状态，作者也指出它不适合需要毫秒级计时精度的设计。",
+   "idea_en": "Behavioral logging can be separated from the content: any VR application, including a generated one, becomes a study environment if movement is recorded from outside it.",
+   "idea_zh": "行为记录可以与内容分离：只要从应用外部记录动作，任何 VR 应用（包括生成的应用）都能成为研究环境。",
+   "method": "C# application that reads headset, controller and tracker poses through the OpenVR API while another VR application runs, and writes time-stamped positional and rotational data; evaluated for recording stability and system load.",
+   "method_zh": "用 C# 编写的应用，在另一个 VR 应用运行时通过 OpenVR API 读取头显、手柄与追踪器的位姿，并写出带时间戳的位置与旋转数据；评估了记录稳定性与系统负载。",
+   "keywords": [
+    "motion tracking",
+    "OpenVR",
+    "behavioral logging",
+    "research tool",
+    "Behavior Research Methods",
+    "no-code"
+   ],
+   "paper": {
+    "doi": "10.3758/s13428-026-03169-9",
+    "venue": "Behavior Research Methods, 2026",
+    "url": "https://doi.org/10.3758/s13428-026-03169-9",
+    "title": "VRrec: A zero-coding open-source VR body-motion capture tool for behavioral research"
+   },
+   "source_url": "https://doi.org/10.3758/s13428-026-03169-9",
+   "code_url": "https://github.com/OPI-PIB/VRrec",
+   "video": {},
+   "images": [],
+   "disciplines": [
+    "behavioral",
+    "hci"
    ]
   },
   {
@@ -24839,6 +27212,57 @@
    "disciplines": [
     "games",
     "graphics"
+   ]
+  },
+  {
+   "id": "shaira-berg--immersive-behavioral-translation-framework",
+   "creator_ids": [
+    "shaira-berg"
+   ],
+   "title": "From facing fears to experimental frontiers: immersive cinematic virtual reality environments as a catalyst for innovation in behavioral neuroscience",
+   "year": 2026,
+   "date": "2026-09-07",
+   "field": "behavioral",
+   "sub": "theory",
+   "modalities": [
+    "vr-scenario"
+   ],
+   "inputs": [],
+   "lenses": [
+    "control",
+    "perceptual-realism",
+    "situational-reach"
+   ],
+   "kind": "paper",
+   "description": "A framework paper from Cambridge and UT Austin arguing that emotionally rich, game-engine VR scenarios can replace abstract laboratory tasks in translational behavioral neuroscience. It proposes the Immersive Behavioral Translation Framework (IBTF) with three dimensions: how controllable the environment is, which features close ecological-validity gaps, and how relatable the experiment is to clinical conditions, illustrated with the authors' work on associative learning and threat sensitivity.",
+   "description_zh": "来自剑桥大学与得克萨斯大学奥斯汀分校的框架论文，主张情感丰富的游戏引擎 VR 情境可以在转化行为神经科学中取代抽象的实验室任务。文章提出“沉浸式行为转化框架”（IBTF），包含三个维度：环境的可控程度、哪些特征能弥合生态效度差距，以及实验与临床状况的相关程度，并以作者关于联结学习与威胁敏感性的研究为例。",
+   "idea_en": "A checklist for any generated experimental situation: can you control it, does it close the gap to real life, and does it map onto the clinical condition you care about.",
+   "idea_zh": "一份适用于任何生成式实验情境的检查清单：你能否控制它，它是否缩小了与真实生活的差距，它是否对应你所关心的临床状况。",
+   "method": "Conceptual review with three proposed dimensions (controllability, ecological-validity bridging, clinical relatability), drawing on the authors' high-fidelity game-engine VR scenarios and on home VR hardware as a route to large samples.",
+   "method_zh": "概念性综述，提出三个维度（可控性、弥合生态效度、临床相关性），并结合作者的高保真游戏引擎 VR 情境，以及借助家用 VR 设备获得大样本的路径。",
+   "keywords": [
+    "Immersive Behavioral Translation Framework",
+    "IBTF",
+    "ecological validity",
+    "experimental control",
+    "behavioral neuroscience",
+    "psychiatry",
+    "threat sensitivity"
+   ],
+   "paper": {
+    "doi": "10.3389/fpsyt.2026.1893646",
+    "venue": "Frontiers in Psychiatry, 2026",
+    "url": "https://doi.org/10.3389/fpsyt.2026.1893646",
+    "title": "From facing fears to experimental frontiers: immersive cinematic virtual reality environments as a catalyst for innovation in behavioral neuroscience"
+   },
+   "source_url": "https://doi.org/10.3389/fpsyt.2026.1893646",
+   "video": {},
+   "images": [],
+   "also": [],
+   "title_zh": "从直面恐惧到实验前沿：沉浸式电影级 VR 环境如何推动行为神经科学创新",
+   "disciplines": [
+    "behavioral",
+    "medicine"
    ]
   },
   {
@@ -27835,6 +30259,76 @@
    ]
   },
   {
+   "id": "black-forest-labs--flux-3-video",
+   "creator_ids": [
+    "black-forest-labs"
+   ],
+   "title": "FLUX 3 Video",
+   "year": 2026,
+   "date": "2026-08-04",
+   "field": "video",
+   "sub": "frontier",
+   "also": [],
+   "modalities": [
+    "flat-video",
+    "speech",
+    "audio"
+   ],
+   "inputs": [
+    "text",
+    "image",
+    "video"
+   ],
+   "timing": "offline",
+   "access": [
+    "api"
+   ],
+   "lenses": [
+    "perceptual-realism",
+    "authoring",
+    "diversity"
+   ],
+   "kind": "model",
+   "description": "FLUX 3 Video is the video mode of Black Forest Labs' FLUX 3 family (announced 2026-07-23), public through the BFL API and partners since 2026-08-04: it generates clips of up to 20 seconds with dialogue, sound effects and ambience from text, from up to ten pinned keyframes or as a continuation of an existing clip, with several shots in one generation and a cheap draft mode that can be re-rendered at full quality. Output was 720p and 1080p at launch, with 2K and 4K added on 2026-09-10; the open-weight FLUX 3 Dev that BFL announced had not been released as of November 2026.",
+   "description_zh": "FLUX 3 Video 是 Black Forest Labs 的 FLUX 3 模型家族（2026-07-23 发布）中的视频模式，2026-08-04 起通过 BFL API 和合作平台公开：它可根据文字、最多十张定位关键帧，或接着已有片段续写，生成最长 20 秒、带对白、音效和环境声的视频，一次生成可包含多个镜头，还提供低成本的草稿模式，满意后再按原样渲染成完整画质。上线时支持 720p 和 1080p，2026-09-10 增加 2K 和 4K；BFL 预告的开源权重版 FLUX 3 Dev 截至 2026 年 11 月尚未发布。",
+   "idea_en": "Draft first, then commit: a fast preview that is re-rendered with the same subjects, composition and motion lets a lab screen many scenario variants cheaply and pay for full quality only on the ones it keeps.",
+   "idea_zh": "先出草稿，再定稿：快速预览在定稿时保持相同的主体、构图和动作，实验室可以低成本筛选大量情境变体，只为留下来的那些支付完整画质的费用。",
+   "method": "A natively multimodal flow model trained across image, video and audio in one architecture, building on BFL's Self-Flow approach to aligning generation and understanding; higher resolutions run the same generation through a video upsampler (per BFL; no technical report).",
+   "method_zh": "据 BFL 介绍：这是在同一架构中联合训练图像、视频和音频的原生多模态流模型，建立在其对齐生成与理解的 Self-Flow 方法之上；更高分辨率使用同一次生成结果，再经视频上采样器渲染（尚无技术报告）。",
+   "specs": "up to 20 s · 24 fps · 720p / 1080p, 2K and 4K (3840×2176) since 2026-09-10 · native audio · up to 10 keyframes · continuation from up to 4 s of video · 2K $0.40/s, 4K $0.80/s (text-to-video)",
+   "keywords": [
+    "FLUX 3",
+    "joint audio-video",
+    "keyframes",
+    "video continuation",
+    "multi-shot",
+    "draft mode",
+    "multilingual lip-sync",
+    "Self-Flow",
+    "FLUX 3 Max"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=uqQ_wvhAlJY",
+    "platform": "youtube",
+    "id": "uqQ_wvhAlJY",
+    "thumbnail": "https://i.ytimg.com/vi/uqQ_wvhAlJY/maxresdefault.jpg",
+    "embeddable": true
+   },
+   "images": [
+    "https://cdn.sanity.io/images/2gpum2i6/production/281b2003f8a62e07391c6085a69ed91eb574d08c-1900x1264.png"
+   ],
+   "source_url": "https://bfl.ai/blog/flux-3-video",
+   "api_url": "https://docs.bfl.ai/flux_3/flux3_overview",
+   "collections": [
+    "trend-native-audio",
+    "trend-omni"
+   ],
+   "paper": {},
+   "disciplines": [
+    "ml"
+   ]
+  },
+  {
    "id": "wayve--gaia-4",
    "creator_ids": [
     "wayve"
@@ -27896,6 +30390,80 @@
    "disciplines": [
     "ml",
     "robotics"
+   ]
+  },
+  {
+   "id": "nvidia--nemotronlabs-voicechat",
+   "creator_ids": [
+    "nvidia"
+   ],
+   "title": "NemotronLabs VoiceChat",
+   "year": 2026,
+   "date": "2026-08-03",
+   "field": "audio",
+   "sub": "duplex-speech",
+   "also": [
+    "agents"
+   ],
+   "modalities": [
+    "speech",
+    "dialogue",
+    "behavior"
+   ],
+   "inputs": [
+    "speech",
+    "text"
+   ],
+   "timing": "full-duplex",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "responsiveness",
+    "reactivity",
+    "control"
+   ],
+   "kind": "model",
+   "description": "NVIDIA's 11B open-weight full-duplex model, which followed PersonaPlex in August 2026: one streaming model that listens and speaks at once, yields when the user cuts in, and can call tools in the middle of a conversation, speaking a developer-defined 'on hold' line while the tool runs. NVIDIA describes it as the first open full-duplex model with tool calling; weights are on Hugging Face under the OpenMDW 1.1 license with code in NVIDIA's NeMo Speech repository, and community ports run it on Apple silicon.",
+   "description_zh": "NVIDIA 继 PersonaPlex 之后于 2026 年 8 月推出的 110 亿参数开放权重全双工模型：一个流式模型边听边说，用户插话时让出话轮，还能在对话中途调用工具，并在工具运行时说一句由开发者设定的“请稍等”。NVIDIA 称它是第一个支持工具调用的开源全双工模型；权重以 OpenMDW 1.1 许可发布在 Hugging Face，代码在 NVIDIA 的 NeMo Speech 仓库，社区已把它移植到 Apple 芯片上运行。",
+   "idea_en": "An open full-duplex voice that can also act: a generated character can look something up or change the scene while it keeps the conversation going, with weights a lab can pin.",
+   "idea_zh": "一个不仅能全双工对话、还能做事的开源声音：生成的角色可以一边继续交谈，一边查询信息或改变场景，而且权重可由实验室固定版本。",
+   "method": "A Fast Conformer streaming speech encoder feeds a Nemotron Nano v2 9B hybrid Mamba-Transformer language model that predicts agent text, with a separate output channel for tool-call scripts, an RNN-T branch transcribing the user and a streaming TTS decoder producing 22 kHz speech; trained on about 550,000 hours of real and synthetic audio.",
+   "method_zh": "Fast Conformer 流式语音编码器把音频送入 Nemotron Nano v2 9B（Mamba 与 Transformer 混合）语言模型，由它预测智能体文本；另有独立的输出通道生成工具调用脚本，一个 RNN-T 分支转写用户语音，流式 TTS 解码器输出 22 kHz 语音。训练用了约 55 万小时的真实与合成音频。",
+   "specs": "11B · turn-taking latency ~450 ms · VoiceBench 55.1 · Full-Duplex-Bench v3 tool selection 82.5%, Pass@1 33% · English · OpenMDW 1.1 (developer-reported)",
+   "keywords": [
+    "full-duplex",
+    "open weights",
+    "tool calling",
+    "speech-to-speech",
+    "Nemotron",
+    "third-party video"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=6LCxSnIMB-M",
+    "platform": "youtube",
+    "id": "6LCxSnIMB-M",
+    "thumbnail": "https://i.ytimg.com/vi/6LCxSnIMB-M/maxresdefault.jpg",
+    "embeddable": true
+   },
+   "images": [
+    "https://huggingface.co/nvidia/NVIDIA-NemotronLabs-VoiceChat-11B/resolve/main/VoiceChat-v1-TC%20voicechatv1.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2609.21967",
+    "arxiv": "2609.21967",
+    "venue": "arXiv 2026",
+    "title": "NemotronLabs VoiceChat: An Open Full-duplex Speech-to-Speech Model with Tool Calling Capabilities"
+   },
+   "source_url": "https://huggingface.co/nvidia/NVIDIA-NemotronLabs-VoiceChat-11B",
+   "code_url": "https://github.com/NVIDIA-NeMo/Speech/tree/nemotron-labs-voicechat",
+   "collections": [
+    "trend-full-duplex",
+    "trend-open-weights"
+   ],
+   "disciplines": [
+    "games",
+    "ml"
    ]
   },
   {
@@ -28020,7 +30588,7 @@
    ],
    "paper": {
     "url": "https://arxiv.org/abs/2608.01335",
-    "doi": "",
+    "doi": "10.1145/3830398.3830483",
     "arxiv": "2608.01335",
     "venue": "UIST 2026",
     "title": "PartInteractor: Intent-Driven Part-Aware 3D Authoring for Continuous Co-Creation in XR"
@@ -28069,8 +30637,8 @@
     "perceptual-realism"
    ],
    "kind": "model",
-   "description": "MiniMax H3 (2026-07-31) generates up to 15 seconds of 2K video with native stereo sound from text, image, video and audio context and edits video by instruction; unusually for a flagship, MiniMax published the weights on Hugging Face.",
-   "description_zh": "MiniMax H3（2026-07-31）可根据文本、图像、视频和音频上下文生成最长 15 秒、2K 分辨率并带原生立体声的视频，也能按指令编辑视频；少见的是，MiniMax 把这款旗舰模型的权重发布在了 Hugging Face 上。",
+   "description": "MiniMax H3 (2026-07-31) generates up to 15 seconds of 2K video with native stereo sound from text, image, video and audio context and edits video by instruction; unusually for a flagship, MiniMax published the weights on Hugging Face. NVIDIA's SoL-Engine team added Open-H3-Regenerate-2K (2026-10-26), an open three-step refiner that redraws a 768p H3 draft at 2K or 4K in place of MiniMax's closed H3-Regenerate-2K API.",
+   "description_zh": "MiniMax H3（2026-07-31）可根据文本、图像、视频和音频上下文生成最长 15 秒、2K 分辨率并带原生立体声的视频，也能按指令编辑视频；少见的是，MiniMax 把这款旗舰模型的权重发布在了 Hugging Face 上。英伟达 SoL-Engine 团队随后开源了 Open-H3-Regenerate-2K（2026-10-26）：一个三步精修模型，可把 768p 的 H3 草稿重绘为 2K 或 4K，用来替代 MiniMax 未开源的 H3-Regenerate-2K API。",
    "idea_en": "A flagship-level audio-video model with downloadable weights lets a lab pin the exact model behind its stimuli.",
    "idea_zh": "可下载权重的旗舰级音视频模型，让实验室能锁定刺激材料背后的确切模型版本。",
    "method": "Contextual Omni Representation with an H3-VAE, an H3-Omni Transformer and in-context regeneration for editing (per MiniMax).",
@@ -28199,13 +30767,13 @@
     "authoring"
    ],
    "kind": "model",
-   "description": "Seedance 2.5 generates up to 30 seconds of joint audio and video in one pass, twice the 15 s of Seedance 2.0, and can extend a clip in further rounds into multi-minute scenes; one prompt can carry up to 30 images, 10 video clips and 10 audio clips as references, and edits can target time-stamped parts of a clip. It launched in Jimeng and Doubao on 2026-07-31, followed by the BytePlus ModelArk API (dreamina-seedance-2-5-260628), a 480p draft mode (September) and a 4K tier (October 2026).",
-   "description_zh": "Seedance 2.5 单次可生成最长 30 秒的音视频，是 Seedance 2.0（15 秒）的两倍，还可多轮续写成几分钟的连贯场景；一次提示最多可放入 30 张图像、10 段视频和 10 段音频作为参考，编辑也能精确到片段中的指定时间点。2026-07-31 在即梦和豆包上线，随后开放 BytePlus ModelArk API（dreamina-seedance-2-5-260628），9 月加入 480p 草稿模式，2026 年 10 月推出 4K 版本。",
+   "description": "Seedance 2.5 generates up to 30 seconds of joint audio and video in one pass, twice the 15 s of Seedance 2.0, and can extend a clip in further rounds into multi-minute scenes; one prompt can carry up to 30 images, 10 video clips and 10 audio clips as references, and edits can target time-stamped parts of a clip. It launched in Jimeng and Doubao on 2026-07-31, followed by the BytePlus ModelArk API (dreamina-seedance-2-5-260628), a 480p draft mode (September), a 4K tier (October 2026) and a faster, lower-cost Seedance 2.5 Flash tier limited to 480p and 720p (dreamina-seedance-2-5-flash-261115, mid-November 2026).",
+   "description_zh": "Seedance 2.5 单次可生成最长 30 秒的音视频，是 Seedance 2.0（15 秒）的两倍，还可多轮续写成几分钟的连贯场景；一次提示最多可放入 30 张图像、10 段视频和 10 段音频作为参考，编辑也能精确到片段中的指定时间点。2026-07-31 在即梦和豆包上线，随后开放 BytePlus ModelArk API（dreamina-seedance-2-5-260628），9 月加入 480p 草稿模式，2026 年 10 月推出 4K 版本，11 月中旬又增加了速度更快、价格更低、仅支持 480p 和 720p 的 Seedance 2.5 Flash（dreamina-seedance-2-5-flash-261115）。",
    "idea_en": "Thirty-second takes with continuation are long enough to stage a whole exchange, from setup to consequence, without a visible cut, which turns a prompt into something closer to a rehearsed scene.",
    "idea_zh": "30 秒的单镜头加上续写，足以在不露剪辑痕迹的情况下演完一段完整的互动，从铺垫到后果，让一条提示更接近一场排练过的戏。",
    "method": "Builds on the unified multimodal audio-video joint-generation architecture of Seedance 2.0, adding stronger reference understanding (clay-render, motion and creative references), timestamp-level audio and video editing, green-screen and camera-perspective editing, and multi-round extension (per ByteDance's launch post; no technical report as of October 2026).",
    "method_zh": "据字节跳动发布文章：沿用 Seedance 2.0 统一的多模态音视频联合生成架构，强化了对白模、动作和创意参考的理解，加入精确到时间点的音视频编辑、绿幕与机位编辑，以及多轮续写；截至 2026 年 10 月尚无技术报告。",
-   "specs": "4–30 s per pass + multi-round extension · up to 50 references (30 images, 10 videos, 10 audio) · 480p / 720p / 1080p 10-bit, 4K tier (2026-10-23) · 24 fps · ModelArk $10.70 per M tokens",
+   "specs": "4–30 s per pass + multi-round extension · up to 50 references (30 images, 10 videos, 10 audio) · 480p / 720p / 1080p 10-bit, 4K tier (2026-10-23) · Flash tier 480p / 720p (2026-11) · 24 fps · ModelArk $10.70 per M tokens",
    "keywords": [
     "30-second generation",
     "video extension",
@@ -28641,6 +31209,70 @@
    ]
   },
   {
+   "id": "junlong-chen--spatially-anchored-previews",
+   "creator_ids": [
+    "junlong-chen"
+   ],
+   "title": "Beyond Conversations: Spatially-Anchored Previews for Intent Disambiguation in LLM-Assisted Geometry Editing in Virtual Reality",
+   "year": 2026,
+   "date": "2026-07-25",
+   "field": "genxr",
+   "sub": "in-situ",
+   "modalities": [
+    "mesh",
+    "dialogue"
+   ],
+   "inputs": [
+    "speech",
+    "sketch"
+   ],
+   "timing": "turn-based",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "authoring",
+    "control"
+   ],
+   "kind": "study",
+   "description": "DisambVR lets a person reshape parametric 3D geometry in VR by speaking to a GPT-4o assistant; when a command is ambiguous the assistant either asks a clarification question or also shows the candidate edits as image options and as a purple 3D preview on the object itself. In a within-subjects study with 24 participants, questions plus previews gave steadier task progress than no disambiguation and fewer conversation rounds than either alternative; peak performance and workload did not differ. First posted as a preprint in July 2026 and published in Proceedings of the ACM on Human-Computer Interaction on 2026-11-20.",
+   "description_zh": "DisambVR 让人在 VR 中通过对 GPT-4o 助手说话来改变参数化三维几何体的形状；指令有歧义时，助手要么提出澄清问题，要么在提问的同时把候选修改以图片选项和物体上的紫色三维预览展示出来。在 24 人参加的被试内研究中，“提问加预览”比没有消歧时任务进展更平稳，对话轮数也少于另外两种条件；最佳表现与工作负荷没有差异。该文 2026 年 7 月以预印本发布，2026-11-20 正式发表于 Proceedings of the ACM on Human-Computer Interaction。",
+   "idea_en": "When a spoken request to change a scene is ambiguous, showing the candidate results in place settles it in fewer turns than talking it through.",
+   "idea_zh": "当口头提出的场景修改请求有歧义时，把候选结果直接显示在原位，比靠对话澄清用的轮数更少。",
+   "method": "Speech is recognised and sent to GPT-4o with the system prompt, message history, parameter edit history and current parameters; the model either edits or returns a clarification question with preview options (Unity, Oculus Quest 2). Additive within-subjects design, N = 24: no disambiguation, clarification questions, and questions plus 2D and spatially anchored 3D previews; measures were task progression, conversation rounds, NASA-TLX and UEQ-S.",
+   "method_zh": "语音识别后的文本连同系统提示、消息历史、参数编辑历史和当前参数一起发送给 GPT-4o；模型要么直接修改，要么返回澄清问题和预览选项（Unity，Oculus Quest 2）。递进式被试内设计，N = 24：无消歧、澄清问题、问题加二维与空间锚定的三维预览；测量任务进展、对话轮数、NASA-TLX 与 UEQ-S。",
+   "specs": "N = 24 · 3 conditions within-subjects · GPT-4o · Oculus Quest 2",
+   "keywords": [
+    "intent disambiguation",
+    "LLM-assisted editing",
+    "graphical previews",
+    "clarification questions",
+    "parametric geometry",
+    "DisambVR"
+   ],
+   "images": [
+    "https://arxiv.org/html/2607.23201v1/teaser-supertoroid-cqgp.png",
+    "https://arxiv.org/html/2607.23201v1/workflow.png"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3859327",
+    "doi": "10.1145/3859327",
+    "arxiv": "2607.23201",
+    "venue": "Proceedings of the ACM on Human-Computer Interaction 10(8), 2026",
+    "title": "Beyond Conversations: Spatially-Anchored Previews for Intent Disambiguation in LLM-Assisted Geometry Editing in Virtual Reality"
+   },
+   "source_url": "https://arxiv.org/abs/2607.23201",
+   "collections": [
+    "trend-in-situ-xr"
+   ],
+   "video": {},
+   "also": [],
+   "title_zh": "超越对话：在 VR 中用空间锚定预览为大语言模型辅助的几何编辑消除意图歧义",
+   "disciplines": [
+    "hci"
+   ]
+  },
+  {
    "id": "franziska-griessenauer--ai-safe-place-vr-rct",
    "creator_ids": [
     "franziska-griessenauer"
@@ -28870,8 +31502,8 @@
     "control"
    ],
    "kind": "product",
-   "description": "Volinga's July 2026 update to its Suite and Unreal Engine plugin plays 4D Gaussian splat captures inside Unreal as timeline assets: per-frame PLY sequences from tools such as Gracia or Houdini are packed into one compressed NVOL file and driven by Unreal's Sequencer, with lighting interaction, culling and OCIO colour management.",
-   "description_zh": "Volinga 在 2026 年 7 月更新了其套件与 Unreal Engine 插件，使 4D 高斯泼溅捕捉能以时间轴资产的形式在 Unreal 中播放：来自 Gracia、Houdini 等工具的逐帧 PLY 序列被打包为一个压缩的 NVOL 文件，由 Unreal 的 Sequencer 驱动，并支持光照交互、裁剪体积与 OCIO 色彩管理。",
+   "description": "Volinga's July 2026 update to its Suite and Unreal Engine plugin plays 4D Gaussian splat captures inside Unreal as timeline assets: per-frame PLY sequences from tools such as Gracia or Houdini are packed into one compressed NVOL file and driven by Unreal's Sequencer, with lighting interaction, culling and OCIO colour management. In November 2026 Volinga announced it is folding into Arquimea AI: sales of new licences, renewals and free trials end on 2026-12-01, no further releases are planned, and existing licences get basic support until they expire or 2027-12-01 at the latest.",
+   "description_zh": "Volinga 在 2026 年 7 月更新了其套件与 Unreal Engine 插件，使 4D 高斯泼溅捕捉能以时间轴资产的形式在 Unreal 中播放：来自 Gracia、Houdini 等工具的逐帧 PLY 序列被打包为一个压缩的 NVOL 文件，由 Unreal 的 Sequencer 驱动，并支持光照交互、裁剪体积与 OCIO 色彩管理。2026 年 11 月，Volinga 宣布并入 Arquimea AI：新许可证销售、续订与免费试用于 2026-12-01 终止，此后不再计划发布新版本，现有许可证的基础支持持续到到期或最迟 2027-12-01。",
    "idea_en": "A captured moving performance can be placed, lit and timed in a game engine like any other asset, so a 4D recording can become one element of an authored, interactive scene.",
    "idea_zh": "捕捉到的动态表演可以像其他资产一样在游戏引擎中摆放、打光和安排时序，4D 录像因此能成为人工编排的交互场景中的一个元素。",
    "method": "Volinga Suite converts thousands of per-frame PLYs into a single near-lossless NVOL asset; the Volinga Renderer plugin (Unreal Engine 5.8, beta) plays the frames through Sequencer tracks with no cap on 4DGS assets per scene.",
@@ -32377,13 +35009,13 @@
     "diversity"
    ],
    "kind": "model",
-   "description": "LongCat-Video-Avatar 1.5 is Meituan's open, MIT-licensed model for audio-driven talking video: from speech plus a text prompt, and optionally a reference image, it generates long, stable 480p or 720p clips of one or several people speaking, singing or handling objects, including anime and animal characters, and can continue an existing video. It upgrades LongCat-Video-Avatar 1.0 (December 2025).",
-   "description_zh": "LongCat-Video-Avatar 1.5 是美团以 MIT 协议开源的音频驱动说话视频模型：根据语音和文字提示（可选参考图），生成稳定的长时 480p 或 720p 视频，人物可以是一人或多人，能说话、唱歌或拿取物品，也支持动漫和动物角色，还能续写已有视频。它是 LongCat-Video-Avatar 1.0（2025 年 12 月）的升级版。",
+   "description": "LongCat-Video-Avatar 1.5 is Meituan's open, MIT-licensed model for audio-driven talking video: from speech plus a text prompt, and optionally a reference image, it generates long, stable 480p or 720p clips of one or several people speaking, singing or handling objects, including anime and animal characters, and can continue an existing video. It upgrades LongCat-Video-Avatar 1.0 (December 2025). LongCat-Video-Avatar 1.6 followed on 2026-11-13, also under MIT: Meituan reports more natural lip motion, less drift in videos longer than 10 minutes and 8-step generation, and in its own arena of 33,051 votes the model ranks second of six, behind OmniHuman-2.0 and ahead of HeyGen and Kling Avatar 2.0.",
+   "description_zh": "LongCat-Video-Avatar 1.5 是美团以 MIT 协议开源的音频驱动说话视频模型：根据语音和文字提示（可选参考图），生成稳定的长时 480p 或 720p 视频，人物可以是一人或多人，能说话、唱歌或拿取物品，也支持动漫和动物角色，还能续写已有视频。它是 LongCat-Video-Avatar 1.0（2025 年 12 月）的升级版。LongCat-Video-Avatar 1.6 于 2026-11-13 发布，同样采用 MIT 协议：美团称口型更自然，超过 10 分钟的视频中误差累积更少，并支持 8 步生成；在其自建的 33,051 票对比评测中，该模型在六个系统中排名第二，仅次于 OmniHuman-2.0，高于 HeyGen 和 Kling Avatar 2.0。",
    "idea_en": "An open, pinnable model for multi-person talking scenes, so a lab can render scripted conversations between several virtual people offline and keep the exact version.",
    "idea_zh": "一个可固定版本的开源多人说话场景模型，让实验室可以离线渲染多名虚拟人之间的脚本对话，并保留确切的模型版本。",
    "method": "Fine-tuned from the LongCat-Video foundation model for audio-text-to-video, audio-text-image-to-video and video continuation with single- or multi-stream audio; Meituan also released a human-evaluation benchmark of 508 image-audio pairs across six scenarios rated by 770 crowd workers.",
    "method_zh": "在 LongCat-Video 基础模型上微调，支持音频+文本生视频、音频+文本+图像生视频以及视频续写，可输入单路或多路音频；美团同时发布了一个人类评测基准：6 类场景共 508 组图像-音频样本，由 770 名众包评测者打分。",
-   "specs": "480p / 720p · single- or multi-person · MIT licence",
+   "specs": "480p / 720p · single- or multi-person · MIT licence · v1.6 (2026-11-13): videos >10 min, 8-step DMD",
    "keywords": [
     "audio-driven",
     "talking video",
@@ -33613,13 +36245,13 @@
     "authoring"
    ],
    "kind": "model",
-   "description": "Google's successor to the Veo line, announced at I/O on 2026-05-19. Its first model, Gemini Omni Flash, takes any mix of text, images, audio and video and generates or conversationally edits video with sound in the Gemini app, Flow, YouTube Shorts and Google Vids; in the Gemini API it entered preview on 2026-06-30 and became generally available as gemini-omni-1.1-flash on 2026-08-27.",
-   "description_zh": "Google 在 2026-05-19 I/O 上发布的 Veo 系列后继。首个模型 Gemini Omni Flash 可接受文本、图像、音频与视频的任意组合，生成带声音的视频或通过对话修改视频，已上线 Gemini 应用、Flow、YouTube Shorts 与 Google Vids；在 Gemini API 中于 2026-06-30 进入预览，2026-08-27 以 gemini-omni-1.1-flash 正式发布（GA）。",
+   "description": "Google's successor to the Veo line, announced at I/O on 2026-05-19. Its first model, Gemini Omni Flash, takes any mix of text, images, audio and video and generates or conversationally edits video with sound in the Gemini app, Flow, YouTube Shorts and Google Vids; in the Gemini API it entered preview on 2026-06-30 and became generally available as gemini-omni-1.1-flash on 2026-08-27. Gemini Omni 1.2 Flash (GA in the API on 2026-11-05) raised clips to 15 seconds, extendable to 30, keeps characters consistent across up to six reference images and cut video output pricing by 30%; requests to 1.1 Flash route to it from 2026-12-03.",
+   "description_zh": "Google 在 2026-05-19 I/O 上发布的 Veo 系列后继。首个模型 Gemini Omni Flash 可接受文本、图像、音频与视频的任意组合，生成带声音的视频或通过对话修改视频，已上线 Gemini 应用、Flow、YouTube Shorts 与 Google Vids；在 Gemini API 中于 2026-06-30 进入预览，2026-08-27 以 gemini-omni-1.1-flash 正式发布（GA）。Gemini Omni 1.2 Flash（2026-11-05 在 API 中正式发布）把单段时长提高到 15 秒，可续写到 30 秒，能在最多六张参考图之间保持角色一致，视频输出价格下调 30%；自 2026-12-03 起，对 1.1 Flash 的请求会自动转到该版本。",
    "idea_en": "Generation and editing merge into one conversation, so a scenario can be revised shot by shot ('make the bystander turn around') instead of re-rolled.",
    "idea_zh": "生成与编辑合并为一场对话：情境可以逐镜修改（“让旁观者转过身”），而不必整段重新抽卡。",
    "method": "Natively multimodal Gemini-family generator that accepts up to three seconds of reference video plus images and audio; DeepMind reports leading human-rater preference for editing and for text-, image- and reference-to-video.",
    "method_zh": "原生多模态的 Gemini 系列生成模型，可接收最长约 3 秒的参考视频以及图像和音频；DeepMind 称其在编辑以及文生、图生、参考生成视频的人工评测中领先。",
-   "specs": "360p / 720p · 1080p and 4K via upscaling · up to 3 s video reference · API GA 2026-08-27",
+   "specs": "360p / 720p · 1080p and 4K via upscaling · up to 3 s video reference · API GA 2026-08-27 · 1.2 Flash (2026-11-05): up to 15 s, extension to 30 s, 6 reference images, $12 per M video output tokens",
    "keywords": [
     "any-to-video",
     "conversational editing",
@@ -38106,9 +40738,9 @@
    ],
    "paper": {
     "url": "https://arxiv.org/abs/2603.24591",
-    "doi": "",
+    "doi": "10.1145/3822517.3848668",
     "arxiv": "2603.24591",
-    "venue": "arXiv 2026",
+    "venue": "ACM VRST 2026",
     "title": "Vibe Coding XR: Accelerating AI + XR Prototyping with XR Blocks and Gemini"
    },
    "source_url": "https://xrblocks.github.io/",
@@ -38395,6 +41027,70 @@
    "disciplines": [
     "ml",
     "robotics"
+   ]
+  },
+  {
+   "id": "matthew-flathers--sora-2-depictions-of-depression",
+   "creator_ids": [
+    "matthew-flathers"
+   ],
+   "title": "Depictions of Depression in Generative AI Video Models: Mixed Methods Study of OpenAI's Sora 2",
+   "year": 2026,
+   "date": "2026-03-19",
+   "field": "behavioral",
+   "sub": "genai-research",
+   "also": [
+    "video"
+   ],
+   "modalities": [
+    "flat-video"
+   ],
+   "inputs": [
+    "text"
+   ],
+   "timing": "offline",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "diversity",
+    "control"
+   ],
+   "kind": "study",
+   "description": "The authors generated 100 Sora 2 videos from the single-word prompt 'Depression', 50 through the consumer app and 50 through the developer API, and coded their narratives, settings, objects and figures. App videos showed a recovery arc in 78% of cases against 14% for the API, brightened over time and had three times more motion; across both, the videos shared a narrow vocabulary of seated figures (94%), downward gaze (93%), hoodies, windows and rain, with figures almost always alone (98%) and mostly aged 20 to 30 (88%). Sora 2 has since been discontinued.",
+   "description_zh": "作者用单个词的提示“Depression”生成了 100 段 Sora 2 视频，其中 50 段来自消费级应用，50 段来自开发者 API，并对叙事、场景、物体与人物进行编码。应用生成的视频有 78% 呈现走向康复的叙事弧线，API 只有 14%；应用视频随时间变亮，运动量是 API 的三倍。两者共用一套狭窄的视觉语汇：坐着的人物（94%）、低垂的视线（93%）、连帽衫、窗户与雨，人物几乎总是独自一人（98%），多数年龄在 20 到 30 岁（88%）。Sora 2 此后已停止服务。",
+   "idea_en": "The same video model gives different situations through its app and its API, so a study that uses generated stimuli has to record the access route as well as the model version.",
+   "idea_zh": "同一个视频模型通过应用和 API 给出的情境并不相同，因此使用生成刺激的研究除了记录模型版本，还必须记录访问途径。",
+   "method": "Mixed methods: two trained coders independently coded narrative structure, environments, objects, figure demographics and states (Cohen's kappa, low-agreement dimensions excluded); computational features for visual aesthetics, audio, semantics and temporal dynamics compared with Welch t tests and Benjamini-Hochberg correction (brightness slope d = 1.59, motion d = 2.07).",
+   "method_zh": "混合方法：两名受训编码员独立编码叙事结构、环境、物体、人物的人口学特征与状态（Cohen's kappa，剔除一致性不足的维度）；提取视觉美学、音频、语义与时间动态等计算特征，用 Welch t 检验与 Benjamini-Hochberg 校正比较（亮度斜率 d = 1.59，运动量 d = 2.07）。",
+   "specs": "100 videos (50 app + 50 API) · recovery arc 78% vs 14%",
+   "keywords": [
+    "Sora 2",
+    "depression",
+    "generated stimuli",
+    "platform mediation",
+    "content audit",
+    "digital psychiatry",
+    "JMIR"
+   ],
+   "paper": {
+    "doi": "10.2196/95682",
+    "arxiv": "2603.19527",
+    "venue": "Journal of Medical Internet Research, 2026",
+    "url": "https://doi.org/10.2196/95682",
+    "title": "Depictions of Depression in Generative AI Video Models: Mixed Methods Study of OpenAI's Sora 2"
+   },
+   "source_url": "https://doi.org/10.2196/95682",
+   "collections": [
+    "trend-genai-behavioral",
+    "trend-platform-risk"
+   ],
+   "video": {},
+   "images": [],
+   "title_zh": "生成式 AI 视频模型如何呈现抑郁：对 OpenAI Sora 2 的混合方法研究",
+   "disciplines": [
+    "behavioral",
+    "medicine"
    ]
   },
   {
@@ -38942,12 +41638,12 @@
     "behavioral-plausibility"
    ],
    "kind": "platform",
-   "description": "Runway Characters is a real-time video agent API: from a single reference image, with no fine-tuning, it creates a conversational character (photoreal or stylised, human or not) with configurable voice, personality, knowledge and tool actions, which keeps facial expression, gaze and gestures going while it listens as well as while it speaks. It launched to all Runway developer customers on 2026-03-09, with preset characters in the Runway web app.",
-   "description_zh": "Runway Characters 是一个实时视频智能体 API：只需一张参考图、无需微调，就能创建一个对话角色（写实或风格化、人类或非人类），并可配置声音、性格、知识和工具动作；角色在倾听和说话时都会保持面部表情、视线和手势。2026-03-09 向所有 Runway 开发者客户开放，Runway 网页应用中也提供预设角色。",
+   "description": "Runway Characters is a real-time video agent API: from a single reference image, with no fine-tuning, it creates a conversational character (photoreal or stylised, human or not) with configurable voice, personality, knowledge and tool actions, which keeps facial expression, gaze and gestures going while it listens as well as while it speaks. It launched to all Runway developer customers on 2026-03-09, with preset characters in the Runway web app. In November 2026 Runway published how the model is served: each live session runs a roughly 57B-parameter model at 704×1088 and 24 fps on four H100 GPUs, down from eight at launch.",
+   "description_zh": "Runway Characters 是一个实时视频智能体 API：只需一张参考图、无需微调，就能创建一个对话角色（写实或风格化、人类或非人类），并可配置声音、性格、知识和工具动作；角色在倾听和说话时都会保持面部表情、视线和手势。2026-03-09 向所有 Runway 开发者客户开放，Runway 网页应用中也提供预设角色。2026 年 11 月，Runway 公开了模型的部署方式：每个实时会话运行一个约 570 亿参数的模型，以 704×1088、24 fps 输出，占用四张 H100，上线时为八张。",
    "idea_en": "The avatar layer of a general world model, so a mascot, a historical figure or a stylised partner can hold a call; Meta's September 2026 study rates its mannerisms on par with Muse Realtime Avatar.",
    "idea_zh": "通用世界模型的虚拟人分支，让吉祥物、历史人物或风格化的对话伙伴都能接通视频通话；Meta 2026 年 9 月的评测认为它的举止与 Muse Realtime Avatar 不相上下。",
-   "method": "Built on the GWM Avatars variant of Runway's GWM-1 world model (December 2025), an autoregressive video model conditioned on a reference image and the agent's speech, served over a real-time API with LLM, voice and knowledge-base configuration.",
-   "method_zh": "基于 Runway GWM-1 世界模型的 GWM Avatars 变体（2025 年 12 月），这是一个以参考图像和智能体语音为条件的自回归视频模型，通过实时 API 提供，并可配置大模型、声音和知识库。",
+   "method": "Built on the GWM Avatars variant of Runway's GWM-1 world model (December 2025), an autoregressive video model conditioned on a reference image and the agent's speech, served over a real-time API with LLM, voice and knowledge-base configuration. Runway's serving paper (2026-11-05) describes a roughly 57B-parameter autoregressive video diffusion transformer with 60 blocks that denoises each four-frame chunk in four passes, one private session per GPU group.",
+   "method_zh": "基于 Runway GWM-1 世界模型的 GWM Avatars 变体（2025 年 12 月），这是一个以参考图像和智能体语音为条件的自回归视频模型，通过实时 API 提供，并可配置大模型、声音和知识库。Runway 的部署论文（2026-11-05）介绍，这是一个约 570 亿参数、60 层的自回归视频扩散 Transformer，每个四帧视频块用四次去噪生成，每个会话独占一组 GPU。",
    "keywords": [
     "GWM-1",
     "GWM Avatars",
@@ -38971,7 +41667,13 @@
    "collections": [
     "trend-realtime"
    ],
-   "paper": {},
+   "specs": "~57B params · 704×1088 · 24 fps · 4× H100 per session (8 at launch) or 3× B200 · median 2.13 s from end of user speech to avatar audio, of which voice agent 1.42 s (developer-reported, 2026-11)",
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.05642",
+    "arxiv": "2611.05642",
+    "venue": "arXiv 2026",
+    "title": "Runway Characters: Serving a 57B Video Diffusion Transformer for Real-Time Conversation"
+   },
    "also": [],
    "disciplines": [
     "media-art",
@@ -40143,8 +42845,8 @@
     "responsiveness"
    ],
    "kind": "model",
-   "description": "Raven-1 is Tavus' multimodal perception model for live conversation: it fuses the user's tone, facial expression, gaze, posture and hesitation into running natural-language descriptions that the agent's LLM reads, so a flat 'fine' and a cheerful 'fine' lead to different replies.",
-   "description_zh": "Raven-1 是 Tavus 用于实时对话的多模态感知模型：它把用户的语气、面部表情、视线、姿态和迟疑融合成持续更新的自然语言描述供智能体的大模型读取，于是语气平淡的“还行”和愉快的“还行”会得到不同的回应。",
+   "description": "Raven-1 is Tavus' multimodal perception model for live conversation: it fuses the user's tone, facial expression, gaze, posture and hesitation into running natural-language descriptions that the agent's LLM reads, so a flat 'fine' and a cheerful 'fine' lead to different replies. Raven-2 (2026-10-23, opt-in) processes camera and screen about three times faster, keeps a searchable history of what it has seen during the call, so the agent can refer back to something no longer visible, and lets the agent speak up about what it sees when the user goes quiet.",
+   "description_zh": "Raven-1 是 Tavus 用于实时对话的多模态感知模型：它把用户的语气、面部表情、视线、姿态和迟疑融合成持续更新的自然语言描述供智能体的大模型读取，于是语气平淡的“还行”和愉快的“还行”会得到不同的回应。Raven-2（2026-10-23，需手动启用）处理摄像头和屏幕画面的速度约为原来的三倍，并保留通话中所见内容的可检索记录，智能体因此可以提到已经不在画面中的东西，还能在用户沉默时主动说出它看到的情况。",
    "idea_en": "Perception of the human becomes a separate, swappable model whose outputs could be logged as a record of what the agent 'saw'.",
    "idea_zh": "对人的感知成为一个可单独替换的模型，其输出可以记录下来，作为智能体“看到了什么”的日志。",
    "method": "Unified audio-visual fusion producing LLM-readable descriptions rather than emotion labels, with rolling updates so context is never more than about 300 ms stale.",
@@ -41277,8 +43979,8 @@
     "co-creation"
    ],
    "kind": "product",
-   "description": "A Google Labs web prototype, powered by Genie 3, Nano Banana Pro and Gemini, where Google AI Ultra subscribers sketch a world and character from text and images, explore it in first or third person, remix others' worlds and download the result; sessions are capped at 60 seconds.",
-   "description_zh": "Google Labs 推出的网页原型，由 Genie 3、Nano Banana Pro 与 Gemini 驱动：Google AI Ultra 订阅用户用文字和图像勾勒世界与角色，以第一或第三人称探索，可改编他人的世界并下载视频；每次体验限时 60 秒。",
+   "description": "A Google Labs web prototype, powered by Genie 3, Nano Banana Pro and Gemini, where Google AI Ultra subscribers sketch a world and character from text and images, explore it in first or third person, remix others' worlds and download the result; sessions were capped at 60 seconds at launch and, since the 2026-11-18 update that added Genie 4, run up to 3 minutes with Genie 3.",
+   "description_zh": "Google Labs 推出的网页原型，由 Genie 3、Nano Banana Pro 与 Gemini 驱动：Google AI Ultra 订阅用户用文字和图像勾勒世界与角色，以第一或第三人称探索，可改编他人的世界并下载视频；上线时每次体验限时 60 秒，2026-11-18 的更新加入 Genie 4 后，使用 Genie 3 时最长可达 3 分钟。",
    "idea_en": "Puts a real-time world model in front of paying users for the first time: authoring a world now takes a sentence and a picture, but a session ends after a minute.",
    "idea_zh": "首次把实时世界模型交到付费用户手中：创作一个世界只需一句话加一张图，但体验一分钟就会结束。",
    "method": "Nano Banana Pro renders a preview image the user can edit ('world sketching'), Gemini likely handles prompt understanding, and Genie 3 then generates the path ahead in real time from the user's movement and camera input.",
@@ -41799,8 +44501,8 @@
     "situational-reach"
    ],
    "kind": "platform",
-   "description": "World Labs' public API for its Marble world model: send text, one image, several images, a 360° panorama or a video, and get back a navigable 3D world that renders in the browser or exports to other tools. World Labs reports uses such as turning 2D films into explorable spaces (Escape.ai) and generating environments for robot simulators like Isaac Sim and MuJoCo. On 2026-09-28 World Labs signed an agreement to join AMD, expected to close by the end of 2026.",
-   "description_zh": "World Labs 为 Marble 世界模型开放的公开 API：输入文字、一张或多张图片、360° 全景图或一段视频，就能得到可在浏览器中渲染、也可导出到其他工具的可漫游三维世界。World Labs 介绍的用例包括把二维电影变成可探索的空间（Escape.ai），以及为 Isaac Sim、MuJoCo 等机器人仿真器生成环境。2026-09-28，World Labs 签署协议并入 AMD，交易预计于 2026 年底前完成。",
+   "description": "World Labs' public API for its Marble world model: send text, one image, several images, a 360° panorama or a video, and get back a navigable 3D world that renders in the browser or exports to other tools. World Labs reports uses such as turning 2D films into explorable spaces (Escape.ai) and generating environments for robot simulators like Isaac Sim and MuJoCo. On 2026-09-28 World Labs signed an agreement to join AMD; the acquisition closed on 2026-11-16. World Labs has since announced that this API (with Marble) will be discontinued on 2027-01-08, with requests failing from that date, and directs developers to the separate Atlas API.",
+   "description_zh": "World Labs 为 Marble 世界模型开放的公开 API：输入文字、一张或多张图片、360° 全景图或一段视频，就能得到可在浏览器中渲染、也可导出到其他工具的可漫游三维世界。World Labs 介绍的用例包括把二维电影变成可探索的空间（Escape.ai），以及为 Isaac Sim、MuJoCo 等机器人仿真器生成环境。2026-09-28，World Labs 签署协议并入 AMD，收购已于 2026-11-16 完成。此后 World Labs 宣布该 API 将与 Marble 一同于 2027-01-08 停止服务，届时请求将失败，并引导开发者改用独立的 Atlas API。",
    "idea_en": "Turns 'build the room' into an API call that returns an explicit 3D world, so a lab can generate many variants of a setting and then keep each one fixed for every participant.",
    "idea_zh": "把“搭建房间”变成一次返回显式三维世界的 API 调用：实验室可以生成同一场景的多种变体，再让每位被试面对完全相同的版本。",
    "method": "Asynchronous world-generation requests run Marble, which lifts the inputs into a 3D Gaussian-splat scene with optional mesh export.",
@@ -45720,8 +48422,8 @@
     "perceptual-realism"
    ],
    "kind": "product",
-   "description": "World Labs' world-generation product: text, one or more photos, a video or a coarse 3D layout become a persistent 3D world that can be edited, expanded, stitched with others and exported as Gaussian splats, meshes or video. Beta from 2025-09-16, generally available from 2025-11-12; Marble 1.1 and 1.1 Plus (larger worlds) followed in 2026, and the World API opened it to developers on 2026-01-21.",
-   "description_zh": "World Labs 的世界生成产品：文字、一张或多张照片、一段视频或粗略的三维布局，都能变成持久的三维世界，可以编辑、扩展、与其他世界拼接，并导出为高斯泼溅、网格或视频。2025 年 9 月 16 日开放测试，11 月 12 日全面上线；2026 年推出 Marble 1.1 与可生成更大世界的 1.1 Plus，并于 2026 年 1 月 21 日通过 World API 向开发者开放。",
+   "description": "World Labs' world-generation product: text, one or more photos, a video or a coarse 3D layout become a persistent 3D world that can be edited, expanded, stitched with others and exported as Gaussian splats, meshes or video. Beta from 2025-09-16, generally available from 2025-11-12; Marble 1.1 and 1.1 Plus (larger worlds) followed in 2026, and the World API opened it to developers on 2026-01-21. In November 2026 World Labs announced that Marble and its API will be discontinued on 2027-01-08 (plan changes and credit purchases end 2026-12-08; world files stay downloadable at their direct links until 2027-02-28) and pointed users to Atlas, a separate product with its own accounts and API.",
+   "description_zh": "World Labs 的世界生成产品：文字、一张或多张照片、一段视频或粗略的三维布局，都能变成持久的三维世界，可以编辑、扩展、与其他世界拼接，并导出为高斯泼溅、网格或视频。2025 年 9 月 16 日开放测试，11 月 12 日全面上线；2026 年推出 Marble 1.1 与可生成更大世界的 1.1 Plus，并于 2026 年 1 月 21 日通过 World API 向开发者开放。2026 年 11 月，World Labs 宣布 Marble 及其 API 将于 2027-01-08 停止服务（2026-12-08 起停止变更套餐和购买点数；世界文件的直链可下载至 2027-02-28），并引导用户转向 Atlas——一款账户与 API 都独立的新产品。",
    "idea_en": "A researcher can author a whole set from a prompt or a few photos and then keep, version and reload exactly the same world for every participant.",
    "idea_zh": "研究者可以用一句提示词或几张照片搭出整个场景，之后为每位参与者保存、版本化并重新加载完全相同的世界。",
    "method": "A proprietary multimodal world model generates a 3D Gaussian-splat world (with optional mesh extraction) from the inputs; a layout editor (Chisel) separates coarse 3D structure from visual style, and worlds render on web, mobile and VR through World Labs' open-source Spark renderer.",
@@ -54063,8 +56765,8 @@
     "situational-reach"
    ],
    "kind": "open-source",
-   "description": "Spark is World Labs' open-source Gaussian splat renderer for three.js; Spark 2.0 (April 2026) streams worlds of over 100 million splats into an ordinary web page. On 28 September 2026 AMD agreed to acquire World Labs (closing expected by the end of 2026); Spark remains MIT-licensed.",
-   "description_zh": "Spark 是 World Labs 面向 three.js 的开源高斯泼溅渲染器；Spark 2.0（2026 年 4 月）可把超过 1 亿个泼溅的世界流式加载进普通网页。2026 年 9 月 28 日，AMD 同意收购 World Labs（预计 2026 年底完成交割）；Spark 仍采用 MIT 许可证。",
+   "description": "Spark is World Labs' open-source Gaussian splat renderer for three.js; Spark 2.0 (April 2026) streams worlds of over 100 million splats into an ordinary web page. On 28 September 2026 AMD agreed to acquire World Labs (the acquisition closed on 2026-11-16); Spark remains MIT-licensed.",
+   "description_zh": "Spark 是 World Labs 面向 three.js 的开源高斯泼溅渲染器；Spark 2.0（2026 年 4 月）可把超过 1 亿个泼溅的世界流式加载进普通网页。2026 年 9 月 28 日，AMD 同意收购 World Labs（收购已于 2026-11-16 完成）；Spark 仍采用 MIT 许可证。",
    "idea_en": "Lets captured or generated splat worlds be wrapped in web interactions, the cheapest route to putting them in front of study participants.",
    "idea_zh": "让捕捉或生成的泼溅世界可以包上网页交互，这是把它们呈现给研究参与者的最省成本的途径。",
    "method": "A three.js renderer with GPU sorting, level of detail and streaming, plus programmable per-splat effects for editing and animation.",
@@ -56323,8 +59025,8 @@
     "control"
    ],
    "kind": "platform",
-   "description": "Google's Gemini API and Vertex AI (documented in 2026 as the Gemini Enterprise Agent Platform) serve DeepMind's video models as versioned endpoints: Veo 2 from April 2025, Veo 3 and 3.1 with native audio, 4K output from January 2026 and Veo 3.1 Lite from March 2026. In 2026 Google added Gemini Omni Flash, a conversational video generation and editing model (preview 2026-06-30, GA 2026-08-27).",
-   "description_zh": "Google 的 Gemini API 与 Vertex AI（2026 年文档中称 Gemini Enterprise Agent Platform）以带版本号的接口提供 DeepMind 视频模型：2025 年 4 月起提供 Veo 2，之后是带原生音频的 Veo 3 与 3.1，2026 年 1 月起支持 4K 输出，2026 年 3 月推出 Veo 3.1 Lite。2026 年 Google 又加入了可对话式生成与编辑视频的 Gemini Omni Flash（2026-06-30 预览，2026-08-27 正式发布）。",
+   "description": "Google's Gemini API and Vertex AI (documented in 2026 as the Gemini Enterprise Agent Platform) serve DeepMind's video models as versioned endpoints: Veo 2 from April 2025, Veo 3 and 3.1 with native audio, 4K output from January 2026 and Veo 3.1 Lite from March 2026. In 2026 Google added Gemini Omni Flash, a conversational video generation and editing model (preview 2026-06-30, GA 2026-08-27); Gemini Omni 1.2 Flash followed on 2026-11-05 with clips of up to 15 seconds and 30% lower video output pricing, and requests to gemini-omni-1.1-flash route to it from 2026-12-03.",
+   "description_zh": "Google 的 Gemini API 与 Vertex AI（2026 年文档中称 Gemini Enterprise Agent Platform）以带版本号的接口提供 DeepMind 视频模型：2025 年 4 月起提供 Veo 2，之后是带原生音频的 Veo 3 与 3.1，2026 年 1 月起支持 4K 输出，2026 年 3 月推出 Veo 3.1 Lite。2026 年 Google 又加入了可对话式生成与编辑视频的 Gemini Omni Flash（2026-06-30 预览，2026-08-27 正式发布）；2026-11-05 又推出 Gemini Omni 1.2 Flash，单段最长 15 秒，视频输出价格下调 30%，自 2026-12-03 起对 gemini-omni-1.1-flash 的请求会自动转到该版本。",
    "idea_en": "The most complete hosted video stack for labs: model ids you can pin, preview-to-GA lifecycles you can track, and shutdown notices that tell you when a stimulus model will go away.",
    "idea_zh": "对实验室来说最完整的托管视频技术栈：模型 ID 可以锁定，从预览到正式发布的生命周期可以追踪，下线通知也会提前告诉你某个刺激生成模型何时停用。",
    "method": "Long-running prediction operations on model ids such as veo-3.1-generate-preview and gemini-omni-1.1-flash; Google marks Veo output with SynthID watermarks.",
@@ -58213,8 +60915,8 @@
     "responsiveness"
    ],
    "kind": "model",
-   "description": "Phoenix-3 is the full-face rendering model of Tavus' second-generation Conversational Video Interface, released on 2025-03-06 together with the Raven-0 perception model and the Sparrow-0 turn-taking model: it animates brows, cheeks, eyes and mouth rather than only the lips, with emotion set explicitly or following the conversation, while Raven-0 watches the user's face, gestures and screen and Sparrow-0 decides when to reply (Tavus reports sub-600 ms responses). Phoenix-4, Raven-1 and Sparrow-1 replaced the three models in early 2026.",
-   "description_zh": "Phoenix-3 是 Tavus 第二代对话视频接口的全脸渲染模型，于 2025-03-06 与感知模型 Raven-0、轮流发言模型 Sparrow-0 一同发布：它驱动的不只是嘴唇，还有眉毛、脸颊、眼睛和嘴，情绪可以显式设定，也可以随对话变化；Raven-0 观察用户的脸、手势和屏幕，Sparrow-0 决定何时回应（Tavus 称回应时间低于 600 ms）。2026 年初，这三个模型被 Phoenix-4、Raven-1 和 Sparrow-1 取代。",
+   "description": "Phoenix-3 is the full-face rendering model of Tavus' second-generation Conversational Video Interface, released on 2025-03-06 together with the Raven-0 perception model and the Sparrow-0 turn-taking model: it animates brows, cheeks, eyes and mouth rather than only the lips, with emotion set explicitly or following the conversation, while Raven-0 watches the user's face, gestures and screen and Sparrow-0 decides when to reply (Tavus reports sub-600 ms responses). Phoenix-4, Raven-1 and Sparrow-1 replaced the three models in early 2026. Tavus will retire Phoenix-3 completely on 2026-12-14.",
+   "description_zh": "Phoenix-3 是 Tavus 第二代对话视频接口的全脸渲染模型，于 2025-03-06 与感知模型 Raven-0、轮流发言模型 Sparrow-0 一同发布：它驱动的不只是嘴唇，还有眉毛、脸颊、眼睛和嘴，情绪可以显式设定，也可以随对话变化；Raven-0 观察用户的脸、手势和屏幕，Sparrow-0 决定何时回应（Tavus 称回应时间低于 600 ms）。2026 年初，这三个模型被 Phoenix-4、Raven-1 和 Sparrow-1 取代。Tavus 将于 2026-12-14 彻底停用 Phoenix-3。",
    "idea_en": "Splits a video person into three swappable models (face, perception, timing), the architecture most commercial avatars still follow.",
    "idea_zh": "把视频人物拆成三个可替换的模型（脸、感知、时机），这正是大多数商用虚拟人至今沿用的架构。",
    "method": "Tavus calls Phoenix-3 a Gaussian-diffusion rendering model conditioned on speech and an emotion state; Raven-0 processes continuous video for expression, gaze and custom action triggers, and Sparrow-0 is a transformer turn-taking model that replaces silence timers, all inside a cascaded speech-to-text, LLM and text-to-speech pipeline streamed over WebRTC.",
@@ -66892,13 +69594,13 @@
     "control"
    ],
    "kind": "open-source",
-   "description": "An open-source Python framework, maintained by Daily, for voice and multimodal agents built as pipelines of frames passing through speech, LLM, video and avatar services; Pipecat Flows adds structured conversation graphs and Pipecat Cloud hosts agents. Pipecat 1.0 shipped on 2026-04-14 and 1.12 on 2026-09-26. As of October 2026 its video (avatar) services are Anam, bitHuman, HeyGen, Protoface, Simli and Tavus.",
-   "description_zh": "由 Daily 维护的开源 Python 框架，用于搭建语音与多模态智能体：数据帧依次流经语音、大语言模型、视频与虚拟人等服务。Pipecat Flows 提供结构化的对话图，Pipecat Cloud 负责托管。Pipecat 1.0 于 2026-04-14 发布，1.12 于 2026-09-26 发布。截至 2026 年 10 月，其视频（虚拟人）服务包括 Anam、bitHuman、HeyGen、Protoface、Simli 和 Tavus。",
+   "description": "An open-source Python framework, maintained by Daily, for voice and multimodal agents built as pipelines of frames passing through speech, LLM, video and avatar services; Pipecat Flows adds structured conversation graphs and Pipecat Cloud hosts agents. Pipecat 1.0 shipped on 2026-04-14 and 1.17 on 2026-11-22. On 2026-10-29 Daily announced that it is being acquired by Deepgram; Pipecat stays open source and moves to an independent Pipecat Foundation whose steering committee includes Deepgram's competitors. As of October 2026 its video (avatar) services are Anam, bitHuman, HeyGen, Protoface, Simli and Tavus.",
+   "description_zh": "由 Daily 维护的开源 Python 框架，用于搭建语音与多模态智能体：数据帧依次流经语音、大语言模型、视频与虚拟人等服务。Pipecat Flows 提供结构化的对话图，Pipecat Cloud 负责托管。Pipecat 1.0 于 2026-04-14 发布，1.17 于 2026-11-22 发布。2026-10-29，Daily 宣布将被 Deepgram 收购；Pipecat 保持开源，并交给新成立的独立 Pipecat 基金会，其指导委员会包含 Deepgram 的竞争对手。截至 2026 年 10 月，其视频（虚拟人）服务包括 Anam、bitHuman、HeyGen、Protoface、Simli 和 Tavus。",
    "idea_en": "A frame-level pipeline makes every stage of a conversational stimulus explicit and swappable, which helps when a study must report which models produced what.",
    "idea_zh": "帧级流水线让对话刺激的每个环节都清晰可见、可替换；当研究需要报告每一部分由哪个模型生成时，这一点很有用。",
    "method": "Asynchronous pipelines of processors exchange audio, video, text and control frames over transports such as Daily WebRTC, WebSocket or telephony; Flows encode dialogue states and transitions.",
    "method_zh": "由处理器组成的异步流水线，通过 Daily WebRTC、WebSocket 或电话等传输层交换音频、视频、文本与控制帧；Flows 负责描述对话状态与转移。",
-   "specs": "~16.6k GitHub stars (Oct 2026) · v1.0.0 on 2026-04-14 · v1.12.0 on 2026-09-26",
+   "specs": "~17.4k GitHub stars (Nov 2026) · v1.0.0 on 2026-04-14 · v1.17.0 on 2026-11-22 · Deepgram acquisition of Daily announced 2026-10-29",
    "keywords": [
     "voice agents",
     "pipelines",
@@ -69920,13 +72622,13 @@
     "control"
    ],
    "kind": "open-source",
-   "description": "An open-source framework for real-time voice, video and physical-AI agents that join LiveKit WebRTC rooms as participants. It wires speech-to-text, LLM and text-to-speech (or speech-to-speech) models and avatar providers into one session, with turn detection, interruption handling, telephony and evaluation tools; 1.0 shipped on 2025-04-10 and 1.8.8 on 2026-10-15, and LiveKit Cloud hosts deployments. As of October 2026 it ships plug-ins for 16 real-time avatar providers (Anam, Avatario, AvatarTalk, Beyond Presence, bitHuman, D-ID, Keyframe, LemonSlice, LiveAvatar, Protoface, Runway, Simli, Spatius, Synthesia, Tavus, TruGen), which publish the face as a separate room participant fed by the agent's audio.",
-   "description_zh": "开源的实时语音、视频与物理 AI 智能体框架，智能体以参与者身份加入 LiveKit WebRTC 房间。它把语音识别、大语言模型、语音合成（或语音到语音模型）以及虚拟人服务串进同一会话，并提供话轮检测、打断处理、电话接入与评测工具；1.0 版于 2025-04-10 发布，1.8.8 版于 2026-10-15 发布，LiveKit Cloud 负责托管部署。截至 2026 年 10 月，它为 16 家实时虚拟人服务（Anam、Avatario、AvatarTalk、Beyond Presence、bitHuman、D-ID、Keyframe、LemonSlice、LiveAvatar、Protoface、Runway、Simli、Spatius、Synthesia、Tavus、TruGen）提供插件，虚拟人作为独立的房间参与者，由智能体的音频驱动。",
+   "description": "An open-source framework for real-time voice, video and physical-AI agents that join LiveKit WebRTC rooms as participants. It wires speech-to-text, LLM and text-to-speech (or speech-to-speech) models and avatar providers into one session, with turn detection, interruption handling, telephony and evaluation tools; 1.0 shipped on 2025-04-10 and 1.8.13 on 2026-11-18, and LiveKit Cloud hosts deployments. Turn Detector v1.1 (2026-11-20) also reads the agent's last message and, on LiveKit's own eot-bench, ends turns 15–34% sooner than v1 at the same false-interruption rate; an open-weight v1.1-mini runs on CPU. As of October 2026 it ships plug-ins for 16 real-time avatar providers (Anam, Avatario, AvatarTalk, Beyond Presence, bitHuman, D-ID, Keyframe, LemonSlice, LiveAvatar, Protoface, Runway, Simli, Spatius, Synthesia, Tavus, TruGen), which publish the face as a separate room participant fed by the agent's audio.",
+   "description_zh": "开源的实时语音、视频与物理 AI 智能体框架，智能体以参与者身份加入 LiveKit WebRTC 房间。它把语音识别、大语言模型、语音合成（或语音到语音模型）以及虚拟人服务串进同一会话，并提供话轮检测、打断处理、电话接入与评测工具；1.0 版于 2025-04-10 发布，1.8.13 版于 2026-11-18 发布，LiveKit Cloud 负责托管部署。Turn Detector v1.1（2026-11-20）在听音频之外还会读取智能体的上一句话，按 LiveKit 自己的 eot-bench，在相同误打断率下比 v1 提前 15–34% 判定话轮结束；开放权重的 v1.1-mini 可在 CPU 上运行。截至 2026 年 10 月，它为 16 家实时虚拟人服务（Anam、Avatario、AvatarTalk、Beyond Presence、bitHuman、D-ID、Keyframe、LemonSlice、LiveAvatar、Protoface、Runway、Simli、Spatius、Synthesia、Tavus、TruGen）提供插件，虚拟人作为独立的房间参与者，由智能体的音频驱动。",
    "idea_en": "The plumbing that lets a researcher swap the voice, model or avatar of a virtual human while keeping the same room, logging and timing behavior.",
    "idea_zh": "这套底层管线让研究者可以更换虚拟人的声音、模型或形象，同时保持同样的房间、日志与时序行为。",
    "method": "Python and Node.js workers connect to a LiveKit media server over WebRTC; a pipeline of plugins (STT, LLM, TTS, VAD and a transformer turn-detection model) or a realtime model handles each conversation.",
    "method_zh": "Python 与 Node.js 工作进程通过 WebRTC 连接 LiveKit 媒体服务器；每段对话由插件流水线（语音识别、大语言模型、语音合成、语音活动检测与 Transformer 话轮检测模型）或实时模型处理。",
-   "specs": "~14.8k GitHub stars (Oct 2026) · 1.0 on 2025-04-10 · 1.8.8 on 2026-10-15",
+   "specs": "~15.3k GitHub stars (Nov 2026) · 1.0 on 2025-04-10 · 1.8.13 on 2026-11-18 · Turn Detector v1.1 on 2026-11-20",
    "keywords": [
     "voice agents",
     "WebRTC",
@@ -70681,8 +73383,8 @@
     "control"
    ],
    "kind": "open-source",
-   "description": "SuperSplat is PlayCanvas's free, open-source browser editor for Gaussian splats, plus a hosting site, for cleaning, cropping, combining and publishing splat scenes; version 3.0 (September 2026) was rebuilt on WebGPU.",
-   "description_zh": "SuperSplat 是 PlayCanvas 推出的免费开源浏览器高斯泼溅编辑器及托管网站，用于清理、裁剪、合并和发布泼溅场景；3.0 版（2026 年 9 月）基于 WebGPU 重建。",
+   "description": "SuperSplat is PlayCanvas's free, open-source browser editor for Gaussian splats, plus a hosting site, for cleaning, cropping, combining and publishing splat scenes; version 3.0 (September 2026) was rebuilt on WebGPU, and version 3.9 (2026-11-17) loads GSAF 4D splat files as timeline sequences.",
+   "description_zh": "SuperSplat 是 PlayCanvas 推出的免费开源浏览器高斯泼溅编辑器及托管网站，用于清理、裁剪、合并和发布泼溅场景；3.0 版（2026 年 9 月）基于 WebGPU 重建，3.9 版（2026-11-17）可把 GSAF 格式的 4D 泼溅文件载入为时间轴序列。",
    "idea_en": "The common place where captured splats are cleaned and shared, which makes it part of most capture pipelines.",
    "idea_zh": "捕捉得到的泼溅通常在这里被清理与分享，因此它是大多数捕捉流程的一部分。",
    "method": "A web app on the PlayCanvas engine edits PLY/SOG splats with selection tools and exports compressed formats for viewers and engines.",
@@ -73975,13 +76677,13 @@
     "control"
    ],
    "kind": "platform",
-   "description": "Epic's real-time engine behind many high-fidelity VR studies and virtual-production stages, with Nanite geometry, Lumen lighting and MetaHuman digital humans. Unreal Engine 5.8 (2026-06-17) added MetaHuman Collections for crowds of hundreds, full-body markerless MetaHuman capture from a webcam, open-source OpenRigLogic (MIT) and an experimental MCP plugin that lets any LLM inspect and drive the editor.",
-   "description_zh": "Epic 的实时引擎，许多高保真 VR 研究与虚拟制片舞台都用它，具备 Nanite 几何、Lumen 光照与 MetaHuman 数字人。Unreal Engine 5.8（2026-06-17）加入了可生成数百人群的 MetaHuman Collections、用网络摄像头即可完成的全身无标记 MetaHuman 动捕、以 MIT 许可开源的 OpenRigLogic，以及一个实验性 MCP 插件，让任意大语言模型都能查看并操控编辑器。",
+   "description": "Epic's real-time engine behind many high-fidelity VR studies and virtual-production stages, with Nanite geometry, Lumen lighting and MetaHuman digital humans. Unreal Engine 5.8 (2026-06-17) added MetaHuman Collections for crowds of hundreds, full-body markerless MetaHuman capture from a webcam, open-source OpenRigLogic (MIT) and an experimental MCP plugin that lets any LLM inspect and drive the editor. The Unreal Engine 5.9 MegaJam Preview (2026-11-09), which Epic describes as its first release built primarily with agentic workflows, adds the experimental Unreal Canvas (a workspace, in a web app and in the editor, that generates images, video and meshes from prompts, reference images or the current scene with the user's own model API keys), an in-editor Unreal Assistant panel for coding agents and experimental browser builds.",
+   "description_zh": "Epic 的实时引擎，许多高保真 VR 研究与虚拟制片舞台都用它，具备 Nanite 几何、Lumen 光照与 MetaHuman 数字人。Unreal Engine 5.8（2026-06-17）加入了可生成数百人群的 MetaHuman Collections、用网络摄像头即可完成的全身无标记 MetaHuman 动捕、以 MIT 许可开源的 OpenRigLogic，以及一个实验性 MCP 插件，让任意大语言模型都能查看并操控编辑器。Unreal Engine 5.9 MegaJam 预览版（2026-11-09）被 Epic 称为第一个主要靠智能体工作流构建的版本，加入了实验性的 Unreal Canvas（网页端和编辑器内都可用的工作区，用用户自己的模型 API 密钥，根据提示词、参考图或当前场景生成图像、视频和网格）、供编程智能体使用的编辑器内 Unreal Assistant 面板，以及实验性的浏览器构建。",
    "idea_en": "Gives generated content a photoreal, deterministic runtime: the generative layer can sit in MetaHumans and scripts while the engine keeps timing and logging exact.",
    "idea_zh": "为生成内容提供照片级、可确定复现的运行环境：生成层可以放在 MetaHuman 与脚本里，时序与日志则由引擎精确保证。",
    "method": "C++ engine with Blueprint visual scripting; Nanite virtualized geometry and Lumen global illumination render in real time, and MetaHuman tools rig and animate scanned or generated characters.",
    "method_zh": "C++ 引擎，配有 Blueprint 可视化脚本；Nanite 虚拟化几何与 Lumen 全局光照实时渲染，MetaHuman 工具为扫描或生成的角色绑定骨骼并驱动动画。",
-   "specs": "UE 5.0 released 2022-04-05 · UE 5.8 released 2026-06-17 · free, 5% royalty above $1M gross for games",
+   "specs": "UE 5.0 released 2022-04-05 · UE 5.8 released 2026-06-17 · UE 5.9 MegaJam Preview 2026-11-09 · free, 5% royalty above $1M gross for games",
    "keywords": [
     "game engine",
     "MetaHuman",

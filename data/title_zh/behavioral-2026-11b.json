@@ -1,0 +1,50 @@
+{
+ "pengfei-zhang-cupl--vr-deescalation-field-rct": {
+  "zh": "走出训练室：VR 缓和冲突训练对现场行为结果与公众投诉影响的随机对照试验",
+  "src": "translated"
+ },
+ "junlong-chen--spatially-anchored-previews": {
+  "zh": "超越对话：在 VR 中用空间锚定预览为大语言模型辅助的几何编辑消除意图歧义",
+  "src": "translated"
+ },
+ "chang-hoon-lee--presence-dynamics": {
+  "zh": "一件交互装置中跨越电影、虚拟空间与社交聊天机器人的临场感动态",
+  "src": "translated"
+ },
+ "arash-javanbakht--ai-mixed-reality-child-psychiatry": {
+  "zh": "儿童与青少年精神病学中的 AI 与混合现实：过去、现在与未来",
+  "src": "translated"
+ },
+ "jin-zhou-gmu--harassment-gendered-embodiment-vr": {
+  "zh": "感觉真实时，骚扰就不是虚拟的：理解 VR 中性别化具身的情绪影响",
+  "src": "translated"
+ },
+ "giacomo-vallasciani--vrdrobe-agent-persuasion": {
+  "zh": "走进 VRdrobe：AI 智能体的具身形式与数量如何影响虚拟选衣中的说服",
+  "src": "translated"
+ },
+ "shaira-berg--immersive-behavioral-translation-framework": {
+  "zh": "从直面恐惧到实验前沿：沉浸式电影级 VR 环境如何推动行为神经科学创新",
+  "src": "translated"
+ },
+ "matthew-flathers--sora-2-depictions-of-depression": {
+  "zh": "生成式 AI 视频模型如何呈现抑郁：对 OpenAI Sora 2 的混合方法研究",
+  "src": "translated"
+ },
+ "orit-shaer--co-ideation-planar-immersive": {
+  "zh": "不同社会技术配置下的人机共同构思：平面与沉浸式工作空间的互动分析",
+  "src": "translated"
+ },
+ "koichi-toida--immersive-video-effects-persist": {
+  "zh": "沉浸式视频的效果在观看后依然持续：与 2D 视频的两周比较，从心理亲近感到自发行为",
+  "src": "translated"
+ },
+ "snap--easy-lens-cli": {
+  "zh": "Easy Lens CLI",
+  "src": "keep"
+ },
+ "pawel-kobylinski--vrrec": {
+  "zh": "VRrec",
+  "src": "keep"
+ }
+}

@@ -338,14 +338,14 @@
  "leads": [
   {
    "name": "ByteDance real-time 3D / spatial world model (Bloomberg report 2026-09-07)",
-   "why": "Still no official ByteDance, Seed or PICO announcement, model page or paper as of 2026-11-13 (web search and Seed GitHub/Hugging Face checked); the reported October launch did not happen publicly. Add when official.",
+   "why": "Rechecked 2026-11-24: still no official ByteDance, Seed or PICO announcement, model page or paper (web search in Chinese and English); the reported October launch did not happen publicly. Add when official.",
    "link": "https://thenextweb.com/news/bytedance-spatial-video-world-model-zhang-yiming",
    "found_via": "bytedance-seed",
    "status": "open"
   },
   {
    "name": "ByteDance real-time 3D world model (reported 2026-09-08)",
-   "why": "Same report as the Bloomberg lead; no official ByteDance source as of 2026-11-13.",
+   "why": "Rechecked 2026-11-24: same report as the Bloomberg lead; still no official ByteDance source.",
    "link": "https://tech-insider.org/bytedance-real-time-3d-world-model-meta-google-2026/",
    "found_via": "bytedance-seed",
    "status": "open"
@@ -380,7 +380,7 @@
   },
   {
    "name": "GameHorizon (Tencent ARC, 2026-09)",
-   "why": "As of 2026-11-13: paper (arXiv 2609.25001), leaderboard and the GameHorizon-Annotator (released 2026-11-11) are out, but the benchmark and 5,000-hour dataset are still 'coming soon' and there is no video. Add when GameHorizon-Bench is released and used by others.",
+   "why": "Rechecked 2026-11-24: no commits since 2026-11-11 (GameHorizon-Annotator with demo data and keybind maps); 603 GitHub stars; the benchmark and 5,000-hour dataset are still not released and there is no video. Add when GameHorizon-Bench is released and used by others.",
    "link": "https://github.com/TencentARC/GameHorizon",
    "found_via": "tencent-arc",
    "status": "open"
@@ -415,28 +415,28 @@
   },
   {
    "name": "XGEN Dual Exam: Controlled Evaluation of Multimodal Agents and World Models (XGEN Labs blog, by 2026-09-24)",
-   "why": "Rechecked 2026-11-13: blog page unchanged, still no paper, dataset or code. Add if the benchmark is released.",
+   "why": "Rechecked 2026-11-24: blog page unchanged; it links no paper, dataset or code. Add if the benchmark is released.",
    "link": "https://xgenlabs.ai/research/dual-exam/",
    "found_via": "xgen-labs",
    "status": "open"
   },
   {
    "name": "XGEN-JING causal (autoregressive) model",
-   "why": "Still 'coming soon' on Hugging Face (README last updated 2026-10-29) and GitHub (last push 2026-10-15) as of 2026-11-13.",
+   "why": "Rechecked 2026-11-24: no change; the Hugging Face repository was last modified 2026-10-29 and no causal checkpoint has been published.",
    "link": "https://huggingface.co/XGENlabs/XGEN-JING",
    "found_via": "xgen-labs",
    "status": "open"
   },
   {
    "name": "XGEN Labs consumer product (beta planned November 2026; repo 'knoknok-demo')",
-   "why": "As of 2026-11-13 no public beta or product page; the pricing page is unchanged (effective 2026-10-15, 'beta testing planned for November 2026'); the 'Knoknok interactive prototype' repo (tressitian/knoknok-demo) was last pushed 2026-10-31. Check again in December 2026.",
+   "why": "Rechecked 2026-11-24: no public beta or product page; the pricing page is unchanged (effective 2026-10-15, 'initial beta testing is planned for November 2026; this is a target, not a guarantee'); the tressitian/knoknok-demo repo was last pushed 2026-10-31. Check again in December 2026.",
    "link": "https://xgenlabs.ai/legal/pricing.html",
    "found_via": "xgen-labs",
    "status": "open"
   },
   {
    "name": "XGEN SHEN (agent component teased with DAO and JING)",
-   "why": "No release or description as of 2026-11-13.",
+   "why": "Rechecked 2026-11-24: no release or description.",
    "link": "https://xgenlabs.ai/research/generative-world-simulation",
    "found_via": "xgen-labs",
    "status": "open"
@@ -485,7 +485,7 @@
   },
   {
    "name": "Baidu Apollo World (disclosed 2026-11-03)",
-   "why": "Omni-modal driving world model that simulates traffic participants as agents, used to validate Apollo Go; only Chinese media coverage, no official page, paper or video yet.",
+   "why": "Rechecked 2026-11-24: still only press coverage of the Baidu AI Day Apollo session in Shenzhen on 2026-11-03 (Xinhua, CnEVPost): traffic participants modelled as agents, closed-loop simulation of whole ride-hailing trips, used to test and validate Apollo Go. No official page, paper or video found.",
    "link": "https://www.leiphone.com/category/industrynews/NVxn28w1vAG2qbFy.html",
    "found_via": "baidu",
    "status": "open"

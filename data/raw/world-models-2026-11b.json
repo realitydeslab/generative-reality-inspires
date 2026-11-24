@@ -1,0 +1,435 @@
+{
+ "batch": "world-models-2026-11b",
+ "creators": [],
+ "works": [
+  {
+   "id": "google-deepmind--project-genie-genie-4",
+   "creator_ids": [
+    "google-deepmind",
+    "google"
+   ],
+   "title": "Project Genie with Genie 4, the Project Genie agent and a community gallery",
+   "year": 2026,
+   "date": "2026-11-18",
+   "field": "world-models",
+   "sub": "general",
+   "also": [
+    "agents"
+   ],
+   "modalities": [
+    "frame-stream",
+    "audio"
+   ],
+   "inputs": [
+    "text",
+    "image",
+    "action"
+   ],
+   "timing": "real-time",
+   "access": [
+    "product",
+    "preview"
+   ],
+   "lenses": [
+    "authoring",
+    "co-creation",
+    "reactivity"
+   ],
+   "kind": "product",
+   "description": "The November 2026 update of Google's Project Genie web app, rolling out to eligible Google AI Ultra subscribers: Genie 4 joins the model picker, so a person can type a prompt while walking through a world to change the weather, drop in a character or redirect the action, with generated sound and dialogue; a Project Genie agent builds a world's look and background score from a conversation; and a gallery lets people publish, explore and remix worlds. Genie 3 stays available with runs of up to 3 minutes, 360° panorama seeding and chained worlds; Google AI Pro members can join a waitlist.",
+   "description_zh": "Google 的 Project Genie 网页应用在 2026 年 11 月的更新，面向符合条件的 Google AI Ultra 订阅用户逐步开放：模型选择器里加入了 Genie 4，人可以一边在世界中行走一边输入提示词，改变天气、放进一个角色或让情节转向，并带有生成的声音与对白；新的 Project Genie 智能体通过对话为世界搭建视觉风格和背景配乐；新增的社区画廊让人发布、探索并改编彼此的世界。Genie 3 仍可选用，单次体验最长 3 分钟，可用 360° 全景图作为起点，并能把多个世界串联起来；Google AI Pro 会员可加入候补名单。",
+   "idea_en": "Authoring a generated world becomes a conversation, and the result can be published for others to enter and remix; Google still lists camera latency, intricate physical interactions, audio precision and long-term scene permanence as open problems.",
+   "idea_zh": "创作一个生成的世界变成了一场对话，成品还能发布出来供他人进入和改编；不过 Google 仍把镜头延迟、复杂的物理交互、音频精度和场景的长期恒常性列为尚未解决的问题。",
+   "method": "The Project Genie agent orchestrates Google's multimodal models to produce a world's opening visuals and a background score, Genie 4 or Genie 3 then generates the world in real time from movement and typed prompts, and a Gemini model can watch the session, offer suggestion chips for where to go next or trigger in-world events; all video and audio carry SynthID watermarks.",
+   "method_zh": "Project Genie 智能体调度 Google 的多模态模型，生成世界的开场画面和背景配乐；随后由 Genie 4 或 Genie 3 根据移动操作和输入的提示词实时生成世界；Gemini 模型可以在一旁观察体验过程，给出下一步去向的建议，或自动触发世界中的事件；所有视频与音频都带有 SynthID 水印。",
+   "specs": "Genie 3 runs up to 3 min per generation (up from 60 s) · 360° panorama grounding · world chaining · Google AI Ultra rollout, Google AI Pro waitlist (developer-reported)",
+   "keywords": [
+    "world model",
+    "Project Genie",
+    "Genie 4",
+    "Genie 3",
+    "authoring agent",
+    "community gallery",
+    "remix",
+    "native audio",
+    "Google AI Ultra",
+    "SynthID"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=EDp4IoAUsXY"
+   },
+   "images": [
+    "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/resized_ProjectGenie_Thumbnail_v02.width-1300.png"
+   ],
+   "source_url": "https://deepmind.google/blog/genie-4-is-now-available/",
+   "api_url": "https://labs.google/projectgenie",
+   "collections": [
+    "trend-world-simulators",
+    "trend-realtime",
+    "trend-native-audio"
+   ]
+  },
+  {
+   "id": "seedleap--zing-1-0",
+   "creator_ids": [
+    "seedleap"
+   ],
+   "title": "Zing-1.0",
+   "year": 2026,
+   "date": "2026-11-20",
+   "field": "world-models",
+   "sub": "game",
+   "modalities": [
+    "frame-stream"
+   ],
+   "inputs": [
+    "action",
+    "text",
+    "spec"
+   ],
+   "timing": "real-time",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "control",
+    "persistence",
+    "authoring"
+   ],
+   "kind": "research",
+   "description": "Seedleap.ai's second world system, described in a technical report and a demo site: a coding agent writes a small executable game (rules, goals, physics, scoring) with the WorldKit engine, the engine resolves each player input and outputs a plain proxy video, and a streaming video model paints the player's view from that proxy, a text prompt and reference images. The site shows timed challenges with win and loss conditions and several players sharing one world, each with their own view; no weights or public demo had been released as of November 2026.",
+   "description_zh": "涌跃智能（Seedleap.ai）的第二代世界系统，以技术报告和演示网站的形式发布：编程智能体用 WorldKit 引擎写出一个可执行的小游戏（规则、目标、物理与计分），引擎负责结算玩家的每一次输入并输出朴素的代理画面，流式视频模型再依据代理画面、文字提示和参考图画出玩家看到的画面。网站展示了有时限、有胜负的挑战，以及多名玩家各自以自己的视角进入同一个世界；截至 2026 年 11 月，尚未发布权重或公开试玩。",
+   "idea_en": "Rules, scores and where things are live in ordinary code, so outcomes are exact and repeatable, and the video model only decides how the world looks; the developers note that the picture can still drift locally from the engine's geometry over long sessions.",
+   "idea_zh": "规则、得分和物体的位置都写在普通代码里，因此结果精确且可复现，视频模型只决定世界看起来的样子；开发者也指出，长时间运行后，画面仍可能在局部偏离引擎中的几何。",
+   "method": "Controllable Rendering: WorldKit gives coding agents authoring tools and reusable character, camera and control components for building executable proxy worlds; the renderer adapts MiniMax-H3 to block-causal autoregressive generation with incremental decoding and is distilled to a few denoising steps per block; an interaction runtime routes player actions to the engine and accepts prompt and reference changes during play.",
+   "method_zh": "提出“可控渲染”：WorldKit 为编程智能体提供创作工具以及可复用的角色、镜头与控制组件，用来搭建可执行的代理世界；渲染器把 MiniMax-H3 改造为块因果自回归生成并增量解码，再蒸馏到每块只需几步去噪；交互运行时把玩家操作送入引擎，并支持在游玩过程中更换提示词和参考图。",
+   "specs": "832×480 · 23.82 fps steady state · DiT on one H200, encoding and decoding on one H100 each · StreamEval 57.86 (instruction editing) / 54.06 (reference editing) (developer-reported)",
+   "keywords": [
+    "world model",
+    "game engine",
+    "coding agent",
+    "WorldKit",
+    "controllable rendering",
+    "proxy video",
+    "multiplayer",
+    "MiniMax-H3",
+    "real-time"
+   ],
+   "video": {
+    "url": "https://zing-cdn.loopit.me/media/snow-dragon.mp4"
+   },
+   "images": [
+    "https://zing-cdn.loopit.me/media/snow-dragon.jpg",
+    "https://zing-cdn.loopit.me/media/louvre.jpg"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.27336",
+    "arxiv": "2611.27336",
+    "venue": "arXiv 2026",
+    "title": "Zing-1.0: A Playable World System Built on Controllable Rendering"
+   },
+   "source_url": "https://zing.loopit.me/",
+   "collections": [
+    "trend-world-simulators",
+    "trend-realtime"
+   ]
+  },
+  {
+   "id": "ant-group--code-world-model-2",
+   "creator_ids": [
+    "ant-group"
+   ],
+   "title": "Code World Model 2.0 (Invoker-Render)",
+   "year": 2026,
+   "date": "2026-11-17",
+   "field": "world-models",
+   "sub": "game",
+   "modalities": [
+    "frame-stream"
+   ],
+   "inputs": [
+    "video",
+    "image",
+    "text"
+   ],
+   "timing": "real-time",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "control",
+    "persistence",
+    "perceptual-realism"
+   ],
+   "kind": "model",
+   "description": "An open-weight streaming renderer from Ant Group's Inclusion AI with Westlake and Zhejiang universities: an upstream engine or program keeps the world state and emits a plain proxy video (wireframes, boxes, masks, skeletons or shaded geometry), and Invoker-Render turns it into finished video using one reference image for the look and a text prompt. The team shows a gamepad-driven racing session and one continuous 30-minute generation; weights and inference code were released in November 2026, and the default deployment uses eight GPUs.",
+   "description_zh": "蚂蚁集团 Inclusion AI 与西湖大学、浙江大学发布的开源权重流式渲染器：由上游的引擎或程序维护世界状态，输出朴素的代理视频（线框、方框、遮罩、骨架或带明暗的几何体），Invoker-Render 再依据一张决定外观的参考图和一段文字，把它渲染成成品视频。团队展示了用手柄驾驶的赛车体验和一段连续 30 分钟的生成；权重与推理代码已于 2026 年 11 月发布，默认部署需要八块 GPU。",
+   "idea_en": "A lab can now download the 'painter' half of an engine-plus-video-model world and drive it from its own simulator, with layout, motion and camera fixed by code; training code and data are not released.",
+   "idea_zh": "“引擎加视频模型”式世界中负责“作画”的那一半，实验室现在可以直接下载，并用自己的模拟器来驱动，布局、运动和镜头都由代码确定；训练代码与数据尚未公开。",
+   "method": "A bidirectional creation model and a causal four-step streaming model share one conditioning interface (structural proxy, appearance reference, text) on a MiniMax-H3 backbone, trained on about 200 hours of aligned multi-granularity data; Progressive Forcing first distils a causal predictor on real histories and then trains on the model's own continuous rollouts, and each chunk reads a fixed appearance anchor plus a bounded window of recent history.",
+   "method_zh": "双向的创作模型与因果的四步流式模型共用同一套条件接口（结构代理、外观参考、文字），以 MiniMax-H3 为骨干，在约 200 小时对齐的多粒度数据上训练；Progressive Forcing 先在真实历史上蒸馏出因果预测器，再转到模型自身的连续生成结果上训练；每个片段读取固定的外观锚点和一段有限长度的近期历史。",
+   "specs": "33.12B parameters · ~132.5 GB FP32 · 1344×768 first image, 24 fps proxy timeline · 4 steps per chunk · 8 GPUs by default · 30-min continuous rollout shown · Apache 2.0 and CC BY-NC 4.0 terms",
+   "keywords": [
+    "world model",
+    "generative renderer",
+    "visual proxy",
+    "open weights",
+    "streaming",
+    "Progressive Forcing",
+    "MiniMax-H3",
+    "SGLang",
+    "Ant Group"
+   ],
+   "video": {
+    "url": "https://www.inclusion-ai.org/CodeWorldModel/media/showcase-v1/clips/promo-grand-prix.mp4"
+   },
+   "images": [
+    "https://raw.githubusercontent.com/inclusionAI/CodeWorldModel/master/assets/teaser.jpg"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.22925",
+    "arxiv": "2611.22925",
+    "venue": "arXiv 2026",
+    "title": "Code World Model 2.0: Towards Infinite Controllable Video Generation"
+   },
+   "source_url": "https://www.inclusion-ai.org/CodeWorldModel/",
+   "code_url": "https://github.com/inclusionAI/CodeWorldModel",
+   "collections": [
+    "trend-world-simulators",
+    "trend-open-weights",
+    "trend-china-open",
+    "trend-realtime"
+   ]
+  },
+  {
+   "id": "tencent--wizard",
+   "creator_ids": [
+    "tencent"
+   ],
+   "title": "Wizard",
+   "year": 2026,
+   "date": "2026-10-29",
+   "field": "world-models",
+   "sub": "game",
+   "also": [
+    "agents"
+   ],
+   "modalities": [
+    "frame-stream"
+   ],
+   "inputs": [
+    "image",
+    "text",
+    "action"
+   ],
+   "timing": "real-time",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "co-creation",
+    "control",
+    "reactivity"
+   ],
+   "kind": "research",
+   "description": "A game world model from Tencent with NUS and NTU researchers in which a player starts from one image and changes the game while playing: typed 'spells' raise platforms or split the ground, a creature turns into another, and a boss appears and fights by its own rules. The game state is kept explicitly and a causal video model paints it at a reported 20 fps; code, weights and training data were released in November 2026 under a research-only licence.",
+   "description_zh": "腾讯与新加坡国立大学、南洋理工大学的研究者提出的游戏世界模型：玩家从一张图出发，边玩边改游戏——输入“咒语”就能升起平台或让地面裂开，一个生物可以变成另一个，首领会出现并按自己的规则战斗。游戏状态被显式保存，由因果视频模型把它画出来，据称可达 20 fps；代码、权重与训练数据已于 2026 年 11 月发布，许可仅限研究使用。",
+   "idea_en": "Shows that typed instructions can rewrite a generated game's geometry, characters and fight mechanics mid-play when agents edit an explicit state and the video model only renders it; each new scene needs a setup stage of under five minutes.",
+   "idea_zh": "让智能体去修改显式的游戏状态、视频模型只负责渲染，输入的指令就能在游玩途中改写生成游戏的地形、角色和战斗机制；每个新场景需要一个不到五分钟的准备阶段。",
+   "method": "A setup stage reconstructs scene geometry and rigs a skeleton for each character; during play, agents turn instructions into programs over geometric operators and track positions, poses, health and cooldowns, and render the state as a visual proxy that conditions a causal video model built on Wan2.2-TI2V-5B and distilled to two denoising steps, with character-aware masking and a world-anchored scene map as spatial memory.",
+   "method_zh": "准备阶段重建场景几何，并为每个角色绑定骨架；游玩时，智能体把指令转成由几何算子组成的程序，跟踪位置、姿态、生命值与冷却时间，并把状态渲染成视觉代理，作为条件输入基于 Wan2.2-TI2V-5B、蒸馏到两步去噪的因果视频模型；另有按角色自适应的遮罩和锚定世界坐标的场景地图充当空间记忆。",
+   "specs": "20 fps with 2 denoising steps · Wan2.2-TI2V-5B base · dataset of 805 scenes and 178 characters · setup under 5 min · second GPU for online world maintenance · research-only licence (developer-reported)",
+   "keywords": [
+    "world model",
+    "game",
+    "agentic control",
+    "visual proxy",
+    "skeleton",
+    "real-time",
+    "open weights",
+    "Wan 2.2",
+    "Tencent"
+   ],
+   "video": {
+    "url": "https://wyzardwu.github.io/wizard/assets/v/trailer.mp4"
+   },
+   "images": [
+    "https://raw.githubusercontent.com/YeyingLab/Wizard/main/assets/overview.webp"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2610.40339",
+    "arxiv": "2610.40339",
+    "venue": "arXiv 2026",
+    "title": "Wizard: Manipulate Any World in Real Time via Agentic Control"
+   },
+   "source_url": "https://wyzardwu.github.io/wizard/",
+   "code_url": "https://github.com/YeyingLab/Wizard",
+   "collections": [
+    "trend-world-simulators",
+    "trend-open-weights",
+    "trend-china-open"
+   ]
+  },
+  {
+   "id": "nvidia--birddreams",
+   "creator_ids": [
+    "nvidia"
+   ],
+   "title": "BirdDreams",
+   "year": 2026,
+   "date": "2026-11-10",
+   "field": "world-models",
+   "sub": "simulation",
+   "modalities": [
+    "flat-video"
+   ],
+   "inputs": [
+    "image",
+    "camera"
+   ],
+   "timing": "offline",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "behavioral-plausibility",
+    "control",
+    "situational-reach"
+   ],
+   "kind": "research",
+   "description": "A driving world model from NVIDIA's Spatial Intelligence Lab and KAIST that, from a single camera image, generates the driving video together with a schematic bird's-eye-view video of the road and vehicles. Given an ego path in metres, such as an aggressive cut-in or running a red light, it follows the path while predicting how the surrounding traffic reacts, without being handed the other vehicles' future trajectories or an HD map; a paper and project page are public, with no code or weights as of November 2026.",
+   "description_zh": "NVIDIA 空间智能实验室与 KAIST 提出的驾驶世界模型：只需一张车载相机图像，就同时生成行车视频和一段示意性的鸟瞰图视频，画出道路与车辆。给定以米为单位的自车轨迹（比如强行加塞或闯红灯），它会沿这条轨迹行驶，并预测周围车辆如何反应，不需要事先提供其他车辆的未来轨迹或高精地图；论文与项目页已公开，截至 2026 年 11 月未发布代码或权重。",
+   "idea_en": "Other road users become part of what the model predicts instead of a script it is given, so a risky manoeuvre can be tried and the reaction watched; the evidence so far is the authors' own metrics and a 25-person preference study.",
+   "idea_zh": "其他交通参与者不再是事先给定的脚本，而是模型预测的一部分，于是可以尝试一个危险的操作并观察对方的反应；目前的证据只有作者自己的指标和一项 25 人的偏好评测。",
+   "method": "Two video diffusion transformers, one for perspective video and one for a metric-scale schematic BEV rendered from scene annotations, are joined by joint attention and generate autoregressively; for ego control, the latest BEV frame is translated and rotated along the input trajectory and used as a soft condition.",
+   "method_zh": "两个视频扩散 Transformer 分别生成透视视频和由场景标注渲染出的、具有固定米制比例的示意鸟瞰图，二者通过联合注意力相连并自回归生成；控制自车时，把最新一帧鸟瞰图沿输入轨迹平移、旋转，作为软条件。",
+   "specs": "ego-trajectory ADE 3.83 m vs 5.88 m for an OmniDreams-based baseline (PhysicalAI-AV) · minADE 6.15 m vs 7.76 m without ego input · human study: 25 participants, 375 pairwise judgments (developer-reported)",
+   "keywords": [
+    "driving world model",
+    "bird's-eye view",
+    "reactive traffic",
+    "ego trajectory control",
+    "autoregressive",
+    "video diffusion",
+    "NVIDIA",
+    "KAIST"
+   ],
+   "video": {
+    "url": "https://research.nvidia.com/labs/sil/projects/birddreams/assets/videos/reactive-merge.mp4"
+   },
+   "images": [
+    "https://research.nvidia.com/labs/sil/projects/birddreams/assets/images/birddreams-social-card.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.14815",
+    "arxiv": "2611.14815",
+    "venue": "arXiv 2026",
+    "title": "BirdDreams: Joint Perspective and BEV Video Generation for a Plausible, Reactive Driving World Model"
+   },
+   "source_url": "https://research.nvidia.com/labs/sil/projects/birddreams/",
+   "collections": [
+    "trend-physical-ai"
+   ]
+  }
+ ],
+ "leads": [
+  {
+   "name": "Hy-Nomas: Towards Free-form Interactive World Generation (Tencent Hunyuan, arXiv 2610.36729)",
+   "why": "Already in the dataset as tencent-hunyuan--hy-nomas.",
+   "link": "https://arxiv.org/abs/2610.36729",
+   "found_via": "tencent-hunyuan",
+   "status": "duplicate"
+  },
+  {
+   "name": "Wizard: Manipulate Any World in Real Time via Agentic Control (Tencent, arXiv 2610.40339)",
+   "why": "Added as tencent--wizard (code, weights and data released November 2026; trailer on the project page).",
+   "link": "https://wyzardwu.github.io/wizard",
+   "found_via": "tencent",
+   "status": "duplicate"
+  },
+  {
+   "name": "BirdDreams (NVIDIA, arXiv 2611.14815)",
+   "why": "Added as nvidia--birddreams.",
+   "link": "https://research.nvidia.com/labs/sil/projects/birddreams/",
+   "found_via": "nvidia",
+   "status": "duplicate"
+  },
+  {
+   "name": "PlayGen2: Learning Real-Time Playable Worlds with Explicit 3D State (arXiv 2611.07867)",
+   "why": "Below the salience bar as of 2026-11-24: 4 GitHub stars, no commits since 2026-11-05, no venue; the explicit-state idea is represented by tencent--wizard, seedleap--zing-1-0 and zheng-hui-huang--programmable-world-model.",
+   "link": "https://github.com/MajorDavidZhang/PlayGen-2",
+   "found_via": "tencent",
+   "status": "off_topic"
+  },
+  {
+   "name": "WorldProbe: When Video World Models Fall Apart under Long-Horizon Spatial Exploration (arXiv 2610.39721)",
+   "why": "No uptake found by 2026-11-24: one arXiv version, no model release reports results on it, and a wave of similar diagnostics followed (The Flip Test arXiv 2611.19822, StrideWorld arXiv 2611.24408, EyeHeight arXiv 2611.21782). Revisit only if it becomes a reference benchmark.",
+   "link": "https://arxiv.org/abs/2610.39721",
+   "found_via": "seed",
+   "status": "off_topic"
+  },
+  {
+   "name": "Huawei Cloud CloudRobo-WM1.2 embodied world model (launch scheduled 2026-11-16)",
+   "why": "Launched 2026-11-16 according to Chinese media (IT Home, Zhidongxi); no official Huawei Cloud page or video found. It is a world-action model for robot manipulation (PPA multimodal world representation, DualAct action generation; reported first on RoboTwin 2.0 and LiberoPro 2.0), trained on Ascend, with weights announced for 2026-11-30. Like the other robot world-action models, it predicts robot video and actions for policies rather than generating situations people enter.",
+   "link": "https://ithome.com/1/027/684.htm",
+   "found_via": "seed",
+   "status": "off_topic"
+  },
+  {
+   "name": "NIO World Model NWM 3.0 (launch announced for NIO IN 2026 on 2026-11-25)",
+   "why": "Driving world model due the day after this sweep; seen only in a news flash, not yet on an official NIO page. Check for an official post and video, and whether it generates driving scenes for simulation or is only an on-vehicle planner.",
+   "link": "https://www.kucoin.com/news/flash/nio-to-launch-nwm-3-0-world-model-at-nio-in-2026-on-november-25",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "LynnReal-Hand: Unlocking World Interaction with Hand Control (arXiv 2611.21479)",
+   "why": "Hand-controlled real-time video world model: tracked hand motion drives object interaction; the authors report 540p streaming at 18 fps with 741 ms latency on one H200 and promise datasets, weights and code (GitHub repository at 113 stars on 2026-11-24). Add once weights and a demo video are out; relevant for XR hand input.",
+   "link": "https://github.com/LynnReal-AI/LynnReal",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Streaming-AAA: Streaming AAA Game Video Generation at High Resolution, High Frame Rate, and Low Latency (arXiv 2611.26040)",
+   "why": "Controllable game video generation that the authors report at 1080p, 43 fps and 198 ms end-to-end latency; arXiv paper of 2026-11-19; no released model or demo found yet. Add if a demo or weights appear.",
+   "link": "https://arxiv.org/abs/2611.26040",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "GameWM: Toward Next-Generation Video Games with Interaction-Centric World Models (arXiv 2611.19247) and ContextRenderer (arXiv 2611.25838)",
+   "why": "Two papers from one group on the engine-plus-video-model split: the engine keeps rules, state and camera, and the video model generates appearance and the detail of interactions; project page and a small repository (6 stars on 2026-11-24). Overlaps seedleap--zing-1-0 and ant-group--code-world-model-2; add if it gains uptake or a playable demo.",
+   "link": "https://game-world-model.github.io/",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "WorldDraft: If Code Builds the World, Can Video Models Just Render It? (arXiv 2611.16217)",
+   "why": "Benchmark for video models used as renderers of code-built worlds: 432 paired cases over 48 executable 4D world families, 12 models; it reports that keeping the prescribed motion and realising the requested appearance pull against each other, with up to 64% source leakage. Candidate for infra/benchmarks if renderer releases start reporting on it; Eidetic Code World Model (arXiv 2611.28878) adds a related appearance-retention benchmark.",
+   "link": "https://github.com/KevinHuge/WorldDraft",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "The Flip Test: Video World Models Fail to Learn the World State (arXiv 2611.19822)",
+   "why": "Counterfactual diagnostic: 1,680 initial frames from 10 simulated and 15 real-world tasks in which a small change to the scene flips the true future; the best of 11 video world models averages 18.3% pair accuracy, below the 25% of random guessing. Strong candidate for infra/benchmarks once a project page or data release is found.",
+   "link": "https://arxiv.org/abs/2611.19822",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "DreamFAR: Real-Time and Long-Horizon Interaction with Diverse Objects (arXiv 2611.22001)",
+   "why": "Robot manipulation world model trained from scratch on teleoperation data without internet-video pretraining; the authors report 10 fps on a commercial GPU and use it for policy evaluation (repository amazon-far/dreamfar). A simulator-side robot world model like 1x-technologies' entry; add if videos and weights are released and it is used beyond the authors.",
+   "link": "https://github.com/amazon-far/dreamfar",
+   "found_via": "amazon",
+   "status": "open"
+  },
+  {
+   "name": "PsyWorld: Profile-Conditioned World Modeling for Human Behavior Prediction (arXiv 2611.24999)",
+   "why": "Predicts a person's behaviour in a simulator from a psychometric profile through a learned state-transition model, tested on unseen participants (240 train, 48 test). For the agents and behavioral fields if a project page or code appears.",
+   "link": "https://arxiv.org/abs/2611.24999",
+   "found_via": "seed",
+   "status": "open"
+  }
+ ]
+}

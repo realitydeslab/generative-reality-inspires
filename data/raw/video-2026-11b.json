@@ -1,0 +1,530 @@
+{
+ "batch": "video-2026-11b",
+ "creators": [
+  {
+   "id": "black-forest-labs",
+   "name": "Black Forest Labs",
+   "name_zh": "",
+   "kind": "company",
+   "role": "Generative media lab, maker of the FLUX models",
+   "based": "Freiburg, Germany",
+   "bio": "Black Forest Labs was founded in 2024 by Robin Rombach, Andreas Blattmann and Patrick Esser, researchers behind Stable Diffusion; it makes the FLUX image models and, since 2026, FLUX 3, one model family for image, video, audio and robot actions.",
+   "why": "FLUX 3 Video brings a lab known for open image models into audio-video generation, with 20-second clips through a versioned API and an open-weight variant announced.",
+   "disciplines": [
+    "ml"
+   ],
+   "links": {
+    "site": "https://bfl.ai",
+    "x": "https://x.com/bfl_ai",
+    "youtube": "https://www.youtube.com/@blackforestlabs-ai",
+    "github": "https://github.com/black-forest-labs",
+    "huggingface": "https://huggingface.co/black-forest-labs"
+   },
+   "role_zh": "生成式媒体实验室，FLUX 系列模型的开发者",
+   "based_zh": "德国弗莱堡",
+   "bio_zh": "Black Forest Labs 由 Stable Diffusion 背后的研究者 Robin Rombach、Andreas Blattmann 和 Patrick Esser 于 2024 年创立，开发 FLUX 图像模型；2026 年起推出 FLUX 3，用同一个模型家族覆盖图像、视频、音频和机器人动作。",
+   "why_zh": "FLUX 3 Video 让这家以开源图像模型闻名的实验室进入音视频生成：通过带版本号的 API 提供 20 秒片段，并已预告开源权重版本。",
+   "connected_to": [
+    "fal"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "gene-chou",
+   "name": "Gene Chou",
+   "name_zh": "",
+   "kind": "person",
+   "role": "PhD researcher, Cornell University (work done at Apple)",
+   "based": "United States",
+   "bio": "Gene Chou is a Cornell University PhD researcher and first author of FastFrames (2026), written at Apple with Guandao Yang, Lars Mescheder, Stephan Richter and Vladlen Koltun.",
+   "why": "FastFrames shows where the latency of streaming video models really goes, and removes enough of it for an open model to answer each input in under 50 ms.",
+   "disciplines": [
+    "ml",
+    "graphics"
+   ],
+   "links": {
+    "site": "https://genechou.com/",
+    "github": "https://github.com/apple-aiml-research/ml-fastframes"
+   },
+   "role_zh": "康奈尔大学博士研究者（工作完成于 Apple）",
+   "based_zh": "美国",
+   "bio_zh": "Gene Chou 是康奈尔大学的博士研究者，FastFrames（2026）的第一作者；该工作在 Apple 完成，合作者包括 Guandao Yang、Lars Mescheder、Stephan Richter 和 Vladlen Koltun。",
+   "why_zh": "FastFrames 查清了流式视频模型的延迟究竟花在哪里，并把它削减到开源模型能在 50 毫秒内回应每次输入的程度。",
+   "connected_to": [
+    "apple"
+   ],
+   "discovered_via": "apple"
+  },
+  {
+   "id": "yanke-song",
+   "name": "Yanke Song",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Researcher, Roblox",
+   "based": "San Mateo, USA",
+   "bio": "Yanke Song is a researcher at Roblox and first author of Back to Pixels (PixVid, 2026), written with Xun Huang's group.",
+   "why": "PixVid removes the video VAE from a pretrained video model, so each frame can be conditioned and answered on its own, a requirement for interactive generation.",
+   "disciplines": [
+    "ml"
+   ],
+   "links": {
+    "site": "https://yankeesong.github.io/"
+   },
+   "role_zh": "Roblox 研究者",
+   "based_zh": "美国圣马特奥",
+   "bio_zh": "Yanke Song 是 Roblox 的研究者，与 Xun Huang 团队合作完成的 Back to Pixels（PixVid，2026）的第一作者。",
+   "why_zh": "PixVid 去掉了预训练视频模型中的视频 VAE，让每一帧都能单独接受条件并单独输出，这是交互式生成的前提。",
+   "connected_to": [
+    "roblox",
+    "xun-huang"
+   ],
+   "discovered_via": "xun-huang"
+  },
+  {
+   "id": "yifan-wang-hkust",
+   "name": "Yifan Wang",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Researcher, HKUST (with Ant Group)",
+   "based": "Hong Kong, China",
+   "bio": "Yifan Wang is a researcher at The Hong Kong University of Science and Technology and Ant Group, and first author of Découpage (2026) with Qifeng Chen and Yujun Shen.",
+   "why": "Découpage lets a screenplay set picture cuts and dialogue timing separately, so a generated scene can show the listener while the speaker is heard.",
+   "disciplines": [
+    "ml",
+    "graphics"
+   ],
+   "links": {
+    "site": "https://wyf0824.github.io/decoupage/",
+    "github": "https://github.com/wyf0824"
+   },
+   "role_zh": "香港科技大学研究者（与蚂蚁集团合作）",
+   "based_zh": "中国香港",
+   "bio_zh": "Yifan Wang 是香港科技大学与蚂蚁集团的研究者，与陈启峰、沈宇军合作完成的 Découpage（2026）的第一作者。",
+   "why_zh": "Découpage 让剧本分别设定画面剪辑点和对白时间，生成的场景因此可以在听到说话人声音的同时拍到倾听者。",
+   "connected_to": [
+    "ant-group"
+   ],
+   "discovered_via": "ant-group"
+  }
+ ],
+ "works": [
+  {
+   "id": "pika--pika-enact",
+   "creator_ids": [
+    "pika"
+   ],
+   "title": "Pika Enact",
+   "year": 2026,
+   "date": "2026-11-18",
+   "field": "video",
+   "sub": "realtime",
+   "also": [
+    "agents",
+    "avatars"
+   ],
+   "modalities": [
+    "frame-stream",
+    "speech",
+    "audio"
+   ],
+   "inputs": [
+    "speech",
+    "sketch",
+    "camera"
+   ],
+   "timing": "real-time",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "reactivity",
+    "co-creation",
+    "responsiveness"
+   ],
+   "kind": "research",
+   "description": "Pika Enact is a research preview of a live-streaming version of Pika H3 Flex that generates video and sound in sub-second chunks while a person directs the scene: dragging actors or objects to new positions with the mouse as the video plays, typing or speaking notes to the characters, who answer in character and remember the notes, and steering the camera through a running scene. Calling \"Action\" turns a rehearsal into one continuous take; Pika says it is not available to consumers as of November 2026.",
+   "description_zh": "Pika Enact 是 Pika H3 Flex 实时流式版本的研究预览：它以不到一秒的片段持续生成画面和声音，人可以同时“导戏”——在视频播放时用鼠标把演员或物体拖到新位置，用文字或语音给角色提意见（角色会以角色身份回应并记住这些意见），还能在场景进行中操控镜头。喊一声“Action”，排练内容就会重新拍成一条连贯的镜头。Pika 表示，截至 2026 年 11 月它尚未向普通用户开放。",
+   "idea_en": "A generated scene becomes something you rehearse with rather than prompt: the characters hear a spoken note, reply, and replay the beat while the picture keeps running, which is close to the loop a role-play trainer or an experimenter needs.",
+   "idea_zh": "生成的场景不再是“写提示再等结果”，而是可以一起排练的对象：角色听到口头意见后会回应，并在画面不中断的情况下重演这一段，这已接近角色扮演训练或实验操控所需要的循环。",
+   "method": "Few-step causal audio-video students distilled from Pika H3 Flex with self-forcing distribution matching distillation and a sliding key-value cache; mouse states and a grab heatmap condition live staging (trained on synthetic drag pairs), a script language model turns notes into structured beats for acting, and a 3D motion proxy from Blender guides camera control.",
+   "method_zh": "用自强制（self-forcing）分布匹配蒸馏把 Pika H3 Flex 蒸馏成少步因果音视频模型，并配合滑动键值缓存；实时走位以鼠标状态和抓取热力图为条件（用合成的拖拽数据对训练），表演部分由脚本语言模型把导演意见转成结构化的“节拍”，镜头控制则由来自 Blender 的三维运动代理引导。",
+   "specs": "0.7 s chunks (0.17 s low-latency) · staging responds in < 0.4 s on H100 · generation 1.5–1.8× faster than playback · camera mode 640×480 @ 24 fps on 8× B300 (developer-reported)",
+   "keywords": [
+    "interactive video",
+    "live direction",
+    "real-time audio-video",
+    "Pika H3 Flex",
+    "self-forcing",
+    "drag control",
+    "camera control",
+    "agentic characters",
+    "research preview"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=wPANJO-EaCw"
+   },
+   "images": [
+    "https://cdn.pika.art/v2/creation/cms/notion/3d4def814b639f561d66a26a482e3b70.webp"
+   ],
+   "source_url": "https://pika.art/blog/pika-enact",
+   "collections": [
+    "trend-realtime",
+    "trend-agents-in-worlds"
+   ]
+  },
+  {
+   "id": "black-forest-labs--flux-3-video",
+   "creator_ids": [
+    "black-forest-labs"
+   ],
+   "title": "FLUX 3 Video",
+   "year": 2026,
+   "date": "2026-08-04",
+   "field": "video",
+   "sub": "frontier",
+   "also": [],
+   "modalities": [
+    "flat-video",
+    "speech",
+    "audio"
+   ],
+   "inputs": [
+    "text",
+    "image",
+    "video"
+   ],
+   "timing": "offline",
+   "access": [
+    "api"
+   ],
+   "lenses": [
+    "perceptual-realism",
+    "authoring",
+    "diversity"
+   ],
+   "kind": "model",
+   "description": "FLUX 3 Video is the video mode of Black Forest Labs' FLUX 3 family (announced 2026-07-23), public through the BFL API and partners since 2026-08-04: it generates clips of up to 20 seconds with dialogue, sound effects and ambience from text, from up to ten pinned keyframes or as a continuation of an existing clip, with several shots in one generation and a cheap draft mode that can be re-rendered at full quality. Output was 720p and 1080p at launch, with 2K and 4K added on 2026-09-10; the open-weight FLUX 3 Dev that BFL announced had not been released as of November 2026.",
+   "description_zh": "FLUX 3 Video 是 Black Forest Labs 的 FLUX 3 模型家族（2026-07-23 发布）中的视频模式，2026-08-04 起通过 BFL API 和合作平台公开：它可根据文字、最多十张定位关键帧，或接着已有片段续写，生成最长 20 秒、带对白、音效和环境声的视频，一次生成可包含多个镜头，还提供低成本的草稿模式，满意后再按原样渲染成完整画质。上线时支持 720p 和 1080p，2026-09-10 增加 2K 和 4K；BFL 预告的开源权重版 FLUX 3 Dev 截至 2026 年 11 月尚未发布。",
+   "idea_en": "Draft first, then commit: a fast preview that is re-rendered with the same subjects, composition and motion lets a lab screen many scenario variants cheaply and pay for full quality only on the ones it keeps.",
+   "idea_zh": "先出草稿，再定稿：快速预览在定稿时保持相同的主体、构图和动作，实验室可以低成本筛选大量情境变体，只为留下来的那些支付完整画质的费用。",
+   "method": "A natively multimodal flow model trained across image, video and audio in one architecture, building on BFL's Self-Flow approach to aligning generation and understanding; higher resolutions run the same generation through a video upsampler (per BFL; no technical report).",
+   "method_zh": "据 BFL 介绍：这是在同一架构中联合训练图像、视频和音频的原生多模态流模型，建立在其对齐生成与理解的 Self-Flow 方法之上；更高分辨率使用同一次生成结果，再经视频上采样器渲染（尚无技术报告）。",
+   "specs": "up to 20 s · 24 fps · 720p / 1080p, 2K and 4K (3840×2176) since 2026-09-10 · native audio · up to 10 keyframes · continuation from up to 4 s of video · 2K $0.40/s, 4K $0.80/s (text-to-video)",
+   "keywords": [
+    "FLUX 3",
+    "joint audio-video",
+    "keyframes",
+    "video continuation",
+    "multi-shot",
+    "draft mode",
+    "multilingual lip-sync",
+    "Self-Flow",
+    "FLUX 3 Max"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=uqQ_wvhAlJY"
+   },
+   "images": [
+    "https://cdn.sanity.io/images/2gpum2i6/production/281b2003f8a62e07391c6085a69ed91eb574d08c-1900x1264.png"
+   ],
+   "source_url": "https://bfl.ai/blog/flux-3-video",
+   "api_url": "https://docs.bfl.ai/flux_3/flux3_overview",
+   "collections": [
+    "trend-native-audio",
+    "trend-omni"
+   ]
+  },
+  {
+   "id": "gene-chou--fastframes",
+   "creator_ids": [
+    "gene-chou",
+    "apple"
+   ],
+   "title": "FastFrames",
+   "year": 2026,
+   "date": "2026-11-17",
+   "field": "video",
+   "sub": "realtime",
+   "also": [
+    "world-models"
+   ],
+   "modalities": [
+    "frame-stream"
+   ],
+   "inputs": [
+    "text",
+    "action"
+   ],
+   "timing": "real-time",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "responsiveness",
+    "reactivity"
+   ],
+   "kind": "model",
+   "description": "FastFrames is a pair of open autoregressive video diffusion models from Apple that generate 480p video frame by frame fast enough to respond to input: the 1.3B FastFrames-S takes 36 ms per frame on one B200 GPU and the 14B FastFrames-L 45 ms on eight. The release also applies the same optimizations to the LingBot world model, for a reported 16× speedup in keyboard-driven camera control; weights and code are public under Apple's research license.",
+   "description_zh": "FastFrames 是 Apple 开源的一对自回归视频扩散模型，能以足够快的速度逐帧生成 480p 视频，从而及时回应输入：13 亿参数的 FastFrames-S 在单张 B200 上每帧耗时 36 毫秒，140 亿参数的 FastFrames-L 在 8 张 B200 上每帧 45 毫秒。发布内容还把同样的优化用在世界模型 LingBot 上，据称让键盘控制的镜头漫游提速 16 倍；权重和代码以 Apple 的研究许可公开。",
+   "idea_en": "More than half of a streaming video model's delay sits in parts usually treated as fixed, the VAE decoder and the cache update; replacing them brings an open model under the 50 ms per response that interaction needs.",
+   "idea_zh": "流式视频模型一半以上的延迟出在通常被当作固定环节的部分——VAE 解码和缓存更新；把它们换掉，开源模型就能达到交互所需的每次响应 50 毫秒以内。",
+   "method": "Two-step autoregressive diffusion transformers based on Wan2.1 in which a lightweight pixel decoder replaces VAE decoding and a small refinement step replaces full key-value cache updates, with systems optimizations of the sampler found by profiling the whole inference pipeline.",
+   "method_zh": "基于 Wan2.1 的两步自回归扩散 Transformer：用轻量的像素解码器取代 VAE 解码，用一个小的修正步骤取代完整的键值缓存更新，并根据对整条推理流程的性能剖析，对采样过程做系统级优化。",
+   "specs": "832×480 · 16 fps output · FastFrames-S 1.3B: 36 ms per frame (28 responses/s) on 1× B200 · FastFrames-L 14B: 45 ms (22 responses/s) on 8× B200 · 2 sampling steps · 16× faster LingBot 1.3B (developer-reported)",
+   "keywords": [
+    "autoregressive video diffusion",
+    "interactive latency",
+    "open weights",
+    "Wan2.1",
+    "KV cache",
+    "pixel decoder",
+    "LingBot",
+    "camera control"
+   ],
+   "video": {
+    "url": "https://apple-aiml-research.github.io/ml-fastframes/static/videos/interactive/fastframes_demo_923.mp4"
+   },
+   "images": [
+    "https://apple-aiml-research.github.io/ml-fastframes/static/posters/interactive/fastframes_demo_923.webp"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.23226",
+    "arxiv": "2611.23226",
+    "venue": "arXiv preprint",
+    "title": "FastFrames: Video Generation at Interactive Latency"
+   },
+   "source_url": "https://apple-aiml-research.github.io/ml-fastframes/",
+   "code_url": "https://github.com/apple-aiml-research/ml-fastframes",
+   "collections": [
+    "trend-realtime",
+    "trend-open-weights"
+   ]
+  },
+  {
+   "id": "yanke-song--pixvid",
+   "creator_ids": [
+    "yanke-song",
+    "roblox"
+   ],
+   "title": "Back to Pixels: Lifting Latent Video Diffusion into Pixel Space",
+   "year": 2026,
+   "date": "2026-11-12",
+   "field": "video",
+   "sub": "realtime",
+   "also": [
+    "world-models"
+   ],
+   "modalities": [
+    "flat-video"
+   ],
+   "inputs": [
+    "text",
+    "video"
+   ],
+   "timing": "offline",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "responsiveness",
+    "control",
+    "perceptual-realism"
+   ],
+   "kind": "research",
+   "description": "PixVid, from Roblox, fine-tunes a pretrained latent video model (Wan2.1-14B) to generate every frame directly in pixels, with no video VAE. The authors report quality comparable to the original model after 20,000 training iterations, video at twice the resolution for the same number of tokens per frame, depth-conditioned editing that stays aligned under fast motion, and a response to each action at the very next frame.",
+   "description_zh": "PixVid 来自 Roblox：它对预训练的潜空间视频模型（Wan2.1-14B）进行微调，使其不再经过视频 VAE，而是直接以像素生成每一帧。作者报告，训练 2 万步后画质即可与原模型相当；在每帧 token 数不变的情况下分辨率提高一倍；以深度为条件的编辑在快速运动下仍保持对齐；每个动作在紧接着的下一帧就能得到回应。",
+   "idea_en": "The video VAE groups several frames into one latent, so a model can only be conditioned, and can only answer, a few frames at a time; dropping it gives per-frame control and next-frame response, which interactive worlds need.",
+   "idea_zh": "视频 VAE 把几帧压成一个潜变量，模型因此只能每隔几帧接受一次条件、给出一次回应；去掉它，就得到逐帧控制和下一帧响应，而这正是可交互世界所需要的。",
+   "method": "Keeps the diffusion transformer, replaces the VAE encoder with a linear pixel patch embedding initialized by pixel-latent alignment and the decoder with a causal convolutional detailer head, and trains with clean-video prediction and a much larger noise shift.",
+   "method_zh": "保留扩散 Transformer，把 VAE 编码器换成线性的像素分块嵌入（通过像素与潜变量的对齐来初始化），把解码器换成因果卷积的细节头，并改为预测干净视频、使用大得多的噪声偏移来训练。",
+   "specs": "fine-tuned from Wan2.1-14B · ~1.3M training clips, 20K iterations · 1664×960 at the token count of 832×480 · per-frame conditioning and response (author-reported)",
+   "keywords": [
+    "pixel-space diffusion",
+    "video VAE",
+    "Wan2.1",
+    "per-frame control",
+    "interactive video",
+    "depth-conditioned editing",
+    "Roblox"
+   ],
+   "video": {
+    "url": "https://chenshuo20.github.io/PixVid/media/video/pixvid_teaser.mp4"
+   },
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.17336",
+    "arxiv": "2611.17336",
+    "venue": "arXiv preprint",
+    "title": "Back to Pixels: Lifting Latent Video Diffusion into Pixel Space"
+   },
+   "source_url": "https://chenshuo20.github.io/PixVid/",
+   "collections": [
+    "trend-realtime"
+   ]
+  },
+  {
+   "id": "yifan-wang-hkust--decoupage",
+   "creator_ids": [
+    "yifan-wang-hkust",
+    "ant-group"
+   ],
+   "title": "Découpage: Directorial Audio-Visual Control for Long Multi-Shot Video Generation",
+   "year": 2026,
+   "date": "2026-11-13",
+   "field": "video",
+   "sub": "control",
+   "also": [],
+   "modalities": [
+    "flat-video",
+    "speech",
+    "audio"
+   ],
+   "inputs": [
+    "text",
+    "spec"
+   ],
+   "timing": "offline",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "control",
+    "authoring",
+    "behavioral-plausibility"
+   ],
+   "kind": "research",
+   "description": "Découpage, from HKUST and Ant Group, generates 15- to 60-second multi-shot scenes with dialogue from a screenplay that specifies when the camera cuts, who speaks and what is heard. Picture and sound follow separate timelines, so a line can continue across a cut to the listener, pauses stay silent and a listener who is on screen does not move their lips.",
+   "description_zh": "Découpage 由香港科技大学与蚂蚁集团提出：给它一份写明何时切镜头、谁在说话、能听到什么的剧本，它就能生成 15 到 60 秒、带对白的多镜头场景。画面和声音各有独立的时间线，因此一句台词可以跨过剪辑点延续到倾听者的镜头，停顿处保持安静，出现在画面里的倾听者也不会跟着动嘴。",
+   "idea_en": "Who is seen and who is heard are scripted separately, so a generated conversation can hold on the listener's reaction while the other person talks, the footage that studies of social interaction most often need.",
+   "idea_zh": "“看见谁”和“听见谁”分开写进剧本：生成的对话可以在一方说话时停留在倾听者的反应上，而这正是社会互动研究最常需要的画面。",
+   "method": "A joint audio-video diffusion model with dual-schedule temporal cross-attention over independently bounded visual and audio tracks tied to persistent character identities, plus a lip-sync mechanism that cuts the route from speech to facial motion when the speaker is off screen.",
+   "method_zh": "在音视频联合扩散模型中加入双时间表的时序交叉注意力，让各自独立划分的画面轨和声音轨都绑定到固定的角色身份上；另有一个口型同步机制，在说话人不在画面内时切断语音对面部动作的驱动。",
+   "specs": "15–60 s · 7–8 shots in the 60 s examples · multi-character dialogue with J- and L-cuts (author-reported)",
+   "keywords": [
+    "multi-shot video",
+    "screenplay-driven",
+    "joint audio-video",
+    "dialogue",
+    "J-cut",
+    "L-cut",
+    "lip-sync control",
+    "long video"
+   ],
+   "video": {
+    "url": "https://wyf0824.github.io/decoupage/supplementary/assets/videos/long-trumpet-deal.mp4"
+   },
+   "images": [
+    "https://wyf0824.github.io/decoupage/assets/trumpet.jpg"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.18866",
+    "arxiv": "2611.18866",
+    "venue": "arXiv preprint",
+    "title": "Découpage: Directorial Audio-Visual Control for Long Multi-Shot Video Generation"
+   },
+   "source_url": "https://wyf0824.github.io/decoupage/",
+   "collections": [
+    "trend-native-audio"
+   ]
+  }
+ ],
+ "leads": [
+  {
+   "name": "Open-H3-Regenerate-2K (NVIDIA Sana / Sol-Engine team, 2026-10-26)",
+   "why": "Rechecked 2026-11-24: recorded as a status note on minimax--h3 (open three-step refiner to 2K and 4K, in-context version added 2026-11-09, about 2.7M downloads); a refiner, not a separate work.",
+   "link": "https://nvlabs.github.io/Sana/Open-H3-Regenerate-2K/",
+   "found_via": "nvidia",
+   "status": "duplicate"
+  },
+  {
+   "name": "Few-Step Streaming Video Generation via Condition Shifting (APEX, Tsinghua / Shengshu, arXiv 2611.14033)",
+   "why": "Rechecked 2026-11-24: still a preprint with no project page, code or demo video; a distillation refinement for the model behind shengshu--vidu-s2, below the salience bar.",
+   "link": "https://arxiv.org/abs/2611.14033",
+   "found_via": "shengshu",
+   "status": "off_topic"
+  },
+  {
+   "name": "WorldCast: World-Consistent Character Video Generation with Large-Angle Camera Control (arXiv 2610.33135)",
+   "why": "Rechecked 2026-11-24: 70 GitHub stars and no repository update since 2026-10-28; below the salience bar.",
+   "link": "https://pixctrol.github.io/WorldCast/",
+   "found_via": "seed",
+   "status": "off_topic"
+  },
+  {
+   "name": "OmniShowcase (KAIST, arXiv 2610.35684)",
+   "why": "Rechecked 2026-11-24: 14 GitHub stars, no update since 2026-11-06; below the salience bar.",
+   "link": "https://justin4ai.github.io/OmniShowcase/",
+   "found_via": "seed",
+   "status": "off_topic"
+  },
+  {
+   "name": "MovieRoll: A Systematic Framework for Rolling Out Long-Form Videos (Ge, ... Li Yuan, arXiv 2611.21339, 2026-11-16)",
+   "why": "Streaming long-video framework (window-wise teacher forcing, hierarchical KV-cache compression, long-rollout distillation) evaluated to 60 s; the Hugging Face repo yunyangge/MovieRoll is gated and no project page with video was found as of 2026-11-24. Add when weights and demos are public.",
+   "link": "https://arxiv.org/abs/2611.21339",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Reference Forcing: Long Video Generation with Region-Guided Drift Correction (arXiv 2611.21559, 2026-11-16)",
+   "why": "Keeps subject and background stable in long autoregressive video by distilling region-to-region attention to the initial frames; project page exists, traction not yet clear.",
+   "link": "https://zhaosheng-thu.github.io/reference-force/",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Code World Model 2.0 / Invoker-Render (Ant Group inclusionAI, arXiv 2611.22925, 2026-11-17)",
+   "why": "Renders coarse-to-fine 3D proxies into video with a bidirectional creation model and a causal four-step streaming model; weights at inclusionAI/invoker-render-1.0 (about 58k downloads by 2026-11-24). Belongs to world-models (proxy-conditioned rendering); not added here.",
+   "link": "https://www.inclusion-ai.org/CodeWorldModel/",
+   "found_via": "ant-group",
+   "status": "open"
+  },
+  {
+   "name": "Autoregressive View Model (Meta, arXiv 2611.23417, 2026-11-17)",
+   "why": "Generates a scene as a stream of views along a requested camera path without an explicit 3D representation, trained on about 8M scenes and clips; belongs to worlds-3d / world-models rather than video.",
+   "link": "https://autoregressive-view-model.github.io/",
+   "found_via": "meta",
+   "status": "open"
+  },
+  {
+   "name": "Streaming-AAA: Streaming AAA Game Video Generation (arXiv 2611.26040, 2026-11-19)",
+   "why": "Reports 1080p gameplay video at 43 fps with 198 ms end-to-end interaction latency; no project page or code found as of 2026-11-24. Belongs to world-models (games).",
+   "link": "https://arxiv.org/abs/2611.26040",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "FLUX 3 Action (Black Forest Labs, 2026-09-23)",
+   "why": "Open-weight action mode of FLUX 3 (flux-3-action-base, -droid and -so101 on Hugging Face since 2026-09-22), a video-action model for robots; missing from the gallery, belongs to world-models (physical AI).",
+   "link": "https://bfl.ai/blog/flux-3-action",
+   "found_via": "black-forest-labs",
+   "status": "open"
+  },
+  {
+   "name": "FLUX 3 Max (fal Research with Black Forest Labs, October 2026)",
+   "why": "Faster post-trained FLUX 3 Video variant served on fal; BFL's model page claims a 10-second video in 12 seconds. The release date (2026-10-19) comes from secondary trackers only; mentioned in keywords of black-forest-labs--flux-3-video, verify on fal before adding a note.",
+   "link": "https://bfl.ai/models/flux-3-video",
+   "found_via": "black-forest-labs",
+   "status": "open"
+  },
+  {
+   "name": "Meta Muse Video (previewed 2026-07)",
+   "why": "Video model from Meta Superintelligence Labs previewed with Muse Image; secondary sources only, no official page, endpoint or date found as of 2026-11-24. Add when Meta publishes it.",
+   "link": "https://about.fb.com/news/",
+   "found_via": "meta",
+   "status": "open"
+  },
+  {
+   "name": "Measured from the feed: the unsustainable growth of AI video generation (Coignion et al., arXiv 2611.17938, 2026-11-13)",
+   "why": "Measures the yearly output of two commercial video platforms and projects that emissions rise nearly seventy-five-fold by 2030 under continued growth; a candidate paper for the cost trend, under journal review.",
+   "link": "https://arxiv.org/abs/2611.17938",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "PanoEvo: Evolve in Panorama, Render in View (arXiv 2611.22733, 2026-11-17)",
+   "why": "Evolves a world state in the latent space of a panoramic video diffusion model so that unobserved directions keep changing; relevant to video/immersive and world-models, no project page checked.",
+   "link": "https://arxiv.org/abs/2611.22733",
+   "found_via": "seed",
+   "status": "open"
+  }
+ ]
+}

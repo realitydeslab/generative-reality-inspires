@@ -991,13 +991,13 @@
     "authoring"
    ],
    "kind": "model",
-   "description": "Seedance 2.5 generates up to 30 seconds of joint audio and video in one pass, twice the 15 s of Seedance 2.0, and can extend a clip in further rounds into multi-minute scenes; one prompt can carry up to 30 images, 10 video clips and 10 audio clips as references, and edits can target time-stamped parts of a clip. It launched in Jimeng and Doubao on 2026-07-31, followed by the BytePlus ModelArk API (dreamina-seedance-2-5-260628), a 480p draft mode (September) and a 4K tier (October 2026).",
-   "description_zh": "Seedance 2.5 单次可生成最长 30 秒的音视频，是 Seedance 2.0（15 秒）的两倍，还可多轮续写成几分钟的连贯场景；一次提示最多可放入 30 张图像、10 段视频和 10 段音频作为参考，编辑也能精确到片段中的指定时间点。2026-07-31 在即梦和豆包上线，随后开放 BytePlus ModelArk API（dreamina-seedance-2-5-260628），9 月加入 480p 草稿模式，2026 年 10 月推出 4K 版本。",
+   "description": "Seedance 2.5 generates up to 30 seconds of joint audio and video in one pass, twice the 15 s of Seedance 2.0, and can extend a clip in further rounds into multi-minute scenes; one prompt can carry up to 30 images, 10 video clips and 10 audio clips as references, and edits can target time-stamped parts of a clip. It launched in Jimeng and Doubao on 2026-07-31, followed by the BytePlus ModelArk API (dreamina-seedance-2-5-260628), a 480p draft mode (September), a 4K tier (October 2026) and a faster, lower-cost Seedance 2.5 Flash tier limited to 480p and 720p (dreamina-seedance-2-5-flash-261115, mid-November 2026).",
+   "description_zh": "Seedance 2.5 单次可生成最长 30 秒的音视频，是 Seedance 2.0（15 秒）的两倍，还可多轮续写成几分钟的连贯场景；一次提示最多可放入 30 张图像、10 段视频和 10 段音频作为参考，编辑也能精确到片段中的指定时间点。2026-07-31 在即梦和豆包上线，随后开放 BytePlus ModelArk API（dreamina-seedance-2-5-260628），9 月加入 480p 草稿模式，2026 年 10 月推出 4K 版本，11 月中旬又增加了速度更快、价格更低、仅支持 480p 和 720p 的 Seedance 2.5 Flash（dreamina-seedance-2-5-flash-261115）。",
    "idea_en": "Thirty-second takes with continuation are long enough to stage a whole exchange, from setup to consequence, without a visible cut, which turns a prompt into something closer to a rehearsed scene.",
    "idea_zh": "30 秒的单镜头加上续写，足以在不露剪辑痕迹的情况下演完一段完整的互动，从铺垫到后果，让一条提示更接近一场排练过的戏。",
    "method": "Builds on the unified multimodal audio-video joint-generation architecture of Seedance 2.0, adding stronger reference understanding (clay-render, motion and creative references), timestamp-level audio and video editing, green-screen and camera-perspective editing, and multi-round extension (per ByteDance's launch post; no technical report as of October 2026).",
    "method_zh": "据字节跳动发布文章：沿用 Seedance 2.0 统一的多模态音视频联合生成架构，强化了对白模、动作和创意参考的理解，加入精确到时间点的音视频编辑、绿幕与机位编辑，以及多轮续写；截至 2026 年 10 月尚无技术报告。",
-   "specs": "4–30 s per pass + multi-round extension · up to 50 references (30 images, 10 videos, 10 audio) · 480p / 720p / 1080p 10-bit, 4K tier (2026-10-23) · 24 fps · ModelArk $10.70 per M tokens",
+   "specs": "4–30 s per pass + multi-round extension · up to 50 references (30 images, 10 videos, 10 audio) · 480p / 720p / 1080p 10-bit, 4K tier (2026-10-23) · Flash tier 480p / 720p (2026-11) · 24 fps · ModelArk $10.70 per M tokens",
    "keywords": [
     "30-second generation",
     "video extension",
@@ -1076,14 +1076,14 @@
  "leads": [
   {
    "name": "ByteDance real-time 3D / spatial world model (Bloomberg report 2026-09-07)",
-   "why": "Reported real-time spatial video / world model built on Seedance, aimed at PICO headsets (~50 ms, ~20 fps targets per press); still no official ByteDance or Seed announcement, model page or paper as of 2026-10-26 (Seed blog and publication list checked). Add when official.",
+   "why": "Rechecked 2026-11-24: still press reports only (Bloomberg, 2026-09-07: a real-time spatial video / world model built on Seedance, aimed at PICO headsets, ~50 ms and ~20 fps targets); no official ByteDance or Seed announcement, model page or paper found. Add when official.",
    "link": "https://thenextweb.com/news/bytedance-spatial-video-world-model-zhang-yiming",
    "found_via": "bytedance-seed",
    "status": "open"
   },
   {
    "name": "PICO Space Pro (Project Swan) headset",
-   "why": "Micro-OLED 4,000 PPI MR headset with a custom perception co-processor; Beijing launch event of 2026-09-02 cancelled and release moved to Q4 2026 (PICO statement relayed by Road to VR, 2026-08-25); unreleased, no official product page found. Add on launch as an infra/devices work.",
+   "why": "Rechecked 2026-11-24: still unreleased. Micro-OLED 4,000 PPI MR headset with a custom perception co-processor; the 2026-09-02 Beijing launch event was cancelled and release moved to Q4 2026 (PICO statement relayed by Road to VR, 2026-08-25). A Chinese XR outlet reported a 2026-12-02 launch on 2026-11-09, not confirmed by PICO. Add on launch as an infra/devices work.",
    "link": "https://roadtovr.com/pico-vision-pro-competitor-delayed-cancelled-event/",
    "found_via": "pico",
    "status": "open"
@@ -1118,7 +1118,7 @@
   },
   {
    "name": "Seedance 2.5 tech report",
-   "why": "No technical report for Seedance 2.5 as of 2026-10-26 (2.0 had arXiv 2604.14148); add paper to bytedance-seed--seedance-2-5 when it appears.",
+   "why": "Rechecked 2026-11-24: still no technical report for Seedance 2.5 (arXiv search lists none; 2.0 had arXiv 2604.14148); add paper to bytedance-seed--seedance-2-5 when it appears.",
    "link": "https://seed.bytedance.com/en/seedance2_5",
    "found_via": "bytedance-seed",
    "status": "open"

@@ -1,0 +1,358 @@
+{
+ "batch": "spatial-2026-11b",
+ "creators": [
+  {
+   "id": "asu-nem",
+   "name": "ASU Narrative and Emerging Media Program",
+   "kind": "lab",
+   "role": "Graduate program and lab for immersive storytelling at Arizona State University",
+   "based": "Arizona State University, USA",
+   "bio": "The Narrative and Emerging Media (NEM) program is part of Arizona State University's Sidney Poitier New American Film School and is directed by its founder, the immersive journalist Nonny de la Peña. Its lab builds and teaches volumetric capture and spatial storytelling.",
+   "why": "By releasing its 4D Gaussian splatting capture pipeline as open source, it gives schools, theatre groups and small labs a way to record human performance volumetrically without a broadcast-grade stage.",
+   "disciplines": [
+    "media-art",
+    "graphics"
+   ],
+   "links": {
+    "site": "https://open4dgs.asunemlabs.com/",
+    "github": "https://github.com/ASU-NEM-Labs"
+   },
+   "role_zh": "亚利桑那州立大学的沉浸式叙事研究生项目与实验室",
+   "based_zh": "美国亚利桑那州立大学",
+   "bio_zh": "叙事与新兴媒体（NEM）项目隶属于亚利桑那州立大学 Sidney Poitier 新美国电影学院，由创办人、沉浸式新闻先行者 Nonny de la Peña 主持。其实验室从事体积捕捉与空间叙事的制作和教学。",
+   "why_zh": "它把自己的 4D 高斯泼溅拍摄流程开源，让学校、剧团和小型实验室不必依赖广播级影棚，也能以体积视频记录真人表演。",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "parallel-domain",
+   "name": "Parallel Domain",
+   "kind": "company",
+   "role": "Synthetic data and sensor-simulation company for autonomy",
+   "based": "San Francisco, USA",
+   "bio": "Founded in 2017, with teams in San Francisco, Karlsruhe and Vancouver, Parallel Domain builds synthetic data and camera, lidar and radar simulation for training and testing the perception systems of autonomous vehicles, drones and robots.",
+   "why": "Its Replica products turn recorded real-world logs into controllable 4D test environments, the same real-to-sim step that grounded generated situations need.",
+   "disciplines": [
+    "robotics",
+    "graphics"
+   ],
+   "links": {
+    "site": "https://paralleldomain.com"
+   },
+   "role_zh": "面向自动驾驶与机器人的合成数据和传感器仿真公司",
+   "based_zh": "美国旧金山",
+   "bio_zh": "成立于 2017 年，团队分布在旧金山、卡尔斯鲁厄和温哥华。Parallel Domain 提供合成数据以及相机、激光雷达和毫米波雷达仿真，用于训练和测试自动驾驶汽车、无人机与机器人的感知系统。",
+   "why_zh": "它的 Replica 产品把录下的真实行驶日志变成可控的 4D 测试环境，这正是“以真实为锚”的生成情境所需要的从真实到仿真的一步。",
+   "connected_to": [],
+   "discovered_via": "seed"
+  }
+ ],
+ "works": [
+  {
+   "id": "shanghai-ai-lab--pi4",
+   "creator_ids": [
+    "shanghai-ai-lab"
+   ],
+   "title": "π⁴ (Pi4)",
+   "year": 2026,
+   "date": "2026-11-17",
+   "field": "spatial-4d",
+   "sub": "feed-forward",
+   "modalities": [
+    "scene-3d",
+    "dynamic-4d"
+   ],
+   "inputs": [
+    "image",
+    "video"
+   ],
+   "timing": "offline",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "authoring",
+    "control"
+   ],
+   "kind": "model",
+   "description": "π⁴ is the successor to π³ from Shanghai AI Laboratory: one feed-forward model that takes a single image, an unordered photo set or a video, with no camera calibration, and returns dense geometry, camera poses and metric scale together with 2D and 3D point tracks and masks of moving objects. Code, weights and a Hugging Face demo are public under a non-commercial licence (CC BY-NC 4.0).",
+   "description_zh": "π⁴ 是上海人工智能实验室继 π³ 之后的新模型：同一个前馈模型接收单张图像、无序照片集或一段视频，无需相机标定，即可输出稠密几何、相机位姿和真实尺度，并同时给出二维与三维点轨迹以及运动物体的掩码。代码、权重和 Hugging Face 演示均已公开，采用非商业许可（CC BY-NC 4.0）。",
+   "idea_en": "Geometry and motion come out of one pass, so an ordinary video can be turned into a moving 3D record of who and what moved where, without a separate tracker.",
+   "idea_zh": "几何与运动在一次前向推理中同时得到，一段普通视频就能变成一份会动的三维记录，看得出谁、什么东西移到了哪里，不必另接跟踪器。",
+   "method": "A shared backbone feeds a geometry branch and a geometry-conditioned motion branch; the motion branch predicts image-space correspondences that are lifted into 3D with the reconstructed geometry of the target view. The authors report the best average rank on their geometry benchmarks with about 0.5B parameters.",
+   "method_zh": "共享骨干网络之上接一个几何分支和一个以几何为条件的运动分支；运动分支预测图像空间的对应关系，再借助目标视角的重建几何提升到三维。作者报告称，模型以约 5 亿参数在其几何评测中取得最佳平均排名。",
+   "specs": "~0.5B parameters · trained with up to 64 views, runs on thousands of images · CC BY-NC 4.0",
+   "keywords": [
+    "feed-forward reconstruction",
+    "4D perception",
+    "point tracking",
+    "camera pose",
+    "metric scale",
+    "Shanghai AI Lab"
+   ],
+   "video": {
+    "url": "https://yyfz.github.io/pi4/assets/demos/anna/local.mp4"
+   },
+   "images": [
+    "https://yyfz.github.io/pi4/assets/demos/anna/poster.webp"
+   ],
+   "paper": {
+    "title": "π⁴: A Foundation Model for 4D Scene Geometry and Motion",
+    "venue": "arXiv 2026",
+    "arxiv": "2611.23144",
+    "url": "https://arxiv.org/abs/2611.23144"
+   },
+   "source_url": "https://yyfz.github.io/pi4",
+   "code_url": "https://github.com/yyfz/Pi4",
+   "collections": [
+    "trend-feed-forward",
+    "trend-open-weights"
+   ]
+  },
+  {
+   "id": "apple--depth-pro-2",
+   "creator_ids": [
+    "apple"
+   ],
+   "title": "Depth Pro 2",
+   "year": 2026,
+   "date": "2026-11-19",
+   "field": "worlds-3d",
+   "sub": "image-to-scene",
+   "also": [
+    "spatial-4d"
+   ],
+   "modalities": [
+    "image"
+   ],
+   "inputs": [
+    "image",
+    "video"
+   ],
+   "timing": "offline",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "perceptual-realism",
+    "responsiveness"
+   ],
+   "kind": "model",
+   "description": "Apple's second monocular depth model estimates the distance of every pixel in metres for photos, whole videos or a live camera feed at the input's full resolution, with depth that stays sharp at object edges and steady from frame to frame. Inference code and four model sizes were released in November 2026; the weights are licensed for non-commercial research only, and Core ML exports and a Mac live-camera demo are included.",
+   "description_zh": "Apple 的第二代单目深度模型：对照片、整段视频或实时摄像头画面，在输入的原始分辨率下估计每个像素以米为单位的距离，物体边缘保持锐利，帧与帧之间保持稳定。推理代码和四种规模的模型于 2026 年 11 月发布；权重仅许可用于非商业研究，并附带 Core ML 导出版本和 Mac 实时摄像头演示。",
+   "idea_en": "Metric depth that no longer flickers on video makes ordinary footage usable as geometry: the first step from a clip, not just a photo, to a spatial scene.",
+   "idea_zh": "视频上不再闪烁的真实尺度深度，让普通影像可以直接当作几何来用：从一段视频（而不只是一张照片）走向空间场景的第一步。",
+   "method": "A multi-view transformer ingests one or several frames, alternating attention within each frame and across frames after its first third, and a DPT decoder predicts an inverse depth map per frame; video is processed in overlapping 16-frame clips, or frame by frame from the preceding 15 frames for live use. Apple reports better boundary sharpness, temporal consistency and metric accuracy than prior single-frame and multi-frame methods.",
+   "method_zh": "多视图 Transformer 同时接收一帧或多帧，在前三分之一的层之后交替进行帧内与跨帧注意力，再由 DPT 解码器为每帧预测逆深度图；视频按相互重叠的 16 帧片段处理，实时场景下则根据此前 15 帧逐帧预测。Apple 报告称，它在边界锐度、时间一致性和度量精度上均优于此前的单帧与多帧方法。",
+   "specs": "4 sizes: S 24M · B 97M · L 334M · H+ 872M parameters · native-resolution input (2K–4K demos) · 16-frame clips, 4-frame overlap",
+   "keywords": [
+    "monocular depth",
+    "metric depth",
+    "video depth",
+    "temporal consistency",
+    "Core ML",
+    "Apple"
+   ],
+   "video": {
+    "url": "https://apple-aiml-research.github.io/ml-depth-pro-2/assets/videos/hero/monkeys/wipe_720.mp4"
+   },
+   "images": [
+    "https://apple-aiml-research.github.io/ml-depth-pro-2/assets/preview.jpg"
+   ],
+   "paper": {
+    "title": "Depth Pro 2: Sharp and Temporally Consistent Metric Monocular Depth",
+    "venue": "arXiv 2026",
+    "arxiv": "2611.26603",
+    "url": "https://arxiv.org/abs/2611.26603"
+   },
+   "source_url": "https://apple-aiml-research.github.io/ml-depth-pro-2/",
+   "code_url": "https://github.com/apple-aiml-research/ml-depth-pro-2",
+   "collections": [
+    "trend-open-weights"
+   ]
+  },
+  {
+   "id": "asu-nem--open4dgs",
+   "creator_ids": [
+    "asu-nem"
+   ],
+   "title": "Open4DGS",
+   "year": 2026,
+   "date": "2026-11",
+   "field": "spatial-4d",
+   "sub": "volumetric",
+   "modalities": [
+    "dynamic-4d",
+    "splats"
+   ],
+   "inputs": [
+    "multi-view",
+    "video"
+   ],
+   "timing": "offline",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "authoring",
+    "perceptual-realism"
+   ],
+   "kind": "open-source",
+   "description": "An open-source pipeline from Arizona State University's Narrative and Emerging Media program, with code written by Contrast Media Labs, that turns footage from an array of ordinary cameras such as GoPros or Sony action cameras into 4D Gaussian-splat video of human performance, viewable from any angle at 60 fps. It needs no genlocked, global-shutter rig: the software estimates each camera's timing offset and rolling-shutter readout itself.",
+   "description_zh": "亚利桑那州立大学叙事与新兴媒体项目发布的开源流程，代码由 Contrast Media Labs 编写：用 GoPro、Sony 运动相机等普通相机阵列拍摄的素材，可以生成真人表演的 4D 高斯泼溅视频，以 60 fps 从任意角度观看。它不需要硬件同步、全局快门的专业阵列，各相机的时间偏移和卷帘快门读出时间都由软件自行估计。",
+   "idea_en": "Moves volumetric capture of real people from proprietary stages to a rack of consumer cameras and free code, so a small lab can record its own actors as 4D assets.",
+   "idea_zh": "把真人体积捕捉从封闭的专业影棚搬到一排消费级相机加免费代码上，小型实验室也能把自己的演员录成 4D 资产。",
+   "method": "Seven stages: frame extraction and timecode alignment, COLMAP calibration, foreground matting, a solver that estimates sub-frame offsets and rolling-shutter readout from epipolar flow between camera pairs, point matching across cameras and time, then training of a dynamic Gaussian model (based on TRiGS) with extra keyframes for fast motion and temporal chunks for long takes; it exports a timeline file plus per-frame PLY for Blender, Unreal Engine and WebGL viewers.",
+   "method_zh": "共七个阶段：抽帧并按时间码对齐、COLMAP 标定、前景抠像、根据相机对之间的对极光流估计亚帧时间偏移与卷帘快门读出时间的求解器、跨相机与跨时间的点匹配，最后训练动态高斯模型（基于 TRiGS），对快速运动加密关键帧，对长镜头分时间段处理；导出时间轴文件和逐帧 PLY，供 Blender、Unreal Engine 和 WebGL 查看器使用。",
+   "specs": "60 fps free-viewpoint playback · no hardware genlock · MIT (core) and AGPL-3.0 (training) · tested on Ubuntu 24.04 with an RTX 3090",
+   "keywords": [
+    "4D Gaussian splatting",
+    "volumetric video",
+    "multi-camera sync",
+    "rolling shutter",
+    "Nonny de la Peña",
+    "open source"
+   ],
+   "video": {
+    "url": "https://open4dgs.asunemlabs.com/static/videos/banner_video.mp4"
+   },
+   "images": [
+    "https://open4dgs.asunemlabs.com/static/images/hero-poster.jpg"
+   ],
+   "source_url": "https://open4dgs.asunemlabs.com/",
+   "code_url": "https://github.com/ASU-NEM-Labs/open4dgs-core",
+   "collections": [
+    "trend-4d-media",
+    "trend-explicit-3d"
+   ]
+  },
+  {
+   "id": "parallel-domain--pd-forma",
+   "creator_ids": [
+    "parallel-domain"
+   ],
+   "title": "PD Forma",
+   "year": 2026,
+   "date": "2026-11-04",
+   "field": "spatial-4d",
+   "sub": "dynamic",
+   "also": [
+    "infra"
+   ],
+   "modalities": [
+    "dynamic-4d",
+    "splats",
+    "scene-3d"
+   ],
+   "inputs": [
+    "multi-view",
+    "spec"
+   ],
+   "timing": "offline",
+   "access": [
+    "product"
+   ],
+   "lenses": [
+    "control",
+    "diversity",
+    "situational-reach"
+   ],
+   "kind": "platform",
+   "description": "Parallel Domain's platform turns a customer's raw driving, drone or indoor capture logs into 'PD Replicas': Gaussian-splat reconstructions in which moving vehicles are separate actors with their own 3D boxes and trajectories, so a recorded scene can be replayed exactly or varied. Each Replica comes with a quality report scored against the source footage, can be re-rendered under other weather and light, and is published into the PD Sim camera, lidar and radar simulator. It is sold to enterprise customers, with no public pricing.",
+   "description_zh": "Parallel Domain 的平台把客户的原始行车、无人机或室内采集日志变成“PD Replica”：以高斯泼溅重建的场景，其中运动的车辆被拆成独立的角色，各自带有三维包围盒和轨迹，因此录下的场景既能原样回放，也能加以改动。每个 Replica 都附带一份与原始画面逐帧比对打分的质量报告，可以在其他天气和光照下重新渲染，并发布到 PD Sim 的相机、激光雷达和毫米波雷达仿真器中。产品面向企业客户销售，未公开定价。",
+   "idea_en": "A real incident becomes a repeatable experiment: keep the reconstructed place fixed, then change what the other agents do or what the weather is.",
+   "idea_zh": "一次真实事件变成可重复的实验：保持重建出的地点不变，只改变其他参与者的行为或天气。",
+   "method": "Logs are packaged and validated with an SDK or CLI, reconstructed overnight in a staged cloud pipeline that extracts dynamic agents from the static scene, scored per camera with PSNR and LPIPS against the input frames, and published to PD Sim once quality gates pass; several logs can be fused into one large Replica.",
+   "method_zh": "日志先用 SDK 或命令行工具打包并校验，再由分阶段的云端流程在一夜之间完成重建，把动态目标从静态场景中分离出来；随后按相机逐一计算相对输入帧的 PSNR 与 LPIPS，通过质量门槛后发布到 PD Sim；多段日志可以融合成一个大型 Replica。",
+   "specs": "driving, drone and indoor presets · cloudy / dawn / dusk / rain / snow / sunny variants · camera, lidar and radar output",
+   "keywords": [
+    "real-to-sim",
+    "4D reconstruction",
+    "autonomous driving",
+    "sensor simulation",
+    "Gaussian splatting",
+    "scene variation"
+   ],
+   "video": {
+    "url": "https://marketing.cdn.paralleldomain.com/videos/pd_replica_gen_optimized.mp4"
+   },
+   "source_url": "https://paralleldomain.com/resources/pd-forma-launch",
+   "collections": [
+    "trend-physical-ai",
+    "trend-explicit-3d"
+   ]
+  }
+ ],
+ "leads": [
+  {
+   "name": "Parallel Domain PD Forma (4D reconstruction for simulation, 2026-11-04)",
+   "why": "Added in round 6 as parallel-domain--pd-forma; the official launch page now documents representation (Gaussian splats, separate dynamic actors), quality reports and weather variants.",
+   "link": "https://paralleldomain.com/resources/pd-forma-launch",
+   "found_via": "parallel-domain",
+   "status": "duplicate"
+  },
+  {
+   "name": "Roblox Prompt to Animation and Motion Rebuilder (Studio beta, 2026-11-05)",
+   "why": "Text-to-motion inside Roblox Studio Assistant and the Studio MCP server: R15 clips up to 10 s from a prompt in about 20–30 s, plus AI conversion of R6 clips to R15. Official DevForum post has screenshots only; add as assets/motion when Roblox publishes a video.",
+   "link": "https://devforum.roblox.com/t/4977709",
+   "found_via": "roblox",
+   "status": "open"
+  },
+  {
+   "name": "VibePrevisBench: Evaluating Agentic Coding for 4D Scene Generation in Blender (arXiv 2611.15789)",
+   "why": "242 tasks in which coding agents build multi-shot 4D Blender scenes as graybox proxy videos for controllable video models; 88 upvotes on Hugging Face papers (2026-11-16), promo video on the project page, but only about 26 GitHub stars. Candidate for worlds-3d/layout or infra benchmarks together with Frontier3DBench once either is used by others.",
+   "link": "https://vibeprevisbench.github.io/",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Direct3D-V3: Latent-Free Diffusion Transformers in the Native Voxel Domain (DreamTech, arXiv 2611.26511)",
+   "why": "Image-to-3D without a VAE, diffusing raw SDF voxel grids; MIT code released 2026-11-18 (about 85 stars), no video on the project page yet. Candidate for assets/objects.",
+   "link": "https://dreamtechai.github.io/Direct3D-V3/",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Plan4D: Generative Plannable 4D Worlds (AMAP, arXiv 2611.26516)",
+   "why": "Predicts future video together with depth, cameras, point clouds and scene flow from text-specified actions by stitching Depth Anything 3 to LongCat-Video; project page with video, code repo has about 10 stars. For the world-models batch.",
+   "link": "https://fogradio.github.io/plan4d-project/",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "4D Gaussian splat playback in mainstream tools (3ds Max 2027.3, SuperSplat 3.9, Splattic 4.0; 2026-11)",
+   "why": "In one week Autodesk 3ds Max 2027.3 added a splat viewport shader, 4DGS file sequences and PLY export, SuperSplat 3.9.0 (2026-11-17) loads GSAF 4D files as timeline sequences, and Splattic 4.0 added 4D editing in the browser. Candidate infra/engines work for 3ds Max (official Autodesk video exists for 2027.2) and evidence for trend-4d-media.",
+   "link": "https://radiancefields.com/3ds-max-2027-3-adds-splat-viewport-display-and-4dgs",
+   "found_via": "playcanvas",
+   "status": "open"
+  },
+  {
+   "name": "Tesla Reality View (FSD v15, 2026-11)",
+   "why": "Tesla's FSD v15 release replaces the dashboard visualisation with a lifelike 3D reconstruction of the surroundings; only the X post, release notes and press coverage were found, no technical description. Check for an official explanation before adding (spatial-4d or world-models).",
+   "link": "https://x.com/Tesla/status/2124222447855743019",
+   "found_via": "tesla",
+   "status": "open"
+  },
+  {
+   "name": "CARLA 1.0 (driving simulator with NuRec reconstructions, 2026-11)",
+   "why": "Reported in the Radiance Fields digest of 2026-11-23: the open-source driving simulator's 1.0 release adds agentic scenario tooling and driving inside NVIDIA NuRec Gaussian reconstructions; official video on YouTube, release notes not yet checked. For the infra or world-models batch.",
+   "link": "https://www.youtube.com/watch?v=U3SVjC6xJb8",
+   "found_via": "nvidia",
+   "status": "open"
+  },
+  {
+   "name": "Palatial (reconstructed environments for robot simulation, launched 2026-11)",
+   "why": "Start-up that rebuilds whole real environments as simulation-ready scenes for robot training; only launch posts on X and LinkedIn found so far, no product page details.",
+   "link": "https://x.com/PalatialSim/status/2123147181679095949",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Prime 360 and Alibaba real-time 360° replays in NBA broadcasts (2026-10/11)",
+   "why": "Free-viewpoint volumetric replays shown in live NBA games on Prime Video and at Brooklyn Nets home games (Alibaba Cloud); official Alibaba video exists, but the capture and rendering method is not documented. Candidate for spatial-4d/volumetric if a technical source appears.",
+   "link": "https://www.youtube.com/watch?v=lYmTDkXo1FY",
+   "found_via": "seed",
+   "status": "open"
+  }
+ ]
+}

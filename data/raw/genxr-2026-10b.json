@@ -613,7 +613,7 @@
     "LLM scene editing",
     "perception-reality gap",
     "taxonomy",
-    "preprint under review"
+    "PACMHCI"
    ],
    "images": [
     "https://arxiv.org/html/2607.23213v1/figures/city-teaser.png",
@@ -621,9 +621,9 @@
    ],
    "paper": {
     "url": "https://arxiv.org/abs/2607.23213",
-    "doi": "",
+    "doi": "10.1145/3859330",
     "arxiv": "2607.23213",
-    "venue": "arXiv preprint (under review), 2026",
+    "venue": "Proceedings of the ACM on Human-Computer Interaction 10(8), 2026",
     "title": "A Taxonomy of Confabulations and the Perception-Reality Gap in LLM-Assisted Immersive Scene Editing"
    },
    "source_url": "https://arxiv.org/abs/2607.23213"

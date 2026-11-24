@@ -445,7 +445,7 @@
   },
   {
    "name": "Ming-3.0-tts (Ant Group inclusionAI, 2026-10)",
-   "why": "Rechecked 2026-11-13: 572 GitHub stars after four weeks, last push 2026-11-02, no demo video. Revisit in January 2027: add if an official video appears or uptake passes about 1.5k stars.",
+   "why": "Rechecked 2026-11-24: 635 GitHub stars after five weeks, last push 2026-11-19, still no demo video. Revisit in January 2027: add if an official video appears or uptake passes about 1.5k stars.",
    "link": "https://github.com/inclusionAI/Ming-3.0-tts",
    "found_via": "ant-group",
    "status": "open"
@@ -508,14 +508,14 @@
   },
   {
    "name": "Hy-SimulMT 30B-A3B (Tencent Hunyuan, 2026-10-22)",
-   "why": "Open (Apache 2.0) simultaneous interpretation model in 36 languages, reportedly with cloned-voice output; check the model card and any demo video against Seed LiveInterpret 2.0 next round.",
+   "why": "Rechecked 2026-11-24: the model card (released 2026-10-26, Apache 2.0) covers speech-to-speech interpretation between Chinese and English only, and speech output with voice cloning needs a separately configured TTS service; RealSI lag of about 3 s is a developer claim. The GitHub README has demo videos against human interpreters, but uptake is low (296 stars, 51 Hugging Face likes, no push since 2026-10-27). Add only if it gains use or a hosted product beyond the Hy Translate app.",
    "link": "https://huggingface.co/tencent/Hy-SimulMT-30B-A3B",
    "found_via": "tencent-hunyuan",
    "status": "open"
   },
   {
    "name": "InteractionBench (He et al., 2026-11-02)",
-   "why": "Benchmark scoring timing, spoken-task accuracy, whisper and volume control, and grounding across GPT-Live, GPT-Realtime, Gemini Live, Moshi, PersonaPlex and Freeze-Omni (arXiv 2611.02430); add as a dataset if a public harness or project page appears.",
+   "why": "Rechecked 2026-11-24: a harness (github.com/avera-labs/InteractionBench) and results site (avera-labs.github.io/InteractionBench) are now public, scoring timing, spoken-task accuracy, whisper and volume control, and grounding across GPT-Live-1, GPT-Realtime, Gemini Live, Moshi, PersonaPlex and Freeze-Omni (arXiv 2611.02430); the repository has 1 star and no model release cites it yet. Add as a dataset once another lab reports scores on it.",
    "link": "https://arxiv.org/abs/2611.02430",
    "found_via": "seed",
    "status": "open"

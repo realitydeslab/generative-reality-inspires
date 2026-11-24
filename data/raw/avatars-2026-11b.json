@@ -1,0 +1,287 @@
+{
+ "batch": "avatars-2026-11b",
+ "creators": [
+  {
+   "id": "uneeq",
+   "name": "Uneeq",
+   "name_zh": "",
+   "kind": "company",
+   "role": "Digital-human company for enterprise roleplay training",
+   "based": "Austin, USA",
+   "bio": "Digital-human company headquartered in Austin, Texas, led by CEO Danny Tomsett, with teams in the USA, Canada, Portugal, Japan, Australia and New Zealand; its Immersive Training Platform lets employees rehearse sales, customer-service and leadership conversations with real-time rendered 3D characters animated by its Synanim system.",
+   "why": "A long-running maker of rendered (not video-generated) conversational digital humans that now sells them as practice partners for difficult workplace conversations, the commercial form of virtual-human training.",
+   "disciplines": [
+    "graphics",
+    "medicine"
+   ],
+   "links": {
+    "site": "https://www.uneeq.com",
+    "youtube": "https://www.youtube.com/@UneeQ"
+   },
+   "role_zh": "面向企业角色扮演培训的数字人公司",
+   "based_zh": "美国奥斯汀",
+   "bio_zh": "总部位于美国得克萨斯州奥斯汀的数字人公司，首席执行官为 Danny Tomsett，在美国、加拿大、葡萄牙、日本、澳大利亚和新西兰设有团队；其 Immersive Training Platform 让员工与实时渲染的三维角色演练销售、客服和领导力对话，角色由自研动画系统 Synanim 驱动。",
+   "why_zh": "长期制作渲染式（而非视频生成式）对话数字人的公司，如今把它们作为练习困难职场对话的陪练出售，是虚拟人培训的商业形态。",
+   "connected_to": [],
+   "discovered_via": "tavus"
+  }
+ ],
+ "works": [
+  {
+   "id": "heygen--avatar-6",
+   "creator_ids": [
+    "heygen"
+   ],
+   "title": "Avatar 6",
+   "year": 2026,
+   "date": "2026-11-17",
+   "field": "avatars",
+   "sub": "portrait",
+   "modalities": [
+    "avatar",
+    "flat-video"
+   ],
+   "inputs": [
+    "image",
+    "speech",
+    "text"
+   ],
+   "timing": "offline",
+   "access": [
+    "product",
+    "api"
+   ],
+   "lenses": [
+    "perceptual-realism",
+    "behavioral-plausibility",
+    "authoring"
+   ],
+   "kind": "model",
+   "description": "Avatar 6 is HeyGen's audio-driven avatar model, released on 2026-11-17 as the successor to Avatar V: from one photo, and optionally a short recording of the person as an identity reference, it generates a talking video whose gestures follow the meaning of the script (pointing, counting, a hand on the heart) or a written motion prompt, at up to 2K and with no fixed length limit. It can put two speakers in one frame and regenerate only the edited words of an existing recording; it runs in the HeyGen app and on the API in a Quality and a Turbo version.",
+   "description_zh": "Avatar 6 是 HeyGen 的音频驱动数字人模型，2026-11-17 发布，接替 Avatar V：只需一张照片（可再加一小段本人录像作为身份参考），就能生成说话视频，手势会跟随台词的含义（指向、数数、手放在胸口），也可以用文字动作提示来指定；分辨率最高 2K，时长没有固定上限。它还能让两位说话人同框对话，或只重新生成已有录像中被修改的词；可在 HeyGen 应用和 API 中使用，分为 Quality 和 Turbo 两个版本。",
+   "idea_en": "A pre-rendered person whose gestures can be scripted word by word, so a stimulus video of the same speaker can be varied in wording or body language while everything else stays fixed; HeyGen's own test still finds raters pick the real recording 57.8% of the time.",
+   "idea_zh": "预先生成的人物，手势可以逐词编排：同一位说话人的刺激视频可以只改措辞或肢体语言，其余保持不变；HeyGen 自己的测试中，评审仍有 57.8% 的时候能选出真实录像。",
+   "method": "HeyGen describes it as an audio-driven model that takes a reference photo or footage plus speech audio and an optional motion prompt; the public report gives evaluations rather than architecture: ratings on six criteria against nine commercial avatar products, side-by-side preference against Seedance 2.5, Wan 3.0 and Kling 4.0, and a real-versus-generated test in which raters picked Avatar 6 as the real clip 42.2% of the time (which HeyGen reports as 84.4% indistinguishable).",
+   "method_zh": "HeyGen 称它是音频驱动模型，输入参考照片或录像、语音音频和可选的动作提示；公开报告给出的是评测而不是架构：与九款商用数字人产品在六项指标上的评分，与 Seedance 2.5、Wan 3.0、Kling 4.0 的并排偏好比较，以及真假辨别测试——评审有 42.2% 的时候把 Avatar 6 选为真实片段（HeyGen 据此称“84.4% 无法区分”）。",
+   "specs": "2880×1620 native, export 1080p or 2K · 25–28 min continuous videos shown · overall rating 4.00 vs 3.68 for the next product · picked as real 42.2% side by side (all developer-reported)",
+   "keywords": [
+    "audio-driven",
+    "talking avatar",
+    "motion prompt",
+    "multi-speaker",
+    "talking video editing",
+    "consent check"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=8ZVeOsIFUPg"
+   },
+   "images": [
+    "https://cdn.sanity.io/images/pdhqcmb1/production/2789b327ede1f3ba3e222d14a268b2289cd05296-3840x2160.png?fit=max&fm=png"
+   ],
+   "source_url": "https://www.heygen.com/research/avatar-6-model",
+   "api_url": "https://developers.heygen.com/docs/models/avatar-6"
+  },
+  {
+   "id": "kyutai--aura",
+   "creator_ids": [
+    "kyutai"
+   ],
+   "title": "AURA: AUdio-dRiven streaming Avatar",
+   "year": 2026,
+   "date": "2026-11-20",
+   "field": "avatars",
+   "sub": "portrait",
+   "modalities": [
+    "avatar",
+    "flat-video"
+   ],
+   "inputs": [
+    "image",
+    "speech"
+   ],
+   "timing": "real-time",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "responsiveness",
+    "perceptual-realism",
+    "control"
+   ],
+   "kind": "model",
+   "description": "AURA turns one portrait image and a live speech stream into a talking-head video chunk by chunk, needing only the audio of the current chunk rather than seconds of look-ahead. Kyutai released it on 2026-11-20 with code, the weights of both sizes (non-commercial licences) and a 30K-video synthetic dataset; AURA 1.3B streams 576p in real time on one H100, and a public demo pairs it with Kyutai's cascaded voice system Unmute so that visitors can talk to the face.",
+   "description_zh": "AURA 把一张人像和实时语音流逐块变成说话人像视频，只需要当前这一块的音频，不必预先看到几秒之后的语音。Kyutai 于 2026-11-20 发布，同时公开代码、两个规模的权重（非商用许可）和一个 3 万条视频的合成数据集；AURA 1.3B 在单张 H100 上实时输出 576p，公开演示把它与 Kyutai 的级联语音系统 Unmute 接在一起，访客可以直接与这张脸对话。",
+   "idea_en": "A streaming face that a lab can download and pin: any voice agent's audio can be given a talking head on one GPU, with constant memory however long the conversation runs.",
+   "idea_zh": "一张实验室可以下载并锁定版本的流式人脸：任何语音智能体的音频都能在单张 GPU 上配上说话的头像，对话再长，内存占用也保持不变。",
+   "method": "Four-step causal students distilled from 50-step bidirectional speech-to-video teachers built on Wan 2.1 (1.3B) and TalkVerse / Wan 2.2 (5B): the student is first trained to match the teacher's trajectories under a chunk-wise causal attention mask, then refined with Distribution Matching Distillation; a rolling KV cache keeps the first chunk as an identity anchor plus the most recent chunk.",
+   "method_zh": "从 50 步的双向语音生视频教师模型蒸馏出 4 步的因果学生模型，教师分别基于 Wan 2.1（1.3B）和 TalkVerse / Wan 2.2（5B）：先在按块的因果注意力掩码下让学生匹配教师的去噪轨迹，再用分布匹配蒸馏（DMD）精修；滚动 KV 缓存只保留第一块作为身份锚点和最近的一块。",
+   "specs": "AURA 1.3B: 576p · 16 fps playback · 20.7 fps on 1× H100 (23× its teacher) · CC BY-NC 4.0 | AURA 5B: 720p · 25 fps playback · 9.7 fps on 1× H100 · Snap non-commercial licence",
+   "keywords": [
+    "streaming avatar",
+    "talking head",
+    "causal distillation",
+    "DMD",
+    "KV cache",
+    "open weights",
+    "Unmute"
+   ],
+   "video": {
+    "url": "https://github.com/user-attachments/assets/de813f1c-0836-4c17-9851-096e8dfcbdd9"
+   },
+   "images": [
+    "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/kyutai/AURA-1.3B.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.26540",
+    "arxiv": "2611.26540",
+    "venue": "BMVC 2026",
+    "title": "AURA: AUdio-dRiven streaming Avatar"
+   },
+   "source_url": "https://kyutai.org/blog/2026-11-20-aura/",
+   "code_url": "https://github.com/kyutai-labs/aura",
+   "collections": [
+    "trend-realtime",
+    "trend-open-weights"
+   ]
+  },
+  {
+   "id": "uneeq--gen3-digital-humans",
+   "creator_ids": [
+    "uneeq"
+   ],
+   "title": "Gen3 Digital Humans",
+   "year": 2026,
+   "date": "2026-11-10",
+   "field": "avatars",
+   "sub": "avatar-3d",
+   "also": [
+    "behavioral"
+   ],
+   "modalities": [
+    "avatar",
+    "speech",
+    "dialogue"
+   ],
+   "inputs": [
+    "speech"
+   ],
+   "timing": "real-time",
+   "access": [
+    "product"
+   ],
+   "lenses": [
+    "responsiveness",
+    "behavioral-plausibility",
+    "situational-reach"
+   ],
+   "kind": "product",
+   "description": "Gen3 is the third generation of Uneeq's rendered 3D digital humans, launched on 2026-11-10 inside its Immersive Training Platform, where employees rehearse sales, customer-service and leadership conversations with an AI character in the browser. Uneeq says the characters now process what the learner says while it is being said, so they can be interrupted mid-sentence and change expression before the learner has finished, with ten times the expressive range of the previous generation; 35 new stock characters roll out through the end of 2026.",
+   "description_zh": "Gen3 是 Uneeq 渲染式三维数字人的第三代，2026-11-10 在其 Immersive Training Platform 中上线；员工在浏览器里与 AI 角色演练销售、客服和领导力对话。Uneeq 称角色现在能在学员说话的同时处理其话语，因此可以在句中被打断，并在学员说完之前就改变表情，表现力范围是上一代的十倍；35 个新的预设角色将在 2026 年底前陆续上线。",
+   "idea_en": "Roleplay training with a rendered, not video-generated, partner: the character's reactions while the learner is still talking are the selling point, which is the listening behaviour that behavioral research on virtual humans has long asked for; the claims are the vendor's and no latency figure is published.",
+   "idea_zh": "与渲染式（而非视频生成式）陪练进行角色扮演培训：卖点是学员还在说话时角色就有反应，这正是虚拟人行为研究长期想要的倾听行为；这些说法来自厂商，且未公布具体延迟数字。",
+   "method": "Uneeq describes two proprietary parts: Context Streaming (patent pending), which reads the learner's speech and emotional cues as they arrive, and Synanim, its animation system, which turns them into micro-expressions, weight shifts and vocal changes; the characters are rendered in real time with ray-traced lighting, global illumination and strand-based hair and streamed to the web, and customers can connect a self-hosted LLM.",
+   "method_zh": "Uneeq 介绍了两个自研部分：Context Streaming（专利申请中）在学员说话时即时读取其话语和情绪线索；动画系统 Synanim 把这些线索转成微表情、重心变化和声音变化。角色以光线追踪光照、全局光照和发丝级头发实时渲染，并以流媒体方式传到网页，客户也可以接入自托管的大模型。",
+   "keywords": [
+    "roleplay training",
+    "rendered digital human",
+    "Context Streaming",
+    "Synanim",
+    "interruption",
+    "enterprise L&D"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=wg_gTdPiQQI"
+   },
+   "images": [
+    "https://cdn.prod.website-files.com/63a5141427f93656e3af9e76/6af128d458d40ae886a06606_Uneeq%20Launches%20Gen3%20Digital%20Humans%2C%20Bringing%20Social%20Presence%20to%20Enterprise%20Training%20%20(1).png"
+   ],
+   "source_url": "https://www.uneeq.com/blog/uneeq-launches-gen3-digital-humans"
+  }
+ ],
+ "leads": [
+  {
+   "name": "UneeQ Immersive Training platform (2026)",
+   "why": "Added in avatars-2026-11b as uneeq--gen3-digital-humans: Uneeq published a dated launch (Gen3 Digital Humans, 2026-11-10) with an official video.",
+   "link": "https://www.uneeq.com/blog/uneeq-launches-gen3-digital-humans",
+   "found_via": "tavus",
+   "status": "duplicate"
+  },
+  {
+   "name": "Ojin (Journee Technologies): Oris 1.0, Human Presence and Human Portrait",
+   "why": "Below salience bar (rechecked 2026-11-24): ojin.ai now links an official YouTube channel (platform walkthrough, persona demos), but the videos have about 100 views each and there is still no dated model release, blog or technical description.",
+   "link": "https://ojin.ai/",
+   "found_via": "tavus",
+   "status": "off_topic"
+  },
+  {
+   "name": "LiveX human-sized AI avatar kiosks (2026-11-03)",
+   "why": "Below salience bar (rechecked 2026-11-24): AI City is a deployment of life-size kiosk hosts (LiveX says 100+ sites, incl. San José Mineta airport and PUMA stores); livex.ai names no avatar model and has no dated post or demo video beyond a silent hero loop.",
+   "link": "https://siliconangle.com/2026/11/03/livex-brings-engaging-ai-powered-intelligent-human-sized-avatar-kiosks-to-retail-and-airport-sites/",
+   "found_via": "avatars",
+   "status": "off_topic"
+  },
+  {
+   "name": "FUHA: Compact Motion Embeddings for Feed-forward Unified Human Animation (arXiv 2611.07481, 2026-11)",
+   "why": "Rechecked 2026-11-24: still v1 with no project page, video, code or venue (authors incl. Seonwook Park, Koki Nagano and Shalini De Mello); nothing to show.",
+   "link": "https://arxiv.org/abs/2611.07481",
+   "found_via": "avatars",
+   "status": "no_media"
+  },
+  {
+   "name": "LongCat-Video-Avatar 1.6 (Meituan, 2026-11-13)",
+   "why": "Point release folded into meituan--longcat-video-avatar-1-5 (description and specs patched): MIT weights, videos over 10 minutes, 8-step DMD, second behind OmniHuman-2.0 in Meituan's own arena.",
+   "link": "https://meigen-ai.github.io/LongCat-Video-Avatar-1.6-Page/",
+   "found_via": "meituan",
+   "status": "duplicate"
+  },
+  {
+   "name": "Runway Characters: Serving a 57B Video Diffusion Transformer for Real-Time Conversation (arXiv 2611.05642, 2026-11-05)",
+   "why": "Folded into runway--characters (paper, specs and method patched): about 57B parameters, 704×1088 at 24 fps, four H100s per session instead of eight.",
+   "link": "https://runwayml.com/news/research/real-time-video-at-batch-size-one",
+   "found_via": "runway",
+   "status": "duplicate"
+  },
+  {
+   "name": "Tavus Raven-2 (2026-10-23)",
+   "why": "Folded into tavus--raven-1 (description patched): about 3x faster camera and screen processing, a visual history of the call, callouts; opt-in, Raven-1 stays the default.",
+   "link": "https://www.tavus.io/raven",
+   "found_via": "tavus",
+   "status": "duplicate"
+  },
+  {
+   "name": "RAGA: Refreshable Animatable Gaussian Avatars from a Single Photo (arXiv 2611.29026, 2026-11-21)",
+   "why": "Full-body Gaussian avatar built from one photo in about 1 s on a laptop RTX 3080 and updated without retraining when new images of the person arrive (+0.49 dB PSNR); no project page or video yet, code promised.",
+   "link": "https://arxiv.org/abs/2611.29026",
+   "found_via": "avatars",
+   "status": "open"
+  },
+  {
+   "name": "Gaspard: unified speech and gesture synthesis (Guichoux, Lemerle, Pelachaud, Obin; arXiv 2611.24862, 2026-11-18)",
+   "why": "One continuous autoregressive flow-matching model that generates speech and co-speech gesture together, trained on Meta's Seamless Interaction; preprint under review, check for a demo page or video.",
+   "link": "https://arxiv.org/abs/2611.24862",
+   "found_via": "avatars",
+   "status": "open"
+  },
+  {
+   "name": "Embodied Interaction Policy (EIP): full-duplex human-robot interaction (IDEA, Sichuan University and Astribot; arXiv 2611.27327, 2026-11-20)",
+   "why": "Couples a full-duplex audio model with a streaming motion model so a humanoid (Astribot S1) gestures, reacts to interruption and responds proactively; a robot rather than a virtual human, so it may belong to agents; project page has real-robot videos.",
+   "link": "https://youqiang-gui.github.io/EIP/",
+   "found_via": "avatars",
+   "status": "open"
+  },
+  {
+   "name": "SenseTime SekoTalk (launched 2025-08; technical post 2025-12-11)",
+   "why": "Real-time voice-driven digital human reported at 25 fps with 3.5 s first-frame latency on an eight-GPU server; not in the gallery, official video and current status not checked.",
+   "link": "https://www.sensetime.com/en/news/51170275/",
+   "found_via": "avatars",
+   "status": "open"
+  },
+  {
+   "name": "LemonSlice Flash becomes the default model (2026-11-18)",
+   "why": "Below salience bar: a plan change, not a model release; Flash (471 ms time-to-first-byte in LemonSlice's April 2026 benchmark, 24 fps) now runs on every plan and aspect ratio. LemonSlice is represented by lemonslice--cwm-1.",
+   "link": "https://lemonslice.com/blog/flash-default-model",
+   "found_via": "lemonslice",
+   "status": "off_topic"
+  }
+ ]
+}

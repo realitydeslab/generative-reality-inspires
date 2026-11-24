@@ -1293,13 +1293,13 @@
         "authoring"
       ],
       "kind": "model",
-      "description": "Google's successor to the Veo line, announced at I/O on 2026-05-19. Its first model, Gemini Omni Flash, takes any mix of text, images, audio and video and generates or conversationally edits video with sound in the Gemini app, Flow, YouTube Shorts and Google Vids; in the Gemini API it entered preview on 2026-06-30 and became generally available as gemini-omni-1.1-flash on 2026-08-27.",
-      "description_zh": "Google 在 2026-05-19 I/O 上发布的 Veo 系列后继。首个模型 Gemini Omni Flash 可接受文本、图像、音频与视频的任意组合，生成带声音的视频或通过对话修改视频，已上线 Gemini 应用、Flow、YouTube Shorts 与 Google Vids；在 Gemini API 中于 2026-06-30 进入预览，2026-08-27 以 gemini-omni-1.1-flash 正式发布（GA）。",
+      "description": "Google's successor to the Veo line, announced at I/O on 2026-05-19. Its first model, Gemini Omni Flash, takes any mix of text, images, audio and video and generates or conversationally edits video with sound in the Gemini app, Flow, YouTube Shorts and Google Vids; in the Gemini API it entered preview on 2026-06-30 and became generally available as gemini-omni-1.1-flash on 2026-08-27. Gemini Omni 1.2 Flash (GA in the API on 2026-11-05) raised clips to 15 seconds, extendable to 30, keeps characters consistent across up to six reference images and cut video output pricing by 30%; requests to 1.1 Flash route to it from 2026-12-03.",
+      "description_zh": "Google 在 2026-05-19 I/O 上发布的 Veo 系列后继。首个模型 Gemini Omni Flash 可接受文本、图像、音频与视频的任意组合，生成带声音的视频或通过对话修改视频，已上线 Gemini 应用、Flow、YouTube Shorts 与 Google Vids；在 Gemini API 中于 2026-06-30 进入预览，2026-08-27 以 gemini-omni-1.1-flash 正式发布（GA）。Gemini Omni 1.2 Flash（2026-11-05 在 API 中正式发布）把单段时长提高到 15 秒，可续写到 30 秒，能在最多六张参考图之间保持角色一致，视频输出价格下调 30%；自 2026-12-03 起，对 1.1 Flash 的请求会自动转到该版本。",
       "idea_en": "Generation and editing merge into one conversation, so a scenario can be revised shot by shot ('make the bystander turn around') instead of re-rolled.",
       "idea_zh": "生成与编辑合并为一场对话：情境可以逐镜修改（“让旁观者转过身”），而不必整段重新抽卡。",
       "method": "Natively multimodal Gemini-family generator that accepts up to three seconds of reference video plus images and audio; DeepMind reports leading human-rater preference for editing and for text-, image- and reference-to-video.",
       "method_zh": "原生多模态的 Gemini 系列生成模型，可接收最长约 3 秒的参考视频以及图像和音频；DeepMind 称其在编辑以及文生、图生、参考生成视频的人工评测中领先。",
-      "specs": "360p / 720p · 1080p and 4K via upscaling · up to 3 s video reference · API GA 2026-08-27",
+      "specs": "360p / 720p · 1080p and 4K via upscaling · up to 3 s video reference · API GA 2026-08-27 · 1.2 Flash (2026-11-05): up to 15 s, extension to 30 s, 6 reference images, $12 per M video output tokens",
       "keywords": [
         "any-to-video",
         "conversational editing",

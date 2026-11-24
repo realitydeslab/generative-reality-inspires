@@ -400,12 +400,12 @@
     "behavioral-plausibility"
    ],
    "kind": "platform",
-   "description": "Runway Characters is a real-time video agent API: from a single reference image, with no fine-tuning, it creates a conversational character (photoreal or stylised, human or not) with configurable voice, personality, knowledge and tool actions, which keeps facial expression, gaze and gestures going while it listens as well as while it speaks. It launched to all Runway developer customers on 2026-03-09, with preset characters in the Runway web app.",
-   "description_zh": "Runway Characters 是一个实时视频智能体 API：只需一张参考图、无需微调，就能创建一个对话角色（写实或风格化、人类或非人类），并可配置声音、性格、知识和工具动作；角色在倾听和说话时都会保持面部表情、视线和手势。2026-03-09 向所有 Runway 开发者客户开放，Runway 网页应用中也提供预设角色。",
+   "description": "Runway Characters is a real-time video agent API: from a single reference image, with no fine-tuning, it creates a conversational character (photoreal or stylised, human or not) with configurable voice, personality, knowledge and tool actions, which keeps facial expression, gaze and gestures going while it listens as well as while it speaks. It launched to all Runway developer customers on 2026-03-09, with preset characters in the Runway web app. In November 2026 Runway published how the model is served: each live session runs a roughly 57B-parameter model at 704×1088 and 24 fps on four H100 GPUs, down from eight at launch.",
+   "description_zh": "Runway Characters 是一个实时视频智能体 API：只需一张参考图、无需微调，就能创建一个对话角色（写实或风格化、人类或非人类），并可配置声音、性格、知识和工具动作；角色在倾听和说话时都会保持面部表情、视线和手势。2026-03-09 向所有 Runway 开发者客户开放，Runway 网页应用中也提供预设角色。2026 年 11 月，Runway 公开了模型的部署方式：每个实时会话运行一个约 570 亿参数的模型，以 704×1088、24 fps 输出，占用四张 H100，上线时为八张。",
    "idea_en": "The avatar layer of a general world model, so a mascot, a historical figure or a stylised partner can hold a call; Meta's September 2026 study rates its mannerisms on par with Muse Realtime Avatar.",
    "idea_zh": "通用世界模型的虚拟人分支，让吉祥物、历史人物或风格化的对话伙伴都能接通视频通话；Meta 2026 年 9 月的评测认为它的举止与 Muse Realtime Avatar 不相上下。",
-   "method": "Built on the GWM Avatars variant of Runway's GWM-1 world model (December 2025), an autoregressive video model conditioned on a reference image and the agent's speech, served over a real-time API with LLM, voice and knowledge-base configuration.",
-   "method_zh": "基于 Runway GWM-1 世界模型的 GWM Avatars 变体（2025 年 12 月），这是一个以参考图像和智能体语音为条件的自回归视频模型，通过实时 API 提供，并可配置大模型、声音和知识库。",
+   "method": "Built on the GWM Avatars variant of Runway's GWM-1 world model (December 2025), an autoregressive video model conditioned on a reference image and the agent's speech, served over a real-time API with LLM, voice and knowledge-base configuration. Runway's serving paper (2026-11-05) describes a roughly 57B-parameter autoregressive video diffusion transformer with 60 blocks that denoises each four-frame chunk in four passes, one private session per GPU group.",
+   "method_zh": "基于 Runway GWM-1 世界模型的 GWM Avatars 变体（2025 年 12 月），这是一个以参考图像和智能体语音为条件的自回归视频模型，通过实时 API 提供，并可配置大模型、声音和知识库。Runway 的部署论文（2026-11-05）介绍，这是一个约 570 亿参数、60 层的自回归视频扩散 Transformer，每个四帧视频块用四次去噪生成，每个会话独占一组 GPU。",
    "keywords": [
     "GWM-1",
     "GWM Avatars",
@@ -424,7 +424,14 @@
    "api_url": "https://docs.dev.runwayml.com/",
    "collections": [
     "trend-realtime"
-   ]
+   ],
+   "specs": "~57B params · 704×1088 · 24 fps · 4× H100 per session (8 at launch) or 3× B200 · median 2.13 s from end of user speech to avatar audio, of which voice agent 1.42 s (developer-reported, 2026-11)",
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.05642",
+    "arxiv": "2611.05642",
+    "venue": "arXiv 2026",
+    "title": "Runway Characters: Serving a 57B Video Diffusion Transformer for Real-Time Conversation"
+   }
   },
   {
    "id": "heygen--avatar-v",
@@ -573,13 +580,13 @@
     "diversity"
    ],
    "kind": "model",
-   "description": "LongCat-Video-Avatar 1.5 is Meituan's open, MIT-licensed model for audio-driven talking video: from speech plus a text prompt, and optionally a reference image, it generates long, stable 480p or 720p clips of one or several people speaking, singing or handling objects, including anime and animal characters, and can continue an existing video. It upgrades LongCat-Video-Avatar 1.0 (December 2025).",
-   "description_zh": "LongCat-Video-Avatar 1.5 是美团以 MIT 协议开源的音频驱动说话视频模型：根据语音和文字提示（可选参考图），生成稳定的长时 480p 或 720p 视频，人物可以是一人或多人，能说话、唱歌或拿取物品，也支持动漫和动物角色，还能续写已有视频。它是 LongCat-Video-Avatar 1.0（2025 年 12 月）的升级版。",
+   "description": "LongCat-Video-Avatar 1.5 is Meituan's open, MIT-licensed model for audio-driven talking video: from speech plus a text prompt, and optionally a reference image, it generates long, stable 480p or 720p clips of one or several people speaking, singing or handling objects, including anime and animal characters, and can continue an existing video. It upgrades LongCat-Video-Avatar 1.0 (December 2025). LongCat-Video-Avatar 1.6 followed on 2026-11-13, also under MIT: Meituan reports more natural lip motion, less drift in videos longer than 10 minutes and 8-step generation, and in its own arena of 33,051 votes the model ranks second of six, behind OmniHuman-2.0 and ahead of HeyGen and Kling Avatar 2.0.",
+   "description_zh": "LongCat-Video-Avatar 1.5 是美团以 MIT 协议开源的音频驱动说话视频模型：根据语音和文字提示（可选参考图），生成稳定的长时 480p 或 720p 视频，人物可以是一人或多人，能说话、唱歌或拿取物品，也支持动漫和动物角色，还能续写已有视频。它是 LongCat-Video-Avatar 1.0（2025 年 12 月）的升级版。LongCat-Video-Avatar 1.6 于 2026-11-13 发布，同样采用 MIT 协议：美团称口型更自然，超过 10 分钟的视频中误差累积更少，并支持 8 步生成；在其自建的 33,051 票对比评测中，该模型在六个系统中排名第二，仅次于 OmniHuman-2.0，高于 HeyGen 和 Kling Avatar 2.0。",
    "idea_en": "An open, pinnable model for multi-person talking scenes, so a lab can render scripted conversations between several virtual people offline and keep the exact version.",
    "idea_zh": "一个可固定版本的开源多人说话场景模型，让实验室可以离线渲染多名虚拟人之间的脚本对话，并保留确切的模型版本。",
    "method": "Fine-tuned from the LongCat-Video foundation model for audio-text-to-video, audio-text-image-to-video and video continuation with single- or multi-stream audio; Meituan also released a human-evaluation benchmark of 508 image-audio pairs across six scenarios rated by 770 crowd workers.",
    "method_zh": "在 LongCat-Video 基础模型上微调，支持音频+文本生视频、音频+文本+图像生视频以及视频续写，可输入单路或多路音频；美团同时发布了一个人类评测基准：6 类场景共 508 组图像-音频样本，由 770 名众包评测者打分。",
-   "specs": "480p / 720p · single- or multi-person · MIT licence",
+   "specs": "480p / 720p · single- or multi-person · MIT licence · v1.6 (2026-11-13): videos >10 min, 8-step DMD",
    "keywords": [
     "audio-driven",
     "talking video",

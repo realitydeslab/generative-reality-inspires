@@ -107,14 +107,14 @@
    "name": "Volinga",
    "kind": "company",
    "role": "Gaussian splatting tools for virtual production",
-   "bio": "Spanish company spun out of the Arquimea Research Center; it launched an Unreal Engine NeRF plugin in January 2023, moved to Gaussian splats later that year and sells a training suite plus an Unreal renderer.",
+   "bio": "Spanish company spun out of the Arquimea Research Center; it launched an Unreal Engine NeRF plugin in January 2023, moved to Gaussian splats later that year and sold a training suite plus an Unreal renderer. In November 2026 it announced that licence sales end on 2026-12-01 as its technology moves into Arquimea AI, the group's division for autonomous systems.",
    "why": "Brings captured static and moving splats into the engine and LED-volume pipelines where scenes are authored.",
    "disciplines": [
     "graphics",
     "media-art"
    ],
    "role_zh": "面向虚拟制片的高斯泼溅工具公司",
-   "bio_zh": "从 Arquimea 研究中心分拆出来的西班牙公司，2023 年 1 月推出 Unreal Engine 的 NeRF 插件，同年转向高斯泼溅，现销售训练套件与 Unreal 渲染器。",
+   "bio_zh": "从 Arquimea 研究中心分拆出来的西班牙公司，2023 年 1 月推出 Unreal Engine 的 NeRF 插件，同年转向高斯泼溅，此前销售训练套件与 Unreal 渲染器。2026 年 11 月，公司宣布许可证销售将于 2026-12-01 终止，技术并入集团旗下面向自主系统的 Arquimea AI。",
    "why_zh": "把捕捉得到的静态与动态泼溅带进引擎和 LED 虚拟制片流程，也就是场景被创作的地方。",
    "based": "Canary Islands, ES",
    "based_zh": "西班牙加那利群岛",
@@ -538,8 +538,8 @@
     "control"
    ],
    "kind": "product",
-   "description": "Volinga's July 2026 update to its Suite and Unreal Engine plugin plays 4D Gaussian splat captures inside Unreal as timeline assets: per-frame PLY sequences from tools such as Gracia or Houdini are packed into one compressed NVOL file and driven by Unreal's Sequencer, with lighting interaction, culling and OCIO colour management.",
-   "description_zh": "Volinga 在 2026 年 7 月更新了其套件与 Unreal Engine 插件，使 4D 高斯泼溅捕捉能以时间轴资产的形式在 Unreal 中播放：来自 Gracia、Houdini 等工具的逐帧 PLY 序列被打包为一个压缩的 NVOL 文件，由 Unreal 的 Sequencer 驱动，并支持光照交互、裁剪体积与 OCIO 色彩管理。",
+   "description": "Volinga's July 2026 update to its Suite and Unreal Engine plugin plays 4D Gaussian splat captures inside Unreal as timeline assets: per-frame PLY sequences from tools such as Gracia or Houdini are packed into one compressed NVOL file and driven by Unreal's Sequencer, with lighting interaction, culling and OCIO colour management. In November 2026 Volinga announced it is folding into Arquimea AI: sales of new licences, renewals and free trials end on 2026-12-01, no further releases are planned, and existing licences get basic support until they expire or 2027-12-01 at the latest.",
+   "description_zh": "Volinga 在 2026 年 7 月更新了其套件与 Unreal Engine 插件，使 4D 高斯泼溅捕捉能以时间轴资产的形式在 Unreal 中播放：来自 Gracia、Houdini 等工具的逐帧 PLY 序列被打包为一个压缩的 NVOL 文件，由 Unreal 的 Sequencer 驱动，并支持光照交互、裁剪体积与 OCIO 色彩管理。2026 年 11 月，Volinga 宣布并入 Arquimea AI：新许可证销售、续订与免费试用于 2026-12-01 终止，此后不再计划发布新版本，现有许可证的基础支持持续到到期或最迟 2027-12-01。",
    "idea_en": "A captured moving performance can be placed, lit and timed in a game engine like any other asset, so a 4D recording can become one element of an authored, interactive scene.",
    "idea_zh": "捕捉到的动态表演可以像其他资产一样在游戏引擎中摆放、打光和安排时序，4D 录像因此能成为人工编排的交互场景中的一个元素。",
    "method": "Volinga Suite converts thousands of per-frame PLYs into a single near-lossless NVOL asset; the Volinga Renderer plugin (Unreal Engine 5.8, beta) plays the frames through Sequencer tracks with no cap on 4DGS assets per scene.",

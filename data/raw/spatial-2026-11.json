@@ -204,8 +204,8 @@
     "authoring"
    ],
    "kind": "model",
-   "description": "SpAItial's third world model reconstructs a metric-scale Gaussian-splat scene from a few minutes of iPhone walkthrough, filling in surfaces the capture missed, and exports splats, meshes, depth and a floor plan. It launched with a SpAItial iPhone app and, from 2026-11-11, an API open to every developer account.",
-   "description_zh": "SpAItial 的第三代世界模型可以从几分钟的 iPhone 走查拍摄中重建真实尺度的高斯泼溅场景，并补全拍摄时遗漏的表面，可导出泼溅、网格、深度和平面图。它随 SpAItial iPhone 应用一同发布，2026-11-11 起 API 向所有开发者账户开放。",
+   "description": "SpAItial's third world model reconstructs a metric-scale Gaussian-splat scene from a few minutes of iPhone walkthrough, filling in surfaces the capture missed, and exports splats, meshes, depth and a floor plan. It launched with a SpAItial iPhone app and, from 2026-11-11, an API open to every developer account; later in November the API added merging of up to eight captures of one space into a single world and an endpoint returning the reconstructed camera pose of every frame.",
+   "description_zh": "SpAItial 的第三代世界模型可以从几分钟的 iPhone 走查拍摄中重建真实尺度的高斯泼溅场景，并补全拍摄时遗漏的表面，可导出泼溅、网格、深度和平面图。它随 SpAItial iPhone 应用一同发布，2026-11-11 起 API 向所有开发者账户开放；11 月稍晚，API 新增把同一空间最多八次拍摄合并为一个世界的功能，以及返回每一帧重建相机位姿的接口。",
    "idea_en": "Treats reconstruction as generation, so a quick phone pass of a real room can become a complete, measurable 3D copy rather than a scan full of holes.",
    "idea_zh": "把重建当作生成来做，用手机快速扫一遍真实房间，就能得到完整、可测量的三维副本，而不是满是空洞的扫描结果。",
    "method": "Captured frames (with ARKit poses and LiDAR where available) anchor a learned prior of how real spaces look; the model reconstructs observed regions and generatively completes unobserved ones at metric scale, processed in the cloud in 30 minutes to 2 hours.",
@@ -833,7 +833,7 @@
   },
   {
    "name": "SplatFlux (Zhejiang University and Ant Group, arXiv 2610.28257)",
-   "why": "Rechecked 2026-11-13: still arXiv v1 only, no project page, code or video. Revisit when a project page appears.",
+   "why": "Rechecked 2026-11-24: still arXiv v1 only (submitted 2026-10-20), no project page, code or video, and not indexed on Hugging Face papers. Revisit when a project page appears.",
    "link": "https://arxiv.org/abs/2610.28257",
    "found_via": "zju3dv",
    "status": "open"
@@ -875,21 +875,21 @@
   },
   {
    "name": "Frontier3DBench: Benchmarking Coding Agents for 3D Creation (arXiv 2611.09017)",
-   "why": "145 tasks over objects, scenes and interactive open worlds, 11 agent-harness configurations; too new to judge uptake. Candidate for infra/benchmarks.",
+   "why": "Rechecked 2026-11-24: still a single arXiv version (2026-11-06) with no public repository found. Several coding-agent game-building benchmarks appeared in the same weeks (3D GameDev Arena arXiv 2611.24073, GameAnything-Bench arXiv 2611.29238, OCTAVE arXiv 2611.17681, Movie2Game-Bench arXiv 2611.24669); add whichever becomes the reference. Candidate for infra/benchmarks.",
    "link": "https://arxiv.org/abs/2611.09017",
    "found_via": "seed",
    "status": "open"
   },
   {
    "name": "Holo4D: Holistic 4D Reconstruction as Geometric Control for Video Diffusion (Oxford, NeurIPS 2026)",
-   "why": "Video reshooting from new camera paths guided by a feed-forward 4D trajectory scaffold; project page with videos. Candidate for spatial-4d/dynamic.",
+   "why": "Rechecked 2026-11-24: video reshooting from new camera paths guided by a feed-forward 4D trajectory scaffold; project page with videos, code repo at about 48 stars with no commits since 2026-10-28. Candidate for spatial-4d/dynamic after its NeurIPS 2026 presentation (December).",
    "link": "https://nirvanalan.github.io/projects/holo4d/",
    "found_via": "seed",
    "status": "open"
   },
   {
    "name": "StereoSplat: Metric-Scale Novel View Synthesis via Stereo-Grounded Gaussian Splatting (Meta, NeurIPS 2026)",
-   "why": "Feed-forward metric-scale 3DGS from calibrated stereo pairs, weights on Hugging Face (CC BY-NC, 2026-11-03). Relevant to headset passthrough capture; low uptake so far.",
+   "why": "Rechecked 2026-11-24: feed-forward metric-scale 3DGS from calibrated stereo video, weights on Hugging Face (CC BY-NC, 2026-11-03) and an author video on YouTube (D8KvC6o-aZI). Relevant to headset passthrough capture, but uptake is still low (about 15 GitHub stars, 1 Hugging Face like); revisit after NeurIPS 2026.",
    "link": "https://vladimiryugay.github.io/stereosplat/",
    "found_via": "meta",
    "status": "open"
@@ -910,7 +910,7 @@
   },
   {
    "name": "Roblox Scene Generator",
-   "why": "Previewed at RDC 2026 as a one-prompt full 3D scene model 'later in 2026'; not released as of 2026-11-13.",
+   "why": "Rechecked 2026-11-24: previewed at RDC 2026 as a one-prompt full 3D scene model 'later in 2026'; still not released. Roblox's 2026-11-13 newsroom post on AI creation and the DevForum announcements up to 2026-11-23 do not mention it.",
    "link": "https://about.roblox.com/newsroom/2026/07/build-without-limits-on-roblox",
    "found_via": "roblox",
    "status": "open"

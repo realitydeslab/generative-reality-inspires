@@ -712,8 +712,8 @@
    "type": "trend",
    "en": "From video models to world simulators",
    "zh": "从视频模型到世界模拟器",
-   "desc_en": "Action-conditioned models generate the next moment as you move. Genie 3 (2025) holds a world together for minutes; Project Genie opened to subscribers in 2026 with 60-second generations. Independent 2026 benchmarks find that no model keeps memory reliably over 10–60 s of play, and that objects stay frozen while out of view instead of changing (WRBench, 23 models). In 2026 builders began moving the world itself out of the video model: Roblox Reality, Meshy's Mora, NVIDIA's StreamRender-H3, AlayaRenderer and XGEN's DAO keep rules and shared state in an engine and use a video model only to paint each view, and NVIDIA shipped that split in a game as DLSS 5 (2026-09-01).",
-   "desc_zh": "以动作为条件的模型随你的移动生成下一刻。Genie 3（2025）能让世界在几分钟内保持一致；Project Genie 于 2026 年向订阅用户开放，每次生成限 60 秒。2026 年的独立基准发现，没有模型能在 10–60 秒的游玩中可靠地保持记忆，而且物体离开视野后会被“冻结”，不会随时间变化（WRBench，评测 23 个模型）。2026 年，开发者开始把“世界”本身移出视频模型：Roblox Reality、Meshy 的 Mora、NVIDIA 的 StreamRender-H3、AlayaRenderer 与 XGEN 的 DAO 都把规则和共享状态放在引擎里，只用视频模型绘制每个视角的画面；NVIDIA 已在上市游戏中以 DLSS 5（2026-09-01）采用这种分工。",
+   "desc_en": "Action-conditioned models generate the next moment as you move. Genie 3 (2025) holds a world together for minutes; Project Genie opened to subscribers in 2026 with 60-second generations, extended to 3 minutes on 2026-11-18, when Genie 4 also arrived there; a day later Genie 4 reached the Gemini API with sessions capped at 120 s. Independent 2026 benchmarks find that no model keeps memory reliably over 10–60 s of play, and that objects stay frozen while out of view instead of changing (WRBench, 23 models). In 2026 builders began moving the world itself out of the video model: Roblox Reality, Meshy's Mora, NVIDIA's StreamRender-H3, AlayaRenderer and XGEN's DAO keep rules and shared state in an engine and use a video model only to paint each view, and NVIDIA shipped that split in a game as DLSS 5 (2026-09-01). In November 2026 the renderer side became downloadable: Ant Group's Code World Model 2.0 is an open-weight streaming model that turns an engine's proxy video into finished frames.",
+   "desc_zh": "以动作为条件的模型随你的移动生成下一刻。Genie 3（2025）能让世界在几分钟内保持一致；Project Genie 于 2026 年向订阅用户开放，每次生成限 60 秒，2026-11-18 起延长到 3 分钟，Genie 4 也在同一天进入 Project Genie；一天后 Genie 4 登陆 Gemini API，单次会话上限 120 秒。2026 年的独立基准发现，没有模型能在 10–60 秒的游玩中可靠地保持记忆，而且物体离开视野后会被“冻结”，不会随时间变化（WRBench，评测 23 个模型）。2026 年，开发者开始把“世界”本身移出视频模型：Roblox Reality、Meshy 的 Mora、NVIDIA 的 StreamRender-H3、AlayaRenderer 与 XGEN 的 DAO 都把规则和共享状态放在引擎里，只用视频模型绘制每个视角的画面；NVIDIA 已在上市游戏中以 DLSS 5（2026-09-01）采用这种分工。2026 年 11 月，负责绘制的一侧也有了可下载的模型：蚂蚁集团的 Code World Model 2.0 是开源权重的流式模型，把引擎输出的代理视频变成成品画面。",
    "url": "",
    "gap_en": "Single 2D streams only (no stereo or 6DoF), minutes of persistence at best, no programmatic access to Genie, and Google, Runway and World Labs publish no per-minute price (Decart's driving-only Oasis 3 Preview costs $0.02/s). The first live benchmark, StreamEval (2026-10-20, 37 systems), scores the best world generator at 33.4/100 and finds that models rarely carry out text requests made mid-session.",
    "gap_zh": "只有单路二维视频流（没有立体或六自由度），持久性最多几分钟，Genie 没有程序化接口，Google、Runway 和 World Labs 都没有公布按分钟计的价格（Decart 仅限驾驶场景的 Oasis 3 预览版为每秒 0.02 美元）。首个实时基准 StreamEval（2026-10-20，评测 37 个系统）中，最好的世界生成模型只得 33.4/100，模型也很少执行会话中途提出的文字请求。",
@@ -738,8 +738,8 @@
    "type": "trend",
    "en": "Worlds you can keep: explicit 3D output",
    "zh": "可以保存的世界：显式三维输出",
-   "desc_en": "Generated worlds exported as Gaussian splats or meshes that persist, open in game engines and headsets, and can be logged and controlled: Marble and the World API, the open HY-World 2.0, Atlas, and a ratified glTF format for splats.",
-   "desc_zh": "以高斯泼溅或网格导出的生成世界：可以长期保存，能在游戏引擎和头显中打开，也便于记录与控制——Marble 与 World API、开源的 HY-World 2.0、Atlas，以及已获批准的高斯泼溅 glTF 格式。",
+   "desc_en": "Generated worlds exported as Gaussian splats or meshes that persist, open in game engines and headsets, and can be logged and controlled: Marble and the World API (to be discontinued on 2027-01-08), the open HY-World 2.0, Atlas, and a ratified glTF format for splats.",
+   "desc_zh": "以高斯泼溅或网格导出的生成世界：可以长期保存，能在游戏引擎和头显中打开，也便于记录与控制——Marble 与 World API（将于 2027-01-08 停止服务）、开源的 HY-World 2.0、Atlas，以及已获批准的高斯泼溅 glTF 格式。",
    "url": "",
    "gap_en": "Exported worlds are static (people, weather and events must be added with an engine or agents), lighting is baked, scale is arbitrary, and image metrics miss floaters that stand out in stereo.",
    "gap_zh": "导出的世界是静态的（人物、天气和事件需借助引擎或智能体添加），光照是烘焙的，尺度不确定，而图像质量指标会漏掉在立体观看时才明显的漂浮伪影。",
@@ -751,8 +751,8 @@
    "type": "trend",
    "en": "Full-duplex audio-visual humans",
    "zh": "全双工的视听虚拟人",
-   "desc_en": "Agents that listen while they speak, and now show a face: full-duplex voice became a product in 2026 (the GPT-Live-1 API at $0.05/min, Gemini 3.8 Live, ByteDance's Seeduplex in the Doubao app from 2026-04-09), and Tavus Griffin generates a talking face video-to-video while it listens.",
-   "desc_zh": "边听边说、如今还能露脸的智能体：全双工语音在 2026 年成为产品（GPT-Live-1 API 每分钟 0.05 美元、Gemini 3.8 Live，以及自 2026-04-09 起用于豆包 App 的字节跳动 Seeduplex），Tavus Griffin 则能边听边以视频到视频的方式生成说话的面孔。",
+   "desc_en": "Agents that listen while they speak, and now show a face: full-duplex voice became a product in 2026 (the GPT-Live-1 API at $0.05/min, Gemini 3.8 Live, ByteDance's Seeduplex in the Doubao app from 2026-04-09), open-weight full-duplex speech models followed (Haru-4B and Sophon-Realtime, November 2026), and Tavus Griffin generates a talking face video-to-video while it listens.",
+   "desc_zh": "边听边说、如今还能露脸的智能体：全双工语音在 2026 年成为产品（GPT-Live-1 API 每分钟 0.05 美元、Gemini 3.8 Live，以及自 2026-04-09 起用于豆包 App 的字节跳动 Seeduplex），开源权重的全双工语音模型随后出现（Haru-4B 与 Sophon-Realtime，2026 年 11 月），Tavus Griffin 则能边听边以视频到视频的方式生成说话的面孔。",
    "url": "",
    "gap_en": "All render a flat 2D face and none drives a 3D body in shared space; turn-taking decisions are not exported as logs; 'human-likeness' figures come from developer-run studies. As of 2026-10-26 every generally available avatar product is turn-based with barge-in; only Griffin-Lite (preview) and research systems are full-duplex. The only cross-vendor test (run by Anam, a competitor, 2026-10-16) measured median replies of 1.24–2.10 s, against vendor claims of 100–600 ms.",
    "gap_zh": "它们都只呈现平面的二维面孔，没有一个能在共享空间中驱动三维身体；轮流发言的决策不会导出为日志；“像真人”的数据来自开发者自己做的研究。截至 2026-10-26，所有正式上市的虚拟人产品都是可打断的轮流对话，只有 Griffin-Lite（预览版）和研究系统是全双工。唯一的跨厂商测试（由竞争者 Anam 于 2026-10-16 进行）测得回复延迟中位数为 1.24–2.10 秒，而厂商宣称的是 100–600 毫秒。",
@@ -894,8 +894,8 @@
    "type": "trend",
    "en": "Cheaper seconds, gated real time",
    "zh": "每秒成本下降，实时仍受限",
-   "desc_en": "A second of generated video fell from $0.75 (Veo 3, 2025) to $0.05–0.40 (Veo 3.1 tiers, 2026) and live voice costs cents per minute. Real-time worlds are only starting to get prices: Decart's Oasis 3 Preview costs $0.02/s for driving scenes, while Google, Runway and World Labs publish none.",
-   "desc_zh": "生成一秒视频的价格从 0.75 美元（Veo 3，2025）降到 0.05–0.40 美元（Veo 3.1 各档，2026），实时语音每分钟只需几美分。实时世界才刚开始有价格：Decart 的 Oasis 3 预览版驾驶场景每秒 0.02 美元，而 Google、Runway 和 World Labs 都没有公布价格。",
+   "desc_en": "A second of generated video fell from $0.75 (Veo 3, 2025) to $0.05–0.40 (Veo 3.1 tiers, 2026) and live voice costs cents per minute. Real-time worlds are starting to get prices: Decart's Oasis 3 Preview costs $0.02/s for driving scenes and Genie 4 on the Gemini API about $0.10/s with audio (2026-11-19), while Runway publishes none.",
+   "desc_zh": "生成一秒视频的价格从 0.75 美元（Veo 3，2025）降到 0.05–0.40 美元（Veo 3.1 各档，2026），实时语音每分钟只需几美分。实时世界开始有了价格：Decart 的 Oasis 3 预览版驾驶场景每秒 0.02 美元，Gemini API 上的 Genie 4 每秒约 0.10 美元（含音频，2026-11-19），而 Runway 仍未公布价格。",
    "url": "",
    "gap_en": "At list prices (Oct 2026), a 10-minute 720p stimulus costs about $30–60 (Veo 3.1 Lite / Fast), a 30-minute full-duplex voice session about $0.70–1.50, and 30 minutes of Oasis 3 about $36, but only for driving scenes; a general-purpose real-time world cannot be bought at a published price.",
    "gap_zh": "按 2026 年 10 月标价估算：10 分钟 720p 刺激视频约需 30–60 美元（Veo 3.1 Lite / Fast），30 分钟全双工语音约 0.7–1.5 美元，30 分钟 Oasis 3 约 36 美元（仅限驾驶场景）；通用的实时生成世界则没有公开价格可买。",
@@ -907,8 +907,8 @@
    "type": "trend",
    "en": "Consolidation and platform risk",
    "zh": "行业整合与平台风险",
-   "desc_en": "World-model startups raised billions and began merging into chip and platform companies in 2026 (World Labs into AMD), while a flagship video service, Sora, shut down within a year.",
-   "desc_zh": "2026 年，世界模型初创公司融资数十亿美元，并开始并入芯片与平台公司（World Labs 并入 AMD）；同时，旗舰视频服务 Sora 不到一年就关停了。",
+   "desc_en": "World-model startups raised billions and began merging into chip and platform companies in 2026 (AMD completed its acquisition of World Labs on 2026-11-16; Deepgram is acquiring Daily), while services disappear on short notice: Sora shut down within a year, and World Labs will switch off Marble and its API on 2027-01-08.",
+   "desc_zh": "2026 年，世界模型初创公司融资数十亿美元，并开始并入芯片与平台公司（AMD 于 2026-11-16 完成对 World Labs 的收购；Deepgram 正在收购 Daily）；同时，服务可能在短时间内消失：Sora 不到一年就关停，World Labs 也将于 2027-01-08 关停 Marble 及其 API。",
    "url": "",
    "gap_en": "A study built on a startup's or lab's API may outlive the API: archive stimuli, prompts and model ids, and prefer open weights for anything that must be re-run.",
    "gap_zh": "基于初创公司或实验室 API 的研究，可能比这个 API 活得更久：请存档刺激材料、提示词与模型版本，凡需重跑的部分尽量使用开源权重。",
@@ -1034,18 +1034,19 @@
   {
    "name": "Genie 3 / Project Genie (+ Street View) · Genie 4",
    "org": "Google DeepMind",
-   "status_en": "Project Genie: 60 s generations for Google AI Ultra ($200/month), no API. Genie 4 (2026-10-27): research preview for trusted testers; waitlist for Project Genie and early Gemini API partners",
-   "status_zh": "Project Genie：每次生成 60 秒，需 Google AI Ultra（每月 200 美元），无 API。Genie 4（2026-10-27）：面向受信测试者的研究预览；Project Genie 与 Gemini API 早期合作方需加入候补名单",
+   "status_en": "Genie 4 in Project Genie for eligible Google AI Ultra subscribers since 2026-11-18 (waitlist for AI Pro), and on the Gemini API and AI Studio since 2026-11-19: 720p / 24 fps with stereo audio, about $0.10/s, sessions capped at 120 s. Genie 3 runs in Project Genie now last up to 3 minutes",
+   "status_zh": "Genie 4 自 2026-11-18 起向符合条件的 Google AI Ultra 订阅用户开放（AI Pro 需加入候补名单），自 2026-11-19 起可通过 Gemini API 与 AI Studio 使用：720p、24 帧、立体声，每秒约 0.10 美元，单次会话上限 120 秒。Project Genie 中的 Genie 3 单次生成现可达 3 分钟",
    "access": [
-    "product"
+    "product",
+    "api"
    ],
-   "url": "https://deepmind.google/blog/simulate-real-world-places-with-project-genie-and-street-view/"
+   "url": "https://deepmind.google/blog/genie-4-is-now-available/"
   },
   {
-   "name": "Gemini Omni 1.1 Flash",
+   "name": "Gemini Omni 1.2 Flash",
    "org": "Google DeepMind",
-   "status_en": "Generally available on the Gemini API (2026-08-27); about $0.10/s at 720p",
-   "status_zh": "已在 Gemini API 正式发布（2026-08-27）；720p 约每秒 0.10 美元",
+   "status_en": "1.2 Flash generally available on the Gemini API since 2026-11-05: 15 s clips, extendable to 30 s, video output priced 30% lower; requests to 1.1 Flash route to it from 2026-12-03",
+   "status_zh": "1.2 Flash 自 2026-11-05 起在 Gemini API 正式发布：单段 15 秒，可延长到 30 秒，视频输出价格降低 30%；自 2026-12-03 起，对 1.1 Flash 的请求将转到 1.2",
    "access": [
     "api"
    ],
@@ -1101,9 +1102,9 @@
   },
   {
    "name": "Atlas",
-   "org": "World Labs (joining AMD)",
-   "status_en": "Early access (2026-09-01)",
-   "status_zh": "抢先体验（2026-09-01）",
+   "org": "World Labs (AMD)",
+   "status_en": "Early access (2026-09-01); AMD completed its acquisition of World Labs on 2026-11-16",
+   "status_zh": "抢先体验（2026-09-01）；AMD 已于 2026-11-16 完成对 World Labs 的收购",
    "access": [
     "preview"
    ],
@@ -1112,13 +1113,13 @@
   {
    "name": "Marble + World API",
    "org": "World Labs",
-   "status_en": "Product; public API since 2026-01-21",
-   "status_zh": "产品；公开 API 自 2026-01-21 起提供",
+   "status_en": "Being discontinued: purchases end 2026-12-08, Marble and its API shut down 2027-01-08, files downloadable until 2027-02-28; users are pointed to Atlas",
+   "status_zh": "即将停止服务：2026-12-08 停止购买，Marble 及其 API 于 2027-01-08 关停，文件可下载至 2027-02-28；官方引导用户转向 Atlas",
    "access": [
     "product",
     "api"
    ],
-   "url": "https://www.worldlabs.ai/blog/announcing-the-world-api"
+   "url": "https://docs.worldlabs.ai/discontinuation"
   },
   {
    "name": "Spark 2.0",
@@ -1175,8 +1176,8 @@
   {
    "name": "Seedance 2.0 / 2.5",
    "org": "ByteDance Seed",
-   "status_en": "2.0 released 2026-02-12; 2.5 (2026-07-31) makes 30 s of joint audio-video per pass, with a draft mode from 2026-09-22 and a 4K tier from 2026-10-23; app and BytePlus API",
-   "status_zh": "2.0 于 2026-02-12 发布；2.5（2026-07-31）单次生成 30 秒音视频，2026-09-22 加入草稿模式，2026-10-23 推出 4K 档；提供应用与 BytePlus API",
+   "status_en": "2.0 released 2026-02-12; 2.5 (2026-07-31) makes 30 s of joint audio-video per pass, with a draft mode from 2026-09-22 and a 4K tier from 2026-10-23 and a cheaper Flash tier (480p / 720p) from November 2026; app and BytePlus API",
+   "status_zh": "2.0 于 2026-02-12 发布；2.5（2026-07-31）单次生成 30 秒音视频，2026-09-22 加入草稿模式，2026-10-23 推出 4K 档，2026 年 11 月新增更便宜的 Flash 档（480p / 720p）；提供应用与 BytePlus API",
    "access": [
     "product",
     "api"

@@ -397,14 +397,14 @@
   },
   {
    "name": "NVIDIA ACE digital human blueprint (Tokkio)",
-   "why": "Rechecked 2026-11-13: no new dated release found; the ACE stack is represented by nvidia--audio2face-3d and nvidia--ace-kairos; add Tokkio only if NVIDIA posts a dated blueprint release with its own video.",
+   "why": "Rechecked 2026-11-24: no new dated release (the NVIDIA-AI-Blueprints/digital-human repo was last pushed in 2025-07); the ACE stack is represented by nvidia--audio2face-3d and nvidia--ace-kairos; add Tokkio only if NVIDIA posts a dated blueprint release with its own video.",
    "link": "https://developer.nvidia.com/ace",
    "found_via": "tavus",
    "status": "open"
   },
   {
    "name": "Akool and DeepBrain AI streaming / interactive avatars",
-   "why": "Rechecked 2026-11-13: Akool's live-avatar page now 404s and neither vendor has a dated launch or official model video; both resell interactive avatars without published models. Keep open only for a dated model launch.",
+   "why": "Rechecked 2026-11-24: Akool's November 2026 blog is guides and third-party model comparisons, with no avatar model launch; neither vendor has a dated launch or official model video. Keep open only for a dated model launch.",
    "link": "https://www.akool.com/",
    "found_via": "tavus",
    "status": "open"
@@ -453,7 +453,7 @@
   },
   {
    "name": "Perceived Agency During Agent-Avatar Control Transitions in Virtual Reality (arXiv 2611.12529, 2026-11)",
-   "why": "Within-subject VR study (N = 24) of whether users' sense that a virtual human is human- or computer-controlled updates when control switches mid-interaction; relevant to hybrid Wizard-of-Oz virtual humans; check for venue and video.",
+   "why": "Rechecked 2026-11-24: v2 posted 2026-11-16 (Jingyi Zhang, Ruijun Sun, Klara Brandstatter, Nels Numan, Anthony Steed; UCL), still no venue, project page or video. Within-subject VR study (N = 24) of whether users' sense that a virtual human is human- or computer-controlled updates when control switches mid-interaction; relevant to hybrid Wizard-of-Oz virtual humans; add as a study once a venue is listed.",
    "link": "https://arxiv.org/abs/2611.12529",
    "found_via": "avatars",
    "status": "open"

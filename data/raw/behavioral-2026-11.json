@@ -1015,14 +1015,14 @@
   },
   {
    "name": "Wei, ... Chen 2026: Sensed but Not Told: Hidden Physiological Adaptation Shapes LLM Persuasion (arXiv 2611.09394)",
-   "why": "N=24: a chatbot fed covert heart-rate and pupil features was more persuasive before disclosure. Relevant to headset biosignals, but the study ran as a chatbot, not in an immersive situation.",
+   "why": "Rechecked 2026-11-24: still arXiv v1 (posted 2026-11-06), no venue, project page or video. N=24, 2 × 2 within-subjects: a chatbot given turn-level heart-rate and pupil features was rated 1.42 points more persuasive before disclosure; disclosure was confounded with session order. Relevant to headset biosignals, but the study ran as a chatbot, not in an immersive situation; add if it is published or repeated in a headset.",
    "link": "https://arxiv.org/abs/2611.09394",
    "found_via": "seed",
    "status": "open"
   },
   {
    "name": "Yue, ... Mu 2026: Human-GenAI single-session exposure-based intervention for academic anxiety, two RCTs (npj Digital Medicine)",
-   "why": "N=425 across two preregistered RCTs; d=0.25–0.35 against active control. Unclear from the abstract whether any generated situation or immersive exposure is involved; check the full text.",
+   "why": "Rechecked 2026-11-24: N=425 across two RCTs; d=0.25–0.35 against active control. The competing-interests statement describes a 'chatbot-guided GenAI-augmented exposure component' (patent pending); nature.com still serves only the unedited manuscript PDF and the full text is not in Europe PMC, so whether the exposure uses generated scenes could not be confirmed. Likely off-topic (chatbot, not immersive); decide once the typeset article is out.",
    "link": "https://doi.org/10.1038/s41746-026-03199-9",
    "found_via": "seed",
    "status": "open"

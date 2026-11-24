@@ -1,0 +1,973 @@
+{
+ "batch": "behavioral-2026-11b",
+ "creators": [
+  {
+   "id": "pengfei-zhang-cupl",
+   "name": "Pengfei Zhang",
+   "kind": "person",
+   "role": "Researcher at China University of Political Science and Law",
+   "bio": "Author of a 2026 randomized controlled trial in Police Quarterly that followed officers for a year after VR de-escalation training.",
+   "why": "Measured transfer from a VR training room to real police encounters with body-worn camera footage, the evidence most VR training studies lack.",
+   "disciplines": [
+    "social-science"
+   ],
+   "role_zh": "中国政法大学研究者",
+   "bio_zh": "2026 年发表于 Police Quarterly 的一项随机对照试验的作者，该研究在 VR 缓和冲突训练之后对警员进行了一年的跟踪。",
+   "why_zh": "用执法记录仪影像测量了训练从 VR 训练室到真实执法现场的迁移，这正是多数 VR 训练研究缺少的证据。",
+   "based": "Beijing, China",
+   "based_zh": "中国北京",
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "chang-hoon-lee",
+   "name": "Chang Hoon Lee",
+   "kind": "person",
+   "role": "Researcher and producer at the New Content Academy, Korea Creative Content Agency (KOCCA)",
+   "bio": "Led a three-person team that built an installation joining a film, a navigable 3D space and an LLM chatbot, and wrote it up with presence theorist Kwan Min Lee (NTU Singapore).",
+   "why": "Proposes treating presence as something that changes shape across the stages of one experience, which is how generated experiences that mix media will have to be evaluated.",
+   "disciplines": [
+    "media-art",
+    "behavioral"
+   ],
+   "role_zh": "韩国文化产业振兴院（KOCCA）新内容学院研究者、制作人",
+   "bio_zh": "带领三人团队制作了一件把电影、可漫游三维空间与大语言模型聊天机器人连在一起的装置，并与临场感理论学者 Kwan Min Lee（新加坡南洋理工大学）合作撰文分析。",
+   "why_zh": "提出把临场感看作在一次体验的不同阶段中不断变形的东西；混合多种媒介的生成式体验正需要这样来评估。",
+   "based": "Seoul, South Korea",
+   "based_zh": "韩国首尔",
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "arash-javanbakht",
+   "name": "Arash Javanbakht",
+   "kind": "person",
+   "role": "Psychiatrist at the Stress, Trauma, and Anxiety Research Clinic, Wayne State University",
+   "bio": "Ran randomized trials of augmented reality exposure therapy for spider and dog phobia on HoloLens and developed ExpandXR, an AR exposure platform whose characters can be driven by AI role-play agents.",
+   "why": "Brings generated social encounters into the clinic room as AR characters, with the therapist present and in control of the dose.",
+   "disciplines": [
+    "medicine",
+    "behavioral"
+   ],
+   "role_zh": "韦恩州立大学压力、创伤与焦虑研究诊所精神科医生",
+   "bio_zh": "曾在 HoloLens 上开展针对蜘蛛与犬类恐惧症的增强现实暴露疗法随机试验，并开发了 ExpandXR：一个角色可由 AI 角色扮演智能体驱动的 AR 暴露平台。",
+   "why_zh": "把生成的社交情境以 AR 角色的形式带进诊室，治疗师在场并控制暴露剂量。",
+   "based": "Detroit, USA",
+   "based_zh": "美国底特律",
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "jin-zhou-gmu",
+   "name": "Jin Zhou",
+   "kind": "person",
+   "role": "Researcher at George Mason University",
+   "bio": "First author, with Jie Li, Abdallah El Ali, Bo Han and Songqing Chen, of an ISMAR 2026 study of how gender cues shape the experience of harassment in social VR.",
+   "why": "Stages harassment by virtual characters under controlled gender conditions, a situation that cannot ethically be staged with real people.",
+   "disciplines": [
+    "hci",
+    "behavioral"
+   ],
+   "role_zh": "乔治梅森大学研究者",
+   "bio_zh": "与 Jie Li、Abdallah El Ali、Bo Han、Songqing Chen 合作，ISMAR 2026 一项关于性别线索如何影响社交 VR 中骚扰体验的研究的第一作者。",
+   "why_zh": "在受控的性别条件下让虚拟角色实施骚扰行为，这是无法用真人合乎伦理地布置的情境。",
+   "based": "Fairfax, USA",
+   "based_zh": "美国费尔法克斯",
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "giacomo-vallasciani",
+   "name": "Giacomo Vallasciani",
+   "kind": "person",
+   "role": "Researcher at the University of Bologna",
+   "bio": "First author of the ISMAR 2026 VRdrobe study, with Pasquale Cascarano, Riccardo Bovo, Daniele Giunchi, Gustavo Marfia and colleagues.",
+   "why": "Separates two levers of AI persuasion in VR: giving the agent a speaking body, and multiplying the agents.",
+   "disciplines": [
+    "hci"
+   ],
+   "role_zh": "博洛尼亚大学研究者",
+   "bio_zh": "ISMAR 2026 VRdrobe 研究的第一作者，合作者包括 Pasquale Cascarano、Riccardo Bovo、Daniele Giunchi、Gustavo Marfia 等。",
+   "why_zh": "区分了 VR 中 AI 说服力的两个杠杆：让智能体拥有会说话的身体，以及增加智能体的数量。",
+   "based": "Bologna, Italy",
+   "based_zh": "意大利博洛尼亚",
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "shaira-berg",
+   "name": "Shaira Berg",
+   "kind": "person",
+   "role": "Researcher in psychiatry and behavioral neuroscience, University of Texas at Austin and University of Cambridge",
+   "bio": "First author, with Paul Fletcher, Trevor Robbins and Amy Milton, of a 2026 framework paper on cinematic, game-engine VR scenarios as experimental tools in behavioral neuroscience.",
+   "why": "Names the three things an immersive experiment has to deliver: control, ecological validity and clinical relatability.",
+   "disciplines": [
+    "behavioral",
+    "medicine"
+   ],
+   "role_zh": "得克萨斯大学奥斯汀分校与剑桥大学精神病学与行为神经科学研究者",
+   "bio_zh": "与 Paul Fletcher、Trevor Robbins、Amy Milton 合作，2026 年一篇把电影级游戏引擎 VR 情境用作行为神经科学实验工具的框架论文的第一作者。",
+   "why_zh": "点明了沉浸式实验必须做到的三件事：可控性、生态效度与临床相关性。",
+   "based": "Austin, USA",
+   "based_zh": "美国奥斯汀",
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "matthew-flathers",
+   "name": "Matthew Flathers",
+   "kind": "person",
+   "role": "Researcher at the Division of Digital Psychiatry, Beth Israel Deaconess Medical Center",
+   "bio": "First author, with John Torous and colleagues, of a JMIR study that audited how OpenAI's Sora 2 depicts depression through its app and its API.",
+   "why": "Showed that the product layer around a video model, not only the model, decides what a generated scene of a mental state looks like.",
+   "disciplines": [
+    "medicine",
+    "behavioral"
+   ],
+   "role_zh": "贝斯以色列女执事医疗中心数字精神病学部研究者",
+   "bio_zh": "与 John Torous 等人合作，JMIR 一项审查 OpenAI 的 Sora 2 如何通过应用与 API 呈现抑郁的研究的第一作者。",
+   "why_zh": "表明决定“生成的心理状态场景长什么样”的不只是视频模型本身，还有包在模型外面的产品层。",
+   "based": "Boston, USA",
+   "based_zh": "美国波士顿",
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "pawel-kobylinski",
+   "name": "Paweł Kobyliński",
+   "kind": "person",
+   "role": "Researcher at the National Information Processing Institute (OPI PIB)",
+   "bio": "First author of VRrec, an open-source recorder of VR head, hand and body tracking published in Behavior Research Methods in 2026.",
+   "why": "Lets behavioral researchers log movement in any off-the-shelf PC VR application without writing code.",
+   "disciplines": [
+    "behavioral",
+    "hci"
+   ],
+   "role_zh": "波兰国家信息处理研究所（OPI PIB）研究者",
+   "bio_zh": "VRrec 的第一作者；这是一款记录 VR 头部、手部与身体追踪数据的开源工具，2026 年发表于 Behavior Research Methods。",
+   "why_zh": "让行为研究者无需编程，就能在任何现成的 PC VR 应用中记录动作数据。",
+   "based": "Warsaw, Poland",
+   "based_zh": "波兰华沙",
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "orit-shaer",
+   "name": "Orit Shaer",
+   "kind": "person",
+   "role": "HCI researcher at Wellesley College",
+   "bio": "First author of a 2026 comparison of group ideation with generative AI on a shared canvas and in a VR workspace.",
+   "why": "Compares the same AI-supported group task on a flat canvas and in an immersive room, with the platforms as people actually get them.",
+   "disciplines": [
+    "hci"
+   ],
+   "role_zh": "韦尔斯利学院人机交互研究者",
+   "bio_zh": "2026 年一项比较共享画布与 VR 工作空间中生成式 AI 辅助小组构思的研究的第一作者。",
+   "why_zh": "在平面画布与沉浸式房间里比较同一项 AI 辅助的小组任务，用的是人们实际能拿到的平台。",
+   "based": "Wellesley, USA",
+   "based_zh": "美国韦尔斯利",
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "koichi-toida",
+   "name": "Koichi Toida",
+   "kind": "person",
+   "role": "First author of a 2026 study of stereoscopic 180° immersive video",
+   "bio": "First author, with Shinnosuke Furuya, Shimpei Miura, Yuki Kobayashi and Shingo Meguro, of a two-week follow-up comparison of immersive and 2D video.",
+   "why": "Follows the effect of an immersive viewing for two weeks and counts what people did afterwards, not only what they felt in the headset.",
+   "disciplines": [
+    "behavioral",
+    "hci"
+   ],
+   "role_zh": "2026 年一项立体 180° 沉浸式视频研究的第一作者",
+   "bio_zh": "与 Shinnosuke Furuya、Shimpei Miura、Yuki Kobayashi、Shingo Meguro 合作，一项对沉浸式视频与 2D 视频进行两周随访比较的研究的第一作者。",
+   "why_zh": "把一次沉浸式观看的效果追踪了两周，并统计人们事后做了什么，而不只是在头显里的感受。",
+   "based": "",
+   "based_zh": "",
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  }
+ ],
+ "works": [
+  {
+   "id": "pengfei-zhang-cupl--vr-deescalation-field-rct",
+   "creator_ids": [
+    "pengfei-zhang-cupl"
+   ],
+   "title": "Beyond the Training Room: An RCT of Virtual Reality De-escalation Training on Field Behavioral Outcomes and Citizen Complaints",
+   "year": 2026,
+   "date": "2026-11-10",
+   "field": "behavioral",
+   "sub": "training",
+   "modalities": [
+    "vr-scenario"
+   ],
+   "inputs": [
+    "body",
+    "speech"
+   ],
+   "timing": "scripted",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "situational-reach",
+    "control"
+   ],
+   "kind": "study",
+   "description": "A randomized controlled trial in a municipal public security bureau in central China assigned 480 officers to VR de-escalation training or to traditional scenario-based training matched in content, duration, objectives and debriefing. Over the following 12 months blind coders rated 5,259 body-worn camera recordings of real encounters: VR-trained officers showed more de-escalation behavior (d = 0.38) and a 20% lower documented use-of-force rate, while the difference in public complaints (16.9% vs 21.2%) was not statistically reliable.",
+   "description_zh": "在中国中部某市公安局开展的随机对照试验：480 名警员被分配到 VR 缓和冲突训练，或内容、时长、目标与复盘都相同的传统情景训练。此后 12 个月里，盲评编码员对 5,259 段真实执法的执法记录仪录像评分：接受 VR 训练的警员表现出更多缓和行为（d = 0.38），有记录的武力使用率低 20%；公众投诉的差异（16.9% 对 21.2%）在统计上并不可靠。",
+   "idea_en": "Evidence that practice in a virtual situation can change conduct in real ones for a year, and that the effect gets smaller and less certain the further the outcome sits from the trained behavior.",
+   "idea_zh": "有证据表明，在虚拟情境中的练习可以在一年内改变真实情境中的行为；而结果指标离被训练的行为越远，效应就越小、越不确定。",
+   "method": "Randomized controlled trial with a content-matched active control; modified intention-to-treat sample n = 457, standard errors clustered by training session; outcomes were blind-coded de-escalation behavior in body-worn camera footage, documented use of force (IRR = 0.80, 95% CI 0.66–0.97, adjusted for workload and prior force) and public complaints (OR = 0.76, 95% CI 0.47–1.22), compared across four three-month intervals.",
+   "method_zh": "随机对照试验，对照组为内容匹配的传统训练；修正意向治疗样本 n = 457，标准误按训练场次聚类；结果指标为执法记录仪录像中经盲评编码的缓和行为、有记录的武力使用（IRR = 0.80，95% CI 0.66–0.97，已校正工作量与既往武力使用）以及公众投诉（OR = 0.76，95% CI 0.47–1.22），并按四个三个月区间比较。",
+   "specs": "480 officers randomized · n = 457 analysed · 5,259 body-camera recordings · 12 months · d = 0.38",
+   "keywords": [
+    "police training",
+    "de-escalation",
+    "randomized controlled trial",
+    "body-worn camera",
+    "training transfer",
+    "use of force",
+    "Police Quarterly"
+   ],
+   "paper": {
+    "doi": "10.1177/10986111261507260",
+    "venue": "Police Quarterly, 2026",
+    "url": "https://doi.org/10.1177/10986111261507260",
+    "title": "Beyond the Training Room: An RCT of Virtual Reality De-escalation Training on Field Behavioral Outcomes and Citizen Complaints"
+   },
+   "source_url": "https://doi.org/10.1177/10986111261507260"
+  },
+  {
+   "id": "junlong-chen--spatially-anchored-previews",
+   "creator_ids": [
+    "junlong-chen"
+   ],
+   "title": "Beyond Conversations: Spatially-Anchored Previews for Intent Disambiguation in LLM-Assisted Geometry Editing in Virtual Reality",
+   "year": 2026,
+   "date": "2026-07-25",
+   "field": "genxr",
+   "sub": "in-situ",
+   "modalities": [
+    "mesh",
+    "dialogue"
+   ],
+   "inputs": [
+    "speech",
+    "sketch"
+   ],
+   "timing": "turn-based",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "authoring",
+    "control"
+   ],
+   "kind": "study",
+   "description": "DisambVR lets a person reshape parametric 3D geometry in VR by speaking to a GPT-4o assistant; when a command is ambiguous the assistant either asks a clarification question or also shows the candidate edits as image options and as a purple 3D preview on the object itself. In a within-subjects study with 24 participants, questions plus previews gave steadier task progress than no disambiguation and fewer conversation rounds than either alternative; peak performance and workload did not differ. First posted as a preprint in July 2026 and published in Proceedings of the ACM on Human-Computer Interaction on 2026-11-20.",
+   "description_zh": "DisambVR 让人在 VR 中通过对 GPT-4o 助手说话来改变参数化三维几何体的形状；指令有歧义时，助手要么提出澄清问题，要么在提问的同时把候选修改以图片选项和物体上的紫色三维预览展示出来。在 24 人参加的被试内研究中，“提问加预览”比没有消歧时任务进展更平稳，对话轮数也少于另外两种条件；最佳表现与工作负荷没有差异。该文 2026 年 7 月以预印本发布，2026-11-20 正式发表于 Proceedings of the ACM on Human-Computer Interaction。",
+   "idea_en": "When a spoken request to change a scene is ambiguous, showing the candidate results in place settles it in fewer turns than talking it through.",
+   "idea_zh": "当口头提出的场景修改请求有歧义时，把候选结果直接显示在原位，比靠对话澄清用的轮数更少。",
+   "method": "Speech is recognised and sent to GPT-4o with the system prompt, message history, parameter edit history and current parameters; the model either edits or returns a clarification question with preview options (Unity, Oculus Quest 2). Additive within-subjects design, N = 24: no disambiguation, clarification questions, and questions plus 2D and spatially anchored 3D previews; measures were task progression, conversation rounds, NASA-TLX and UEQ-S.",
+   "method_zh": "语音识别后的文本连同系统提示、消息历史、参数编辑历史和当前参数一起发送给 GPT-4o；模型要么直接修改，要么返回澄清问题和预览选项（Unity，Oculus Quest 2）。递进式被试内设计，N = 24：无消歧、澄清问题、问题加二维与空间锚定的三维预览；测量任务进展、对话轮数、NASA-TLX 与 UEQ-S。",
+   "specs": "N = 24 · 3 conditions within-subjects · GPT-4o · Oculus Quest 2",
+   "keywords": [
+    "intent disambiguation",
+    "LLM-assisted editing",
+    "graphical previews",
+    "clarification questions",
+    "parametric geometry",
+    "DisambVR"
+   ],
+   "images": [
+    "https://arxiv.org/html/2607.23201v1/teaser-supertoroid-cqgp.png",
+    "https://arxiv.org/html/2607.23201v1/workflow.png"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3859327",
+    "doi": "10.1145/3859327",
+    "arxiv": "2607.23201",
+    "venue": "Proceedings of the ACM on Human-Computer Interaction 10(8), 2026",
+    "title": "Beyond Conversations: Spatially-Anchored Previews for Intent Disambiguation in LLM-Assisted Geometry Editing in Virtual Reality"
+   },
+   "source_url": "https://arxiv.org/abs/2607.23201",
+   "collections": [
+    "trend-in-situ-xr"
+   ]
+  },
+  {
+   "id": "chang-hoon-lee--presence-dynamics",
+   "creator_ids": [
+    "chang-hoon-lee"
+   ],
+   "title": "Presence dynamics across film, virtual space, and social chatbot in an interactive installation",
+   "year": 2026,
+   "date": "2026-11-17",
+   "field": "behavioral",
+   "sub": "theory",
+   "also": [
+    "genxr"
+   ],
+   "modalities": [
+    "dialogue",
+    "vr-scenario"
+   ],
+   "inputs": [
+    "text",
+    "action"
+   ],
+   "lenses": [
+    "behavioral-plausibility",
+    "co-creation"
+   ],
+   "kind": "paper",
+   "description": "A hypothesis-and-theory article built on an installation that tells one story in three stages: a projected film of about 6.5 minutes, a 3D space visitors walk through as avatars, and a messenger chat with a protagonist played by a large language model. The authors propose 'presence dynamics', the path presence traces across such a multi-stage experience, and state three testable propositions about stage order, the changing weight of physical, social and self presence, and recurring elements (such as a musical motif) that cushion breaks at transitions.",
+   "description_zh": "一篇“假说与理论”文章，以一件用三个阶段讲述同一个故事的装置为基础：约 6.5 分钟的投影电影、观众以化身行走其中的三维空间，以及与由大语言模型扮演的主角进行的即时通讯式聊天。作者提出“临场感动态”：临场感在这种多阶段体验中走过的轨迹，并给出三个可检验的命题，分别关于阶段顺序、物理、社会与自我临场感权重的变化，以及能缓冲过渡处中断的重复元素（如音乐动机）。",
+   "idea_en": "A generated experience that moves between watching, walking and talking should be judged by how presence changes across the stages, not by one peak or average score.",
+   "idea_zh": "在观看、行走与交谈之间切换的生成式体验，应当按临场感在各阶段之间如何变化来评判，而不是看一个峰值或平均分。",
+   "method": "Practice-led case analysis of a 2025 production (Unreal Engine space, LLM-based chatbot, an attachment-style reading of each visitor's chat) read through presence theory and the Media Equation; the only data are showcase ratings from 90 evaluators at a KOCCA exhibition, which the authors say are not a controlled study.",
+   "method_zh": "以实践为先导的个案分析：2025 年的一件作品（Unreal Engine 空间、基于大语言模型的聊天机器人，以及根据每位观众的聊天所做的依恋类型解读），用临场感理论与媒体等同理论加以解读；仅有的数据是 KOCCA 展示会上 90 名评审的评分，作者说明这不是受控研究。",
+   "specs": "3 stages · about 10 min per visit · showcase ratings n = 90",
+   "keywords": [
+    "presence",
+    "social presence",
+    "breaks in presence",
+    "multi-stage media",
+    "LLM chatbot",
+    "Kwan Min Lee",
+    "KOCCA"
+   ],
+   "images": [
+    "https://www.frontiersin.org/files/Articles/1925936/xml-images/frvir-07-1925936-g005.webp",
+    "https://www.frontiersin.org/files/Articles/1925936/xml-images/frvir-07-1925936-g007.webp"
+   ],
+   "paper": {
+    "doi": "10.3389/frvir.2026.1925936",
+    "venue": "Frontiers in Virtual Reality 7, 2026",
+    "url": "https://doi.org/10.3389/frvir.2026.1925936",
+    "title": "Presence dynamics across film, virtual space, and social chatbot in an interactive installation"
+   },
+   "source_url": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.1925936/full"
+  },
+  {
+   "id": "arash-javanbakht--ai-mixed-reality-child-psychiatry",
+   "creator_ids": [
+    "arash-javanbakht"
+   ],
+   "title": "AI and mixed reality in child and adolescent psychiatry: where we were, where we are, and where we are headed",
+   "year": 2026,
+   "date": "2026-11-09",
+   "field": "behavioral",
+   "sub": "clinical",
+   "also": [
+    "genxr"
+   ],
+   "modalities": [
+    "avatar",
+    "dialogue",
+    "behavior"
+   ],
+   "inputs": [
+    "speech",
+    "surroundings"
+   ],
+   "lenses": [
+    "situational-reach",
+    "adaptation"
+   ],
+   "kind": "paper",
+   "description": "A Perspective that traces augmented reality exposure therapy from laboratory systems for simple phobias, through randomized trials on commercial headsets, to platforms where generative AI agents animate spatially mapped characters. The author's ExpandXR platform lets a therapist place any of more than 100 AR characters in the clinic room and give one an AI role-play 'brain': a stranger making small talk, a judgmental colleague, a job interviewer. The paper argues AR fits young patients better than VR, notes that every AR exposure trial so far enrolled adults, and lists risks specific to minors.",
+   "description_zh": "一篇观点文章，回顾增强现实暴露疗法的发展：从针对简单恐惧症的实验室系统，到商用头显上的随机试验，再到由生成式 AI 智能体驱动空间定位角色的平台。作者的 ExpandXR 平台让治疗师把 100 多个 AR 角色中的任何一个放进诊室，并给它装上 AI 角色扮演“大脑”：闲聊的陌生人、挑剔的同事、面试官。文章认为 AR 比 VR 更适合青少年患者，指出迄今所有 AR 暴露试验招募的都是成人，并列出未成年人特有的风险。",
+   "idea_en": "Generated social encounters can be dosed inside the patient's real room with the clinician watching, but for children and adolescents the evidence base is still empty.",
+   "idea_zh": "生成的社交情境可以在患者所处的真实房间里、在临床医生的注视下按剂量呈现；但对儿童和青少年而言，证据基础仍是空白。",
+   "method": "Narrative perspective by a clinician-developer: history of AR exposure therapy, a description of ExpandXR (preset graded scenarios, a character and prop library, AI role-play agents), and an analysis of risks for minors, including AI-facilitated avoidance, engagement-optimized models that validate distorted threat appraisals, cultural and developmental bias, and assent and data governance. ExpandXR is patented and licensed by Wayne State University.",
+   "method_zh": "由兼任开发者的临床医生撰写的叙述性观点：AR 暴露疗法的历史、对 ExpandXR 的介绍（预设的分级情境、角色与道具库、AI 角色扮演智能体），以及对未成年人风险的分析，包括 AI 助长回避、以提高使用黏性为目标的模型认可扭曲的威胁评估、文化与发育偏差，以及知情同意与数据治理。ExpandXR 的专利与许可归韦恩州立大学所有。",
+   "keywords": [
+    "augmented reality exposure therapy",
+    "ExpandXR",
+    "adolescents",
+    "social anxiety",
+    "PTSD",
+    "AI role-play characters",
+    "perspective"
+   ],
+   "paper": {
+    "doi": "10.3389/frcha.2026.1960707",
+    "venue": "Frontiers in Child and Adolescent Psychiatry 5, 2026",
+    "url": "https://doi.org/10.3389/frcha.2026.1960707",
+    "title": "AI and mixed reality in child and adolescent psychiatry: where we were, where we are, and where we are headed"
+   },
+   "source_url": "https://www.frontiersin.org/journals/child-and-adolescent-psychiatry/articles/10.3389/frcha.2026.1960707/full",
+   "collections": [
+    "trend-genai-behavioral"
+   ]
+  },
+  {
+   "id": "snap--easy-lens-cli",
+   "creator_ids": [
+    "snap"
+   ],
+   "title": "Easy Lens CLI",
+   "year": 2026,
+   "date": "2026-11-18",
+   "field": "genxr",
+   "sub": "platform",
+   "also": [
+    "agents"
+   ],
+   "modalities": [
+    "scene-3d",
+    "image"
+   ],
+   "inputs": [
+    "text",
+    "spec"
+   ],
+   "timing": "turn-based",
+   "access": [
+    "product"
+   ],
+   "lenses": [
+    "authoring"
+   ],
+   "kind": "platform",
+   "description": "A command-line tool that lets AI coding assistants such as Claude Code, Codex and Cursor build Snapchat Lenses from a plain-language description: the assistant pulls from more than 100 AR building blocks and more than 50 AI asset generators, renders preview videos, sends the Lens to a phone for testing and publishes it. Snap released it on 2026-11-18, free with a Snapchat account, for Mac, Windows and Linux.",
+   "description_zh": "一款命令行工具，让 Claude Code、Codex、Cursor 等 AI 编程助手根据自然语言描述制作 Snapchat Lens：助手可调用 100 多个 AR 构件和 50 多个 AI 资产生成器，渲染预览视频，把 Lens 发送到手机上测试并发布。Snap 于 2026-11-18 发布该工具，凭 Snapchat 账号免费使用，支持 Mac、Windows 与 Linux。",
+   "idea_en": "AR authoring becomes a task you hand to a general coding agent: the platform supplies building blocks, generators and a test loop instead of an editor.",
+   "idea_zh": "AR 创作变成一项可以交给通用编程智能体的任务：平台提供的不再是编辑器，而是构件、生成器和测试回路。",
+   "method": "A CLI exposes Snap's Easy Lens prompt-to-Lens pipeline to third-party coding agents, which assemble AR building blocks, call asset generators, fix build errors and publish through the same content checks and Lens review as other Easy Lens output.",
+   "method_zh": "通过命令行把 Snap 的 Easy Lens“提示生成 Lens”流程开放给第三方编程智能体，由它们组装 AR 构件、调用资产生成器、修复构建错误，并经过与其他 Easy Lens 作品相同的内容检查和 Lens 审核后发布。",
+   "specs": "100+ AR building blocks · 50+ AI asset generators · Mac / Windows / Linux",
+   "keywords": [
+    "Snapchat Lenses",
+    "coding agents",
+    "AR authoring",
+    "Easy Lens",
+    "Web Lens",
+    "Lens+"
+   ],
+   "video": {
+    "url": "https://videos.ctfassets.net/o1znirz7lzo4/7AVLxfbROdtlHHI09r4HBL/31efdc2d59360f6d923d8aa5285b054a/Easy_Lens_CLI_Announcement.mp4"
+   },
+   "images": [
+    "https://images.ctfassets.net/o1znirz7lzo4/fphr3p0s1POyuUGDk6PWK/d5246d980be77d99793155193b4d08d7/Easy_Lens_CLI_16x9.jpg"
+   ],
+   "source_url": "https://newsroom.snap.com/introducing-easy-lens-cli",
+   "api_url": "https://easylens.snapchat.com/cli"
+  },
+  {
+   "id": "jin-zhou-gmu--harassment-gendered-embodiment-vr",
+   "creator_ids": [
+    "jin-zhou-gmu"
+   ],
+   "title": "Harassment Isn't Virtual When it Feels Real: Understanding Emotional Impact of Gendered Embodiment in VR",
+   "year": 2026,
+   "date": "2026-10-07",
+   "field": "behavioral",
+   "sub": "social-psych",
+   "modalities": [
+    "vr-scenario",
+    "behavior"
+   ],
+   "inputs": [
+    "body"
+   ],
+   "timing": "scripted",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "situational-reach",
+    "control"
+   ],
+   "kind": "study",
+   "description": "In a custom Unity social VR environment, 46 participants were approached by non-player characters presenting as female, male or gender-neutral that enacted seven predefined harassment behaviors, taken from a prior survey of 61 respondents. Participants rated their discomfort after each interaction and were interviewed afterwards; the authors report that avatar gender, harasser gender and participant gender all shaped how the harassment was perceived.",
+   "description_zh": "在一个用 Unity 定制的社交 VR 环境中，46 名参与者遇到呈现为女性、男性或中性的非玩家角色，这些角色实施七种预先设定的骚扰行为（来自此前一项 61 人的问卷调查）。参与者在每次互动后评定不适程度，事后接受访谈；作者报告，化身性别、骚扰者性别与参与者性别都会影响人们对骚扰的感受。",
+   "idea_en": "Harassment can be staged repeatably with virtual harassers while the gender of the body you wear and of the harasser is varied, something no field study can do.",
+   "idea_zh": "可以用虚拟骚扰者可重复地呈现骚扰情境，同时变换你所“穿”的身体和骚扰者的性别，这是任何现场研究都做不到的。",
+   "method": "Mixed-methods user study, N = 46: scripted NPC harassers in a Unity social VR scene, seven behaviors per participant, a 5-point discomfort rating after each interaction and post-study interviews; avatar gender, harasser gender and participant gender as factors.",
+   "method_zh": "混合方法用户研究，N = 46：Unity 社交 VR 场景中的脚本化 NPC 骚扰者，每位参与者经历七种行为，每次互动后进行 5 点不适评分，研究结束后访谈；以化身性别、骚扰者性别与参与者性别为因素。",
+   "specs": "N = 46 · 7 harassment behaviors · prior survey n = 61",
+   "keywords": [
+    "social VR",
+    "harassment",
+    "gender",
+    "embodiment",
+    "avatar",
+    "ISMAR 2026",
+    "George Mason University"
+   ],
+   "paper": {
+    "doi": "10.1109/ismar70079.2026.00086",
+    "venue": "IEEE ISMAR 2026",
+    "url": "https://doi.org/10.1109/ismar70079.2026.00086",
+    "title": "Harassment Isn't Virtual When it Feels Real: Understanding Emotional Impact of Gendered Embodiment in VR"
+   },
+   "source_url": "https://doi.org/10.1109/ismar70079.2026.00086"
+  },
+  {
+   "id": "giacomo-vallasciani--vrdrobe-agent-persuasion",
+   "creator_ids": [
+    "giacomo-vallasciani"
+   ],
+   "title": "Inside the VRdrobe: How AI Agent Embodiment and Plurality Shape Persuasion in Virtual Outfit Selection",
+   "year": 2026,
+   "date": "2026-10-07",
+   "field": "behavioral",
+   "sub": "genai-research",
+   "also": [
+    "agents"
+   ],
+   "modalities": [
+    "dialogue",
+    "avatar",
+    "speech"
+   ],
+   "inputs": [
+    "speech",
+    "text"
+   ],
+   "timing": "turn-based",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "behavioral-plausibility",
+    "control"
+   ],
+   "kind": "study",
+   "description": "In VRdrobe, a VR try-on system, a person picks an outfit and then AI agents give persuasive recommendations for a different one, as a single text chat, several chats, one speaking avatar or several avatars. Speaking avatars raised perceived social presence, having several agents raised perceived persuasion, and both lengthened decision time; actual changes of outfit followed a weaker pattern that leaned toward plurality.",
+   "description_zh": "在 VR 试衣系统 VRdrobe 中，人先选好一套服装，随后 AI 智能体给出劝说性的推荐，试图让他换一套：形式分别是单个文字聊天、多个聊天、一个会说话的化身或多个化身。会说话的化身提高了感知到的社会临场感，多个智能体提高了感知到的说服力，两者都延长了决策时间；实际更换服装的行为模式较弱，更偏向于受智能体数量影响。",
+   "idea_en": "Feeling that someone is there and being persuaded are separate outcomes: a body adds presence, numbers add pressure, and what people report shifts more clearly than what they choose.",
+   "idea_zh": "“感到有人在场”和“被说服”是两种不同的结果：身体增加临场感，数量增加压力，而人们的自我报告比他们的实际选择变化得更明显。",
+   "method": "2 × 2 design crossing agent form (text chat vs speaking avatar) with plurality (single vs multiple agents) in a VR try-on task; measures were behavioral revision of the chosen outfit, perceived persuasion, social presence, decision time and workload.",
+   "method_zh": "在 VR 试衣任务中交叉智能体形式（文字聊天/会说话的化身）与数量（单个/多个）的 2 × 2 设计；测量对所选服装的行为修改、感知说服力、社会临场感、决策时间与工作负荷。",
+   "specs": "4 conditions: single chat · multi chat · single avatar · multi avatar",
+   "keywords": [
+    "AI persuasion",
+    "embodied agents",
+    "multiple agents",
+    "social presence",
+    "virtual try-on",
+    "ISMAR 2026",
+    "University of Bologna"
+   ],
+   "paper": {
+    "doi": "10.1109/ismar70079.2026.00078",
+    "venue": "IEEE ISMAR 2026",
+    "url": "https://doi.org/10.1109/ismar70079.2026.00078",
+    "title": "Inside the VRdrobe: How AI Agent Embodiment and Plurality Shape Persuasion in Virtual Outfit Selection"
+   },
+   "source_url": "https://doi.org/10.1109/ismar70079.2026.00078",
+   "collections": [
+    "trend-genai-behavioral"
+   ]
+  },
+  {
+   "id": "shaira-berg--immersive-behavioral-translation-framework",
+   "creator_ids": [
+    "shaira-berg"
+   ],
+   "title": "From facing fears to experimental frontiers: immersive cinematic virtual reality environments as a catalyst for innovation in behavioral neuroscience",
+   "year": 2026,
+   "date": "2026-09-07",
+   "field": "behavioral",
+   "sub": "theory",
+   "modalities": [
+    "vr-scenario"
+   ],
+   "inputs": [],
+   "lenses": [
+    "control",
+    "perceptual-realism",
+    "situational-reach"
+   ],
+   "kind": "paper",
+   "description": "A framework paper from Cambridge and UT Austin arguing that emotionally rich, game-engine VR scenarios can replace abstract laboratory tasks in translational behavioral neuroscience. It proposes the Immersive Behavioral Translation Framework (IBTF) with three dimensions: how controllable the environment is, which features close ecological-validity gaps, and how relatable the experiment is to clinical conditions, illustrated with the authors' work on associative learning and threat sensitivity.",
+   "description_zh": "来自剑桥大学与得克萨斯大学奥斯汀分校的框架论文，主张情感丰富的游戏引擎 VR 情境可以在转化行为神经科学中取代抽象的实验室任务。文章提出“沉浸式行为转化框架”（IBTF），包含三个维度：环境的可控程度、哪些特征能弥合生态效度差距，以及实验与临床状况的相关程度，并以作者关于联结学习与威胁敏感性的研究为例。",
+   "idea_en": "A checklist for any generated experimental situation: can you control it, does it close the gap to real life, and does it map onto the clinical condition you care about.",
+   "idea_zh": "一份适用于任何生成式实验情境的检查清单：你能否控制它，它是否缩小了与真实生活的差距，它是否对应你所关心的临床状况。",
+   "method": "Conceptual review with three proposed dimensions (controllability, ecological-validity bridging, clinical relatability), drawing on the authors' high-fidelity game-engine VR scenarios and on home VR hardware as a route to large samples.",
+   "method_zh": "概念性综述，提出三个维度（可控性、弥合生态效度、临床相关性），并结合作者的高保真游戏引擎 VR 情境，以及借助家用 VR 设备获得大样本的路径。",
+   "keywords": [
+    "Immersive Behavioral Translation Framework",
+    "IBTF",
+    "ecological validity",
+    "experimental control",
+    "behavioral neuroscience",
+    "psychiatry",
+    "threat sensitivity"
+   ],
+   "paper": {
+    "doi": "10.3389/fpsyt.2026.1893646",
+    "venue": "Frontiers in Psychiatry, 2026",
+    "url": "https://doi.org/10.3389/fpsyt.2026.1893646",
+    "title": "From facing fears to experimental frontiers: immersive cinematic virtual reality environments as a catalyst for innovation in behavioral neuroscience"
+   },
+   "source_url": "https://doi.org/10.3389/fpsyt.2026.1893646"
+  },
+  {
+   "id": "matthew-flathers--sora-2-depictions-of-depression",
+   "creator_ids": [
+    "matthew-flathers"
+   ],
+   "title": "Depictions of Depression in Generative AI Video Models: Mixed Methods Study of OpenAI's Sora 2",
+   "year": 2026,
+   "date": "2026-03-19",
+   "field": "behavioral",
+   "sub": "genai-research",
+   "also": [
+    "video"
+   ],
+   "modalities": [
+    "flat-video"
+   ],
+   "inputs": [
+    "text"
+   ],
+   "timing": "offline",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "diversity",
+    "control"
+   ],
+   "kind": "study",
+   "description": "The authors generated 100 Sora 2 videos from the single-word prompt 'Depression', 50 through the consumer app and 50 through the developer API, and coded their narratives, settings, objects and figures. App videos showed a recovery arc in 78% of cases against 14% for the API, brightened over time and had three times more motion; across both, the videos shared a narrow vocabulary of seated figures (94%), downward gaze (93%), hoodies, windows and rain, with figures almost always alone (98%) and mostly aged 20 to 30 (88%). Sora 2 has since been discontinued.",
+   "description_zh": "作者用单个词的提示“Depression”生成了 100 段 Sora 2 视频，其中 50 段来自消费级应用，50 段来自开发者 API，并对叙事、场景、物体与人物进行编码。应用生成的视频有 78% 呈现走向康复的叙事弧线，API 只有 14%；应用视频随时间变亮，运动量是 API 的三倍。两者共用一套狭窄的视觉语汇：坐着的人物（94%）、低垂的视线（93%）、连帽衫、窗户与雨，人物几乎总是独自一人（98%），多数年龄在 20 到 30 岁（88%）。Sora 2 此后已停止服务。",
+   "idea_en": "The same video model gives different situations through its app and its API, so a study that uses generated stimuli has to record the access route as well as the model version.",
+   "idea_zh": "同一个视频模型通过应用和 API 给出的情境并不相同，因此使用生成刺激的研究除了记录模型版本，还必须记录访问途径。",
+   "method": "Mixed methods: two trained coders independently coded narrative structure, environments, objects, figure demographics and states (Cohen's kappa, low-agreement dimensions excluded); computational features for visual aesthetics, audio, semantics and temporal dynamics compared with Welch t tests and Benjamini-Hochberg correction (brightness slope d = 1.59, motion d = 2.07).",
+   "method_zh": "混合方法：两名受训编码员独立编码叙事结构、环境、物体、人物的人口学特征与状态（Cohen's kappa，剔除一致性不足的维度）；提取视觉美学、音频、语义与时间动态等计算特征，用 Welch t 检验与 Benjamini-Hochberg 校正比较（亮度斜率 d = 1.59，运动量 d = 2.07）。",
+   "specs": "100 videos (50 app + 50 API) · recovery arc 78% vs 14%",
+   "keywords": [
+    "Sora 2",
+    "depression",
+    "generated stimuli",
+    "platform mediation",
+    "content audit",
+    "digital psychiatry",
+    "JMIR"
+   ],
+   "paper": {
+    "doi": "10.2196/95682",
+    "arxiv": "2603.19527",
+    "venue": "Journal of Medical Internet Research, 2026",
+    "url": "https://doi.org/10.2196/95682",
+    "title": "Depictions of Depression in Generative AI Video Models: Mixed Methods Study of OpenAI's Sora 2"
+   },
+   "source_url": "https://doi.org/10.2196/95682",
+   "collections": [
+    "trend-genai-behavioral",
+    "trend-platform-risk"
+   ]
+  },
+  {
+   "id": "pawel-kobylinski--vrrec",
+   "creator_ids": [
+    "pawel-kobylinski"
+   ],
+   "title": "VRrec",
+   "year": 2026,
+   "date": "2026-09-30",
+   "field": "behavioral",
+   "sub": "theory",
+   "also": [
+    "infra"
+   ],
+   "modalities": [
+    "motion"
+   ],
+   "inputs": [
+    "body"
+   ],
+   "timing": "real-time",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "control"
+   ],
+   "kind": "open-source",
+   "description": "An open-source tool for PC VR that runs in the background of any third-party VR application and records head, hand and optional body-tracker positions and rotations to plain text, with manual event markers. It needs no coding, so researchers can run studies in off-the-shelf VR content; it does not read in-app events or object states, and the authors note limits for designs that need millisecond timing.",
+   "description_zh": "一款面向 PC VR 的开源工具，在任意第三方 VR 应用的后台运行，把头部、手部和可选的身体追踪器的位置与旋转记录为纯文本，并支持手动事件标记。它无需编程，研究者可以直接用现成的 VR 内容开展研究；它读取不到应用内的事件或物体状态，作者也指出它不适合需要毫秒级计时精度的设计。",
+   "idea_en": "Behavioral logging can be separated from the content: any VR application, including a generated one, becomes a study environment if movement is recorded from outside it.",
+   "idea_zh": "行为记录可以与内容分离：只要从应用外部记录动作，任何 VR 应用（包括生成的应用）都能成为研究环境。",
+   "method": "C# application that reads headset, controller and tracker poses through the OpenVR API while another VR application runs, and writes time-stamped positional and rotational data; evaluated for recording stability and system load.",
+   "method_zh": "用 C# 编写的应用，在另一个 VR 应用运行时通过 OpenVR API 读取头显、手柄与追踪器的位姿，并写出带时间戳的位置与旋转数据；评估了记录稳定性与系统负载。",
+   "keywords": [
+    "motion tracking",
+    "OpenVR",
+    "behavioral logging",
+    "research tool",
+    "Behavior Research Methods",
+    "no-code"
+   ],
+   "paper": {
+    "doi": "10.3758/s13428-026-03169-9",
+    "venue": "Behavior Research Methods, 2026",
+    "url": "https://doi.org/10.3758/s13428-026-03169-9",
+    "title": "VRrec: A zero-coding open-source VR body-motion capture tool for behavioral research"
+   },
+   "source_url": "https://doi.org/10.3758/s13428-026-03169-9",
+   "code_url": "https://github.com/OPI-PIB/VRrec"
+  },
+  {
+   "id": "orit-shaer--co-ideation-planar-immersive",
+   "creator_ids": [
+    "orit-shaer"
+   ],
+   "title": "Human-AI Co-Ideation Across Socio-Technical Configurations: An Interactional Analysis of Planar and Immersive Workspaces",
+   "year": 2026,
+   "date": "2026-11-16",
+   "field": "behavioral",
+   "sub": "genai-research",
+   "also": [
+    "genxr"
+   ],
+   "modalities": [
+    "dialogue"
+   ],
+   "inputs": [
+    "text",
+    "body"
+   ],
+   "timing": "turn-based",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "co-creation",
+    "authoring"
+   ],
+   "kind": "study",
+   "description": "Fourteen all-women triads (42 participants) ran a structured ideation task, alone first, then with generative AI, then converging as a group, on one of two commercial platforms: the Miro canvas with text-based AI, or the Noda VR workspace where short AI outputs sit in the shared space. VR gave more spatial presence and more balanced roles during convergence, at the cost of higher physical demand and a group that explored freely but fragmented; AI ideas ran about 3 words in VR against about 21 on the canvas, and in neither platform could the group see who had invoked the AI.",
+   "description_zh": "14 个全女性三人小组（共 42 人）在两个商用平台之一完成结构化构思任务：先独立构思，再借助生成式 AI 扩展，最后小组收敛。平台分别是带文字 AI 的 Miro 画布，和把简短 AI 输出放进共享空间的 Noda VR 工作空间。VR 带来更强的空间临场感，收敛阶段的角色分配更均衡，代价是更高的体力负荷，以及小组虽能自由探索却变得分散；VR 中 AI 生成的想法约 3 个词，画布上约 21 个词，而两个平台都无法让小组看到是谁调用了 AI。",
+   "idea_en": "Putting generative AI into a shared immersive room changes the group as much as the ideas: space invites exploration and splits attention, and AI contributions stay invisible unless the system shows who asked.",
+   "idea_zh": "把生成式 AI 放进共享的沉浸式房间，对小组的改变不亚于对想法的改变：空间鼓励探索，也分散注意力；除非系统显示是谁提出了请求，否则 AI 的贡献是不可见的。",
+   "method": "Comparative study of two deployed platforms (Miro and Noda) in which spatial mediation, modality and AI output format vary together; analysis of collaboration patterns from video, selection of AI-generated ideas, perceived idea quality, workload, presence and lexical features of the ideas.",
+   "method_zh": "对两个已上线平台（Miro 与 Noda）的比较研究，其中空间中介、交互模态与 AI 输出格式是一并变化的；分析视频中的协作模式、对 AI 生成想法的采纳、感知的想法质量、工作负荷、临场感以及想法的词汇特征。",
+   "specs": "14 triads · 42 participants · Miro vs Noda",
+   "keywords": [
+    "group ideation",
+    "generative AI",
+    "collaborative VR",
+    "Noda",
+    "Miro",
+    "presence",
+    "preprint"
+   ],
+   "images": [
+    "https://arxiv.org/html/2611.21125v1/graphics/AI_Brain_Noda_Steps.jpg",
+    "https://arxiv.org/html/2611.21125v1/graphics/fig7_noda_subtask2_arrangement.jpg"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.21125",
+    "doi": "",
+    "arxiv": "2611.21125",
+    "venue": "arXiv preprint, 2026",
+    "title": "Human-AI Co-Ideation Across Socio-Technical Configurations: An Interactional Analysis of Planar and Immersive Workspaces"
+   },
+   "source_url": "https://arxiv.org/abs/2611.21125",
+   "collections": [
+    "trend-genai-behavioral"
+   ]
+  },
+  {
+   "id": "koichi-toida--immersive-video-effects-persist",
+   "creator_ids": [
+    "koichi-toida"
+   ],
+   "title": "Immersive Video Effects Persist Beyond Exposure: From Psychological Closeness to Self-Initiated Behaviour in a Two-Week Comparison with 2D Video",
+   "year": 2026,
+   "date": "2026-11-22",
+   "field": "behavioral",
+   "sub": "social-psych",
+   "modalities": [
+    "immersive-video"
+   ],
+   "inputs": [],
+   "timing": "scripted",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "perceptual-realism",
+    "behavioral-plausibility"
+   ],
+   "kind": "study",
+   "description": "84 participants watched either a live-action stereoscopic 180° video or a 2D video and were followed for two weeks. Psychological closeness to the people in the video stayed higher in the immersive group for up to 7 days and was still above baseline at 14 days; among participants who completed both follow-ups, 45.9% of the immersive group met the authors' criterion for early self-initiated engagement, against 13.2% of the 2D group.",
+   "description_zh": "84 名参与者观看实拍的立体 180° 视频或 2D 视频，并被跟踪两周。沉浸组对视频中人物的心理亲近感在长达 7 天内都高于 2D 组，到第 14 天仍高于基线；在完成两次随访的参与者中，沉浸组有 45.9% 达到作者设定的“早期自发参与”标准，2D 组为 13.2%。",
+   "idea_en": "The effect of an immersive encounter can outlast the headset by days and show up in what people then choose to do, so studies of generated situations should schedule follow-ups.",
+   "idea_zh": "一次沉浸式相遇的效果可以在摘下头显后持续数天，并体现在人们随后选择去做的事情上；因此对生成情境的研究应当安排随访。",
+   "method": "Between-groups comparison (immersive video vs 2D video, N = 84) with psychological measures before and immediately after viewing and at about 3, 7 and 14 days, plus self-reported self-initiated behavior during follow-up. Preprint, not yet peer reviewed.",
+   "method_zh": "组间比较（沉浸式视频与 2D 视频，N = 84），在观看前、观看后即刻以及约 3、7、14 天时测量心理指标，并在随访期间收集自我报告的自发行为。预印本，尚未经同行评议。",
+   "specs": "N = 84 · follow-ups at about 3, 7 and 14 days · 45.9% vs 13.2%",
+   "keywords": [
+    "immersive video",
+    "stereoscopic 180°",
+    "psychological closeness",
+    "presence",
+    "longitudinal follow-up",
+    "preprint"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.29647",
+    "doi": "",
+    "arxiv": "2611.29647",
+    "venue": "arXiv preprint, 2026",
+    "title": "Immersive Video Effects Persist Beyond Exposure: From Psychological Closeness to Self-Initiated Behaviour in a Two-Week Comparison with 2D Video"
+   },
+   "source_url": "https://arxiv.org/abs/2611.29647"
+  }
+ ],
+ "leads": [
+  {
+   "name": "Zhou et al. 2026: Harassment Isn't Virtual When It Feels Real: Understanding Emotional Impact of Gendered Embodiment in VR (ISMAR 2026)",
+   "why": "Added as jin-zhou-gmu--harassment-gendered-embodiment-vr (paper only; the abstract became available through OpenAlex).",
+   "link": "https://doi.org/10.1109/ismar70079.2026.00086",
+   "found_via": "seed",
+   "status": "duplicate"
+  },
+  {
+   "name": "Vallasciani et al. 2026: Inside the VRdrobe: How AI Agent Embodiment and Plurality Shape Persuasion in Virtual Outfit Selection (ISMAR 2026)",
+   "why": "Added as giacomo-vallasciani--vrdrobe-agent-persuasion (paper only; the abstract became available through OpenAlex).",
+   "link": "https://doi.org/10.1109/ismar70079.2026.00078",
+   "found_via": "seed",
+   "status": "duplicate"
+  },
+  {
+   "name": "Kobylinski et al. 2026: VRrec, a zero-coding open-source VR body-motion capture tool for behavioral research (Behavior Research Methods)",
+   "why": "Added as pawel-kobylinski--vrrec.",
+   "link": "https://doi.org/10.3758/s13428-026-03169-9",
+   "found_via": "seed",
+   "status": "duplicate"
+  },
+  {
+   "name": "Berg, Fletcher, Robbins & Milton 2026: Immersive cinematic VR in behavioral neuroscience, the Immersive Behavioral Translation Framework (Frontiers in Psychiatry)",
+   "why": "Added as shaira-berg--immersive-behavioral-translation-framework.",
+   "link": "https://doi.org/10.3389/fpsyt.2026.1893646",
+   "found_via": "seed",
+   "status": "duplicate"
+  },
+  {
+   "name": "Flathers, ... Torous 2026: Depictions of Depression in Sora 2 (JMIR)",
+   "why": "Added as matthew-flathers--sora-2-depictions-of-depression.",
+   "link": "https://doi.org/10.2196/95682",
+   "found_via": "seed",
+   "status": "duplicate"
+  },
+  {
+   "name": "Beyond Conversations: Spatially-Anchored Previews for Intent Disambiguation in LLM-Assisted Geometry Editing in VR (Chen et al., 2026)",
+   "why": "Published in Proc. ACM Hum.-Comput. Interact. 10(8) on 2026-11-20 (doi 10.1145/3859327); added as junlong-chen--spatially-anchored-previews.",
+   "link": "https://arxiv.org/abs/2607.23201",
+   "found_via": "junlong-chen",
+   "status": "duplicate"
+  },
+  {
+   "name": "Meng, Chen, Liu & Ding 2026: From Prefabricated Content to Situated Generation, a four-wave longitudinal study of AI-mediated museum surfaces and spaces (PACMHCI 10(8))",
+   "why": "23 Chinese science museum practitioners interviewed yearly 2023–2026 on generative AI in visitor-facing installations (provenance at the point of display, inference delay felt in public, multi-user intent). Qualitative and not XR-specific; add if a project page or talk video appears.",
+   "link": "https://doi.org/10.1145/3859339",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Lee, Wang, Luo & Kim 2026: SpeakAR, mitigating speaking anxiety via holographic AR displays (PACMHCI 10(8))",
+   "why": "N = 18 within-subjects: occluding evaluative audience cues in head-worn AR lowered anxiety measures and raised observer-rated performance against baseline. Not generative; a good clinical/training AR work if a video is found.",
+   "link": "https://doi.org/10.1145/3859326",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Han et al. 2026: Beyond Knowledge Transfer, non-human embodiment for environmental education (EcoShift VR, PACMHCI 10(8))",
+   "why": "N = 40, 2 × 2 between-subjects: embodying a pangolin or shark in VR vs a lecture video; after Holm correction only state empathy and curiosity favored VR. Scripted VR, no generative component.",
+   "link": "https://doi.org/10.1145/3859340",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "CrowdForge: audience participation in AI-mediated MR performances (Hopkins, Ma, Trafton-Hancock, Do & Turchet, arXiv 2611.03389)",
+   "why": "Concert study in which the audience collectively controls generative music and a virtual environment during a live guitar and DJ set; observability drove perceived agency. Posted 2026-11-02; no project page or video found (YouTube search 2026-11-24).",
+   "link": "https://arxiv.org/abs/2611.03389",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "ControlAnything: generative UI and on-demand device integration for MR hand interaction by a coding agent (Ryskeldiev, arXiv 2611.08321)",
+   "why": "On Quest 3 the wearer selects an object and says what their hands should control; an agent writes and tests a connector and returns AR controls (9 of 10 requests ready, median 32.5 s). Single-author technical evaluation with the author as the only wearer; add after the planned user study or if a demo video appears.",
+   "link": "https://arxiv.org/abs/2611.08321",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "VocabulARy 2.0: a generative AR system for personalised 3D mnemonics (Trajkovska, Kljun, Weerasinghe & Čopič Pucihar, arXiv 2611.07798)",
+   "why": "Learners turn nearby objects into generated, textured 3D mnemonic anchors placed in AR. System description without an evaluation or video so far.",
+   "link": "https://arxiv.org/abs/2611.07798",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Juřík et al. 2026: Immersive virtual simulation as an experimental tool for recording speech production for machine learning (Frontiers in Psychology)",
+   "why": "Perspective with five design principles for collecting speech-under-stress corpora in immersive VR (repeatable stressors, time-locked events, multimodal alignment, cross-site protocols, ethics). Method paper; borderline for theory.",
+   "link": "https://doi.org/10.3389/fpsyg.2026.1960258",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Lee et al. 2026: Human or Not? Prior knowledge, recognition of virtual identity, and neural and subjective responses to a hyperrealistic virtual influencer (Cyberpsychology, Behavior, and Social Networking)",
+   "why": "Published 2026-11-14; found by title only (the abstract was not checked). Could fit avatars or social-psych if it concerns a generated virtual human.",
+   "link": "https://doi.org/10.1177/21522715261507780",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Sarfraz, Karim & Kim 2025: Synthetic Realities, human ability to distinguish AI-generated videos from real footage (IASDR 2025, arXiv 2611.01990)",
+   "why": "87 participants judged 36 clips (Veo 3, LTX Video, Wan VACE): 60% correct overall; text-to-video clips were identified only 43% of the time, image-to-video 79%, and real nature footage was often called AI. Screen study; complements danqing-shi--gaze-realism-ai-video.",
+   "link": "https://arxiv.org/abs/2611.01990",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Weiland, Jaszus & Vogt 2026: Virtual reality, video and AI-generated podcasts, comparative effects on learning outcomes (Research in Learning Technology)",
+   "why": "Random assignment to VR, 2D video or an AI-generated podcast with equivalent content (about 6 minutes): no differences in knowledge or self-efficacy, a small affective advantage of VR over video. The generated part is audio only.",
+   "link": "https://doi.org/10.25304/rlt.v34.3915",
+   "found_via": "seed",
+   "status": "off_topic"
+  },
+  {
+   "name": "Meta Horizon mobile app drops the Worlds feed and may be renamed 'Meta VR'; Worlds moving to Horizon Create (UploadVR, 2026-11-19)",
+   "why": "Third-party report from app builds: the Horizon Feed is removed for some users and strings refer to the 'Meta VR app' and to migrating mobile Worlds to Horizon Create (announced at Connect 2026, with Horizon Studio still in closed testing). Recheck for an official Meta post and a Horizon Create release; affects meta--horizon-studio-genai.",
+   "link": "https://www.uploadvr.com/meta-begins-removing-worlds-from-the-horizon-mobile-app-may-rebrand-it-as-meta-vr/",
+   "found_via": "meta",
+   "status": "open"
+  },
+  {
+   "name": "I/ITSEC 2026 (starts 2026-11-30) and SIGGRAPH Asia 2026 XR / Emerging Technologies (Kuala Lumpur, 2026-12-01 to 12-04)",
+   "why": "Both fall just after this sweep: check I/ITSEC papers on generative scenario generation and virtual humans (USC ICT and others) and the SIGGRAPH Asia XR and Emerging Technologies programs for generative MR demos with videos.",
+   "link": "https://asia.siggraph.org/2026/",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "CrimConsortium video: 'We Simulated Harassment in VR: Here's What Actually Helps'",
+   "why": "YouTube video (id _ZfDYL-Urp8) from the CrimConsortium channel found while searching; the underlying study was not identified. Likely a criminology VR bystander or harassment study worth adding with this video.",
+   "link": "https://www.youtube.com/watch?v=_ZfDYL-Urp8",
+   "found_via": "seed",
+   "status": "open"
+  }
+ ]
+}

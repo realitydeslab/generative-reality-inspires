@@ -260,7 +260,7 @@
    ],
    "paper": {
     "url": "https://arxiv.org/abs/2608.01335",
-    "doi": "",
+    "doi": "10.1145/3830398.3830483",
     "arxiv": "2608.01335",
     "venue": "UIST 2026",
     "title": "PartInteractor: Intent-Driven Part-Aware 3D Authoring for Continuous Co-Creation in XR"
@@ -686,7 +686,7 @@
    ],
    "paper": {
     "url": "https://arxiv.org/abs/2610.19998",
-    "doi": "",
+    "doi": "10.1145/3830398.3830534",
     "arxiv": "2610.19998",
     "venue": "UIST 2026",
     "title": "ShadAR: Real-time Prompting On-demand Visual Augmentation in Augmented Reality"

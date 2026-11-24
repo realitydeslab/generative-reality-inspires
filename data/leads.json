@@ -1,7 +1,7 @@
 [
  {
   "name": "Ming-3.0-tts (Ant Group inclusionAI, 2026-10)",
-  "why": "Rechecked 2026-11-13: 572 GitHub stars after four weeks, last push 2026-11-02, no demo video. Revisit in January 2027: add if an official video appears or uptake passes about 1.5k stars.",
+  "why": "Rechecked 2026-11-24: 635 GitHub stars after five weeks, last push 2026-11-19, still no demo video. Revisit in January 2027: add if an official video appears or uptake passes about 1.5k stars.",
   "link": "https://github.com/inclusionAI/Ming-3.0-tts",
   "found_via": "ant-group",
   "status": "open",
@@ -9,7 +9,7 @@
  },
  {
   "name": "Hy-SimulMT 30B-A3B (Tencent Hunyuan, 2026-10-22)",
-  "why": "Open (Apache 2.0) simultaneous interpretation model in 36 languages, reportedly with cloned-voice output; check the model card and any demo video against Seed LiveInterpret 2.0 next round.",
+  "why": "Rechecked 2026-11-24: the model card (released 2026-10-26, Apache 2.0) covers speech-to-speech interpretation between Chinese and English only, and speech output with voice cloning needs a separately configured TTS service; RealSI lag of about 3 s is a developer claim. The GitHub README has demo videos against human interpreters, but uptake is low (296 stars, 51 Hugging Face likes, no push since 2026-10-27). Add only if it gains use or a hosted product beyond the Hy Translate app.",
   "link": "https://huggingface.co/tencent/Hy-SimulMT-30B-A3B",
   "found_via": "tencent-hunyuan",
   "status": "open",
@@ -17,39 +17,71 @@
  },
  {
   "name": "InteractionBench (He et al., 2026-11-02)",
-  "why": "Benchmark scoring timing, spoken-task accuracy, whisper and volume control, and grounding across GPT-Live, GPT-Realtime, Gemini Live, Moshi, PersonaPlex and Freeze-Omni (arXiv 2611.02430); add as a dataset if a public harness or project page appears.",
+  "why": "Rechecked 2026-11-24: a harness (github.com/avera-labs/InteractionBench) and results site (avera-labs.github.io/InteractionBench) are now public, scoring timing, spoken-task accuracy, whisper and volume control, and grounding across GPT-Live-1, GPT-Realtime, Gemini Live, Moshi, PersonaPlex and Freeze-Omni (arXiv 2611.02430); the repository has 1 star and no model release cites it yet. Add as a dataset once another lab reports scores on it.",
   "link": "https://arxiv.org/abs/2611.02430",
   "found_via": "seed",
   "status": "open",
   "batch": "audio-2026-11"
  },
  {
-  "name": "LFM3-Audio-2B and LFM3-Omni-2B (Liquid AI, 2026-10-27)",
-  "why": "Small open-weight speech models for laptops and edge devices (LFM3-Audio GGUF about 160k downloads in two weeks); check for interleaved or duplex speech output and an official video next round.",
-  "link": "https://www.liquid.ai/blog/lfm3",
+  "name": "Inworld SAVA and Voice Isolator (2026-11-18)",
+  "why": "Apache 2.0 streaming model (25.5M parameters, one CPU thread) that returns speech and end-of-turn probabilities every 40 ms; Inworld reports 85.5% of AMI turn ends detected within 200 ms against 30.8% for Pipecat smart-turn v3.2, but trails it on Easy Turn. 61 GitHub stars and no video yet; add under infra/realtime-stack if LiveKit or Pipecat adopt it.",
+  "link": "https://inworld.ai/blog/introducing-sava",
+  "found_via": "inworld-ai",
+  "status": "open",
+  "batch": "audio-2026-11b"
+ },
+ {
+  "name": "Unreal Canvas (Unreal Engine 5.9, experimental)",
+  "why": "Prompt-, image- and scene-conditioned generation of images, video and meshes inside the Unreal Editor and a web app, first shipped in the UE 5.9 MegaJam Preview (2026-11-09) and noted in epic-games--unreal-engine-5; add as its own infra/engines work when UE 5.9 is released with an official video.",
+  "link": "https://forums.unrealengine.com/t/unreal-engine-5-9-megajam-preview/2852840",
+  "found_via": "epic-games",
+  "status": "open",
+  "batch": "audio-2026-11b"
+ },
+ {
+  "name": "EMIP: Embodied Multi-Party Interaction Platform (Terao et al., arXiv 2611.29333)",
+  "why": "Minecraft-based research platform that connects several humans and several AI agents with full-duplex speech and simultaneous physical action through MCP interfaces (posted 2026-11-22); candidate for agents or behavioral tooling if code and a video appear.",
+  "link": "https://arxiv.org/abs/2611.29333",
   "found_via": "seed",
   "status": "open",
-  "batch": "audio-2026-11"
+  "batch": "audio-2026-11b"
  },
  {
-  "name": "UneeQ Immersive Training platform (2026)",
-  "why": "Still no dated launch post or newsroom as of 2026-11-13 (uneeq.com/news 404); keep open until UneeQ publishes a dated announcement for the roleplay training product (official video WqcijGV-mX4).",
-  "link": "https://www.uneeq.com/",
-  "found_via": "tavus",
+  "name": "Embodied Interaction Policy: full-duplex human-robot interaction (Gui et al., arXiv 2611.27327)",
+  "why": "Streaming model coupling a speech-interaction expert with a motion expert so a robot or character moves and speaks in one full-duplex loop, with the EI-Data dataset (posted 2026-11-20); check the project page video for the avatars or agents batch.",
+  "link": "https://arxiv.org/abs/2611.27327",
+  "found_via": "seed",
   "status": "open",
-  "batch": "avatars-2026-11"
+  "batch": "audio-2026-11b"
  },
  {
-  "name": "Ojin (Journee Technologies): Oris 1.0, Human Presence and Human Portrait",
-  "why": "Rechecked 2026-11-13: ojin.ai loads but still has no blog, dated launch or official video; add when a dated Oris release or demo video appears.",
-  "link": "https://ojin.ai/",
-  "found_via": "tavus",
+  "name": "Externally measured comparison of Pipecat, LiveKit and GPT-Live for Spanish phone negotiation (Moran et al., arXiv 2611.19118)",
+  "why": "Independent test, 77 scripted calls per architecture, measuring listener-side latency, recognition of spoken amounts and behaviour under overlap for two cascades and GPT-Live (posted 2026-11-14, code and data public); useful independent evidence for the realtime-stack entries, no venue yet.",
+  "link": "https://arxiv.org/abs/2611.19118",
+  "found_via": "seed",
   "status": "open",
-  "batch": "avatars-2026-11"
+  "batch": "audio-2026-11b"
+ },
+ {
+  "name": "Hume Audio Decision API (2026-11-02)",
+  "why": "Audio-native model that answers user-written yes/no, choice, scale and span questions about a recording or live call with probabilities (emotion, overlap, sirens, synthetic voice); a measurement tool rather than a generator, relevant for coding participant audio. Benchmarks post 2026-11-13; similar audio decision models from Liquid AI (d1.2, 2026-11-16) and Adventists AI (DuplexJev).",
+  "link": "https://www.hume.ai/blog/introducing-hume-audio-decision-api",
+  "found_via": "hume-ai",
+  "status": "open",
+  "batch": "audio-2026-11b"
+ },
+ {
+  "name": "ElevenLabs Interaction Engine (previewed 2026-11-11)",
+  "why": "Previewed at the ElevenLabs Summit in New York: a system that handles turn-taking and interruptions and routes each part of a conversation to a cheaper or a frontier LLM; no release date. The same keynote announced agent Memory and Routines, and ElevenLabs announced on 2026-11-16 that it is acquiring the Japanese voice lab Kotoba.",
+  "link": "https://elevenlabs.io/blog/nyc-summit",
+  "found_via": "elevenlabs",
+  "status": "open",
+  "batch": "audio-2026-11b"
  },
  {
   "name": "NVIDIA ACE digital human blueprint (Tokkio)",
-  "why": "Rechecked 2026-11-13: no new dated release found; the ACE stack is represented by nvidia--audio2face-3d and nvidia--ace-kairos; add Tokkio only if NVIDIA posts a dated blueprint release with its own video.",
+  "why": "Rechecked 2026-11-24: no new dated release (the NVIDIA-AI-Blueprints/digital-human repo was last pushed in 2025-07); the ACE stack is represented by nvidia--audio2face-3d and nvidia--ace-kairos; add Tokkio only if NVIDIA posts a dated blueprint release with its own video.",
   "link": "https://developer.nvidia.com/ace",
   "found_via": "tavus",
   "status": "open",
@@ -57,7 +89,7 @@
  },
  {
   "name": "Akool and DeepBrain AI streaming / interactive avatars",
-  "why": "Rechecked 2026-11-13: Akool's live-avatar page now 404s and neither vendor has a dated launch or official model video; both resell interactive avatars without published models. Keep open only for a dated model launch.",
+  "why": "Rechecked 2026-11-24: Akool's November 2026 blog is guides and third-party model comparisons, with no avatar model launch; neither vendor has a dated launch or official model video. Keep open only for a dated model launch.",
   "link": "https://www.akool.com/",
   "found_via": "tavus",
   "status": "open",
@@ -65,47 +97,47 @@
  },
  {
   "name": "Perceived Agency During Agent-Avatar Control Transitions in Virtual Reality (arXiv 2611.12529, 2026-11)",
-  "why": "Within-subject VR study (N = 24) of whether users' sense that a virtual human is human- or computer-controlled updates when control switches mid-interaction; relevant to hybrid Wizard-of-Oz virtual humans; check for venue and video.",
+  "why": "Rechecked 2026-11-24: v2 posted 2026-11-16 (Jingyi Zhang, Ruijun Sun, Klara Brandstatter, Nels Numan, Anthony Steed; UCL), still no venue, project page or video. Within-subject VR study (N = 24) of whether users' sense that a virtual human is human- or computer-controlled updates when control switches mid-interaction; relevant to hybrid Wizard-of-Oz virtual humans; add as a study once a venue is listed.",
   "link": "https://arxiv.org/abs/2611.12529",
   "found_via": "avatars",
   "status": "open",
   "batch": "avatars-2026-11"
  },
  {
-  "name": "LiveX human-sized AI avatar kiosks (2026-11-03)",
-  "why": "Life-size conversational avatar kiosks for retail and airports; press coverage only, underlying avatar model and official video not checked.",
-  "link": "https://siliconangle.com/2026/11/03/livex-brings-engaging-ai-powered-intelligent-human-sized-avatar-kiosks-to-retail-and-airport-sites/",
+  "name": "RAGA: Refreshable Animatable Gaussian Avatars from a Single Photo (arXiv 2611.29026, 2026-11-21)",
+  "why": "Full-body Gaussian avatar built from one photo in about 1 s on a laptop RTX 3080 and updated without retraining when new images of the person arrive (+0.49 dB PSNR); no project page or video yet, code promised.",
+  "link": "https://arxiv.org/abs/2611.29026",
   "found_via": "avatars",
   "status": "open",
-  "batch": "avatars-2026-11"
+  "batch": "avatars-2026-11b"
  },
  {
-  "name": "FUHA: Compact Motion Embeddings for Feed-forward Unified Human Animation (arXiv 2611.07481, 2026-11)",
-  "why": "Real-time-capable feed-forward transformer that animates face, upper body or full body from a driver video via one learned motion embedding; check for project video and venue.",
-  "link": "https://arxiv.org/abs/2611.07481",
+  "name": "Gaspard: unified speech and gesture synthesis (Guichoux, Lemerle, Pelachaud, Obin; arXiv 2611.24862, 2026-11-18)",
+  "why": "One continuous autoregressive flow-matching model that generates speech and co-speech gesture together, trained on Meta's Seamless Interaction; preprint under review, check for a demo page or video.",
+  "link": "https://arxiv.org/abs/2611.24862",
   "found_via": "avatars",
   "status": "open",
-  "batch": "avatars-2026-11"
+  "batch": "avatars-2026-11b"
  },
  {
-  "name": "Zhou et al. 2026: Harassment Isn't Virtual When It Feels Real: Understanding Emotional Impact of Gendered Embodiment in VR (ISMAR 2026)",
-  "why": "Social-psych study with a talk in the ISMAR PS33 session video (so8W0zQYMoo, about 23:42), which this batch used for the digital-farewells paper. Abstract not retrievable (IEEE Xplore blocked).",
-  "link": "https://doi.org/10.1109/ismar70079.2026.00086",
-  "found_via": "seed",
+  "name": "Embodied Interaction Policy (EIP): full-duplex human-robot interaction (IDEA, Sichuan University and Astribot; arXiv 2611.27327, 2026-11-20)",
+  "why": "Couples a full-duplex audio model with a streaming motion model so a humanoid (Astribot S1) gestures, reacts to interruption and responds proactively; a robot rather than a virtual human, so it may belong to agents; project page has real-robot videos.",
+  "link": "https://youqiang-gui.github.io/EIP/",
+  "found_via": "avatars",
   "status": "open",
-  "batch": "behavioral-2026-11"
+  "batch": "avatars-2026-11b"
  },
  {
-  "name": "Vallasciani et al. 2026: Inside the VRdrobe: How AI Agent Embodiment and Plurality Shape Persuasion in Virtual Outfit Selection (ISMAR 2026)",
-  "why": "AI-agent persuasion in VR, with its talk in the ISMAR PS44 session video (https://www.youtube.com/watch?v=5IoupOTka8w, about 23:01). Add once the abstract is accessible.",
-  "link": "https://doi.org/10.1109/ismar70079.2026.00078",
-  "found_via": "seed",
+  "name": "SenseTime SekoTalk (launched 2025-08; technical post 2025-12-11)",
+  "why": "Real-time voice-driven digital human reported at 25 fps with 3.5 s first-frame latency on an eight-GPU server; not in the gallery, official video and current status not checked.",
+  "link": "https://www.sensetime.com/en/news/51170275/",
+  "found_via": "avatars",
   "status": "open",
-  "batch": "behavioral-2026-11"
+  "batch": "avatars-2026-11b"
  },
  {
   "name": "Wei, ... Chen 2026: Sensed but Not Told: Hidden Physiological Adaptation Shapes LLM Persuasion (arXiv 2611.09394)",
-  "why": "N=24: a chatbot fed covert heart-rate and pupil features was more persuasive before disclosure. Relevant to headset biosignals, but the study ran as a chatbot, not in an immersive situation.",
+  "why": "Rechecked 2026-11-24: still arXiv v1 (posted 2026-11-06), no venue, project page or video. N=24, 2 × 2 within-subjects: a chatbot given turn-level heart-rate and pupil features was rated 1.42 points more persuasive before disclosure; disclosure was confounded with session order. Relevant to headset biosignals, but the study ran as a chatbot, not in an immersive situation; add if it is published or repeated in a headset.",
   "link": "https://arxiv.org/abs/2611.09394",
   "found_via": "seed",
   "status": "open",
@@ -113,39 +145,111 @@
  },
  {
   "name": "Yue, ... Mu 2026: Human-GenAI single-session exposure-based intervention for academic anxiety, two RCTs (npj Digital Medicine)",
-  "why": "N=425 across two preregistered RCTs; d=0.25–0.35 against active control. Unclear from the abstract whether any generated situation or immersive exposure is involved; check the full text.",
+  "why": "Rechecked 2026-11-24: N=425 across two RCTs; d=0.25–0.35 against active control. The competing-interests statement describes a 'chatbot-guided GenAI-augmented exposure component' (patent pending); nature.com still serves only the unedited manuscript PDF and the full text is not in Europe PMC, so whether the exposure uses generated scenes could not be confirmed. Likely off-topic (chatbot, not immersive); decide once the typeset article is out.",
   "link": "https://doi.org/10.1038/s41746-026-03199-9",
   "found_via": "seed",
   "status": "open",
   "batch": "behavioral-2026-11"
  },
  {
-  "name": "Kobylinski et al. 2026: VRrec, a zero-coding open-source VR body-motion capture tool for behavioral research (Behavior Research Methods)",
-  "why": "Records head, hand and body tracking in the background of any off-the-shelf VR application; infrastructure for VR studies rather than a generated situation.",
-  "link": "https://doi.org/10.3758/s13428-026-03169-9",
+  "name": "Meng, Chen, Liu & Ding 2026: From Prefabricated Content to Situated Generation, a four-wave longitudinal study of AI-mediated museum surfaces and spaces (PACMHCI 10(8))",
+  "why": "23 Chinese science museum practitioners interviewed yearly 2023–2026 on generative AI in visitor-facing installations (provenance at the point of display, inference delay felt in public, multi-user intent). Qualitative and not XR-specific; add if a project page or talk video appears.",
+  "link": "https://doi.org/10.1145/3859339",
   "found_via": "seed",
   "status": "open",
-  "batch": "behavioral-2026-11"
+  "batch": "behavioral-2026-11b"
  },
  {
-  "name": "Berg, Fletcher, Robbins & Milton 2026: Immersive cinematic VR in behavioral neuroscience, the Immersive Behavioral Translation Framework (Frontiers in Psychiatry)",
-  "why": "Theory paper proposing controllability, ecological-validity bridging and clinical relatability as dimensions for VR experiments; published 2026-09-07, just before this window.",
-  "link": "https://doi.org/10.3389/fpsyt.2026.1893646",
+  "name": "Lee, Wang, Luo & Kim 2026: SpeakAR, mitigating speaking anxiety via holographic AR displays (PACMHCI 10(8))",
+  "why": "N = 18 within-subjects: occluding evaluative audience cues in head-worn AR lowered anxiety measures and raised observer-rated performance against baseline. Not generative; a good clinical/training AR work if a video is found.",
+  "link": "https://doi.org/10.1145/3859326",
   "found_via": "seed",
   "status": "open",
-  "batch": "behavioral-2026-11"
+  "batch": "behavioral-2026-11b"
  },
  {
-  "name": "Flathers, ... Torous 2026: Depictions of Depression in Sora 2 (JMIR)",
-  "why": "100 Sora 2 videos for 'Depression': the app showed a recovery arc in 78% vs 14% via the API. Relevant to generated stimuli for clinical uses; could fit genai-research or video.",
-  "link": "https://doi.org/10.2196/95682",
+  "name": "Han et al. 2026: Beyond Knowledge Transfer, non-human embodiment for environmental education (EcoShift VR, PACMHCI 10(8))",
+  "why": "N = 40, 2 × 2 between-subjects: embodying a pangolin or shark in VR vs a lecture video; after Holm correction only state empathy and curiosity favored VR. Scripted VR, no generative component.",
+  "link": "https://doi.org/10.1145/3859340",
   "found_via": "seed",
   "status": "open",
-  "batch": "behavioral-2026-11"
+  "batch": "behavioral-2026-11b"
+ },
+ {
+  "name": "CrowdForge: audience participation in AI-mediated MR performances (Hopkins, Ma, Trafton-Hancock, Do & Turchet, arXiv 2611.03389)",
+  "why": "Concert study in which the audience collectively controls generative music and a virtual environment during a live guitar and DJ set; observability drove perceived agency. Posted 2026-11-02; no project page or video found (YouTube search 2026-11-24).",
+  "link": "https://arxiv.org/abs/2611.03389",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "behavioral-2026-11b"
+ },
+ {
+  "name": "ControlAnything: generative UI and on-demand device integration for MR hand interaction by a coding agent (Ryskeldiev, arXiv 2611.08321)",
+  "why": "On Quest 3 the wearer selects an object and says what their hands should control; an agent writes and tests a connector and returns AR controls (9 of 10 requests ready, median 32.5 s). Single-author technical evaluation with the author as the only wearer; add after the planned user study or if a demo video appears.",
+  "link": "https://arxiv.org/abs/2611.08321",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "behavioral-2026-11b"
+ },
+ {
+  "name": "VocabulARy 2.0: a generative AR system for personalised 3D mnemonics (Trajkovska, Kljun, Weerasinghe & Čopič Pucihar, arXiv 2611.07798)",
+  "why": "Learners turn nearby objects into generated, textured 3D mnemonic anchors placed in AR. System description without an evaluation or video so far.",
+  "link": "https://arxiv.org/abs/2611.07798",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "behavioral-2026-11b"
+ },
+ {
+  "name": "Juřík et al. 2026: Immersive virtual simulation as an experimental tool for recording speech production for machine learning (Frontiers in Psychology)",
+  "why": "Perspective with five design principles for collecting speech-under-stress corpora in immersive VR (repeatable stressors, time-locked events, multimodal alignment, cross-site protocols, ethics). Method paper; borderline for theory.",
+  "link": "https://doi.org/10.3389/fpsyg.2026.1960258",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "behavioral-2026-11b"
+ },
+ {
+  "name": "Lee et al. 2026: Human or Not? Prior knowledge, recognition of virtual identity, and neural and subjective responses to a hyperrealistic virtual influencer (Cyberpsychology, Behavior, and Social Networking)",
+  "why": "Published 2026-11-14; found by title only (the abstract was not checked). Could fit avatars or social-psych if it concerns a generated virtual human.",
+  "link": "https://doi.org/10.1177/21522715261507780",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "behavioral-2026-11b"
+ },
+ {
+  "name": "Sarfraz, Karim & Kim 2025: Synthetic Realities, human ability to distinguish AI-generated videos from real footage (IASDR 2025, arXiv 2611.01990)",
+  "why": "87 participants judged 36 clips (Veo 3, LTX Video, Wan VACE): 60% correct overall; text-to-video clips were identified only 43% of the time, image-to-video 79%, and real nature footage was often called AI. Screen study; complements danqing-shi--gaze-realism-ai-video.",
+  "link": "https://arxiv.org/abs/2611.01990",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "behavioral-2026-11b"
+ },
+ {
+  "name": "Meta Horizon mobile app drops the Worlds feed and may be renamed 'Meta VR'; Worlds moving to Horizon Create (UploadVR, 2026-11-19)",
+  "why": "Third-party report from app builds: the Horizon Feed is removed for some users and strings refer to the 'Meta VR app' and to migrating mobile Worlds to Horizon Create (announced at Connect 2026, with Horizon Studio still in closed testing). Recheck for an official Meta post and a Horizon Create release; affects meta--horizon-studio-genai.",
+  "link": "https://www.uploadvr.com/meta-begins-removing-worlds-from-the-horizon-mobile-app-may-rebrand-it-as-meta-vr/",
+  "found_via": "meta",
+  "status": "open",
+  "batch": "behavioral-2026-11b"
+ },
+ {
+  "name": "I/ITSEC 2026 (starts 2026-11-30) and SIGGRAPH Asia 2026 XR / Emerging Technologies (Kuala Lumpur, 2026-12-01 to 12-04)",
+  "why": "Both fall just after this sweep: check I/ITSEC papers on generative scenario generation and virtual humans (USC ICT and others) and the SIGGRAPH Asia XR and Emerging Technologies programs for generative MR demos with videos.",
+  "link": "https://asia.siggraph.org/2026/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "behavioral-2026-11b"
+ },
+ {
+  "name": "CrimConsortium video: 'We Simulated Harassment in VR: Here's What Actually Helps'",
+  "why": "YouTube video (id _ZfDYL-Urp8) from the CrimConsortium channel found while searching; the underlying study was not identified. Likely a criminology VR bystander or harassment study worth adding with this video.",
+  "link": "https://www.youtube.com/watch?v=_ZfDYL-Urp8",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "behavioral-2026-11b"
  },
  {
   "name": "ByteDance real-time 3D / spatial world model (Bloomberg report 2026-09-07)",
-  "why": "Reported real-time spatial video / world model built on Seedance, aimed at PICO headsets (~50 ms, ~20 fps targets per press); still no official ByteDance or Seed announcement, model page or paper as of 2026-10-26 (Seed blog and publication list checked). Add when official.",
+  "why": "Rechecked 2026-11-24: still press reports only (Bloomberg, 2026-09-07: a real-time spatial video / world model built on Seedance, aimed at PICO headsets, ~50 ms and ~20 fps targets); no official ByteDance or Seed announcement, model page or paper found. Add when official.",
   "link": "https://thenextweb.com/news/bytedance-spatial-video-world-model-zhang-yiming",
   "found_via": "bytedance-seed",
   "status": "open",
@@ -153,7 +257,7 @@
  },
  {
   "name": "PICO Space Pro (Project Swan) headset",
-  "why": "Micro-OLED 4,000 PPI MR headset with a custom perception co-processor; Beijing launch event of 2026-09-02 cancelled and release moved to Q4 2026 (PICO statement relayed by Road to VR, 2026-08-25); unreleased, no official product page found. Add on launch as an infra/devices work.",
+  "why": "Rechecked 2026-11-24: still unreleased. Micro-OLED 4,000 PPI MR headset with a custom perception co-processor; the 2026-09-02 Beijing launch event was cancelled and release moved to Q4 2026 (PICO statement relayed by Road to VR, 2026-08-25). A Chinese XR outlet reported a 2026-12-02 launch on 2026-11-09, not confirmed by PICO. Add on launch as an infra/devices work.",
   "link": "https://roadtovr.com/pico-vision-pro-competitor-delayed-cancelled-event/",
   "found_via": "pico",
   "status": "open",
@@ -161,7 +265,7 @@
  },
  {
   "name": "Seedance 2.5 tech report",
-  "why": "No technical report for Seedance 2.5 as of 2026-10-26 (2.0 had arXiv 2604.14148); add paper to bytedance-seed--seedance-2-5 when it appears.",
+  "why": "Rechecked 2026-11-24: still no technical report for Seedance 2.5 (arXiv search lists none; 2.0 had arXiv 2604.14148); add paper to bytedance-seed--seedance-2-5 when it appears.",
   "link": "https://seed.bytedance.com/en/seedance2_5",
   "found_via": "bytedance-seed",
   "status": "open",
@@ -184,32 +288,8 @@
   "batch": "china-worlds-2026-10"
  },
  {
-  "name": "Beyond Conversations: Spatially-Anchored Previews for Intent Disambiguation in LLM-Assisted Geometry Editing in VR (Chen et al., 2026)",
-  "why": "Companion within-subjects study (N = 24) by the authors of junlong-chen--confabulation-taxonomy: clarification questions plus spatial previews cut conversation rounds. Under review; add if it is published.",
-  "link": "https://arxiv.org/abs/2607.23201",
-  "found_via": "junlong-chen",
-  "status": "open",
-  "batch": "genxr-2026-10b"
- },
- {
-  "name": "Hy-Nomas: Towards Free-form Interactive World Generation (Tencent Hunyuan, arXiv 2610.36729)",
-  "why": "8B video world model with free-form text instructions and camera control across turns; top Hugging Face paper of 2026-10-28 (112 upvotes), GitHub ~580 stars. For the world-models batch.",
-  "link": "https://arxiv.org/abs/2610.36729",
-  "found_via": "tencent-hunyuan",
-  "status": "open",
-  "batch": "spatial-2026-11"
- },
- {
-  "name": "Wizard: Manipulate Any World in Real Time via Agentic Control (Tencent, arXiv 2610.40339)",
-  "why": "Agentic game world model with real-time character control that generalises zero-shot; project page with videos. For the world-models batch.",
-  "link": "https://wyzardwu.github.io/wizard",
-  "found_via": "tencent-hunyuan",
-  "status": "open",
-  "batch": "spatial-2026-11"
- },
- {
   "name": "Frontier3DBench: Benchmarking Coding Agents for 3D Creation (arXiv 2611.09017)",
-  "why": "145 tasks over objects, scenes and interactive open worlds, 11 agent-harness configurations; too new to judge uptake. Candidate for infra/benchmarks.",
+  "why": "Rechecked 2026-11-24: still a single arXiv version (2026-11-06) with no public repository found. Several coding-agent game-building benchmarks appeared in the same weeks (3D GameDev Arena arXiv 2611.24073, GameAnything-Bench arXiv 2611.29238, OCTAVE arXiv 2611.17681, Movie2Game-Bench arXiv 2611.24669); add whichever becomes the reference. Candidate for infra/benchmarks.",
   "link": "https://arxiv.org/abs/2611.09017",
   "found_via": "seed",
   "status": "open",
@@ -217,7 +297,7 @@
  },
  {
   "name": "Holo4D: Holistic 4D Reconstruction as Geometric Control for Video Diffusion (Oxford, NeurIPS 2026)",
-  "why": "Video reshooting from new camera paths guided by a feed-forward 4D trajectory scaffold; project page with videos. Candidate for spatial-4d/dynamic.",
+  "why": "Rechecked 2026-11-24: video reshooting from new camera paths guided by a feed-forward 4D trajectory scaffold; project page with videos, code repo at about 48 stars with no commits since 2026-10-28. Candidate for spatial-4d/dynamic after its NeurIPS 2026 presentation (December).",
   "link": "https://nirvanalan.github.io/projects/holo4d/",
   "found_via": "seed",
   "status": "open",
@@ -225,17 +305,9 @@
  },
  {
   "name": "StereoSplat: Metric-Scale Novel View Synthesis via Stereo-Grounded Gaussian Splatting (Meta, NeurIPS 2026)",
-  "why": "Feed-forward metric-scale 3DGS from calibrated stereo pairs, weights on Hugging Face (CC BY-NC, 2026-11-03). Relevant to headset passthrough capture; low uptake so far.",
+  "why": "Rechecked 2026-11-24: feed-forward metric-scale 3DGS from calibrated stereo video, weights on Hugging Face (CC BY-NC, 2026-11-03) and an author video on YouTube (D8KvC6o-aZI). Relevant to headset passthrough capture, but uptake is still low (about 15 GitHub stars, 1 Hugging Face like); revisit after NeurIPS 2026.",
   "link": "https://vladimiryugay.github.io/stereosplat/",
   "found_via": "meta",
-  "status": "open",
-  "batch": "spatial-2026-11"
- },
- {
-  "name": "Parallel Domain PD Forma (4D reconstruction for simulation, 2026-11-04)",
-  "why": "Turns raw driving, drone and indoor capture logs into replayable 4D simulation environments on its 4D Geometric Foundation Model; no representation, pricing or availability published.",
-  "link": "https://radiancefields.com/parallel-domain-launches-pd-forma-for-4d-reconstruction",
-  "found_via": "seed",
   "status": "open",
   "batch": "spatial-2026-11"
  },
@@ -249,55 +321,175 @@
  },
  {
   "name": "Roblox Scene Generator",
-  "why": "Previewed at RDC 2026 as a one-prompt full 3D scene model 'later in 2026'; not released as of 2026-11-13.",
+  "why": "Rechecked 2026-11-24: previewed at RDC 2026 as a one-prompt full 3D scene model 'later in 2026'; still not released. Roblox's 2026-11-13 newsroom post on AI creation and the DevForum announcements up to 2026-11-23 do not mention it.",
   "link": "https://about.roblox.com/newsroom/2026/07/build-without-limits-on-roblox",
   "found_via": "roblox",
   "status": "open",
   "batch": "spatial-2026-11"
  },
  {
+  "name": "Roblox Prompt to Animation and Motion Rebuilder (Studio beta, 2026-11-05)",
+  "why": "Text-to-motion inside Roblox Studio Assistant and the Studio MCP server: R15 clips up to 10 s from a prompt in about 20–30 s, plus AI conversion of R6 clips to R15. Official DevForum post has screenshots only; add as assets/motion when Roblox publishes a video.",
+  "link": "https://devforum.roblox.com/t/4977709",
+  "found_via": "roblox",
+  "status": "open",
+  "batch": "spatial-2026-11b"
+ },
+ {
+  "name": "VibePrevisBench: Evaluating Agentic Coding for 4D Scene Generation in Blender (arXiv 2611.15789)",
+  "why": "242 tasks in which coding agents build multi-shot 4D Blender scenes as graybox proxy videos for controllable video models; 88 upvotes on Hugging Face papers (2026-11-16), promo video on the project page, but only about 26 GitHub stars. Candidate for worlds-3d/layout or infra benchmarks together with Frontier3DBench once either is used by others.",
+  "link": "https://vibeprevisbench.github.io/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "spatial-2026-11b"
+ },
+ {
+  "name": "Direct3D-V3: Latent-Free Diffusion Transformers in the Native Voxel Domain (DreamTech, arXiv 2611.26511)",
+  "why": "Image-to-3D without a VAE, diffusing raw SDF voxel grids; MIT code released 2026-11-18 (about 85 stars), no video on the project page yet. Candidate for assets/objects.",
+  "link": "https://dreamtechai.github.io/Direct3D-V3/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "spatial-2026-11b"
+ },
+ {
+  "name": "Plan4D: Generative Plannable 4D Worlds (AMAP, arXiv 2611.26516)",
+  "why": "Predicts future video together with depth, cameras, point clouds and scene flow from text-specified actions by stitching Depth Anything 3 to LongCat-Video; project page with video, code repo has about 10 stars. For the world-models batch.",
+  "link": "https://fogradio.github.io/plan4d-project/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "spatial-2026-11b"
+ },
+ {
+  "name": "4D Gaussian splat playback in mainstream tools (3ds Max 2027.3, SuperSplat 3.9, Splattic 4.0; 2026-11)",
+  "why": "In one week Autodesk 3ds Max 2027.3 added a splat viewport shader, 4DGS file sequences and PLY export, SuperSplat 3.9.0 (2026-11-17) loads GSAF 4D files as timeline sequences, and Splattic 4.0 added 4D editing in the browser. Candidate infra/engines work for 3ds Max (official Autodesk video exists for 2027.2) and evidence for trend-4d-media.",
+  "link": "https://radiancefields.com/3ds-max-2027-3-adds-splat-viewport-display-and-4dgs",
+  "found_via": "playcanvas",
+  "status": "open",
+  "batch": "spatial-2026-11b"
+ },
+ {
+  "name": "Tesla Reality View (FSD v15, 2026-11)",
+  "why": "Tesla's FSD v15 release replaces the dashboard visualisation with a lifelike 3D reconstruction of the surroundings; only the X post, release notes and press coverage were found, no technical description. Check for an official explanation before adding (spatial-4d or world-models).",
+  "link": "https://x.com/Tesla/status/2124222447855743019",
+  "found_via": "tesla",
+  "status": "open",
+  "batch": "spatial-2026-11b"
+ },
+ {
+  "name": "CARLA 1.0 (driving simulator with NuRec reconstructions, 2026-11)",
+  "why": "Reported in the Radiance Fields digest of 2026-11-23: the open-source driving simulator's 1.0 release adds agentic scenario tooling and driving inside NVIDIA NuRec Gaussian reconstructions; official video on YouTube, release notes not yet checked. For the infra or world-models batch.",
+  "link": "https://www.youtube.com/watch?v=U3SVjC6xJb8",
+  "found_via": "nvidia",
+  "status": "open",
+  "batch": "spatial-2026-11b"
+ },
+ {
+  "name": "Palatial (reconstructed environments for robot simulation, launched 2026-11)",
+  "why": "Start-up that rebuilds whole real environments as simulation-ready scenes for robot training; only launch posts on X and LinkedIn found so far, no product page details.",
+  "link": "https://x.com/PalatialSim/status/2123147181679095949",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "spatial-2026-11b"
+ },
+ {
+  "name": "Prime 360 and Alibaba real-time 360° replays in NBA broadcasts (2026-10/11)",
+  "why": "Free-viewpoint volumetric replays shown in live NBA games on Prime Video and at Brooklyn Nets home games (Alibaba Cloud); official Alibaba video exists, but the capture and rendering method is not documented. Candidate for spatial-4d/volumetric if a technical source appears.",
+  "link": "https://www.youtube.com/watch?v=lYmTDkXo1FY",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "spatial-2026-11b"
+ },
+ {
   "name": "Alibaba next-generation video model (announced for November 2026)",
-  "why": "Alibaba said at the Apsara Conference (2026-09-22) that a longer, more controllable, story-level video model would ship in November; not on Model Studio or the Wan Hugging Face page as of 2026-11-13. Add when released.",
+  "why": "Rechecked 2026-11-24: Alibaba said at the Apsara Conference (2026-09-22) that a longer, more controllable, story-level video model would ship in November; the Model Studio release list (last updated 2026-11-23) shows no new Wan or HappyHorse video model and the Wan-AI Hugging Face page has nothing new. Add when released.",
   "link": "https://finance.sina.com.cn/roll/2026-09-22/doc-inissitf7078050.shtml",
   "found_via": "alibaba-tongyi",
   "status": "open",
   "batch": "video-2026-11"
  },
  {
-  "name": "Open-H3-Regenerate-2K (NVIDIA Sana / Sol-Engine team, 2026-10-26)",
-  "why": "Open three-step MiniMax-H3 refiner that regenerates a 768p H3 draft at 2560×1440 (about 22 s per 5 s clip on one B200), released as an open replacement for MiniMax's closed H3-Regenerate-2K API; over 900k downloads. A refiner rather than a generator: candidate status note for nvidia--streamrender-h3 or minimax--h3.",
-  "link": "https://nvlabs.github.io/Sana/Open-H3-Regenerate-2K/",
-  "found_via": "nvidia",
-  "status": "open",
-  "batch": "video-2026-11"
- },
- {
-  "name": "Few-Step Streaming Video Generation via Condition Shifting (APEX, Tsinghua / Shengshu, arXiv 2611.14033)",
-  "why": "Removes the separate fake-score network from DMD-style streaming distillation, evaluated on 180 s Vidu S2-Avatar videos; a training refinement for shengshu--vidu-s2 rather than a new system.",
-  "link": "https://arxiv.org/abs/2611.14033",
-  "found_via": "shengshu",
-  "status": "open",
-  "batch": "video-2026-11"
- },
- {
-  "name": "WorldCast: World-Consistent Character Video Generation with Large-Angle Camera Control (arXiv 2610.33135)",
-  "why": "Character video under large orbit and dolly camera moves via a back-projected point cloud, with the CLACT dataset; 69 GitHub stars, no lab of note yet.",
-  "link": "https://pixctrol.github.io/WorldCast/",
+  "name": "MovieRoll: A Systematic Framework for Rolling Out Long-Form Videos (Ge, ... Li Yuan, arXiv 2611.21339, 2026-11-16)",
+  "why": "Streaming long-video framework (window-wise teacher forcing, hierarchical KV-cache compression, long-rollout distillation) evaluated to 60 s; the Hugging Face repo yunyangge/MovieRoll is gated and no project page with video was found as of 2026-11-24. Add when weights and demos are public.",
+  "link": "https://arxiv.org/abs/2611.21339",
   "found_via": "seed",
   "status": "open",
-  "batch": "video-2026-11"
+  "batch": "video-2026-11b"
  },
  {
-  "name": "OmniShowcase (KAIST, arXiv 2610.35684)",
-  "why": "Subject-consistent video from multi-view reference images with explicit 3D structure along arbitrary camera paths; a candidate for video/control if it gains traction.",
-  "link": "https://justin4ai.github.io/OmniShowcase/",
+  "name": "Reference Forcing: Long Video Generation with Region-Guided Drift Correction (arXiv 2611.21559, 2026-11-16)",
+  "why": "Keeps subject and background stable in long autoregressive video by distilling region-to-region attention to the initial frames; project page exists, traction not yet clear.",
+  "link": "https://zhaosheng-thu.github.io/reference-force/",
   "found_via": "seed",
   "status": "open",
-  "batch": "video-2026-11"
+  "batch": "video-2026-11b"
+ },
+ {
+  "name": "Code World Model 2.0 / Invoker-Render (Ant Group inclusionAI, arXiv 2611.22925, 2026-11-17)",
+  "why": "Renders coarse-to-fine 3D proxies into video with a bidirectional creation model and a causal four-step streaming model; weights at inclusionAI/invoker-render-1.0 (about 58k downloads by 2026-11-24). Belongs to world-models (proxy-conditioned rendering); not added here.",
+  "link": "https://www.inclusion-ai.org/CodeWorldModel/",
+  "found_via": "ant-group",
+  "status": "open",
+  "batch": "video-2026-11b"
+ },
+ {
+  "name": "Autoregressive View Model (Meta, arXiv 2611.23417, 2026-11-17)",
+  "why": "Generates a scene as a stream of views along a requested camera path without an explicit 3D representation, trained on about 8M scenes and clips; belongs to worlds-3d / world-models rather than video.",
+  "link": "https://autoregressive-view-model.github.io/",
+  "found_via": "meta",
+  "status": "open",
+  "batch": "video-2026-11b"
+ },
+ {
+  "name": "Streaming-AAA: Streaming AAA Game Video Generation (arXiv 2611.26040, 2026-11-19)",
+  "why": "Reports 1080p gameplay video at 43 fps with 198 ms end-to-end interaction latency; no project page or code found as of 2026-11-24. Belongs to world-models (games).",
+  "link": "https://arxiv.org/abs/2611.26040",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "video-2026-11b"
+ },
+ {
+  "name": "FLUX 3 Action (Black Forest Labs, 2026-09-23)",
+  "why": "Open-weight action mode of FLUX 3 (flux-3-action-base, -droid and -so101 on Hugging Face since 2026-09-22), a video-action model for robots; missing from the gallery, belongs to world-models (physical AI).",
+  "link": "https://bfl.ai/blog/flux-3-action",
+  "found_via": "black-forest-labs",
+  "status": "open",
+  "batch": "video-2026-11b"
+ },
+ {
+  "name": "FLUX 3 Max (fal Research with Black Forest Labs, October 2026)",
+  "why": "Faster post-trained FLUX 3 Video variant served on fal; BFL's model page claims a 10-second video in 12 seconds. The release date (2026-10-19) comes from secondary trackers only; mentioned in keywords of black-forest-labs--flux-3-video, verify on fal before adding a note.",
+  "link": "https://bfl.ai/models/flux-3-video",
+  "found_via": "black-forest-labs",
+  "status": "open",
+  "batch": "video-2026-11b"
+ },
+ {
+  "name": "Meta Muse Video (previewed 2026-07)",
+  "why": "Video model from Meta Superintelligence Labs previewed with Muse Image; secondary sources only, no official page, endpoint or date found as of 2026-11-24. Add when Meta publishes it.",
+  "link": "https://about.fb.com/news/",
+  "found_via": "meta",
+  "status": "open",
+  "batch": "video-2026-11b"
+ },
+ {
+  "name": "Measured from the feed: the unsustainable growth of AI video generation (Coignion et al., arXiv 2611.17938, 2026-11-13)",
+  "why": "Measures the yearly output of two commercial video platforms and projects that emissions rise nearly seventy-five-fold by 2030 under continued growth; a candidate paper for the cost trend, under journal review.",
+  "link": "https://arxiv.org/abs/2611.17938",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "video-2026-11b"
+ },
+ {
+  "name": "PanoEvo: Evolve in Panorama, Render in View (arXiv 2611.22733, 2026-11-17)",
+  "why": "Evolves a world state in the latent space of a panoramic video diffusion model so that unobserved directions keep changing; relevant to video/immersive and world-models, no project page checked.",
+  "link": "https://arxiv.org/abs/2611.22733",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "video-2026-11b"
  },
  {
   "name": "ByteDance real-time 3D world model (reported 2026-09-08)",
-  "why": "Same report as the Bloomberg lead; no official ByteDance source as of 2026-11-13.",
+  "why": "Rechecked 2026-11-24: same report as the Bloomberg lead; still no official ByteDance source.",
   "link": "https://tech-insider.org/bytedance-real-time-3d-world-model-meta-google-2026/",
   "found_via": "bytedance-seed",
   "status": "open",
@@ -305,7 +497,7 @@
  },
  {
   "name": "XGEN Dual Exam: Controlled Evaluation of Multimodal Agents and World Models (XGEN Labs blog, by 2026-09-24)",
-  "why": "Rechecked 2026-11-13: blog page unchanged, still no paper, dataset or code. Add if the benchmark is released.",
+  "why": "Rechecked 2026-11-24: blog page unchanged; it links no paper, dataset or code. Add if the benchmark is released.",
   "link": "https://xgenlabs.ai/research/dual-exam/",
   "found_via": "xgen-labs",
   "status": "open",
@@ -313,7 +505,7 @@
  },
  {
   "name": "XGEN-JING causal (autoregressive) model",
-  "why": "Still 'coming soon' on Hugging Face (README last updated 2026-10-29) and GitHub (last push 2026-10-15) as of 2026-11-13.",
+  "why": "Rechecked 2026-11-24: no change; the Hugging Face repository was last modified 2026-10-29 and no causal checkpoint has been published.",
   "link": "https://huggingface.co/XGENlabs/XGEN-JING",
   "found_via": "xgen-labs",
   "status": "open",
@@ -321,7 +513,7 @@
  },
  {
   "name": "XGEN Labs consumer product (beta planned November 2026; repo 'knoknok-demo')",
-  "why": "As of 2026-11-13 no public beta or product page; the pricing page is unchanged (effective 2026-10-15, 'beta testing planned for November 2026'); the 'Knoknok interactive prototype' repo (tressitian/knoknok-demo) was last pushed 2026-10-31. Check again in December 2026.",
+  "why": "Rechecked 2026-11-24: no public beta or product page; the pricing page is unchanged (effective 2026-10-15, 'initial beta testing is planned for November 2026; this is a target, not a guarantee'); the tressitian/knoknok-demo repo was last pushed 2026-10-31. Check again in December 2026.",
   "link": "https://xgenlabs.ai/legal/pricing.html",
   "found_via": "xgen-labs",
   "status": "open",
@@ -329,50 +521,82 @@
  },
  {
   "name": "XGEN SHEN (agent component teased with DAO and JING)",
-  "why": "No release or description as of 2026-11-13.",
+  "why": "Rechecked 2026-11-24: no release or description.",
   "link": "https://xgenlabs.ai/research/generative-world-simulation",
   "found_via": "xgen-labs",
   "status": "open",
   "batch": "world-models-2026-11"
  },
  {
-  "name": "Huawei Cloud CloudRobo-WM1.2 embodied world model (launch scheduled 2026-11-16)",
-  "why": "Announced as Huawei Cloud's first Ascend-native embodied world model; online launch on 2026-11-16, nothing released yet.",
-  "link": "https://news.17173.com/content/11122026/193544787.shtml",
-  "found_via": "seed",
-  "status": "open",
-  "batch": "world-models-2026-11"
- },
- {
   "name": "Baidu Apollo World (disclosed 2026-11-03)",
-  "why": "Omni-modal driving world model that simulates traffic participants as agents, used to validate Apollo Go; only Chinese media coverage, no official page, paper or video yet.",
+  "why": "Rechecked 2026-11-24: still only press coverage of the Baidu AI Day Apollo session in Shenzhen on 2026-11-03 (Xinhua, CnEVPost): traffic participants modelled as agents, closed-loop simulation of whole ride-hailing trips, used to test and validate Apollo Go. No official page, paper or video found.",
   "link": "https://www.leiphone.com/category/industrynews/NVxn28w1vAG2qbFy.html",
   "found_via": "baidu",
   "status": "open",
   "batch": "world-models-2026-11"
  },
  {
-  "name": "WorldProbe: When Video World Models Fall Apart under Long-Horizon Spatial Exploration (arXiv 2610.39721)",
-  "why": "Diagnostic benchmark in which a goal-driven agent steers the camera online; 164 cases, 10 state-of-the-art models, 1,600+ rollouts. Add if adopted by model releases.",
-  "link": "https://arxiv.org/abs/2610.39721",
+  "name": "NIO World Model NWM 3.0 (launch announced for NIO IN 2026 on 2026-11-25)",
+  "why": "Driving world model due the day after this sweep; seen only in a news flash, not yet on an official NIO page. Check for an official post and video, and whether it generates driving scenes for simulation or is only an on-vehicle planner.",
+  "link": "https://www.kucoin.com/news/flash/nio-to-launch-nwm-3-0-world-model-at-nio-in-2026-on-november-25",
   "found_via": "seed",
   "status": "open",
-  "batch": "world-models-2026-11"
+  "batch": "world-models-2026-11b"
  },
  {
-  "name": "PlayGen2: Learning Real-Time Playable Worlds with Explicit 3D State (arXiv 2611.07867)",
-  "why": "Real-time world model that keeps an occupancy grid and identity-indexed 3D entity states separate from neural rendering (code released); academic paper without venue, overlaps skywork--matrix-game-4 and the programmable-world entries.",
-  "link": "https://github.com/MajorDavidZhang/PlayGen-2",
-  "found_via": "tencent",
+  "name": "LynnReal-Hand: Unlocking World Interaction with Hand Control (arXiv 2611.21479)",
+  "why": "Hand-controlled real-time video world model: tracked hand motion drives object interaction; the authors report 540p streaming at 18 fps with 741 ms latency on one H200 and promise datasets, weights and code (GitHub repository at 113 stars on 2026-11-24). Add once weights and a demo video are out; relevant for XR hand input.",
+  "link": "https://github.com/LynnReal-AI/LynnReal",
+  "found_via": "seed",
   "status": "open",
-  "batch": "world-models-2026-11"
+  "batch": "world-models-2026-11b"
  },
  {
-  "name": "BirdDreams (NVIDIA, arXiv 2611.14815)",
-  "why": "Autoregressive driving world model that generates perspective video together with a bird's-eye-view layout video, so surrounding traffic reacts without given trajectories; project page with videos. Candidate for world-models/simulation.",
-  "link": "https://research.nvidia.com/labs/sil/projects/birddreams/",
-  "found_via": "nvidia",
+  "name": "Streaming-AAA: Streaming AAA Game Video Generation at High Resolution, High Frame Rate, and Low Latency (arXiv 2611.26040)",
+  "why": "Controllable game video generation that the authors report at 1080p, 43 fps and 198 ms end-to-end latency; arXiv paper of 2026-11-19; no released model or demo found yet. Add if a demo or weights appear.",
+  "link": "https://arxiv.org/abs/2611.26040",
+  "found_via": "seed",
   "status": "open",
-  "batch": "world-models-2026-11"
+  "batch": "world-models-2026-11b"
+ },
+ {
+  "name": "GameWM: Toward Next-Generation Video Games with Interaction-Centric World Models (arXiv 2611.19247) and ContextRenderer (arXiv 2611.25838)",
+  "why": "Two papers from one group on the engine-plus-video-model split: the engine keeps rules, state and camera, and the video model generates appearance and the detail of interactions; project page and a small repository (6 stars on 2026-11-24). Overlaps seedleap--zing-1-0 and ant-group--code-world-model-2; add if it gains uptake or a playable demo.",
+  "link": "https://game-world-model.github.io/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "world-models-2026-11b"
+ },
+ {
+  "name": "WorldDraft: If Code Builds the World, Can Video Models Just Render It? (arXiv 2611.16217)",
+  "why": "Benchmark for video models used as renderers of code-built worlds: 432 paired cases over 48 executable 4D world families, 12 models; it reports that keeping the prescribed motion and realising the requested appearance pull against each other, with up to 64% source leakage. Candidate for infra/benchmarks if renderer releases start reporting on it; Eidetic Code World Model (arXiv 2611.28878) adds a related appearance-retention benchmark.",
+  "link": "https://github.com/KevinHuge/WorldDraft",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "world-models-2026-11b"
+ },
+ {
+  "name": "The Flip Test: Video World Models Fail to Learn the World State (arXiv 2611.19822)",
+  "why": "Counterfactual diagnostic: 1,680 initial frames from 10 simulated and 15 real-world tasks in which a small change to the scene flips the true future; the best of 11 video world models averages 18.3% pair accuracy, below the 25% of random guessing. Strong candidate for infra/benchmarks once a project page or data release is found.",
+  "link": "https://arxiv.org/abs/2611.19822",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "world-models-2026-11b"
+ },
+ {
+  "name": "DreamFAR: Real-Time and Long-Horizon Interaction with Diverse Objects (arXiv 2611.22001)",
+  "why": "Robot manipulation world model trained from scratch on teleoperation data without internet-video pretraining; the authors report 10 fps on a commercial GPU and use it for policy evaluation (repository amazon-far/dreamfar). A simulator-side robot world model like 1x-technologies' entry; add if videos and weights are released and it is used beyond the authors.",
+  "link": "https://github.com/amazon-far/dreamfar",
+  "found_via": "amazon",
+  "status": "open",
+  "batch": "world-models-2026-11b"
+ },
+ {
+  "name": "PsyWorld: Profile-Conditioned World Modeling for Human Behavior Prediction (arXiv 2611.24999)",
+  "why": "Predicts a person's behaviour in a simulator from a psychometric profile through a learned state-transition model, tested on unseen participants (240 train, 48 test). For the agents and behavioral fields if a project page or code appears.",
+  "link": "https://arxiv.org/abs/2611.24999",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "world-models-2026-11b"
  }
 ]

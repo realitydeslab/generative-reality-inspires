@@ -1,0 +1,392 @@
+{
+ "batch": "audio-2026-11b",
+ "creators": [
+  {
+   "id": "higurashi",
+   "name": "higurashi",
+   "name_zh": "",
+   "kind": "company",
+   "role": "Speech foundation model company",
+   "based": "Tokyo, Japan",
+   "bio": "higurashi (registered as DubGuild Inc., established in October 2024, with a name change to higurashi Inc. in progress) is a Tokyo company that researches and develops speech foundation models; it released the open full-duplex model Haru-4B in November 2026.",
+   "why": "Haru-4B is an open, multilingual full-duplex base model trained on real conversations that a lab can fine-tune and run on a laptop.",
+   "disciplines": [
+    "speech",
+    "ml"
+   ],
+   "links": {
+    "site": "https://www.higurashi.ai/",
+    "github": "https://github.com/higurashi-ai",
+    "huggingface": "https://huggingface.co/higurashi-ai"
+   },
+   "role_zh": "语音基础模型公司",
+   "bio_zh": "higurashi（注册名为 DubGuild Inc.，成立于 2024 年 10 月，正在更名为 higurashi Inc.）是一家位于东京的公司，研发语音基础模型；2026 年 11 月发布了开源全双工模型 Haru-4B。",
+   "why_zh": "Haru-4B 是一个开源、多语言、用真实对话训练的全双工基础模型，实验室可以微调它，并在笔记本电脑上运行。",
+   "based_zh": "日本东京",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "adventists-ai",
+   "name": "Adventists AI",
+   "name_zh": "",
+   "kind": "company",
+   "role": "Voice agent company (Sophon-Realtime, DuplexJev)",
+   "based": "Melbourne, Australia; Shenzhen and Shanghai, China",
+   "bio": "Adventists AI builds voice-agent software and models for AI companion devices and apps, with offices in Melbourne, Shenzhen and Shanghai. In autumn 2026 it open-sourced the DuplexJev speech-decision models and the Sophon-Realtime full-duplex voice model family under Apache 2.0.",
+   "why": "Sophon-Realtime gives labs an open, self-hostable full-duplex voice model with an OpenAI Realtime-compatible interface.",
+   "disciplines": [
+    "speech",
+    "ml"
+   ],
+   "links": {
+    "site": "https://www.adventists.ai/",
+    "github": "https://github.com/adventists-ai",
+    "huggingface": "https://huggingface.co/adventists-ai"
+   },
+   "role_zh": "语音智能体公司（Sophon-Realtime、DuplexJev）",
+   "bio_zh": "Adventists AI 为 AI 陪伴设备和应用开发语音智能体软件与模型，在墨尔本、深圳和上海设有办公室。2026 年秋，它以 Apache 2.0 许可开源了语音决策模型 DuplexJev 和全双工语音模型系列 Sophon-Realtime。",
+   "why_zh": "Sophon-Realtime 让实验室拥有一个可自行部署的开源全双工语音模型，接口与 OpenAI Realtime 兼容。",
+   "based_zh": "澳大利亚墨尔本；中国深圳、上海",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "zyphra",
+   "name": "Zyphra",
+   "name_zh": "",
+   "kind": "company",
+   "role": "AI company (ZONOS speech models, Zyphra Cloud)",
+   "based": "San Francisco, USA",
+   "bio": "Zyphra is a California AI company that publishes open models and runs the Zyphra Cloud inference service; its ZONOS text-to-speech line reached ZONOS2 (an 8B mixture-of-experts model) and, in November 2026, the 100M-active-parameter ZONOS3-Mini.",
+   "why": "ZONOS3-Mini puts controllable, cloned character voices on phones, laptops and browser tabs under an Apache 2.0 license.",
+   "disciplines": [
+    "speech",
+    "ml"
+   ],
+   "links": {
+    "site": "https://www.zyphra.com/",
+    "x": "https://x.com/ZyphraAI",
+    "github": "https://github.com/Zyphra",
+    "huggingface": "https://huggingface.co/Zyphra"
+   },
+   "role_zh": "人工智能公司（ZONOS 语音模型、Zyphra Cloud）",
+   "bio_zh": "Zyphra 是一家加州人工智能公司，发布开源模型并运营推理服务 Zyphra Cloud；它的 ZONOS 语音合成系列先有 ZONOS2（80 亿参数的混合专家模型），2026 年 11 月又推出活跃参数仅 1 亿的 ZONOS3-Mini。",
+   "why_zh": "ZONOS3-Mini 以 Apache 2.0 许可，把可控、可克隆的角色声音放到了手机、笔记本电脑和浏览器标签页里。",
+   "based_zh": "美国旧金山",
+   "connected_to": [],
+   "discovered_via": "seed"
+  }
+ ],
+ "works": [
+  {
+   "id": "higurashi--haru-4b",
+   "creator_ids": [
+    "higurashi"
+   ],
+   "title": "Haru-4B",
+   "year": 2026,
+   "date": "2026-11-13",
+   "field": "audio",
+   "sub": "duplex-speech",
+   "also": [
+    "agents"
+   ],
+   "modalities": [
+    "speech",
+    "dialogue"
+   ],
+   "inputs": [
+    "speech",
+    "text"
+   ],
+   "timing": "full-duplex",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "responsiveness",
+    "behavioral-plausibility",
+    "control"
+   ],
+   "kind": "model",
+   "description": "An open (Apache 2.0) full-duplex spoken dialogue base model from the Tokyo company higurashi: it listens and speaks at the same time in nine main languages, with backchannels and overlapping speech, and takes its character from a text card and its voice from a 3-second-to-3-minute reference clip. The repository includes a web demo, a native macOS app and a vLLM-Omni plugin; higurashi releases it as a pretrained base for research and says the 4B backbone limits the quality of its answers.",
+   "description_zh": "东京公司 higurashi 发布的开源（Apache 2.0）全双工语音对话基础模型：它在九种主要语言中边听边说，会发出回应信号，也会与对方话语重叠；角色由一张文字卡片设定，声音由一段 3 秒到 3 分钟的参考音频设定。代码库附带网页演示、原生 macOS 应用和 vLLM-Omni 插件；higurashi 把它定位为供研究使用的预训练基础模型，并说明 40 亿参数的骨干限制了回答质量。",
+   "idea_en": "Conversational timing can be learned from 13 million hours of separated real conversations rather than scripted or synthetic turns, and the result runs on a laptop where a lab can pin and fine-tune it.",
+   "idea_zh": "对话的节奏可以从 1300 万小时经过分离的真实对话中学到，而不必依靠脚本或合成的轮次；成果能在笔记本电脑上运行，实验室可以固定版本并微调。",
+   "method": "A Qwen3.5-4B language model receives the user's audio latent, its own previous audio latent and its previous text token summed into one position every 133 ms (7.5 Hz), and an MLP head with one-step MeanFlow sampling emits the next 64-dimensional continuous audio latent; pretraining used over 40 million hours of speech, including 13 million hours of mono conversations split into two channels by the team's FastDialogueSidon model.",
+   "method_zh": "Qwen3.5-4B 语言模型每 133 毫秒（7.5 Hz）接收一个位置的输入，由用户音频潜变量、模型上一帧音频潜变量和上一个文本词元相加而成；一个 MLP 头用单步 MeanFlow 采样输出下一个 64 维连续音频潜变量。预训练用了 4000 多万小时语音，其中 1300 万小时是用团队的 FastDialogueSidon 模型把单声道对话分离成双声道得到的。",
+   "specs": "4B (Qwen3.5-4B backbone) · 7.5 Hz, 133 ms frames · ~65 ms end-to-end on an M1 Max MacBook plus up to 133 ms framing (developer claim) · 9 main languages · ~12 GB GPU memory · Apache 2.0",
+   "keywords": [
+    "full-duplex",
+    "open weights",
+    "continuous audio latents",
+    "MeanFlow",
+    "backchannel",
+    "multilingual",
+    "on-device"
+   ],
+   "video": {
+    "url": "https://www.higurashi.ai/haru4b/investment-caption-en.mp4"
+   },
+   "images": [
+    "https://blog.higurashi.ai/ogp/melte-haru4b.png"
+   ],
+   "source_url": "https://blog.higurashi.ai/melte/haru4b/",
+   "code_url": "https://github.com/higurashi-ai/Haru",
+   "collections": [
+    "trend-full-duplex",
+    "trend-open-weights"
+   ]
+  },
+  {
+   "id": "adventists-ai--sophon-realtime",
+   "creator_ids": [
+    "adventists-ai"
+   ],
+   "title": "Sophon-Realtime v1",
+   "year": 2026,
+   "date": "2026-11-08",
+   "field": "audio",
+   "sub": "duplex-speech",
+   "also": [
+    "agents"
+   ],
+   "modalities": [
+    "speech",
+    "dialogue"
+   ],
+   "inputs": [
+    "speech",
+    "text"
+   ],
+   "timing": "full-duplex",
+   "access": [
+    "open",
+    "api"
+   ],
+   "lenses": [
+    "responsiveness",
+    "behavioral-plausibility",
+    "reactivity"
+   ],
+   "kind": "model",
+   "description": "An open (Apache 2.0) full-duplex voice model family from Adventists AI: it keeps listening while it speaks, stops when cut off, reacts to the speaker's tone (hesitation, emphasis, sarcasm, laughter) and adds laughs, sighs and breaths to its own voice. Three 32B builds (Tag, Flash, E2E) each serve from one 80 GB GPU; releases in the following ten days added zero-shot voice cloning, a hosted OpenAI Realtime-compatible API, a gateway that speaks the GPT-Live protocol and hands lookups to a backend model, and 4B builds for a 24 GB GPU or a 16 GB Mac.",
+   "description_zh": "Adventists AI 开源（Apache 2.0）的全双工语音模型系列：它说话时一直在听，被打断就停下，能听出对方的语气（犹豫、强调、讽刺、笑声），自己的声音里也会带上笑声、叹气和呼吸。三个 320 亿参数的版本（Tag、Flash、E2E）各用一块 80 GB 显卡即可提供服务；之后十天的更新又加入了零样本声音克隆、与 OpenAI Realtime 兼容的托管 API、一个使用 GPT-Live 协议并把查询交给后端模型的网关，以及可在 24 GB 显卡或 16 GB Mac 上运行的 40 亿参数版本。",
+   "idea_en": "A self-hosted voice partner that reacts to how something is said, not only to the words, lets a lab script and log emotionally responsive characters without sending participant audio to a vendor.",
+   "idea_zh": "一个可自行部署、不仅听内容还听语气的语音对话者，让实验室能设定并记录有情绪回应的角色，而不必把参与者的音频交给厂商。",
+   "method": "One 32B speech language model (the team's DuplexJev) listens continuously, decides when to take or yield the turn and drafts a reply with sound tags while the user is still talking; a separate speech stage voices it, either an expressive tag-following speech model (Tag), a lighter one (Flash) or a 350M talker that generates continuous voice vectors directly (E2E).",
+   "method_zh": "一个 320 亿参数的语音语言模型（团队自研的 DuplexJev）持续倾听，决定何时接话或让出话轮，并在用户还在说话时起草带声音标签的回复；随后由独立的语音阶段把它说出来：可以是按标签表演的高表现力语音模型（Tag）、更轻量的语音模型（Flash），或直接生成连续声音向量的 3.5 亿参数说话模块（E2E）。",
+   "specs": "32B and 4B builds · first audio ~0.25 s (E2E), 0.31 s (Flash), ~0.6 s (Tag) · 16–40 concurrent users per 80 GB GPU · VoiceBench 82.8 · Big Bench Audio 81.8% · Full-Duplex-Bench v3 Pass@1 48% (self-run developer claims)",
+   "keywords": [
+    "full-duplex",
+    "open weights",
+    "paralinguistics",
+    "non-verbal sounds",
+    "voice cloning",
+    "OpenAI Realtime compatible",
+    "tool calling"
+   ],
+   "video": {
+    "url": "https://www.adventists.ai/media/sophon-realtime/clone_v11_en.mp4"
+   },
+   "images": [
+    "https://huggingface.co/adventists-ai/Sophon-Realtime-v1/resolve/main/assets/banner_v1_en.png"
+   ],
+   "source_url": "https://github.com/adventists-ai/sophon-realtime",
+   "api_url": "https://api.adventists.ai/console/docs",
+   "code_url": "https://huggingface.co/adventists-ai/Sophon-Realtime-v1",
+   "collections": [
+    "trend-full-duplex",
+    "trend-open-weights"
+   ]
+  },
+  {
+   "id": "nvidia--nemotronlabs-voicechat",
+   "creator_ids": [
+    "nvidia"
+   ],
+   "title": "NemotronLabs VoiceChat",
+   "year": 2026,
+   "date": "2026-08-03",
+   "field": "audio",
+   "sub": "duplex-speech",
+   "also": [
+    "agents"
+   ],
+   "modalities": [
+    "speech",
+    "dialogue",
+    "behavior"
+   ],
+   "inputs": [
+    "speech",
+    "text"
+   ],
+   "timing": "full-duplex",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "responsiveness",
+    "reactivity",
+    "control"
+   ],
+   "kind": "model",
+   "description": "NVIDIA's 11B open-weight full-duplex model, which followed PersonaPlex in August 2026: one streaming model that listens and speaks at once, yields when the user cuts in, and can call tools in the middle of a conversation, speaking a developer-defined 'on hold' line while the tool runs. NVIDIA describes it as the first open full-duplex model with tool calling; weights are on Hugging Face under the OpenMDW 1.1 license with code in NVIDIA's NeMo Speech repository, and community ports run it on Apple silicon.",
+   "description_zh": "NVIDIA 继 PersonaPlex 之后于 2026 年 8 月推出的 110 亿参数开放权重全双工模型：一个流式模型边听边说，用户插话时让出话轮，还能在对话中途调用工具，并在工具运行时说一句由开发者设定的“请稍等”。NVIDIA 称它是第一个支持工具调用的开源全双工模型；权重以 OpenMDW 1.1 许可发布在 Hugging Face，代码在 NVIDIA 的 NeMo Speech 仓库，社区已把它移植到 Apple 芯片上运行。",
+   "idea_en": "An open full-duplex voice that can also act: a generated character can look something up or change the scene while it keeps the conversation going, with weights a lab can pin.",
+   "idea_zh": "一个不仅能全双工对话、还能做事的开源声音：生成的角色可以一边继续交谈，一边查询信息或改变场景，而且权重可由实验室固定版本。",
+   "method": "A Fast Conformer streaming speech encoder feeds a Nemotron Nano v2 9B hybrid Mamba-Transformer language model that predicts agent text, with a separate output channel for tool-call scripts, an RNN-T branch transcribing the user and a streaming TTS decoder producing 22 kHz speech; trained on about 550,000 hours of real and synthetic audio.",
+   "method_zh": "Fast Conformer 流式语音编码器把音频送入 Nemotron Nano v2 9B（Mamba 与 Transformer 混合）语言模型，由它预测智能体文本；另有独立的输出通道生成工具调用脚本，一个 RNN-T 分支转写用户语音，流式 TTS 解码器输出 22 kHz 语音。训练用了约 55 万小时的真实与合成音频。",
+   "specs": "11B · turn-taking latency ~450 ms · VoiceBench 55.1 · Full-Duplex-Bench v3 tool selection 82.5%, Pass@1 33% · English · OpenMDW 1.1 (developer-reported)",
+   "keywords": [
+    "full-duplex",
+    "open weights",
+    "tool calling",
+    "speech-to-speech",
+    "Nemotron",
+    "third-party video"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=6LCxSnIMB-M"
+   },
+   "images": [
+    "https://huggingface.co/nvidia/NVIDIA-NemotronLabs-VoiceChat-11B/resolve/main/VoiceChat-v1-TC%20voicechatv1.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2609.21967",
+    "arxiv": "2609.21967",
+    "venue": "arXiv 2026",
+    "title": "NemotronLabs VoiceChat: An Open Full-duplex Speech-to-Speech Model with Tool Calling Capabilities"
+   },
+   "source_url": "https://huggingface.co/nvidia/NVIDIA-NemotronLabs-VoiceChat-11B",
+   "code_url": "https://github.com/NVIDIA-NeMo/Speech/tree/nemotron-labs-voicechat",
+   "collections": [
+    "trend-full-duplex",
+    "trend-open-weights"
+   ]
+  },
+  {
+   "id": "zyphra--zonos3-mini",
+   "creator_ids": [
+    "zyphra"
+   ],
+   "title": "ZONOS3-Mini",
+   "year": 2026,
+   "date": "2026-11-09",
+   "field": "audio",
+   "sub": "voice",
+   "modalities": [
+    "speech"
+   ],
+   "inputs": [
+    "text",
+    "speech"
+   ],
+   "timing": "real-time",
+   "access": [
+    "open",
+    "api"
+   ],
+   "lenses": [
+    "authoring",
+    "perceptual-realism",
+    "control"
+   ],
+   "kind": "model",
+   "description": "Zyphra's compact open (Apache 2.0) text-to-speech model: it clones a voice from a short sample or designs one by age, accent and vocal texture, lets the author steer emotion, pace and delivery down to single words, and speaks 43 languages. It streams in real time on phones and laptops, including inside a browser tab through WebGPU with no server, and is also served on Zyphra Cloud.",
+   "description_zh": "Zyphra 的小型开源（Apache 2.0）语音合成模型：它能从一小段样本克隆声音，也能按年龄、口音和音色设计声音，创作者可以把情绪、语速和表达方式细调到单个词，支持 43 种语言。它在手机和笔记本电脑上实时流式合成，包括通过 WebGPU 直接在浏览器标签页里运行、无需服务器，也可在 Zyphra Cloud 上调用。",
+   "idea_en": "Expressive, cloned character voices no longer need a GPU server or a vendor API: they can run inside the headset, phone or web page that hosts the experience.",
+   "idea_zh": "有表现力、可克隆的角色声音不再需要 GPU 服务器或厂商 API：它们可以直接运行在承载体验的头显、手机或网页里。",
+   "method": "A sparse mixture-of-experts transformer with 100M active and 800M total parameters, trained on 112 H100 GPUs for 2.5 days; word-level delivery control comes from monitoring alignment attention heads during streaming and from a separate edit model, with runtimes for WebGPU, SGLang, vLLM and GGML.",
+   "method_zh": "稀疏混合专家 Transformer，活跃参数 1 亿、总参数 8 亿，用 112 块 H100 训练 2.5 天；词级表达控制依靠在流式生成时监测对齐注意力头，以及一个单独的编辑模型；提供 WebGPU、SGLang、vLLM 与 GGML 运行时。",
+   "specs": "100M active / 800M total parameters · 43 languages · time to first audio <150 ms in the browser on an M3 MacBook Air, <570 ms on a Pixel 9 (developer claims) · Apache 2.0",
+   "keywords": [
+    "text-to-speech",
+    "voice cloning",
+    "voice design",
+    "on-device",
+    "WebGPU",
+    "mixture of experts",
+    "third-party video"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=sjYxVEkQyN0"
+   },
+   "images": [
+    "https://cdn.sanity.io/images/6pyafx7r/production/c4f7e31f9d0ad18bdd83895f31e848555d044963-2400x1256.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.16525",
+    "arxiv": "2611.16525",
+    "venue": "arXiv 2026",
+    "title": "ZONOS3-Mini Technical Report"
+   },
+   "source_url": "https://www.zyphra.com/our-work/zonos3-mini",
+   "api_url": "https://cloud.zyphra.com/models/zyphra/ZONOS3-Mini",
+   "code_url": "https://github.com/Zyphra/ZONOS3-Mini",
+   "collections": [
+    "trend-open-weights"
+   ]
+  }
+ ],
+ "leads": [
+  {
+   "name": "LFM3-Audio-2B and LFM3-Omni-2B (Liquid AI, 2026-10-27)",
+   "why": "Rechecked 2026-11-24: speech output is turn-based (interleaved text and 24 kHz speech, with tool calls), not duplex, and Liquid's only launch video shows text agents, not the audio models; closed for lack of a demo of the speech interaction.",
+   "link": "https://www.liquid.ai/blog/lfm3",
+   "found_via": "seed",
+   "status": "no_media"
+  },
+  {
+   "name": "Inworld SAVA and Voice Isolator (2026-11-18)",
+   "why": "Apache 2.0 streaming model (25.5M parameters, one CPU thread) that returns speech and end-of-turn probabilities every 40 ms; Inworld reports 85.5% of AMI turn ends detected within 200 ms against 30.8% for Pipecat smart-turn v3.2, but trails it on Easy Turn. 61 GitHub stars and no video yet; add under infra/realtime-stack if LiveKit or Pipecat adopt it.",
+   "link": "https://inworld.ai/blog/introducing-sava",
+   "found_via": "inworld-ai",
+   "status": "open"
+  },
+  {
+   "name": "Unreal Canvas (Unreal Engine 5.9, experimental)",
+   "why": "Prompt-, image- and scene-conditioned generation of images, video and meshes inside the Unreal Editor and a web app, first shipped in the UE 5.9 MegaJam Preview (2026-11-09) and noted in epic-games--unreal-engine-5; add as its own infra/engines work when UE 5.9 is released with an official video.",
+   "link": "https://forums.unrealengine.com/t/unreal-engine-5-9-megajam-preview/2852840",
+   "found_via": "epic-games",
+   "status": "open"
+  },
+  {
+   "name": "EMIP: Embodied Multi-Party Interaction Platform (Terao et al., arXiv 2611.29333)",
+   "why": "Minecraft-based research platform that connects several humans and several AI agents with full-duplex speech and simultaneous physical action through MCP interfaces (posted 2026-11-22); candidate for agents or behavioral tooling if code and a video appear.",
+   "link": "https://arxiv.org/abs/2611.29333",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Embodied Interaction Policy: full-duplex human-robot interaction (Gui et al., arXiv 2611.27327)",
+   "why": "Streaming model coupling a speech-interaction expert with a motion expert so a robot or character moves and speaks in one full-duplex loop, with the EI-Data dataset (posted 2026-11-20); check the project page video for the avatars or agents batch.",
+   "link": "https://arxiv.org/abs/2611.27327",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Externally measured comparison of Pipecat, LiveKit and GPT-Live for Spanish phone negotiation (Moran et al., arXiv 2611.19118)",
+   "why": "Independent test, 77 scripted calls per architecture, measuring listener-side latency, recognition of spoken amounts and behaviour under overlap for two cascades and GPT-Live (posted 2026-11-14, code and data public); useful independent evidence for the realtime-stack entries, no venue yet.",
+   "link": "https://arxiv.org/abs/2611.19118",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Hume Audio Decision API (2026-11-02)",
+   "why": "Audio-native model that answers user-written yes/no, choice, scale and span questions about a recording or live call with probabilities (emotion, overlap, sirens, synthetic voice); a measurement tool rather than a generator, relevant for coding participant audio. Benchmarks post 2026-11-13; similar audio decision models from Liquid AI (d1.2, 2026-11-16) and Adventists AI (DuplexJev).",
+   "link": "https://www.hume.ai/blog/introducing-hume-audio-decision-api",
+   "found_via": "hume-ai",
+   "status": "open"
+  },
+  {
+   "name": "ElevenLabs Interaction Engine (previewed 2026-11-11)",
+   "why": "Previewed at the ElevenLabs Summit in New York: a system that handles turn-taking and interruptions and routes each part of a conversation to a cheaper or a frontier LLM; no release date. The same keynote announced agent Memory and Routines, and ElevenLabs announced on 2026-11-16 that it is acquiring the Japanese voice lab Kotoba.",
+   "link": "https://elevenlabs.io/blog/nyc-summit",
+   "found_via": "elevenlabs",
+   "status": "open"
+  }
+ ]
+}

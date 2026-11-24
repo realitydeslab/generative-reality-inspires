@@ -636,8 +636,8 @@
         "perceptual-realism"
       ],
       "kind": "model",
-      "description": "MiniMax H3 (2026-07-31) generates up to 15 seconds of 2K video with native stereo sound from text, image, video and audio context and edits video by instruction; unusually for a flagship, MiniMax published the weights on Hugging Face.",
-      "description_zh": "MiniMax H3（2026-07-31）可根据文本、图像、视频和音频上下文生成最长 15 秒、2K 分辨率并带原生立体声的视频，也能按指令编辑视频；少见的是，MiniMax 把这款旗舰模型的权重发布在了 Hugging Face 上。",
+      "description": "MiniMax H3 (2026-07-31) generates up to 15 seconds of 2K video with native stereo sound from text, image, video and audio context and edits video by instruction; unusually for a flagship, MiniMax published the weights on Hugging Face. NVIDIA's SoL-Engine team added Open-H3-Regenerate-2K (2026-10-26), an open three-step refiner that redraws a 768p H3 draft at 2K or 4K in place of MiniMax's closed H3-Regenerate-2K API.",
+      "description_zh": "MiniMax H3（2026-07-31）可根据文本、图像、视频和音频上下文生成最长 15 秒、2K 分辨率并带原生立体声的视频，也能按指令编辑视频；少见的是，MiniMax 把这款旗舰模型的权重发布在了 Hugging Face 上。英伟达 SoL-Engine 团队随后开源了 Open-H3-Regenerate-2K（2026-10-26）：一个三步精修模型，可把 768p 的 H3 草稿重绘为 2K 或 4K，用来替代 MiniMax 未开源的 H3-Regenerate-2K API。",
       "idea_en": "A flagship-level audio-video model with downloadable weights lets a lab pin the exact model behind its stimuli.",
       "idea_zh": "可下载权重的旗舰级音视频模型，让实验室能锁定刺激材料背后的确切模型版本。",
       "method": "Contextual Omni Representation with an H3-VAE, an H3-Omni Transformer and in-context regeneration for editing (per MiniMax).",
