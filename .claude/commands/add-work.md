@@ -21,6 +21,7 @@ Read `data/SCHEMA.md`, `data/taxonomy.json` and `data/RESEARCH_BRIEF.md` (stance
    Chinese titles: `data/title_zh/add-<creator-id>.json`.
 5. **Validate.** `python3 tools/validate.py data/raw/add-<creator-id>.json` (and `python3 tools/validate_orgs.py --all`) until ✓.
 6. **Build.** `python3 tools/build_data.py`. Check `data/dropped.json` (dead media, DOI / arXiv title mismatches) and fix what is yours.
+   **What's New**: add a record for this update at the top of `data/updates.json` (see SCHEMA → What's New: date, bilingual title and summary, status changes with source links, ids of the works added), or extend today's record if one exists, then build again.
 7. **Preview** (optional): `./serve.sh`, open `http://localhost:8937/#view=works&q=<name>`.
 8. **Check duplicates**: `python3 tools/audit_titles.py` — resolve any same-title works that are yours.
 9. **Publish** (skip with `--no-push`): `tools/publish.sh "feat(data): add <name> (<n> works)"`

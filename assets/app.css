@@ -455,3 +455,9 @@ button.tag:hover { border-color: var(--accent); color: var(--accent-text); }
 .outlook ol { margin: 0; padding-left: 20px; display: grid; gap: 6px; font-size: 15px; }
 .watch__wrap { overflow-x: auto; }
 .watch .papers td { vertical-align: top; }
+.update .trend__head { grid-template-columns: 96px minmax(0, 1fr); }
+.update .trend__num { white-space: nowrap; }
+.update__changes { margin: 0 0 14px; padding-left: 18px; display: grid; gap: 6px; font-size: 14px; max-width: 78ch; }
+.update__changes a { font: 12px var(--mono); color: var(--accent-text); white-space: nowrap; }
+@media (max-width: 640px) { .update .trend__head { grid-template-columns: 1fr; } }
+#newHead .trendnav span { white-space: nowrap; }

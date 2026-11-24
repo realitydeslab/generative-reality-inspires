@@ -97,6 +97,18 @@ A collection is a named set of works. Defined in `data/taxonomy.json` → `colle
 - venues: `siggraph`, `cvpr`, `iccv-eccv`, `ml-conf`, `chi`, `uist`, `ieee-vr` — the work's paper was published there.
 A work joins by listing the id in its `collections`, or by adding its id to `data/collections/<collection-id>.json` (a JSON list).
 
+## What's New (`data/updates.json`)
+The **What's New** tab: one record per update, newest first. Add a record at the top with every data update.
+```json
+{ "date": "2026-11-24",
+  "title_en": "…", "title_zh": "…",
+  "summary_en": "1–3 sentences: the window covered and what mattered.", "summary_zh": "…",
+  "changes": [ { "en": "A status change to an existing entry (release, price, shutdown), with dates.", "zh": "…", "url": "https://official-source" } ],
+  "works": ["<work-id>", "…"] }          // the entries added by this update
+```
+List the new work ids after a build with:
+`python3 -c "import json,subprocess as s;o={w['id'] for w in json.loads(s.check_output(['git','show','HEAD:data/entries.json']))['works']};print(json.dumps([w['id'] for w in json.load(open('data/entries.json'))['works'] if w['id'] not in o],indent=1))"`
+
 ## Chinese titles (`data/title_zh/<name>.json`)
 `{ "<work-id>": {"zh": "可灵", "src": "original|established|translated|keep"} }` — shown as the main title in the Chinese
 interface. Model and product names are usually kept (`Genie 3`, `Sora 2`, `Marble`); use the official Chinese name when it exists

@@ -30,6 +30,7 @@ ROOT = Path(__file__).resolve().parent.parent
 RAW = ROOT / "data" / "raw"
 OVERRIDES = ROOT / "data" / "overrides.json"
 TAXONOMY = ROOT / "data" / "taxonomy.json"
+UPDATES = ROOT / "data" / "updates.json"    # What's New tab: [{date, title_en/zh, summary_en/zh, changes, works}], newest first
 CACHE = ROOT / "data" / "media_cache.json"
 COLLECTIONS = ROOT / "data" / "collections"
 MEDIA = ROOT / "data" / "media"
@@ -330,9 +331,23 @@ def split_for_web(data: dict, stamp: str) -> tuple[dict, dict]:
         if extra:
             works_detail[w["id"]] = extra
     creators_core = [{k: c[k] for k in CREATOR_CORE if c.get(k)} for c in data["creators"]]
-    core = {"generated": data["generated"], "v": stamp, "taxonomy": data["taxonomy"], "creators": creators_core, "works": works_core}
+    core = {"generated": data["generated"], "v": stamp, "taxonomy": data["taxonomy"], "creators": creators_core, "works": works_core,
+            "updates": data.get("updates", [])}
     detail = {"works": works_detail, "creators": data["creators"], "orgs": data["orgs"]}
     return core, detail
+
+
+def load_updates(work_ids: set) -> list:
+    """The What's New log (data/updates.json), newest first; work ids that no longer exist are left out."""
+    if not UPDATES.exists():
+        return []
+    out = []
+    for u in json.loads(UPDATES.read_text()):
+        unknown = [i for i in u.get("works", []) if i not in work_ids]
+        if unknown:
+            logger.warning("updates %s: %d work ids not in the dataset: %s", u.get("date"), len(unknown), unknown[:5])
+        out.append({**u, "works": [i for i in u.get("works", []) if i in work_ids]})
+    return sorted(out, key=lambda u: u.get("date", ""), reverse=True)
 
 
 def load_titles_zh(folder: Path, work_ids: set) -> dict:
@@ -429,7 +444,9 @@ def main() -> None:
 
     orgs = load_orgs(cache, {c["id"] for c in out_creators})
     CACHE.write_text(json.dumps(cache, indent=1, ensure_ascii=False))
-    data = {"generated": date.today().isoformat(), "taxonomy": tax, "creators": out_creators, "works": kept, "orgs": orgs}
+    updates = load_updates({w["id"] for w in kept})
+    data = {"generated": date.today().isoformat(), "taxonomy": tax, "creators": out_creators, "works": kept, "orgs": orgs,
+            "updates": updates}
     d = ROOT / "data"
     # guard against works silently disappearing (e.g. two batches each deleting a shared work)
     prev = {w["id"]: w.get("title", "") for w in json.loads((d / "entries.json").read_text())["works"]} if (d / "entries.json").exists() else {}

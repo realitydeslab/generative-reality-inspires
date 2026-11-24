@@ -7,6 +7,7 @@ Worlds generated while you act in them. A bilingual (English / 中文) survey of
 ## What's inside
 
 - **Atlas**: eleven fields and their sub-categories, the five timing modes and eleven capability dimensions.
+- **What's New**: what each update added and which existing entries changed.
 - **Trends**: where the field is heading as of October 2026, each trend backed by dated releases.
 - **Eleven fields**:
   - Video Generation: frontier and open-weight models, control and editing, real-time and long video, panoramic / stereo / spatial video.
@@ -67,6 +68,7 @@ Open this folder in [Claude Code](https://claude.com/claude-code) and run:
 | `data/raw/*.json` | Research batches: creators, works, leads |
 | `data/orgs/*.json` | Resources & Links: people, institutions and websites |
 | `data/title_zh/*.json` | Chinese titles of works |
+| `data/updates.json` | The What's New log: one record per update (summary, status changes, ids of the works added) |
 | `data/collections/*.json` | Extra members of a collection or trend (lists of work ids) |
 | `data/entries.json`, `data/entries.js`, `data/entries-detail.js` | Built dataset used by the site |
 | `data/media_cache.json`, `data/dropped.json` | Link-check results; dead links and DOI / arXiv title mismatches |

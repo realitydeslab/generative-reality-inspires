@@ -20,7 +20,8 @@
   const OTYPES = TAX.org_types || [];
   const OTHEMES = TAX.org_themes || [];
   const TRENDS = COLS.filter((c) => c.type === "trend");
-  const VIEWS = ["atlas", "trends", ...FIELDS.map((f) => f.id), "collections", "orgs", "works", "papers", "creators", "starred"];
+  const UPDATES = DATA.updates || [];
+  const VIEWS = ["atlas", ...(UPDATES.length ? ["new"] : []), "trends", ...FIELDS.map((f) => f.id), "collections", "orgs", "works", "papers", "creators", "starred"];
   const FILTERED = ["works", "papers", "creators"];
 
   const creatorsById = Object.fromEntries(DATA.creators.map((c) => [c.id, c]));
@@ -366,6 +367,22 @@
     currentList = shown.flatMap(([, ws]) => ws);
     return shown.length;
   }
+  function renderNew() {
+    const byDate = (ws) => [...ws].sort((a, b) => when(b).localeCompare(when(a)));
+    const shown = UPDATES.map((u) => [u, byDate((u.works || []).map((id) => worksById[id]).filter(Boolean))]);
+    const t = (u, k) => (zh() ? u[k + "_zh"] : u[k + "_en"]) || "";
+    $("#newHead").innerHTML = `<div class="starred__head"><h2 class="starred__title">${esc(S().tab_new)}</h2><p class="starred__lede">${esc(S().new_lede)}</p></div>
+      <ol class="trendnav mono">${shown.map(([u, ws]) => `<li><a href="#trend-new-${esc(u.date)}" data-trend-jump="new-${esc(u.date)}"><span>${esc(u.date)}</span> ${esc(t(u, "title"))} <small>${ws.length ? "+" + ws.length : ""}</small></a></li>`).join("")}</ol>`;
+    $("#newList").innerHTML = shown.map(([u, ws]) => `<section class="trend update" id="trend-new-${esc(u.date)}">
+        <div class="trend__head"><span class="trend__num mono">${esc(u.date)}</span>
+          <div><h3 class="trend__title">${esc(t(u, "title"))}</h3><p class="trend__desc">${esc(t(u, "summary"))}</p>
+          ${(u.changes || []).length ? `<p class="trend__next"><b class="mono">${esc(S().new_changes)}</b></p><ul class="update__changes">${u.changes.map((c) => `<li>${esc(zh() ? c.zh : c.en)}${c.url ? ` <a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(S().new_source)} ↗</a>` : ""}</li>`).join("")}</ul>` : ""}
+          ${ws.length ? `<p class="count mono">${esc(S().new_added(ws.length))}</p>` : ""}</div></div>
+        ${ws.length ? `<div class="strip" data-update="${esc(u.date)}"></div>` : ""}</section>`).join("");
+    document.querySelectorAll("#newList .strip[data-update]").forEach((g) => fillProgressive(g, shown.find(([u]) => u.date === g.dataset.update)[1], card, 8, 12));
+    currentList = shown.flatMap(([, ws]) => ws);
+    return shown.length;
+  }
   function renderField(f) {
     const primary = sorted(DATA.works.filter((w) => w.field === f.id));
     const also = sorted(DATA.works.filter((w) => w.field !== f.id && (w.also || []).includes(f.id)));
@@ -458,7 +475,7 @@
     $("#hasPaper").setAttribute("aria-pressed", state.paper);
     $("#starCount").textContent = stars.size ? stars.size : "";
     if (FILTERED.includes(state.view)) renderChips();
-    const n = f ? renderField(f) : { atlas: renderAtlas, trends: renderTrends, collections: renderCollections, orgs: renderOrgs, works: renderWorks, papers: renderPapers, creators: renderCreators, starred: renderStarred }[state.view]();
+    const n = f ? renderField(f) : { atlas: renderAtlas, new: renderNew, trends: renderTrends, collections: renderCollections, orgs: renderOrgs, works: renderWorks, papers: renderPapers, creators: renderCreators, starred: renderStarred }[state.view]();
     $("#empty").hidden = n > 0;
     lazyVideos();
     writeHash();
