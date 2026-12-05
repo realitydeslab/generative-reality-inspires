@@ -2,7 +2,7 @@
 
 A catalog of generative immersive technology: the models, products, APIs, research demos, studies and devices with which situations can be generated and entered. Fields: video generation, interactive virtual humans, speech and spatial audio, interactive world models, 3D scene and world generation, 3D assets and motion, capture / reconstruction / 4D, agents and simulated societies, generative XR experiences, immersive behavioral research and training, and platforms / APIs / delivery. Each entry lists its idea, how it works, its input, output, timing (pre-generated, turn-based, real-time, full-duplex, scripted) and access (open weights, API, product, waitlist, research), and links to its video, paper and official page. Compiled by Reality Design Lab as the living survey behind a research agenda on generative immersion for behavioral science. Capabilities are as reported by their developers.
 
-https://generative.reality.design · 2026-11-24 · 639 labs & creators · 988 entries
+https://generative.reality.design · 2026-12-05 · 645 labs & creators · 1004 entries
 
 ## How an AI assistant should use this file
 
@@ -18,6 +18,17 @@ Models that synthesise audiovisual events from text, images and references. The 
 ### Frontier text- & image-to-video
 
 Closed flagship models (Sora, Veo, Kling, Runway, Luma, Hailuo, Seedance…), many now with native audio.
+
+#### MAGI-2 — Sand AI (2026-11-24)
+- Type: Model · Timing: Pre-generated · Access: Public API, Product / app
+- Input: Text prompt, Image, Video → Output: Flat video, Sound, music & spatial audio
+- Idea: Half-minute scenes with sound at about a seventh of the price of comparable models make it cheaper to produce many variants of a staged situation, though the result is still watched rather than acted in.
+- What it is: Sand.ai's flagship video model, released on 24 November 2026: it generates 1080p clips of 4 to 30 seconds with dialogue, sound effects and music in one pass, accepts up to 20 image, video and audio references, and can edit a chosen moment without regenerating the clip. It is served through Sand.ai's app and API; unlike MAGI-1 and the 114B MAGI-2 Preview of August 2026, the weights of the full model had not been published as of December 2026.
+- How it works: Sand.ai describes a 480-billion-parameter mixture-of-experts video-and-audio model, about four times the size of its August 2026 preview, with multimodal reference conditioning and timeline-level control.
+- Specs: 480B parameters (mixture of experts) · 1080p · 4–30 s · native audio · up to 20 references · $0.08 per second via API · Artificial Analysis Video Arena v2.1 image-to-video with audio: 1,165 Elo on 2026-11-25, statistically tied for first (developer- and arena-reported)
+- Capability: Perceptual realism, Authoring accessibility
+- Video: https://www.youtube.com/watch?v=in5bRvId5BM
+- Project page: https://sand.ai/blog/magi-2/
 
 #### Vidu Q4 Preview — Shengshu Technology (Vidu) (2026-10-07)
 - Type: Model · Timing: Pre-generated · Access: Waitlist / early access, Product / app
@@ -2992,6 +3003,32 @@ The audio half of audio-visual immersion: full-duplex speech models that can be 
 
 Speech-to-speech models that listen while they talk: Moshi, Sesame, GPT realtime, Gemini Live, Hume EVI…
 
+#### Gemini 4 Live and Gemini 4 Live Translate — Google DeepMind, Google (2026-12-02)
+- Type: Model · Timing: Turn-based · Access: Public API, Product / app
+- Input: Speech & audio, Video, Text prompt → Output: Speech / voice, Dialogue / text
+- Idea: A conversational partner that answers within human turn-taking gaps and keeps talking while it works makes spoken characters in a scenario feel less like a query box; Google's figures are its own, and the model still takes turns rather than speaking over the user.
+- What it is: Google's real-time voice models announced on 2 December 2026. Gemini 4 Live starts speaking about 0.39 s after the user stops, can watch a live camera feed and speak up on its own (proactive video), acknowledges a request at once while tool calls run in the background, and offers more than 2,000 preset voices plus custom voice replication to developers. Gemini 4 Live Translate translates speech to speech in more than 70 languages and starts in under two seconds. Both are rolling out in Google AI Studio and the Gemini Live API, the Gemini app, Search, Translate and Meet, and are announced for Google's intelligent eyewear launching on 10 December.
+- How it works: A native audio model with adjustable thinking levels: low for fast turns, high for multi-step tool use, during which it acknowledges the user and continues the conversation while calls complete in parallel; audio output carries a SynthID watermark.
+- Specs: 0.39 s time to first audio, over 3× faster than Gemini 3.8 Live · 79.6% on Tau Voice v2 at high thinking (65.1% before) · 2,000+ preset voices · Live Translate: 70+ languages, start under 2 s (developer-reported)
+- Capability: Temporal responsiveness, Reactivity
+- Video: https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/aira_blog_top3_16x9_v13_gemini_4_live_with_end_card.mp4
+- Images: https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__light__static_.width-1300.png
+- Project page: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/
+- API docs: https://ai.google.dev/gemini-api/docs/live-api/live-translate
+
+#### Qwen-Audio-3.1-Live — Alibaba Tongyi (Qwen) (2026-11-30)
+- Type: Model · Timing: Full-duplex · Access: Public API
+- Input: Speech & audio, Text prompt → Output: Speech / voice, Dialogue / text
+- Idea: Separates the voice that stays present from the model that does the work, so a spoken character can be interrupted and redirected while a long task is running.
+- What it is: Alibaba Qwen's full-duplex voice model, announced on 30 November 2026: it keeps listening while it speaks, so a user can add a condition, change a request or cancel a task mid-sentence, and it keeps the conversation going while a backend model or a company's own agent does slower reasoning and tool calls. It is offered only as a hosted API on Alibaba Cloud Model Studio, billed per second of session; no weights have been released.
+- How it works: A dual-stream interleaved architecture places user audio (stream A) and the assistant's speaking, continuing or silent state (stream S) on one timeline, so the model decides both what to say and when; a Real-time Collaboration Harness passes tasks to a backend model in Client or Responses mode and returns progress to the conversation.
+- Specs: $0.000710 per second (Singapore), $0.000471 per second (Beijing), 3 s minimum per session · FDB-V3 pass@1 58.0, Tool F1 92.1 · turn-taking rate 0.9916 on smooth handover (developer-reported)
+- Capability: Temporal responsiveness, Reactivity, Behavioral plausibility
+- Video: https://www.youtube.com/watch?v=dkqtPqBfjXY
+- Project page: https://x.com/Alibaba_Qwen/status/2127335657353969688
+- API docs: https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-1-live
+- Code: https://github.com/QwenAudio/qwen-audio-agent
+
 #### Haru-4B — higurashi (2026-11-13)
 - Type: Model · Timing: Full-duplex · Access: Open weights / code
 - Input: Speech & audio, Text prompt → Output: Speech / voice, Dialogue / text
@@ -4111,6 +4148,18 @@ Action-conditioned models that generate the next moment of a world in response t
 
 Promptable, playable worlds from text or an image: Genie 3, Project Genie, GWM-1, Mirage, Odyssey, Matrix-Game, Hunyuan-GameCraft…
 
+#### Synchro: Learning a Unified Video World Model with View-Time Autoregression — Zun Wang, Adobe (2026-12-02)
+- Type: Research demo · Timing: Real-time streaming · Access: Research only
+- Input: Image, Video, Keyboard & controller actions → Output: Interactive frame stream
+- Idea: Makes a generated world shared: several viewpoints stay consistent with one another and with what was seen before, including events that happen out of sight.
+- What it is: A video world model from UNC Chapel Hill, Adobe Research and Roblox that handles single-player, multi-player and video-based exploration with one network: starting from an open-domain image or video, it generates up to four synchronised views in real time over long rollouts, so several players can move through the same generated world, or one player can see it in first and third person at once.
+- How it works: View-time autoregression generates one video chunk of one view at a time, conditioned on a shared memory of all given and generated observations, with sparse view-time attention for retrieval; a many-view student is distilled from a two-view teacher, and training uses SyncOpenVid, real videos re-rendered into synchronised multi-view groups.
+- Specs: up to 4 views in real time · 1.3B backbone (developer-reported)
+- Capability: Persistence, Co-creation & agency, Temporal responsiveness
+- Paper: https://arxiv.org/abs/2612.04228 (arXiv 2026)
+- Video: https://videos.zunwang.org/sizzle.mp4
+- Project page: https://synchro-world-model.github.io/
+
 #### Project Genie with Genie 4, the Project Genie agent and a community gallery — Google DeepMind, Google (2026-11-18)
 - Type: Product / app · Timing: Real-time streaming · Access: Product / app, Waitlist / early access
 - Input: Text prompt, Image, Keyboard & controller actions → Output: Interactive frame stream, Sound, music & spatial audio
@@ -5193,6 +5242,29 @@ Games rendered frame by frame by a network: GameNGen, DIAMOND, Oasis, Muse / WHA
 
 Physical-AI simulators that predict how the world responds to an agent: Cosmos, GAIA, V-JEPA 2, UniSim…
 
+#### WorldGPT — XPeng (2026-11-24)
+- Type: Model · Timing: Pre-generated · Access: Research only
+- Input: Video, Text prompt → Output: Flat video, Agent behaviour & actions, Dialogue / text
+- Idea: One model that predicts the future and plans actions for cars, boats, drones and robots treats physical prediction as shared knowledge rather than a per-machine skill; all results so far are XPENG's own.
+- What it is: A world action model in XPENG's Turing World Model family, unveiled on 24 November 2026 and trained across six kinds of machine: cars, boats, drones, single-arm robots, dual-arm robots and humanoids. Given earlier camera footage and a short instruction, it generates video of how the scene may develop, plans the actions for the task and explains its reasoning in language. It runs in the cloud as a teacher for smaller on-device models; there is no public access, and a technical report had not been published as of December 2026.
+- How it works: A cloud-based teacher model learns from visual data of six embodiments and outputs future video, actions and natural-language reasoning; its knowledge is distilled into specialised models that run on each machine.
+- Specs: 6 embodiments · 12 first places on public benchmarks as of 2026-11-12, including NAVSIM v2 and VBench 2.0 · 95.2% average success on 50 single-arm manipulation tasks (developer-reported)
+- Capability: Situational reach, Behavioral plausibility, Situation diversity
+- Video: https://s-cdn.xpeng.com/commoncms/prod/2026-11-24/44011e5f80be42d4800d9bd5d8ebaf69.mp4
+- Images: https://s-cdn.xpeng.com/commoncms/prod/2026-11-24/78ea979b893e4d37aee7b8e0e2ac31a9.png?name=news261124
+- Project page: https://www.xpeng.com/news/01a20bcf44b3a1e838d68a02a2110153
+
+#### Tesla Reality View (FSD v15) — Tesla (2026-11-21)
+- Type: Product / app · Timing: Real-time streaming · Access: Product / app
+- Input: Passthrough & live surroundings, Video → Output: Interactive frame stream
+- Idea: The first generative view of a live environment to ship in a mass-market product: a diffusion model in the car redraws the world around it many times a second, and its maker says latency is still relatively high.
+- What it is: A generated driving visualisation that began rolling out with FSD (Supervised) v15.0.1 on 21 November 2026: the car's screen shows a lifelike live view of the surroundings from a virtual camera above the vehicle, with buildings, pavements and people, in place of the earlier hand-modelled 3D icons. It reached an initial group of cars with Tesla's AI4 hardware; a wider release was announced for December 2026.
+- How it works: According to Elon Musk, features from the shared vision encoder (18 Hz) condition a roughly 1-billion-parameter diffusion model, a smaller conditional mean-flow version of Tesla's world model, which starts from the previous image and denoises groups of eight frames on half of one AI4 accelerator; Tesla has not published a technical description.
+- Specs: about 1B parameters · 36 fps in groups of 8 frames · runs on AI4 hardware · software update 2026.38.6.11 (reported by Tesla's CEO, not independently measured)
+- Capability: Perceptual realism, Temporal responsiveness
+- Video: https://www.youtube.com/watch?v=eNBqkc7V1nU
+- Project page: https://x.com/Tesla/status/2124222447855743019
+
 #### BirdDreams — NVIDIA (2026-11-10)
 - Type: Research demo · Timing: Pre-generated · Access: Research only
 - Input: Image, Camera path / pose → Output: Flat video
@@ -5515,6 +5587,18 @@ Physical-AI simulators that predict how the world responds to an agent: Cosmos, 
 ### Memory, consistency & control
 
 Research on keeping a generated world coherent: spatial memory, long context, promptable events, state.
+
+#### Mundo: Towards Customizable World Models — Yihang Luo (2026-11-27)
+- Type: Research demo · Timing: Pre-generated · Access: Research only
+- Input: Image, Camera path / pose, Scene spec, code & rules → Output: Flat video, 3D scene / world
+- Idea: Puts the state of a generated world in code a person can read and change, so what happens after a push or a change of gravity is computed and inspectable rather than guessed by the video model.
+- What it is: A world model that keeps a scene as an editable, executable program: from a few context views, a vision-language agent recovers the objects, their layout and their physical properties; a person can then move the camera, apply actions and forces or change the physics in code, and a video model renders the outcome in the look of the original images.
+- How it works: An agent builds a scene program with coarse geometric proxies and refines it through automatic visual verification and numerical fitting; executing the program computes motion and contact, and the resulting proxy frames guide a video model that takes appearance from the context views.
+- Capability: Experimental control, Persistence, Authoring accessibility
+- Paper: https://arxiv.org/abs/2611.37932 (arXiv 2026)
+- Video: https://mundo-world-model.github.io/media/demo-film/film.mp4
+- Images: https://mundo-world-model.github.io/story/frames-atlas.jpg
+- Project page: https://mundo-world-model.github.io/
 
 #### World-T3 — Junyi Wu, Meta (2026-10-12)
 - Type: Research demo · Timing: Real-time streaming · Access: Research only
@@ -6750,6 +6834,29 @@ Objects, characters and animation generated on demand: the props and actors of a
 
 Meshes and textures from a prompt or photo: Meshy, Tripo, Rodin, Hunyuan3D, TRELLIS, SAM 3D…
 
+#### Hy3D 3.6 — Tencent Hunyuan (2026-11-27)
+- Type: Model · Timing: Pre-generated · Access: Public API, Product / app
+- Input: Image, Text prompt → Output: Mesh / 3D asset
+- Idea: Generated assets reach the polygon and texture budgets of film close-ups and printed figurines, but this version of a lineage known for open weights is hosted only.
+- What it is: Tencent's 3D asset model for professional work, released in late November 2026: from reference art or text it generates high-polygon meshes, 2 million faces by default against 500,000 before, with PBR textures up to 8K, aimed at characters, creatures, clothing and complex props. It is available through the Tencent Cloud TokenHub API and inside Tencent Design Miora, the games asset platform LAP and the film platform WorkRally; unlike earlier Hunyuan3D versions, no weights have been announced.
+- How it works: A native 3D generative model that learns geometry, textures and materials directly from 3D assets rather than from multi-view images, then outputs a high-poly mesh with PBR maps for refinement in standard tools.
+- Specs: 2M faces by default (500K in Hy3D 3.1) · PBR textures at 2K, 4K or 8K · preferred in Tencent's blind tests with hundreds of 3D artists (developer-reported)
+- Capability: Perceptual realism, Authoring accessibility
+- Video: https://www.youtube.com/watch?v=dhqZMu9e7AM
+- Project page: https://technode.com/2026/11/27/tencent-launches-hy3d-3-6-for-professional-3d-asset-generation/
+- API docs: https://3d.hunyuan.tencent.com/
+
+#### Tripo H3.5 Preview — Tripo AI (VAST) (2026-11-25)
+- Type: Model · Timing: Pre-generated · Access: Product / app, Waitlist / early access
+- Input: Image, Text prompt → Output: Mesh / 3D asset
+- Idea: Aims generated 3D at physical objects: a photo becomes a figurine-grade mesh that can go to a printer, which is a stricter test of geometry than a game engine is.
+- What it is: The newest high-fidelity model in Tripo's H series, previewed at the Formnext trade fair and opened in Tripo Studio on 25 November 2026 as the 'Best Quality' option: one image or a text prompt becomes a detailed, textured triangle mesh of up to 5 million faces, tuned for 3D printing, visual art and hero assets. Tripo says it reproduces what is in the reference (folds, fur, cut-outs, lettering) where H3.1 approximated it; quad topology is not supported.
+- How it works: Single-step image- or text-to-3D generation that outputs a high-poly textured triangle mesh; Tripo has not described the architecture, and its comparisons are self-reported.
+- Specs: 500 to 5,000,000 faces · triangle topology only · single image or text input · preview in Tripo Studio
+- Capability: Perceptual realism, Authoring accessibility
+- Video: https://www.youtube.com/watch?v=ladevRWZ6I8
+- Project page: https://www.tripo3d.ai/help/features/what-is-h3-5
+
 #### Meshy N1 — Meshy (2026-11-03)
 - Type: Model · Timing: Pre-generated · Access: Product / app, Public API
 - Input: Text prompt, Image → Output: Mesh / 3D asset
@@ -7882,6 +7989,18 @@ The representations that made photoreal real-time novel views possible.
 
 One network pass from images to geometry or splats: DUSt3R, VGGT, AnySplat…
 
+#### GAMMA: A Feed-Forward 4D Gaussian Reconstruction Model for Novel View Synthesis of Monocular Videos — Weiqi Zhang (2026-12-03)
+- Type: Research demo · Timing: Pre-generated · Access: Research only
+- Input: Video → Output: Dynamic 3D / 4D, Gaussian splats / radiance field
+- Idea: Any phone clip becomes a small moving 3D scene almost immediately, which lowers the cost of capturing dynamic material for immersive playback; the viewpoint can move only locally.
+- What it is: A feed-forward model from Tsinghua University and Li Auto (NeurIPS 2026) that turns an ordinary single-camera video into 4D Gaussian splats within seconds, with no per-scene optimisation; the result plays back in real time and can be viewed from nearby new viewpoints at any moment of the clip.
+- How it works: A unified Gaussian reconstruction model jointly estimates temporally consistent geometry, appearance and motion and predicts 4D Gaussian primitives in a single forward pass, trained on a mixture of synthetic and real-world videos.
+- Capability: Perceptual realism, Authoring accessibility
+- Paper: https://arxiv.org/abs/2612.04905 (NeurIPS 2026)
+- Video: https://weiqi-zhang.github.io/GAMMA/static/clips/nv-dance.mp4
+- Images: https://weiqi-zhang.github.io/GAMMA/static/img/og.jpg
+- Project page: https://weiqi-zhang.github.io/GAMMA
+
 #### π⁴ (Pi4) — Shanghai AI Laboratory (2026-11-17)
 - Type: Model · Timing: Pre-generated · Access: Open weights / code
 - Input: Image, Video → Output: 3D scene / world, Dynamic 3D / 4D
@@ -8321,6 +8440,18 @@ People captured in 3D and streamed or replayed: Beam, volumetric studios, Gaussi
 - Project page: https://open4dgs.asunemlabs.com/
 - Code: https://github.com/ASU-NEM-Labs/open4dgs-core
 
+#### 4EVER: Efficient and Exact Rendering for Volumetric Video with 4D Ellipsoids — Florian Hahlbohm (2026-11-27)
+- Type: Research demo · Timing: Pre-generated · Access: Research only
+- Input: Multi-view capture / scan, Video → Output: Dynamic 3D / 4D, Gaussian splats / radiance field
+- Idea: Stability under head motion is what makes captured 4D footage tolerable in a headset, and this gets it from a rasteriser rather than a ray tracer.
+- What it is: A volumetric video method from TU Braunschweig, the University of Würzburg and the Max Planck Institute for Informatics that removes the popping, aliasing and flicker of 4D Gaussian splatting: recorded dynamic scenes, including fire, smoke and fast motion, play back in real time without primitives jumping as the viewer moves. Code and a viewer are announced.
+- How it works: The scene is represented with 4D ellipsoids whose time slices are 3D ellipsoids with soft Epanechnikov edges and anti-aliasing in space and time; the rasteriser integrates the nearest primitives of each pixel exactly, including their overlap, and blends the rest in per-tile depth order, while moving content is initialised densely with velocities.
+- Capability: Perceptual realism
+- Paper: https://arxiv.org/abs/2611.37956 (arXiv 2026)
+- Video: https://fhahlbohm.github.io/4ever/assets/4ever_video.mp4
+- Images: https://fhahlbohm.github.io/4ever/assets/4ever_og.jpg
+- Project page: https://fhahlbohm.github.io/4ever
+
 #### RealMe — Chenxu Zhou, ZJU3DV, 4DV.ai (2026-10-21)
 - Type: Research demo · Timing: Pre-generated · Access: Research only
 - Input: Multi-view capture / scan, Video → Output: Dynamic 3D / 4D
@@ -8334,6 +8465,19 @@ People captured in 3D and streamed or replayed: Beam, volumetric studios, Gaussi
 - Images: https://raw.githubusercontent.com/cxzhou35/projects/main/realme/assets/images/teaser.webp
 - Project page: https://zju3dv.github.io/realme/
 - Code: https://github.com/zju3dv/RealMe
+
+#### Out of the Ashes — Nonny de la Peña, ASU Narrative and Emerging Media Program, 4DV.ai (2026-09)
+- Type: Experience / artwork · Timing: Pre-generated · Access: Research only
+- Input: Multi-view capture / scan, Video → Output: Gaussian splats / radiance field, Dynamic 3D / 4D
+- Idea: Shows captured 3D and 4D scenes used as testimony: a viewer stands in a real place that no longer exists while the people who lived there speak.
+- What it is: A 26-minute immersive documentary on the January 2025 Los Angeles fires, directed by Rory Mitchell and Nonny de la Peña: in seven vignettes, families describe loss and renewal while the viewer walks through Gaussian-splat scans of the burned sites made in the days after the fires, family photos and videos rebuilt as 3D scenes, and people captured with 4D Gaussian splatting. It won the Venice Immersive Special Jury Prize in September 2026 and was selected on 3 December 2026 for New Frontier at the 2027 Sundance Film Festival.
+- How it works: Students, staff and faculty of ASU's Narrative and Emerging Media program scanned the fire sites for more than a week with a four-camera rig, plus an aerial scan of more than 300 acres of Altadena; the splats were cleaned up for VR, family media were turned into 3D 'memory palace' scenes, and 4DV.ai provided the 4D Gaussian splatting.
+- Specs: 26 min · 7 vignettes · 300+ acres scanned from the air
+- Capability: Situational reach, Perceptual realism
+- Recognition: Venice Immersive 2026, Special Jury Prize; Sundance Film Festival 2027, New Frontier
+- Video: https://www.youtube.com/watch?v=RckPMj4_rXM
+- Images: https://www.sundance.org/wp-content/uploads/2026/11/SFF27-New-Frontier-Press-Grid_1920x1080_261124.png
+- Project page: https://www.sundance.org/blogs/2027-sundance-film-festival-announces-new-frontier-program/
 
 #### PackUV — Aashish Rai (2026-02-26)
 - Type: Research demo · Timing: Pre-generated · Access: Research only
@@ -8864,6 +9008,18 @@ Moving 3D objects and characters generated from text, an image or a video, as dy
 
 Moving scenes and worlds generated or completed with video priors, viewable from new angles as time passes: CAT4D, 4Real, 4DNeX, BulletGen…
 
+#### Plan4D: Generative Plannable 4D Worlds — Hangwei Zhang (2026-11-19)
+- Type: Research demo · Timing: Pre-generated · Access: Research only
+- Input: Video, Text prompt → Output: Flat video, Dynamic 3D / 4D
+- Idea: A predicted future that comes with its own geometry can be measured and planned in, not only viewed.
+- What it is: A generative 4D world model from Nanyang Technological University and Alibaba's AMAP (NeurIPS 2026): from an observed scene and an action given in text, it predicts the future as video together with dense geometry, namely depth, camera poses, point clouds and scene flow, so the predicted future can be inspected in 3D as well as watched.
+- How it works: Model stitching couples the Depth Anything 3 reconstructor with the LongCat-Video generator and adds a DPT head for scene flow, using the priors of both because data with paired actions and dense 4D annotation is scarce.
+- Capability: Behavioral plausibility, Persistence, Experimental control
+- Paper: https://arxiv.org/abs/2611.26516 (NeurIPS 2026)
+- Video: https://fogradio.github.io/plan4d-project/results/teaser-future-20261015/dynamic-grid-4d-only-20261017/plan4d-future-teaser.mp4
+- Images: https://fogradio.github.io/plan4d-project/results/teaser-future-20261015/dynamic-grid-4d-only-20261017/plan4d-future-teaser-poster.webp
+- Project page: https://fogradio.github.io/plan4d-project/
+
 #### DyCraft — Jeff Tan (2026-10-29)
 - Type: Research demo · Timing: Pre-generated · Access: Research only, Open weights / code
 - Input: Text prompt → Output: Dynamic 3D / 4D, 3D scene / world, Motion / animation
@@ -9094,6 +9250,18 @@ Characters and populations driven by language models that remember, plan and act
 ### Generative agents & social simulation
 
 Believable agents with memory and reflection, from Smallville to simulations of whole populations.
+
+#### Zoooo-WM: Toward Social World Models — Zoooo (2026-11-25)
+- Type: Research demo · Timing: Turn-based · Access: Research only
+- Input: Text prompt, Scene spec, code & rules, Keyboard & controller actions → Output: Agent behaviour & actions, Flat video, Dialogue / text
+- Idea: Treats the social history, who did what to whom and why, as the state a world model must keep, and uses video only to show it.
+- What it is: A technical report from the Zoooo team with Banana Lab, HKUST and Stanford on a 'social world model': from a story premise, character profiles and an initial world, agents pursue goals and interact over a long simulated history; a story agent picks narrative arcs from that history, and the chosen events are rendered as cinematic video that can be watched from different characters' perspectives or changed by the user stepping in.
+- How it works: Social Evolving Agents with goals, memories and observations act in a persistent simulation with explicit world state; a Story Agent discovers arcs, coding agents translate selected events and user interventions into executable scenes, and a pretrained video renderer produces the final frames from those proxies.
+- Capability: Behavioral plausibility, Persistence, Co-creation & agency
+- Paper: https://arxiv.org/abs/2611.35062 (arXiv 2026)
+- Video: https://research.zoooo.ai/research/zoooo-wm/media/zoooo-wm-overview.mp4?v=77dc957a1547
+- Images: https://research.zoooo.ai/research/zoooo-wm/assets/figures/teaser.webp
+- Project page: https://research.zoooo.ai/Zoooo-WM
 
 #### Emergence World — Emergence AI (2026-05-14)
 - Type: Research demo · Timing: Real-time streaming · Access: Research only
@@ -12084,6 +12252,18 @@ Game engines, WebXR and splat renderers that put generated content in front of p
 
 The hardware generated worlds are delivered on.
 
+#### PICO Space Pro — PICO (2026-12-02)
+- Type: Device · Access: Product / app
+- Input: Body, face & gaze tracking, Passthrough & live surroundings → Output: 360° / stereo video, 3D scene / world
+- Idea: A light visor with near-4K-per-eye displays for less than Apple Vision Pro widens the set of headsets on which generated and captured scenes can be shown at high fidelity; the puck and a battery life of about two hours are the price.
+- What it is: ByteDance-owned PICO's mixed reality headset, launched in China on 2 December 2026 after a cancelled September event: a 264 g visor with two micro-OLED displays of 3,840 × 3,552 pixels per eye, colour passthrough and eye, hand and face tracking, tethered to a 390 g puck that holds the processor and battery. It costs ¥15,999 (256 GB) or ¥17,499 (512 GB), with an enterprise version from ¥25,000; an international release is planned for 2027.
+- How it works: Split design: displays, pancake optics, six tracking cameras, a depth sensor and four eye-tracking cameras sit in the visor, while the Snapdragon processor, 16 GB of memory and a 7,000 mAh battery sit in a tethered compute puck; default input is eyes and hands, with optional controllers.
+- Specs: 264 g headset + 390 g puck · 2 × 1.35-inch micro-OLED, 3,840 × 3,552 per eye, 3,875 PPI, 90 Hz · 105° × 85° field of view · 16 GB RAM · 2–2.5 h battery · ¥15,999 / ¥17,499
+- Capability: Perceptual realism, Situational reach
+- Video: https://www.youtube.com/watch?v=QihUhbDRV0M
+- Images: https://i0.wp.com/roadtovr.com/wp-content/uploads/2026/12/pico-space-pro-lifestyle.jpg?fit=1800%2C1200&quality=89&ssl=1
+- Project page: https://roadtovr.com/pico-space-pro-launch-date-specs-price/
+
 #### Meta VR Glasses — Meta (2026-09-23)
 - Type: Device · Access: Waitlist / early access
 - Input: Speech & audio, Body, face & gaze tracking, Passthrough & live surroundings → Output: 360° / stereo video, 3D scene / world, Virtual human (face / body)
@@ -12195,6 +12375,20 @@ The hardware generated worlds are delivered on.
 ### Datasets & benchmarks
 
 The data these models learn from and the tests they are compared on.
+
+#### WBench-Long: Benchmarking Interactive World Models from Minute to Hour — Kaining Ying, Meituan (2026-12-03)
+- Type: Dataset / benchmark · Access: Open weights / code
+- Input: Keyboard & controller actions, Camera path / pose → Output: Interactive frame stream
+- Idea: Measures how long a generated world remembers a place and keeps obeying the controls, and finds that after ten minutes even the best model has mostly forgotten.
+- What it is: A benchmark from Fudan University and Meituan's LongCat team that tests interactive world models over long sessions: 840 first-person navigation sessions in 120 environments, lasting from one minute to one hour. Of 17 open-weight models, nearly half hit their generation limit within minutes; the strongest passes 82.52% of revisits to a place within 2 minutes but only 19.39% after more than 10 minutes. Code and data are public.
+- How it works: All models receive the same equal-duration inverse-action scripts, so returning to the start is a built-in test; local motion estimation limits accumulated pose drift, gated revisit verification excludes stationary or collapsed rollouts, and the metrics are validated with controlled failure tests and human studies.
+- Specs: 840 sessions · 120 environments · 1 min to 1 h · 17 open-weight models · best revisit success 82.52% within 2 min, 19.39% beyond 10 min
+- Capability: Persistence, Experimental control
+- Paper: https://arxiv.org/abs/2612.05396 (arXiv 2026)
+- Video: https://meituan-longcat.github.io/WBench/long/static/hero.mp4
+- Images: https://meituan-longcat.github.io/WBench/long/static/teaser.png
+- Project page: https://meituan-longcat.github.io/WBench/long/
+- Code: https://github.com/meituan-longcat/WBench
 
 #### StreamEval — StreamEval Team (2026-10-20)
 - Type: Dataset / benchmark · Timing: Real-time streaming · Access: Open weights / code
@@ -12733,27 +12927,27 @@ The data these models learn from and the tests they are compared on.
 ## Labs & creators
 
 - **NVIDIA** (45) — GPU and AI computing company. Maker of GPUs and of ACE, a stack of speech, language and facial-animation models for game characters; its research groups also built the Voyager and NitroGen game agents. https://research.nvidia.com
-- **Google DeepMind** (43) — AI research lab of Google. Google's AI lab (Gemini, Genie, Veo). Its SIMA project trains agents that follow language instructions in commercial 3D games and, with SIMA 2, in worlds generated by Genie 3; it also maintains the Concordia library for generative social simulation. https://deepmind.google
+- **Google DeepMind** (44) — AI research lab of Google. Google's AI lab (Gemini, Genie, Veo). Its SIMA project trains agents that follow language instructions in commercial 3D games and, with SIMA 2, in worlds generated by Genie 3; it also maintains the Concordia library for generative social simulation. https://deepmind.google
 - **Meta** (43) — Meta AI / FAIR / Reality Labs. Meta's AI research (FAIR) and Reality Labs groups; in 3D assets they released Meta 3D Gen, SAM 3D Objects and Body, ShapeR and the Meta Motivo humanoid model. https://ai.meta.com
 - **ByteDance Seed** (41) — ByteDance's foundation-model research team. Research team building ByteDance's foundation models (Doubao, Seedance, UI-TARS); in 2025 it released the game agents Game-TARS and Lumine. https://seed.bytedance.com
-- **Google** (29) — Google Research, Google Labs and Google AR. Google's research and product groups outside DeepMind; Google Research authored DreamFusion, the 2022 paper that started text-to-3D via 2D diffusion. https://research.google
-- **Tencent Hunyuan** (24) — Tencent's foundation-model team. Tencent's Hunyuan team releases open and closed models across text, image, video, 3D (Hunyuan3D 1.0 to 3.x, HY 3D Studio) and motion (HY-Motion). https://hunyuan.tencent.com
-- **Alibaba Tongyi (Qwen)** (23) — Alibaba's Tongyi Lab and Qwen team. Alibaba's Tongyi Lab develops the Qwen model family, the Wan video models and the Fun-Audio / CosyVoice speech models, many released as open weights. https://wan.video
+- **Google** (30) — Google Research, Google Labs and Google AR. Google's research and product groups outside DeepMind; Google Research authored DreamFusion, the 2022 paper that started text-to-3D via 2D diffusion. https://research.google
+- **Tencent Hunyuan** (25) — Tencent's foundation-model team. Tencent's Hunyuan team releases open and closed models across text, image, video, 3D (Hunyuan3D 1.0 to 3.x, HY 3D Studio) and motion (HY-Motion). https://hunyuan.tencent.com
+- **Alibaba Tongyi (Qwen)** (24) — Alibaba's Tongyi Lab and Qwen team. Alibaba's Tongyi Lab develops the Qwen model family, the Wan video models and the Fun-Audio / CosyVoice speech models, many released as open weights. https://wan.video
 - **Kuaishou** (19) — Short-video company (Kling team). Kuaishou develops the Kling video models and open-sourced LivePortrait; its Kling team also published MIDAS, a real-time autoregressive digital human. https://www.kuaishou.com
 - **Microsoft** (18) — Microsoft Research. Microsoft Research released TRELLIS (2024) and TRELLIS.2 (2025), MIT-licensed 3D generators built on structured 3D latents. https://www.microsoft.com/research
 - **Mel Slater** (16) — VR researcher, co-director of the EventLab, University of Barcelona. Computer scientist turned presence researcher who formulated place illusion and plausibility and ran the virtual Milgram, bystander and body-ownership experiments.
-- **Tripo AI (VAST)** (12) — 3D generation company (VAST). VAST builds the Tripo 3D generation models and Tripo Studio, and publishes open research such as TripoSR (with Stability AI), TripoSG, UniRig and TripoSplat. https://www.tripo3d.ai/
+- **Tripo AI (VAST)** (13) — 3D generation company (VAST). VAST builds the Tripo 3D generation models and Tripo Studio, and publishes open research such as TripoSR (with Stability AI), TripoSG, UniRig and TripoSplat. https://www.tripo3d.ai/
 - **OpenAI** (11) — AI research and deployment company. Developer of GPT, Sora and the realtime voice models; in 2019 its multi-agent hide-and-seek study showed agents inventing tool use in a 3D physics world. https://openai.com
 - **Runway** (10) — AI video company. Maker of the Gen and Aleph video models and of world-model research (GWM-1); sells an app and a developer API. https://runwayml.com
 - **Snap Inc.** (10) — Camera company; Snapchat, Lens Studio and Spectacles / SPECS AR glasses. Maker of Snapchat Lenses, used billions of times a day, and of standalone AR glasses: Spectacles for developers (2024) and the consumer SPECS (2026). https://research.snap.com
 - **Tencent ARC Lab** (10) — Applied research center of Tencent PCG. Tencent research lab working on visual generation and editing, including StereoCrafter and Rolling Forcing. https://arc.tencent.com
 - **Stability AI** (9) — Open generative-model company. Company behind Stable Diffusion that also released open 3D models: TripoSR (with Tripo AI), Stable Fast 3D, SPAR3D and Stable Video 3D. https://stability.ai
+- **Adobe** (8) — Creative-software company (Adobe Research). Maker of Photoshop and Substance 3D; Adobe Research co-authored LRM, the first large reconstruction model for single-image 3D. https://research.adobe.com
 - **Alaya Lab** (8) — AI game and world-model lab. A lab working on AI game creation, world models and game agents; it released the Yume interactive world models (2025), the Sekai exploration datasets and the open AlayaWorld framework (2026). https://alayalab.ai/
 - **Apple** (8) — Consumer technology company. Apple's Vision Pro creates a Persona, a 3D avatar of the wearer reconstructed from a face scan and driven by the headset's sensors. https://machinelearning.apple.com
 - **Odyssey** (8) — World-model AI lab. AI lab founded in 2023 by Oliver Cameron and Jeff Hawke to build general-purpose world models; it released Odyssey-1, -2 and -3, the multi-agent Agora models and an API. https://odyssey.ml
 - **Tavus** (8) — Real-time conversational video AI company. Tavus builds models for face-to-face AI conversation: Phoenix (rendering), Raven (perception), Sparrow (turn-taking) and, since October 2026, Griffin, a unified full-duplex video-to-video model. Its Conversational Video Interface API and consumer PALs run on these models. https://www.tavus.io
 - **World Labs** (8) — Spatial-intelligence company. Founded by Fei-Fei Li and colleagues; makes the Marble world model and the Spark splat renderer. https://www.worldlabs.ai
-- **Adobe** (7) — Creative-software company (Adobe Research). Maker of Photoshop and Substance 3D; Adobe Research co-authored LRM, the first large reconstruction model for single-image 3D. https://research.adobe.com
 - **Ant Group** (7) — Chinese fintech and AI company (Alipay). Ant Group, the operator of Alipay, publishes open AI models under its inclusionAI organisation, including the Realtime-Venus full-duplex interaction models (2026); its embodied-AI unit is Robbyant. https://www.antgroup.com/
 - **Jeremy Bailenson** (7) — Founding director of the Virtual Human Interaction Lab (VHIL), Stanford University. Communication scholar who studies how avatars, virtual bodies and immersive media change attitudes and behavior, from the Proteus effect to large VR field studies. https://vhil.stanford.edu/
 - **MiniMax** (7) — Foundation-model company (Hailuo). Chinese AI company behind the Hailuo video models, the MiniMax language models and speech models; it released the H3 video model with open weights in July 2026. https://www.minimax.io
@@ -12761,6 +12955,7 @@ The data these models learn from and the tests they are compared on.
 - **Decart** (6) — AI lab building real-time generative video and world models. Start-up behind Oasis (a real-time generated Minecraft-like world) and the MirageLSD live video-to-video model, offered through an API. https://decart.ai
 - **Deemos (Hyper3D Rodin)** (6) — 3D generation company behind Hyper3D Rodin. ShanghaiTech-rooted company that builds the Rodin 3D generators (Gen-1 based on the CLAY research model, Gen-1.5, Gen-2, Gen-2.5) and the ChatAvatar face generator, sold through hyper3d.ai and an API. https://hyper3d.ai
 - **ElevenLabs** (6) — AI audio company. ElevenLabs builds text-to-speech, voice cloning, conversational agents, sound effects and music models used widely in media production. https://elevenlabs.io
+- **Meituan** (6) — Technology company (MeiGen / LongCat teams). Meituan's MeiGen team released MultiTalk and InfiniteTalk, open models for audio-driven talking video and dubbing. https://www.meituan.com
 - **Meshy** (6) — AI 3D generation company. Startup behind Meshy, a web, app and API product for text-to-3D, image-to-3D, AI texturing, auto-rigging and animation; it shipped model generations from Meshy-1 (2023) to Meshy 7.1 (September 2026). https://www.meshy.ai/
 - **Shanghai AI Laboratory** (6) — Public AI research institute in Shanghai. Large state-backed research institute (also known as PJLab) working on foundation models, embodied AI and 3D vision; home of the π³ reconstruction model. https://www.shlab.org.cn/
 - **Shengshu Technology (Vidu)** (6) — Video-generation company spun out of Tsinghua University. Founded by Tsinghua researchers; launched Vidu in April 2024 and later the Q-series and real-time S-series models. https://www.vidu.com
@@ -12770,7 +12965,6 @@ The data these models learn from and the tests they are compared on.
 - **Jean-Louis van Gelder** (5) — Director at the Max Planck Institute for the Study of Crime, Security and Law; professor at Leiden University. Criminologist and psychologist who uses VR to study criminal decision-making (Virtual Burglary Project) and future-self interventions. https://csl.mpg.de/en
 - **Kyutai** (5) — Non-profit open-science AI lab. Kyutai is a Paris non-profit research lab funded by Iliad, CMA CGM and Schmidt Sciences that releases its speech models openly. https://kyutai.org
 - **Luma AI** (5) — Generative AI company (3D capture, video). Started with NeRF capture apps and the Genie text-to-3D generator, then moved its focus to video generation (Dream Machine, Ray models). https://lumalabs.ai
-- **Meituan** (5) — Technology company (MeiGen / LongCat teams). Meituan's MeiGen team released MultiTalk and InfiniteTalk, open models for audio-driven talking video and dubbing. https://www.meituan.com
 - **Skywork (Kunlun Tech)** (5) — AI unit of Kunlun Tech. Kunlun Tech's AI unit, which open-sources the SkyReels video models and the Matrix world models. https://www.skywork.ai
 - **ZJU3DV** (5) — 3D vision group at Zhejiang University. Computer vision group of Xiaowei Zhou and Sida Peng at Zhejiang University's State Key Lab of CAD&CG, active in dynamic human and scene capture. https://zju3dv.github.io/
 - **Hong-Xing (Koven) Yu** (4) — Researcher, Stanford University. Computer-vision researcher in Jiajun Wu's group at Stanford, first author of WonderJourney and WonderWorld. https://kovenyu.com
@@ -12779,6 +12973,7 @@ The data these models learn from and the tests they are compared on.
 - **Robbyant** (4) — Embodied AI unit of Ant Group. Ant Group's embodied-intelligence company, which publishes the open LingBot family of models for robots and spatial perception. https://technology.robbyant.com
 - **Tencent** (4) — Chinese technology and games company. Shenzhen-based internet and games company; several of its research teams, besides Hunyuan, publish interactive video work. https://www.tencent.com
 - **Wayve** (4) — Embodied-AI driving company. London company building end-to-end driving models, and the GAIA line of generative driving world models since 2023. https://wayve.ai
+- **4DV.ai** (3) — 4D Gaussian video startup. Startup building capture, playback and editing tools for 4D video based on Gaussian splatting; its CEO Jiaming Sun co-authored FreeTimeGS. Its Infinite Studio demo won Best in Show at SIGGRAPH 2025 Real-Time Live, as reported by Radiancefields.com. https://www.4dv.ai
 - **Alibaba Token Hub (ATH)** (3) — Alibaba Group business group behind HappyHorse and HappyOyster. Alibaba Group business group whose AI Innovation Unit (formerly the Future Life Lab of Taobao and Tmall Group) builds the HappyHorse audio-video models served through Alibaba Cloud Model Studio; it also launched the HappyOyster world-model product in 2026. https://www.happyoyster.cn/
 - **Artificial Analysis** (3) — Independent AI benchmarking company. Benchmarks model quality, price and speed across providers, including blind-vote image and video arenas. https://artificialanalysis.ai
 - **Character.AI** (3) — Consumer AI character platform. Character.AI runs a large consumer platform for chatting with AI characters and develops video models (AvatarFX, TalkingMachines) to give them faces. https://character.ai
@@ -12795,7 +12990,7 @@ The data these models learn from and the tests they are compared on.
 - **SpAItial** (3) — 3D world-model startup (Echo). Startup co-founded by TUM professor Matthias Niessner that builds spatial foundation models; it raised a $13 million seed round in 2025 and released Echo (Dec 2025) and Echo-2 (Apr 2026). https://www.spaitial.ai
 - **Tsinghua University FIB Lab** (3) — Research lab, Department of Electronic Engineering, Tsinghua University. Lab led by Yong Li working on urban science and LLM agents; released the AgentSociety simulator in 2025.
 - **Zhipu AI** (3) — Foundation-model company spun out of Tsinghua University. Maker of the GLM language models and the open CogVideoX video models behind its Qingying product. https://www.zhipuai.cn
-- **4DV.ai** (2) — 4D Gaussian video startup. Startup building capture, playback and editing tools for 4D video based on Gaussian splatting; its CEO Jiaming Sun co-authored FreeTimeGS. Its Infinite Studio demo won Best in Show at SIGGRAPH 2025 Real-Time Live, as reported by Radiancefields.com. https://www.4dv.ai
+- **ASU Narrative and Emerging Media Program** (2) — Graduate program and lab for immersive storytelling at Arizona State University. The Narrative and Emerging Media (NEM) program is part of Arizona State University's Sidney Poitier New American Film School and is directed by its founder, the immersive journalist Nonny de la Peña. Its lab builds and teaches volumetric capture and spatial storytelling. https://open4dgs.asunemlabs.com/
 - **AgiBot (AGIBOT)** (2) — Humanoid robot maker with its own robot world models. Shanghai robotics company founded in 2023 that builds the Yuanzheng (A-series), Lingxi (X-series) and Genie (G-series) robots and releases open robot datasets (AgiBot World) and models (Genie Operator-1, Genie Envisioner). https://www.agibot.com/
 - **Agora** (2) — Real-time engagement platform. Runs a global real-time network for voice and video SDKs, the Conversational AI Engine, and backs the open-source TEN Framework. https://www.agora.io
 - **Akio Kodaira** (2) — Developer of real-time diffusion pipelines. Lead author of StreamDiffusion, developed with collaborators including UC Berkeley researchers.
@@ -12831,6 +13026,7 @@ The data these models learn from and the tests they are compared on.
 - **Junchao Huang** (2) — Researcher at CUHK-Shenzhen; first author of SolarWM. First author of SolarWM (2026), a fully open data and training stack for long-horizon video world models, and co-author of WorldCast. https://junchao-cs.github.io/SolarWM-Web/
 - **Junxuan Li** (2) — Research scientist, Meta Codec Avatars Lab. Junxuan Li is first author of URAvatar (SIGGRAPH Asia 2024) and Large-scale Codec Avatars (CVPR 2026). https://junxuan-li.github.io
 - **KRAFTON** (2) — Video game publisher. South Korean publisher of PUBG: Battlegrounds and inZOI; with NVIDIA ACE it introduced 'Co-Playable Characters' that run on small on-device language models. https://www.krafton.com/
+- **Kaining Ying** (2) — Researcher at Fudan University; first author of WBench. First author of WBench (2026), a multi-turn benchmark and public leaderboard for interactive video world models built by Fudan University and Meituan's LongCat team. https://meituan-longcat.github.io/WBench/
 - **Kandinsky Lab** (2) — Generative-model team behind the Kandinsky image and video models. Research team that releases the Kandinsky image, video and world models, most as open weights; Kandinsky 6.0 Video (2026) generates video with synchronized audio. https://kandinskylab.ai
 - **Keiichi Ihara** (2) — PhD student, Programmable Reality Lab (University of Colorado Boulder) and University of Tsukuba. HCI researcher building mixed-reality systems that turn 2D media such as films and tutorial videos into spatial content.
 - **Lihe Yang** (2) — Researcher, The University of Hong Kong. PhD researcher with Hengshuang Zhao at HKU, first author of Depth Anything and Depth Anything V2 (with ByteDance/TikTok). https://liheyoung.github.io
@@ -12840,6 +13036,7 @@ The data these models learn from and the tests they are compared on.
 - **Michael Wiesing** (2) — Researcher at the EventLab, University of Barcelona. Studies how VR experiences carry over into beliefs and actions in physical reality.
 - **Mingyu Ouyang** (2) — AI researcher (National University of Singapore). Researcher at the National University of Singapore; first author of Player-1 (2026), written during an internship at Tencent ARC Lab.
 - **NAVER LABS Europe** (2) — Research lab of NAVER. Grenoble research centre of the Korean company NAVER, home of the DUSt3R / MASt3R family of 3D foundation models. https://europe.naverlabs.com/
+- **PICO** (2) — ByteDance's VR and mixed-reality headset maker. Headset company acquired by ByteDance in 2021; it makes the PICO 4 Ultra mixed-reality headset, the PICO G3 and Neo3 lines and PICO OS. https://www.picoxr.com/global
 - **PlayCanvas** (2) — Web graphics engine company (part of Snap). Develops the open-source PlayCanvas engine and the SuperSplat Gaussian-splat editor. https://playcanvas.com/
 - **Qianqian Wang** (2) — Researcher, UC Berkeley. Berkeley researcher, first author of Shape of Motion and CUT3R.
 - **RVC-Boss** (2) — Open-source voice-AI developer (RVC, GPT-SoVITS). Chinese developer known by the GitHub handle RVC-Boss, a lead developer of the Retrieval-based Voice Conversion WebUI (2023) and of GPT-SoVITS (2024), two of the most-starred open voice projects on GitHub.
@@ -12847,6 +13044,7 @@ The data these models learn from and the tests they are compared on.
 - **Runjia Li** (2) — PhD researcher at the University of Oxford (VGG); first author of VMem. First author of VMem (ICCV 2025 highlight), a surfel-indexed view memory for consistent interactive scene video, with Philip Torr, Andrea Vedaldi and Tomas Jakab.
 - **Ruofei Du** (2) — Interactive perception and graphics lead, Google XR. Researcher in interactive graphics and AI for XR; leads XR Blocks and co-authored Thing2Reality and Sensible Agent. https://duruofei.com
 - **Samsung Electronics** (2) — Electronics company; maker of the Galaxy XR headset. Consumer-electronics company that co-developed Android XR with Google and Qualcomm and launched the Galaxy XR headset in October 2025. https://www.samsung.com
+- **Sand AI** (2) — Video-generation startup. Startup that open-sourced MAGI-1, a 24B-parameter autoregressive video model, in April 2025. https://sand.ai
 - **Seedleap.ai** (2) — AI company behind the Zing world model and its Loopit web app. Released Zing-0.5, an open-weight real-time world model with joint keyboard and text control, in September 2026, with an SGLang serving stack and a web app at zing.loopit.me. https://zing.loopit.me/
 - **Sesame** (2) — Voice AI and hardware company. Sesame, co-founded by Oculus co-founder Brendan Iribe, builds conversational voice agents and the Conversational Speech Model (CSM), with eyewear announced. https://www.sesame.com
 - **Shenyuan Gao** (2) — PhD researcher, Hong Kong University of Science and Technology. HKUST researcher working on world models, with OpenDriveLab on driving and with collaborators in the US on latent-action models.
@@ -12855,14 +13053,17 @@ The data these models learn from and the tests they are compared on.
 - **Stijn Spanhove** (2) — XR developer, In The Pocket; Snap Spectacles creator. Developer who publishes short proofs of concept that combine AR glasses, Vision Pro and generative models.
 - **Suno** (2) — AI music company. Suno makes a widely used song generator that writes and sings complete tracks from a prompt. https://suno.com
 - **Tabitha Peck** (2) — Computer scientist, Davidson College. Studies virtual embodiment and avatar effects; lead author of the 2013 black-avatar implicit-bias study with Mel Slater's group.
+- **Tesla** (2) — Electric-vehicle, energy and robotics company (Full Self-Driving, Optimus). Builds the end-to-end Full Self-Driving network and the Optimus humanoid robot, trained on video from its vehicle fleet; in 2025 it described a neural world simulator that generates all of a car's camera feeds in response to driving actions. https://www.tesla.com/AI
 - **Unity** (2) — Game engine company. Maker of the Unity engine, used by a large share of XR and mobile games and many VR research labs. https://unity.com
 - **Wangbo Yu** (2) — PhD researcher, Peking University. First author of ViewCrafter (2024, TPAMI 2025) and of the follow-up WorldCrafter video world model (2026).
 - **Weihao Tan** (2) — AI researcher, game agents. First author of Cradle (2024), which played Red Dead Redemption 2 from screenshots and keyboard-mouse output, and of Lumine (2025, ByteDance Seed), which completes hours-long Genshin Impact missions in real time.
 - **Wenqiang Sun** (2) — PhD researcher, Hong Kong University of Science and Technology. Co-first author of DimensionX, an open image-to-3D/4D scene method from HKUST and Tsinghua University.
+- **XPeng** (2) — Electric-car maker with an in-house driving world-model team. Guangzhou-based electric-vehicle and robotics company whose driving-AI group builds vision-language-action driving policies and a generative world model (GWM team) to train and test them. https://www.xpeng.com/
 - **Xiaomi** (2) — Chinese consumer-electronics company with the MiMo AI model team. Xiaomi makes phones, smart-home devices and electric cars; its MiMo team releases open language, vision, embodied and audio models, including MiMo-Audio (2025). https://www.mi.com/
 - **Xinyu Wang** (2) — Researcher in streaming video editing. Tsinghua University researcher, first author of LiveEdit (ECCV 2026). https://live-edit.github.io/
 - **Yang-Tian Sun** (2) — PhD researcher, The University of Hong Kong. Yang-Tian Sun is first author of Stereo World Model (CVPR 2026), developed at The University of Hong Kong with VAST and ByteDance Pico. https://sunyangtian.github.io/
 - **Yanqin Jiang** (2) — PhD researcher, Institute of Automation, Chinese Academy of Sciences. First author of Consistent4D and Animate3D, two early reference points for video-to-4D and for animating existing 3D models.
+- **Yihang Luo** (2) — PhD researcher, S-Lab, Nanyang Technological University. Researcher in Chen Change Loy's group at NTU's S-Lab and first author of 4RC (ICML 2026). https://yihangluo.com/
 - **Zhaoxi Chen** (2) — PhD researcher, NTU S-Lab. First author of 4DNeX, a feed-forward image-to-4D model. https://frozenburning.github.io
 - **Zheng-Hui Huang** (2) — Researcher, Alaya Lab. Researcher at Alaya Lab (Alaya Studio) working on world rendering and world models with explicit, executable state.
 - **Zijie Wu** (2) — PhD researcher, Huazhong University of Science and Technology. First author of AnimateAnyMesh (ICCV 2025, with Alibaba DAMO Academy) and R-DMesh (SIGGRAPH 2026, with Tencent Hunyuan).
@@ -12872,7 +13073,6 @@ The data these models learn from and the tests they are compared on.
 - **1X Technologies** (1) — Humanoid-robot company. Norwegian-American maker of the EVE and NEO humanoid robots. https://www.1x.tech
 - **ACE Robotics** (1) — Embodied-AI company behind the Kairos (Kaiwu) world model. Embodied-AI company founded in 2025 by SenseTime co-founder Wang Xiaogang; it develops the Kairos (Kaiwu) world model with SenseTime and the ACE-Brain robot foundation models. https://www.acerobotics.com/
 - **ARVORE Immersive Experiences** (1) — VR game and immersive-experience studio. ARVORE is the studio behind the Pixel Ripped VR trilogy, Yuki and The Boys: Trigger Warning; with Fabula Rasa it moved into story experiences driven by LLM characters. https://arvore.io
-- **ASU Narrative and Emerging Media Program** (1) — Graduate program and lab for immersive storytelling at Arizona State University. The Narrative and Emerging Media (NEM) program is part of Arizona State University's Sidney Poitier New American Film School and is directed by its founder, the immersive journalist Nonny de la Peña. Its lab builds and teaches volumetric capture and spatial storytelling. https://open4dgs.asunemlabs.com/
 - **Aashish Rai** (1) — PhD researcher, Brown University (Interactive 3D Vision & Learning Lab). First author of PackUV (CVPR 2026) and UVGS, which map Gaussian splats into UV images so they can be stored and streamed like video.
 - **Adventists AI** (1) — Voice agent company (Sophon-Realtime, DuplexJev). Adventists AI builds voice-agent software and models for AI companion devices and apps, with offices in Melbourne, Shenzhen and Shanghai. In autumn 2026 it open-sourced the DuplexJev speech-decision models and the Sophon-Realtime full-duplex voice model family under Apache 2.0. https://www.adventists.ai/
 - **Ailing Zeng** (1) — Researcher in human motion and character generation. Ailing Zeng is first author and co-lead of LPM 1.0 (2026), a 17B video-based character performance model for real-time conversation. https://large-performance-model.github.io
@@ -12987,6 +13187,7 @@ The data these models learn from and the tests they are compared on.
 - **Fernanda Herrera** (1) — Researcher, Stanford Virtual Human Interaction Lab. Led the large-scale Becoming Homeless studies comparing VR and traditional perspective-taking.
 - **Figmin XR** (1) — Independent team behind the mixed-reality creation app Figmin XR. Makes Figmin XR, a cross-platform app (Quest, Vision Pro, HoloLens) for building and sharing mixed-reality scenes, toys and scripted objects. https://figmin.com
 - **Floreo** (1) — VR platform for clinically designed lessons for autistic and neurodiverse learners. Delivers VR lessons (social skills, safety, police interactions) on a headset while a coach follows and guides the learner; co-founded by CEO Vijay Ravindran. https://floreovr.com/
+- **Florian Hahlbohm** (1) — Researcher, Computer Graphics Lab, TU Braunschweig. Researcher in Marcus Magnor's group at TU Braunschweig and first author of 4EVER (2026), written with the University of Würzburg and the Max Planck Institute for Informatics. https://fhahlbohm.github.io/4ever
 - **Franziska Grießenauer** (1) — Psychology researcher at the University of Salzburg. Works in Thomas Probst's psychotherapy research group on relaxation and imagery techniques; first author of a 2026 randomized trial of AI-generated personal safe places in VR.
 - **Gale Lucas** (1) — Researcher, USC Institute for Creative Technologies. Social psychologist who showed that people disclose more to a virtual human they believe is computer-controlled.
 - **Gavriel Habib** (1) — Researcher, OriginAI. Gavriel Habib is first author of PixReenact (2026), a streaming head-avatar reenactment model from OriginAI written with Dvir Samuel of NVIDIA. https://gavriel-habib.github.io/pixreenact/
@@ -13008,6 +13209,7 @@ The data these models learn from and the tests they are compared on.
 - **Habin Lim** (1) — Researcher, Korea University. Habin Lim is co-first author of FacePlex (2026), a full-duplex speech and facial-motion model with Gaussian-splatting rendering, from Korea University and Klleon. https://hahminlew.github.io/faceplex
 - **Haiyu Zhang** (1) — Researcher; first author of WorldPlay2. Co-first author of WorldPlay2 (2026), a follow-up to Tencent Hunyuan's WorldPlay real-time world model written by several of the same authors.
 - **Hal Hershfield** (1) — Professor of marketing and behavioral decision making, UCLA Anderson School of Management. Studies the psychology of the future self; with Stanford VHIL he showed that meeting an aged avatar of oneself increases saving.
+- **Hangwei Zhang** (1) — Researcher, Nanyang Technological University and AMAP, Alibaba Group. First author of Plan4D (NeurIPS 2026), written at NTU's Physical Vision Group and Alibaba's AMAP with Chuanxia Zheng. https://fogradio.github.io/plan4d-project/
 - **Hanlin Wang** (1) — Researcher at HKUST; first author of WorldDirector. First author of WorldDirector (2026), a controllable video world model with persistent memory of moving objects, from HKUST and Ant Group. https://worlddirector.github.io/
 - **Hanmo Chen** (1) — Video-audio generation researcher (Xidian University and vivo BlueImage Lab). Hanmo Chen works on joint video-audio generation at Xidian University and vivo's BlueImage Lab.
 - **Hansen Jin Lillemark** (1) — Researcher at Harvard and UC San Diego; first author of Flow Equivariant World Models. Co-first author, with Benhao Huang, of Flow Equivariant World Models (ICML 2026), written with Fangneng Zhan, Yilun Du and T. Anderson Keller at Harvard. https://flowequivariantworldmodels.github.io/
@@ -13076,7 +13278,6 @@ The data these models learn from and the tests they are compared on.
 - **K R Prajwal** (1) — Researcher in lip sync and speech-driven video. K R Prajwal, then at IIIT Hyderabad, is first author of Wav2Lip (ACM Multimedia 2020).
 - **K. Anders Ericsson** (1) — Psychologist, Florida State University (1947-2020). Swedish psychologist who founded the study of expert performance and defined deliberate practice.
 - **Kaifeng Zhao** (1) — PhD researcher, ETH Zürich. ETH Zürich researcher (with Siyu Tang) and first author of ARDY (SIGGRAPH 2026), developed at NVIDIA. https://research.nvidia.com/labs/sil/projects/ardy/
-- **Kaining Ying** (1) — Researcher at Fudan University; first author of WBench. First author of WBench (2026), a multi-turn benchmark and public leaderboard for interactive video world models built by Fudan University and Meituan's LongCat team. https://meituan-longcat.github.io/WBench/
 - **Kaixin Ding** (1) — Researcher; first author of PlayWorld. First author of PlayWorld (2026), a benchmark from Kuaishou and the University of Hong Kong in which multimodal agents play world models toward long-horizon objectives. https://kxding.github.io/project/PlayWorld/
 - **Kaixin Yao** (1) — Researcher, ShanghaiTech University and Deemos. First author of CAST (SIGGRAPH 2025 Best Paper), developed at ShanghaiTech University and Deemos.
 - **Kaiyi Huang** (1) — PhD researcher, The University of Hong Kong. Researcher in Xihui Liu's group at the University of Hong Kong working on compositional and interactive video generation. https://karine-huang.github.io/
@@ -13149,13 +13350,13 @@ The data these models learn from and the tests they are compared on.
 - **Nikhil Keetha** (1) — PhD researcher, CMU / Meta. First author of MapAnything, a Meta and Carnegie Mellon model for metric 3D reconstruction.
 - **Nima Zargham** (1) — Researcher, Digital Media Lab, University of Bremen. HCI and games researcher in Rainer Malaka's Digital Media Lab, working on speech interaction and conversational agents in games.
 - **Noiz AI** (1) — Audio-visual generative AI company. Company that, with the Hong Kong University of Science and Technology, released HelixWorld (2026), a real-time world model that generates video together with spatial stereo sound. https://helixworld.org/
+- **Nonny de la Peña** (1) — Immersive journalist; director of ASU's Narrative and Emerging Media program. Journalist and director who has made walk-in documentary pieces since Hunger in Los Angeles (2012) and leads the Narrative and Emerging Media program at Arizona State University. https://www.sundance.org/blogs/2027-sundance-film-festival-announces-new-frontier-program/
 - **Nozomu Iwai** (1) — Researcher, Preferred Networks. Researcher at Preferred Networks; first author, with Fabrice Matulic, of the AR talking-objects study (CHI 2025 Extended Abstracts).
 - **Nuance Labs** (1) — Full-duplex audio-visual AI lab. Seattle start-up founded by former Apple researchers Fangchang Ma, Edward Zhang and Karren Yang; it raised a $50M Series A led by Lightspeed in September 2026 and builds Nuplex, a full-duplex audio-visual model for video personas (not related to Nuance Communications). https://nuancelabs.ai
 - **OpenBMB** (1) — Open-source model community of ModelBest and Tsinghua NLP. OpenBMB is the open-source effort behind the MiniCPM models, led by ModelBest with Tsinghua University's NLP lab. https://www.openbmb.cn
 - **Ophilus.AI** (1) — AI company; co-developer of the Khora multi-agent world model. Co-developed Khora with RhOS.ai, a world model that renders any number of players' views from one shared world state (technical report, August 2026).
 - **Orit Shaer** (1) — HCI researcher at Wellesley College. First author of a 2026 comparison of group ideation with generative AI on a shared canvas and in a VR workspace.
 - **Overworld** (1) — Open-weight world-model startup. Startup releasing open-weight, real-time diffusion world models (Waypoint) that run locally on consumer GPUs, plus the open-source Biome client. https://over.world
-- **PICO** (1) — ByteDance's VR and mixed-reality headset maker. Headset company acquired by ByteDance in 2021; it makes the PICO 4 Ultra mixed-reality headset, the PICO G3 and Neo3 lines and PICO OS. https://www.picoxr.com/global
 - **Pao-Ju Chen** (1) — Nursing educator at Asia Eastern University of Science and Technology. Works on simulation-based nursing education; first author of a 2026 randomised study of an AI-enhanced VR simulation for empathic communication in obstetric care.
 - **Parallel Domain** (1) — Synthetic data and sensor-simulation company for autonomy. Founded in 2017, with teams in San Francisco, Karlsruhe and Vancouver, Parallel Domain builds synthetic data and camera, lidar and radar simulation for training and testing the perception systems of autonomous vehicles, drones and robots. https://paralleldomain.com
 - **Patrick Kenny** (1) — Researcher, USC Institute for Creative Technologies (2000s). Led virtual human and virtual patient projects at USC ICT, including the 2007 I/ITSEC overview of building interactive virtual humans for training.
@@ -13202,7 +13403,6 @@ The data these models learn from and the tests they are compared on.
 - **Ryutaro Kurai** (1) — Researcher, Cluster, Inc. (Cluster Metaverse Lab). Researcher at the Japanese social VR platform Cluster, working on LLM-based creation tools for its users.
 - **SHOTPROS** (1) — EU Horizon 2020 research project on VR police training (2019-2022). Consortium of police organizations, universities and companies that studied decision-making and acting under stress and built a VR training framework. https://shotpros.eu/
 - **Samuel Garcin** (1) — PhD researcher at the University of Edinburgh; first author of PERSIST. First author of PERSIST (ICML 2026), a world model with a persistent latent 3D state, written with Microsoft Research's game-intelligence group. https://francelico.github.io/persist.github.io/
-- **Sand AI** (1) — Video-generation startup. Startup that open-sourced MAGI-1, a 24B-parameter autoregressive video model, in April 2025. https://sand.ai
 - **Sandra C. Sandoval** (1) — Researcher at the University of Maryland. Works on language, causal inference and policing; first author of a 2026 analysis of how police officers speak to virtual characters in VR simulations.
 - **Sarah Roßkopf** (1) — Psychologist at the University of Regensburg (clinical psychology and psychotherapy). Studies social stress, presence and audio realism in virtual versions of the Trier Social Stress Test with Andreas Mühlberger's group.
 - **SenseTime** (1) — AI company (SenseNova models, SenseAuto). Hong Kong-listed AI company founded in 2014, known for computer vision, the SenseNova model family and the SenseAuto driving unit, whose 'Kaiwu' world model generates driving and robot scenes. https://www.sensetime.com/en
@@ -13253,7 +13453,6 @@ The data these models learn from and the tests they are compared on.
 - **Talespin** (1) — Immersive soft-skills training company, now part of Cornerstone. Built VR soft-skills simulations with virtual humans and the no-code authoring tool CoPilot Designer; talespin.com now redirects to Cornerstone's immersive-learning platform. https://www.cornerstoneondemand.com/platform/immersive-learning/
 - **Tareq Alsaleh** (1) — Researcher, Laboratory of Innovations in Transportation (LiTrans), Toronto Metropolitan University. Transportation researcher in Bilal Farooq's LiTrans lab, which uses VR and XR for behavioural travel experiments.
 - **Tencent Music Lyra Lab** (1) — AI lab of Tencent Music Entertainment. Lyra Lab is the audio and multimedia AI lab of Tencent Music Entertainment; it released the open MuseV video model and the MuseTalk real-time lip-sync model in 2024.
-- **Tesla** (1) — Electric-vehicle, energy and robotics company (Full Self-Driving, Optimus). Builds the end-to-end Full Self-Driving network and the Optimus humanoid robot, trained on video from its vehicle fleet; in 2025 it described a neural world simulator that generates all of a car's camera feeds in response to driving actions. https://www.tesla.com/AI
 - **The Khronos Group** (1) — Graphics and spatial-computing standards consortium. Open industry consortium behind glTF, OpenXR, Vulkan and WebGL. https://www.khronos.org
 - **Thomas Müller** (1) — Researcher, NVIDIA. NVIDIA researcher, first author of Instant Neural Graphics Primitives (instant-ngp).
 - **Tianqi Liu** (1) — PhD researcher, Huazhong University of Science and Technology and NTU S-Lab. First author of Free4D (ICCV 2025) and Light-X, on 4D scene generation and rendering with video models.
@@ -13287,12 +13486,12 @@ The data these models learn from and the tests they are compared on.
 - **W3C Immersive Web Working Group** (1) — Web standards body. The World Wide Web Consortium group that writes the WebXR Device API and its modules. https://www.w3.org/immersive-web/
 - **Waymo** (1) — Autonomous-driving company of Alphabet. Alphabet's self-driving company, operating driverless ride-hailing in several U.S. cities. https://waymo.com
 - **Wei Liu** (1) — PhD researcher at Stanford University (Jiajun Wu's group). Co-first author of RealWonder (2026), a real-time system that turns forces, wind and robot actions into physically plausible video from a single image. https://liuwei283.github.io/RealWonder/
+- **Weiqi Zhang** (1) — Researcher, School of Software, Tsinghua University. Researcher in Yu-Shen Liu's group at Tsinghua University and first author of GAMMA and TESLA (both NeurIPS 2026). https://weiqi-zhang.github.io/GAMMA
 - **Weiwei Jiang** (1) — Researcher, Nanjing University of Information Science and Technology. HCI researcher on human-AI co-design and virtual reality; led CoGen3D with collaborators in Japan, Australia, Denmark and Germany.
 - **Weixi Feng** (1) — Researcher, UC Santa Barbara. PhD researcher in William Wang's group at UCSB, first author of LayoutGPT. https://weixi-feng.github.io
 - **Weiyu Li** (1) — PhD researcher, HKUST; research intern at Meta AI. HKUST researcher (with Ping Tan) and first author of MeshFlow (CVPR 2026 Highlight), developed with Meta AI. https://wyysf-98.github.io/
 - **Willi Menapace** (1) — Researcher in controllable video generation (University of Trento, Snap Research). First author of Playable Video Generation (CVPR 2021), Playable Environments (CVPR 2022) and Promptable Game Models (2023), work done with Snap Research's creative vision group.
 - **XGEN Labs** (1) — World-model lab. A world-model company founded in 2026 and operated as XGEN Labs Limited in Hong Kong; in September 2026 it announced Generative World Simulation (the DAO world engine and the open JING experience model, technical report October 2026) and published Dual Exam, an evaluation of agents and world models working together. https://xgenlabs.ai/
-- **XPeng** (1) — Electric-car maker with an in-house driving world-model team. Guangzhou-based electric-vehicle and robotics company whose driving-AI group builds vision-language-action driving policies and a generative world model (GWM team) to train and test them. https://www.xpeng.com/
 - **XREAL** (1) — AR glasses company. Chinese maker of display glasses (formerly Nreal) and of XREAL AURA, Android XR glasses co-developed with Google. https://www.xreal.com
 - **Xiangyue Zhang** (1) — Researcher, University of Tokyo and Tongyi Lab (Alibaba). First author of StreamTalk (ECCV 2026) and of the earlier co-speech gesture models SemTalk (ICCV 2025) and EchoMask (ACM MM 2025); co-author of FloodDiffusion 2. https://www.xiangyuezhang.com/
 - **Xianhao Carton Liu** (1) — HCI researcher, University of Minnesota. HCI researcher on proxy-based interfaces for acting on real-world objects in AR, working with Zhu-Tian Chen and Mar Gonzalez-Franco.
@@ -13318,7 +13517,6 @@ The data these models learn from and the tests they are compared on.
 - **Yicong Hong** (1) — Research scientist, Adobe Research. Researcher at Adobe Research and first author of LRM: Large Reconstruction Model for Single Image to 3D (ICLR 2024).
 - **Yifan Wang** (1) — Researcher, Zhejiang University. First author of FreeTimeGS (CVPR 2025) in the ZJU3DV group.
 - **Yifan Wang** (1) — Researcher, HKUST (with Ant Group). Yifan Wang is a researcher at The Hong Kong University of Science and Technology and Ant Group, and first author of Découpage (2026) with Qifeng Chen and Yujun Shen. https://wyf0824.github.io/decoupage/
-- **Yihang Luo** (1) — PhD researcher, S-Lab, Nanyang Technological University. Researcher in Chen Change Loy's group at NTU's S-Lab and first author of 4RC (ICML 2026). https://yihangluo.com/
 - **Yijie Jin** (1) — Researcher, DENG Lab, Shanghai Jiao Tong University. Yijie Jin is first author of Wave Forcing (2026) in Zhijie Deng's lab at Shanghai Jiao Tong University, which works on efficient generative models. https://sjtu-deng-lab.github.io/WaveForcing/
 - **Yiliu Tang** (1) — Researcher, School of Information Sciences, University of Illinois Urbana-Champaign. Works with Yun Huang on generative AI in XR; first author of 'Empowered XR through Generative AI' (CHI 2026).
 - **Yixuan Zhu** (1) — PhD researcher, Tsinghua University. Researcher in Jiwen Lu and Jie Zhou's group at Tsinghua University working on video world models, in collaboration with Kuaishou's Kling team. https://eternalevan.github.io/
@@ -13366,6 +13564,8 @@ The data these models learn from and the tests they are compared on.
 - **Ziyi Liu** (1) — PhD researcher, Purdue University. Ziyi Liu is a PhD researcher at Purdue University and first author of AgentHands (CHI 2026), done with Google XR, which gives an XR conversational agent hands that gesture at real objects in sync with its speech. https://research.google/blog/agenthands-generating-interactive-hand-gestures-for-spatially-grounded-agent-conversations-in-xr/
 - **Ziyi Wu** (1) — Researcher in generative 3D and video. University of Toronto PhD researcher; first author of 360Anything, done at Google DeepMind.
 - **Zizhang Li** (1) — PhD researcher, Stanford University. Co-first author of WonderPlay (ICCV 2025 Highlight) in Jiajun Wu's group.
+- **Zoooo** (1) — Start-up building social world models. Team behind Zoooo-WM, a technical report written with Banana Lab, HKUST and Stanford University on simulated societies whose histories are rendered as watchable and playable scenes. https://research.zoooo.ai/Zoooo-WM
+- **Zun Wang** (1) — PhD researcher, UNC Chapel Hill; project lead of Synchro at Adobe Research. Researcher in Mohit Bansal's group at UNC Chapel Hill and first author of Synchro (2026), written with Adobe Research and Roblox. https://synchro-world-model.github.io/
 - **Zyphra** (1) — AI company (ZONOS speech models, Zyphra Cloud). Zyphra is a California AI company that publishes open models and runs the Zyphra Cloud inference service; its ZONOS text-to-speech line reached ZONOS2 (an 8B mixture-of-experts model) and, in November 2026, the 100M-active-parameter ZONOS3-Mini. https://www.zyphra.com/
 - **bilibili** (1) — Chinese video platform (Index team). bilibili is a Chinese video community whose Index team develops the open IndexTTS speech models. https://www.bilibili.com
 - **bitHuman** (1) — On-device real-time avatar company. bitHuman makes real-time talking-avatar models (Essence and Expression) with SDKs that render on phones, laptops, CPU-only Linux machines and in the browser, as well as in its cloud and through LiveKit and Pipecat plug-ins. https://www.bithuman.ai

@@ -1,5 +1,52 @@
 [
  {
+  "date": "2026-12-05",
+  "title_en": "Latest research, December 2026: faster voice, 4D capture and longer tests for world models",
+  "title_zh": "2026 年 12 月最新进展：更快的语音、4D 采集与更长时间的世界模型测试",
+  "summary_en": "Sweep of 24 November–5 December 2026: 16 new entries. Google and Alibaba shipped real-time voice models that keep talking while a task runs, Sand.ai released the 480B video model MAGI-2, Tencent and Tripo raised 3D asset detail, PICO launched Space Pro in China, and Tesla put a diffusion-generated view of the road on its dashboard. From research: an hour-long benchmark for interactive world models, multi-player and code-editable world models, and two 4D Gaussian methods.",
+  "summary_zh": "覆盖 2026 年 11 月 24 日至 12 月 5 日，新增 16 个条目。Google 与阿里巴巴发布了在任务执行期间持续对话的实时语音模型，Sand.ai 发布 4800 亿参数的视频模型 MAGI-2，腾讯与 Tripo 提高了三维资产的细节上限，PICO 在中国发售 Space Pro，特斯拉把扩散模型生成的道路画面放上了中控屏。研究方面：长达一小时的交互世界模型基准、支持多人和可用代码编辑的世界模型，以及两种 4D 高斯方法。",
+  "changes": [
+   {
+    "en": "Gemini 4 Live succeeded Gemini 3.8 Live on 2026-12-02: time to first audio fell from over a second to 0.39 s (Google's figure), and Gemini 4 Live Translate replaced Gemini 3.5 Live Translate, starting in under two seconds across 70+ languages.",
+    "zh": "Gemini 4 Live 于 2026-12-02 接替 Gemini 3.8 Live：首段音频的等待时间从一秒多降到 0.39 秒（Google 数据）；Gemini 4 Live Translate 接替 Gemini 3.5 Live Translate，支持 70 多种语言，不到两秒即可开始翻译。",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+   },
+   {
+    "en": "Snap's consumer Specs AR glasses began shipping to US pre-orders on 2026-12-03 at $2,195 (£1,995 in the UK, €2,295 in France); new orders are expected to ship in early 2027.",
+    "zh": "Snap 的消费级 AR 眼镜 Specs 于 2026-12-03 开始向美国预订用户发货，售价 2,195 美元（英国 1,995 英镑，法国 2,295 欧元）；新订单预计 2027 年初发货。",
+    "url": "https://roadtovr.com/specs-ar-glasses-shipping-date-us-uk-france-2027/"
+   },
+   {
+    "en": "PICO Space Pro, queued since its cancelled September event, launched in China on 2026-12-02 from ¥15,999; an international release is planned for 2027.",
+    "zh": "自 9 月发布会取消后一直待定的 PICO Space Pro 于 2026-12-02 在中国发售，15,999 元起；计划 2027 年在海外发售。",
+    "url": "https://roadtovr.com/pico-space-pro-launch-date-specs-price/"
+   },
+   {
+    "en": "Out of the Ashes, the Gaussian-splat documentary on the 2025 Los Angeles fires that won the Venice Immersive Special Jury Prize, was selected for Sundance 2027 New Frontier on 2026-12-03.",
+    "zh": "关于 2025 年洛杉矶山火的高斯泼溅纪录片《Out of the Ashes》曾获威尼斯沉浸单元评审团特别奖，2026-12-03 入选 2027 年圣丹斯电影节 New Frontier 单元。",
+    "url": "https://www.sundance.org/blogs/2027-sundance-film-festival-announces-new-frontier-program/"
+   }
+  ],
+  "works": [
+   "weiqi-zhang--gamma",
+   "kaining-ying--wbench-long",
+   "google-deepmind--gemini-4-live",
+   "pico--space-pro",
+   "zun-wang--synchro",
+   "alibaba-tongyi--qwen-audio-3-1-live",
+   "florian-hahlbohm--4ever",
+   "tencent-hunyuan--hy3d-3-6",
+   "yihang-luo--mundo",
+   "tripo-ai--tripo-h3-5-preview",
+   "zoooo--zoooo-wm",
+   "sand-ai--magi-2",
+   "xpeng--worldgpt",
+   "tesla--reality-view",
+   "hangwei-zhang--plan4d",
+   "nonny-de-la-pena--out-of-the-ashes"
+  ]
+ },
+ {
   "date": "2026-11-24",
   "title_en": "Round 6: Genie 4 opens up, Marble winds down",
   "title_zh": "第 6 轮：Genie 4 开放，Marble 即将关停",

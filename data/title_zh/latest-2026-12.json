@@ -1,0 +1,42 @@
+{
+ "google-deepmind--gemini-4-live": {
+  "zh": "Gemini 4 Live 与 Gemini 4 Live Translate",
+  "src": "keep"
+ },
+ "tesla--reality-view": {
+  "zh": "特斯拉 Reality View（FSD v15）",
+  "src": "translated"
+ },
+ "nonny-de-la-pena--out-of-the-ashes": {
+  "zh": "Out of the Ashes（灰烬之后）",
+  "src": "translated"
+ },
+ "yihang-luo--mundo": {
+  "zh": "Mundo：迈向可定制的世界模型",
+  "src": "translated"
+ },
+ "zun-wang--synchro": {
+  "zh": "Synchro：用视角—时间自回归学习统一的视频世界模型",
+  "src": "translated"
+ },
+ "zoooo--zoooo-wm": {
+  "zh": "Zoooo-WM：迈向社会世界模型",
+  "src": "translated"
+ },
+ "weiqi-zhang--gamma": {
+  "zh": "GAMMA：从单目视频前馈重建 4D 高斯并合成新视角",
+  "src": "translated"
+ },
+ "florian-hahlbohm--4ever": {
+  "zh": "4EVER：用 4D 椭球高效而精确地渲染体积视频",
+  "src": "translated"
+ },
+ "hangwei-zhang--plan4d": {
+  "zh": "Plan4D：可规划的生成式 4D 世界",
+  "src": "translated"
+ },
+ "kaining-ying--wbench-long": {
+  "zh": "WBench-Long：从一分钟到一小时的交互世界模型基准",
+  "src": "translated"
+ }
+}

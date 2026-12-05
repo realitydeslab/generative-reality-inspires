@@ -314,10 +314,10 @@
   },
   {
    "name": "Plan4D: Generative Plannable 4D Worlds (AMAP, arXiv 2611.26516)",
-   "why": "Predicts future video together with depth, cameras, point clouds and scene flow from text-specified actions by stitching Depth Anything 3 to LongCat-Video; project page with video, code repo has about 10 stars. For the world-models batch.",
+   "why": "Added in latest-2026-12 as hangwei-zhang--plan4d (accepted to NeurIPS 2026).",
    "link": "https://fogradio.github.io/plan4d-project/",
    "found_via": "seed",
-   "status": "open"
+   "status": "duplicate"
   },
   {
    "name": "4D Gaussian splat playback in mainstream tools (3ds Max 2027.3, SuperSplat 3.9, Splattic 4.0; 2026-11)",
@@ -328,10 +328,10 @@
   },
   {
    "name": "Tesla Reality View (FSD v15, 2026-11)",
-   "why": "Tesla's FSD v15 release replaces the dashboard visualisation with a lifelike 3D reconstruction of the surroundings; only the X post, release notes and press coverage were found, no technical description. Check for an official explanation before adding (spatial-4d or world-models).",
+   "why": "Added in latest-2026-12 as tesla--reality-view with Tesla's official FSD v15 video.",
    "link": "https://x.com/Tesla/status/2124222447855743019",
    "found_via": "tesla",
-   "status": "open"
+   "status": "duplicate"
   },
   {
    "name": "CARLA 1.0 (driving simulator with NuRec reconstructions, 2026-11)",

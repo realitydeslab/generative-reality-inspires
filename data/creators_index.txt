@@ -1,9 +1,9 @@
 1x-technologies | 1X Technologies | 1 works
-4dv-ai | 4DV.ai | 2 works
+4dv-ai | 4DV.ai | 3 works
 a16z | Andreessen Horowitz (a16z) | 1 works
 aashish-rai | Aashish Rai | 1 works
 ace-robotics | ACE Robotics | 1 works
-adobe | Adobe | 7 works
+adobe | Adobe | 8 works
 adventists-ai | Adventists AI | 1 works
 agibot | AgiBot (AGIBOT) | 2 works
 agora | Agora | 2 works
@@ -19,7 +19,7 @@ alexander-scarlatos | Alexander Scarlatos | 1 works
 alibaba-ath | Alibaba Token Hub (ATH) | 3 works
 alibaba-quark | Alibaba Quark | 1 works
 alibaba-taobao | Alibaba Taobao & Tmall Group (TaoLive AIGC) | 1 works
-alibaba-tongyi | Alibaba Tongyi (Qwen) | 23 works
+alibaba-tongyi | Alibaba Tongyi (Qwen) | 24 works
 alon-shoa | Alon Shoa | 1 works
 altera | Altera (Fundamental Research Labs) | 1 works
 alvaro-collet | Alvaro Collet | 1 works
@@ -45,7 +45,7 @@ art-from-the-machine | Art from the Machine | 1 works
 artificial-analysis | Artificial Analysis | 3 works
 arvore | ARVORE Immersive Experiences | 1 works
 astronex | Astronex | 1 works
-asu-nem | ASU Narrative and Emerging Media Program | 1 works
+asu-nem | ASU Narrative and Emerging Media Program | 2 works
 atlantic-studios | Atlantic Studios | 1 works
 autodesk-research | Autodesk Research | 1 works
 avaturn-live | Avaturn Live | 1 works
@@ -149,6 +149,7 @@ fernanda-herrera | Fernanda Herrera | 1 works
 figmin-xr | Figmin XR | 1 works
 fish-audio | Fish Audio | 2 works
 floreo | Floreo | 1 works
+florian-hahlbohm | Florian Hahlbohm | 1 works
 franziska-griessenauer | Franziska Grießenauer | 1 works
 fudan-generative-vision | Fudan Generative Vision Lab | 2 works
 gale-lucas | Gale Lucas | 1 works
@@ -159,8 +160,8 @@ genmo | Genmo | 1 works
 georgy-savva | Georgy Savva | 1 works
 giacomo-vallasciani | Giacomo Vallasciani | 1 works
 goodai | GoodAI | 1 works
-google | Google | 29 works
-google-deepmind | Google DeepMind | 43 works
+google | Google | 30 works
+google-deepmind | Google DeepMind | 44 works
 gracia-ai | Gracia | 1 works
 gradium | Gradium | 1 works
 guan-ting-lin | Guan-Ting Lin | 1 works
@@ -174,6 +175,7 @@ guying-lin | Guying Lin | 1 works
 habin-lim | Habin Lim | 1 works
 haiyu-zhang | Haiyu Zhang | 1 works
 hal-hershfield | Hal Hershfield | 1 works
+hangwei-zhang | Hangwei Zhang | 1 works
 hanlin-wang | Hanlin Wang | 1 works
 hanmo-chen | Hanmo Chen | 1 works
 hansen-lillemark | Hansen Jin Lillemark | 1 works
@@ -266,7 +268,7 @@ justin-cui | Justin Cui | 1 works
 k-anders-ericsson | K. Anders Ericsson | 1 works
 k-r-prajwal | K R Prajwal | 1 works
 kaifeng-zhao | Kaifeng Zhao | 1 works
-kaining-ying | Kaining Ying | 1 works
+kaining-ying | Kaining Ying | 2 works
 kaixin-ding | Kaixin Ding | 1 works
 kaixin-yao | Kaixin Yao | 1 works
 kaiyi-huang | Kaiyi Huang | 1 works
@@ -330,7 +332,7 @@ max-kinateder | Max Kinateder | 1 works
 mbzuai-ifm | MBZUAI Institute of Foundation Models | 3 works
 mehdi-moussaid | Mehdi Moussaïd | 1 works
 mehrnaz-hosseinzadeh | Mehrnaz Hosseinzadeh | 1 works
-meituan | Meituan | 5 works
+meituan | Meituan | 6 works
 mel-slater | Mel Slater | 16 works
 meng-li-shih | Meng-Li Shih | 1 works
 mengxu-pan | Mengxu Pan | 1 works
@@ -364,6 +366,7 @@ nicolas-von-lutzow | Nicolas von Lützow | 1 works
 nikhil-keetha | Nikhil Keetha | 1 works
 nima-zargham | Nima Zargham | 1 works
 noiz-ai | Noiz AI | 1 works
+nonny-de-la-pena | Nonny de la Peña | 1 works
 nozomu-iwai | Nozomu Iwai | 1 works
 nuance-labs | Nuance Labs | 1 works
 nvidia | NVIDIA | 45 works
@@ -386,7 +389,7 @@ peng-dai | Peng Dai | 1 works
 pengfei-zhang-cupl | Pengfei Zhang | 1 works
 pengjun-fang | Pengjun Fang | 1 works
 philippa-garety | Philippa Garety | 1 works
-pico | PICO | 1 works
+pico | PICO | 2 works
 pika | Pika | 4 works
 pixverse | PixVerse | 4 works
 playcanvas | PlayCanvas | 2 works
@@ -432,7 +435,7 @@ ryu-furusawa | Ryu Furusawa | 1 works
 ryutaro-kurai | Ryutaro Kurai | 1 works
 samsung | Samsung Electronics | 2 works
 samuel-garcin | Samuel Garcin | 1 works
-sand-ai | Sand AI | 1 works
+sand-ai | Sand AI | 2 works
 sandra-c-sandoval | Sandra C. Sandoval | 1 works
 sarah-rosskopf | Sarah Roßkopf | 1 works
 seedleap | Seedleap.ai | 2 works
@@ -501,8 +504,8 @@ tareq-alsaleh | Tareq Alsaleh | 1 works
 tavus | Tavus | 8 works
 tencent | Tencent | 4 works
 tencent-arc | Tencent ARC Lab | 10 works
-tencent-hunyuan | Tencent Hunyuan | 24 works
-tesla | Tesla | 1 works
+tencent-hunyuan | Tencent Hunyuan | 25 works
+tesla | Tesla | 2 works
 thomas-muller | Thomas Müller | 1 works
 tianqi-liu | Tianqi Liu | 1 works
 tianwei-yin | Tianwei Yin | 1 works
@@ -518,7 +521,7 @@ tom-craig | Tom Craig | 1 works
 tomoki-itamiya | Tomoki Itamiya | 1 works
 tong-wu | Tong Wu | 1 works
 transitional-forms | Transitional Forms | 1 works
-tripo-ai | Tripo AI (VAST) | 12 works
+tripo-ai | Tripo AI (VAST) | 13 works
 tsai-shien-chen | Tsai-Shien Chen | 1 works
 tsehaye-haidemariam | Tsehaye Haidemariam | 1 works
 tsinghua-fib-lab | Tsinghua University FIB Lab | 3 works
@@ -543,6 +546,7 @@ waymo | Waymo | 1 works
 wayve | Wayve | 4 works
 wei-liu-stanford | Wei Liu | 1 works
 weihao-tan | Weihao Tan | 2 works
+weiqi-zhang | Weiqi Zhang | 1 works
 weiwei-jiang | Weiwei Jiang | 1 works
 weixi-feng | Weixi Feng | 1 works
 weiyu-li | Weiyu Li | 1 works
@@ -561,7 +565,7 @@ xinhang-liu | Xinhang Liu | 1 works
 xinyang-li | Xinyang Li | 1 works
 xinyu-ning | Xinyu Ning | 1 works
 xinyu-wang-thu | Xinyu Wang | 2 works
-xpeng | XPeng | 1 works
+xpeng | XPeng | 2 works
 xreal | XREAL | 1 works
 xuanchi-ren | Xuanchi Ren | 1 works
 xudong-xu | Xudong Xu | 1 works
@@ -581,7 +585,7 @@ yichen-chai | Yichen Chai | 1 works
 yicong-hong | Yicong Hong | 1 works
 yifan-wang-hkust | Yifan Wang | 1 works
 yifan-wang-zju | Yifan Wang | 1 works
-yihang-luo | Yihang Luo | 1 works
+yihang-luo | Yihang Luo | 2 works
 yijie-jin | Yijie Jin | 1 works
 yiliu-tang | Yiliu Tang | 1 works
 yixuan-zhu | Yixuan Zhu | 1 works
@@ -636,4 +640,6 @@ ziyi-liu | Ziyi Liu | 1 works
 ziyi-wu | Ziyi Wu | 1 works
 zizhang-li | Zizhang Li | 1 works
 zju3dv | ZJU3DV | 5 works
+zoooo | Zoooo | 1 works
+zun-wang | Zun Wang | 1 works
 zyphra | Zyphra | 1 works

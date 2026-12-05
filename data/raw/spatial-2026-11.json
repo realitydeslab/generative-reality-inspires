@@ -819,10 +819,10 @@
  "leads": [
   {
    "name": "PICO Space Pro (Project Swan) headset",
-   "why": "Still unreleased as of 2026-11-13: after the cancelled 2026-09-02 Beijing event the headset cleared the FCC, but PICO has announced no price, date or product page (Q4 2026 target). Add on launch as an infra/devices work.",
+   "why": "Added in latest-2026-12 as pico--space-pro after the China launch on 2026-12-02.",
    "link": "https://roadtovr.com/pico-vision-pro-competitor-delayed-cancelled-event/",
    "found_via": "pico",
-   "status": "open"
+   "status": "duplicate"
   },
   {
    "name": "Trace Anything: Representing Any Video in 4D via Trajectory Fields (ByteDance Seed, ICLR 2026)",

@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-24",
+ "generated": "2026-12-05",
  "taxonomy": {
   "fields": [
    {
@@ -2054,7 +2054,7 @@
    "based": "London, UK",
    "based_zh": "英国伦敦",
    "name_zh": "谷歌 DeepMind",
-   "work_count": 43
+   "work_count": 44
   },
   {
    "id": "tsinghua-fib-lab",
@@ -2916,7 +2916,7 @@
    "why_zh": "中国领先的三维资产团队，同时推出商用模型和社区广泛使用的开源权重。",
    "based_zh": "中国北京",
    "discovered_via": "seed",
-   "work_count": 12
+   "work_count": 13
   },
   {
    "id": "deemos",
@@ -3046,7 +3046,7 @@
    "why_zh": "多项三维与视频内容生成基础方法的出处。",
    "based_zh": "美国山景城",
    "discovered_via": "seed",
-   "work_count": 29
+   "work_count": 30
   },
   {
    "id": "meta",
@@ -3127,7 +3127,7 @@
    "why_zh": "开源的混元3D 模型是全球使用最多的三维生成模型之一，HY-Motion 则把文生动作扩展到十亿参数规模。",
    "based_zh": "中国深圳",
    "discovered_via": "seed",
-   "work_count": 24
+   "work_count": 25
   },
   {
    "id": "adobe",
@@ -3150,7 +3150,7 @@
    "why_zh": "LRM 奠定了如今多数快速图生三维系统沿用的前馈式模板。",
    "based_zh": "美国圣何塞",
    "discovered_via": "yicong-hong",
-   "work_count": 7
+   "work_count": 8
   },
   {
    "id": "anything-world",
@@ -4143,7 +4143,7 @@
    "why_zh": "Qwen-Omni 是实验室可以自行部署的最强开源“语音进、语音出”模型之一。",
    "based_zh": "中国杭州",
    "discovered_via": "seed",
-   "work_count": 23
+   "work_count": 24
   },
   {
    "id": "openbmb",
@@ -5236,7 +5236,7 @@
    "name_zh": "美团",
    "based": "Beijing, China",
    "based_zh": "中国北京",
-   "work_count": 5
+   "work_count": 6
   },
   {
    "id": "avaturn-live",
@@ -7770,7 +7770,7 @@
    "bio_zh": "2021 年被字节跳动收购的头显公司，产品包括 PICO 4 Ultra 混合现实头显、PICO G3 与 Neo3 系列以及 PICO OS。",
    "why_zh": "国内主要的一体机头显品牌之一，也是字节跳动的生成式模型最有可能率先落地的硬件。",
    "discovered_via": "bytedance-seed",
-   "work_count": 1
+   "work_count": 2
   },
   {
    "id": "fudan-generative-vision",
@@ -8186,7 +8186,7 @@
    "why_zh": "其 X-World 是少数由中国车企公开发表的驾驶世界模型之一，项目页上有可控多摄像头推演的演示。",
    "based_zh": "中国广州",
    "discovered_via": "seed",
-   "work_count": 1
+   "work_count": 2
   },
   {
    "id": "yu-shang",
@@ -9923,7 +9923,7 @@
    "why_zh": "为交互世界模型提供一套跨文字、位姿与键盘控制的通用多轮测试。",
    "based_zh": "中国上海",
    "discovered_via": "meituan",
-   "work_count": 1
+   "work_count": 2
   },
   {
    "id": "kaixin-ding",
@@ -10717,7 +10717,7 @@
    "why_zh": "动作条件视频世界模型规模最大的工业应用之一，并展示过由人实时驾驶。",
    "based_zh": "美国得克萨斯州奥斯汀",
    "discovered_via": "seed",
-   "work_count": 1
+   "work_count": 2
   },
   {
    "id": "wei-liu-stanford",
@@ -10768,6 +10768,145 @@
    "why_zh": "最早提出从无标注视频中学习类似游戏的操控方式，这一思路后来被 Genie 放大到大规模。",
    "based_zh": "意大利特伦托",
    "discovered_via": "snap",
+   "work_count": 1
+  },
+  {
+   "id": "nonny-de-la-pena",
+   "links": {
+    "site": "https://www.sundance.org/blogs/2027-sundance-film-festival-announces-new-frontier-program/"
+   },
+   "connected_to": [
+    "4dv-ai",
+    "asu-nem"
+   ],
+   "name": "Nonny de la Peña",
+   "kind": "person",
+   "role": "Immersive journalist; director of ASU's Narrative and Emerging Media program",
+   "based": "Los Angeles, USA",
+   "bio": "Journalist and director who has made walk-in documentary pieces since Hunger in Los Angeles (2012) and leads the Narrative and Emerging Media program at Arizona State University.",
+   "why": "Her documentaries show what captured, walkable scenes add to testimony, now using Gaussian splats and 4D Gaussian splatting.",
+   "disciplines": [
+    "media-art"
+   ],
+   "role_zh": "沉浸式新闻工作者，亚利桑那州立大学叙事与新兴媒体项目负责人",
+   "bio_zh": "记者与导演，自《洛杉矶的饥饿》（2012）起制作可以走进去的纪实作品，现主持亚利桑那州立大学的叙事与新兴媒体项目。",
+   "why_zh": "她的纪实作品展示了可行走的实拍场景能为亲历者讲述增添什么，如今采用高斯泼溅与 4D 高斯泼溅。",
+   "based_zh": "美国洛杉矶",
+   "discovered_via": "asu-nem",
+   "work_count": 1
+  },
+  {
+   "id": "zoooo",
+   "links": {
+    "site": "https://research.zoooo.ai/Zoooo-WM"
+   },
+   "connected_to": [],
+   "name": "Zoooo",
+   "kind": "company",
+   "role": "Start-up building social world models",
+   "bio": "Team behind Zoooo-WM, a technical report written with Banana Lab, HKUST and Stanford University on simulated societies whose histories are rendered as watchable and playable scenes.",
+   "why": "Puts multi-agent social simulation, rather than pixels alone, at the centre of a world model.",
+   "disciplines": [
+    "ml",
+    "games"
+   ],
+   "role_zh": "研发社会世界模型的初创团队",
+   "bio_zh": "Zoooo-WM 的研发团队；这份技术报告与 Banana Lab、香港科技大学和斯坦福大学合作完成，研究如何把模拟社会的经历渲染成可观看、可游玩的场景。",
+   "why_zh": "把多智能体社会模拟而不只是像素，放在世界模型的中心。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "zun-wang",
+   "links": {
+    "site": "https://synchro-world-model.github.io/"
+   },
+   "connected_to": [
+    "adobe"
+   ],
+   "name": "Zun Wang",
+   "kind": "person",
+   "role": "PhD researcher, UNC Chapel Hill; project lead of Synchro at Adobe Research",
+   "based": "Chapel Hill, USA",
+   "bio": "Researcher in Mohit Bansal's group at UNC Chapel Hill and first author of Synchro (2026), written with Adobe Research and Roblox.",
+   "why": "Synchro generates several synchronised views of one world in real time, which shared and multi-player generated worlds need.",
+   "disciplines": [
+    "ml",
+    "graphics"
+   ],
+   "role_zh": "北卡罗来纳大学教堂山分校博士研究者，在 Adobe Research 主持 Synchro 项目",
+   "bio_zh": "北卡罗来纳大学教堂山分校 Mohit Bansal 课题组研究者，Synchro（2026）第一作者，该工作与 Adobe Research 和 Roblox 合作完成。",
+   "why_zh": "Synchro 能实时生成同一个世界的多个同步视角，这是多人共享的生成世界所需要的。",
+   "based_zh": "美国教堂山",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "weiqi-zhang",
+   "links": {
+    "site": "https://weiqi-zhang.github.io/GAMMA"
+   },
+   "connected_to": [],
+   "name": "Weiqi Zhang",
+   "kind": "person",
+   "role": "Researcher, School of Software, Tsinghua University",
+   "based": "Beijing, China",
+   "bio": "Researcher in Yu-Shen Liu's group at Tsinghua University and first author of GAMMA and TESLA (both NeurIPS 2026).",
+   "why": "GAMMA turns an ordinary single-camera video into 4D Gaussians in one forward pass.",
+   "disciplines": [
+    "graphics",
+    "ml"
+   ],
+   "role_zh": "清华大学软件学院研究者",
+   "bio_zh": "清华大学刘玉身课题组研究者，GAMMA 与 TESLA（均为 NeurIPS 2026）的第一作者。",
+   "why_zh": "GAMMA 一次前向就能把普通的单目视频变成 4D 高斯。",
+   "based_zh": "中国北京",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "florian-hahlbohm",
+   "links": {
+    "site": "https://fhahlbohm.github.io/4ever"
+   },
+   "connected_to": [],
+   "name": "Florian Hahlbohm",
+   "kind": "person",
+   "role": "Researcher, Computer Graphics Lab, TU Braunschweig",
+   "based": "Braunschweig, Germany",
+   "bio": "Researcher in Marcus Magnor's group at TU Braunschweig and first author of 4EVER (2026), written with the University of Würzburg and the Max Planck Institute for Informatics.",
+   "why": "4EVER removes the popping and flicker that make volumetric video look unstable in a headset.",
+   "disciplines": [
+    "graphics"
+   ],
+   "role_zh": "不伦瑞克工业大学计算机图形学实验室研究者",
+   "bio_zh": "不伦瑞克工业大学 Marcus Magnor 课题组研究者，4EVER（2026）第一作者，该工作与维尔茨堡大学和马克斯·普朗克信息学研究所合作完成。",
+   "why_zh": "4EVER 消除了让体积视频在头显里显得不稳定的跳变与闪烁。",
+   "based_zh": "德国不伦瑞克",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "hangwei-zhang",
+   "links": {
+    "site": "https://fogradio.github.io/plan4d-project/"
+   },
+   "connected_to": [],
+   "name": "Hangwei Zhang",
+   "kind": "person",
+   "role": "Researcher, Nanyang Technological University and AMAP, Alibaba Group",
+   "based": "Singapore, SG",
+   "bio": "First author of Plan4D (NeurIPS 2026), written at NTU's Physical Vision Group and Alibaba's AMAP with Chuanxia Zheng.",
+   "why": "Plan4D predicts a scene's future as video together with its depth, cameras, point clouds and scene flow.",
+   "disciplines": [
+    "ml",
+    "graphics"
+   ],
+   "role_zh": "南洋理工大学与阿里巴巴高德（AMAP）研究者",
+   "bio_zh": "Plan4D（NeurIPS 2026）第一作者，该工作在南洋理工大学 Physical Vision Group 与阿里巴巴高德完成，合作者包括 Chuanxia Zheng。",
+   "why_zh": "Plan4D 在预测场景未来视频的同时，给出深度、相机、点云和场景流。",
+   "based_zh": "新加坡",
+   "discovered_via": "seed",
    "work_count": 1
   },
   {
@@ -10967,7 +11106,7 @@
    "bio_zh": "叙事与新兴媒体（NEM）项目隶属于亚利桑那州立大学 Sidney Poitier 新美国电影学院，由创办人、沉浸式新闻先行者 Nonny de la Peña 主持。其实验室从事体积捕捉与空间叙事的制作和教学。",
    "why_zh": "它把自己的 4D 高斯泼溅拍摄流程开源，让学校、剧团和小型实验室不必依赖广播级影棚，也能以体积视频记录真人表演。",
    "discovered_via": "seed",
-   "work_count": 1
+   "work_count": 2
   },
   {
    "id": "parallel-domain",
@@ -11332,7 +11471,7 @@
    "why_zh": "4RC 一次前向即可从单目视频重建动态场景的稠密几何与运动。",
    "based_zh": "新加坡",
    "discovered_via": "seed",
-   "work_count": 1
+   "work_count": 2
   },
   {
    "id": "sidefx",
@@ -11792,7 +11931,7 @@
    "bio_zh": "基于高斯泼溅开发 4D 视频拍摄、播放与编辑工具的创业公司，CEO 孙佳明是 FreeTimeGS 的合著者。据 Radiancefields.com 报道，其 Infinite Studio 演示获得 SIGGRAPH 2025 Real-Time Live 最佳展示奖。",
    "why_zh": "把 4D 高斯视频当作人可以走进去的媒介，是可漫游、随时间变化的情境在捕捉一侧的实现。",
    "discovered_via": "seed",
-   "work_count": 2
+   "work_count": 3
   },
   {
    "id": "gracia-ai",
@@ -13881,7 +14020,7 @@
    "why_zh": "发布了最早的大规模开源自回归视频模型之一。",
    "based_zh": "中国北京",
    "discovered_via": "seed",
-   "work_count": 1
+   "work_count": 2
   },
   {
    "id": "skywork",
@@ -16515,6 +16654,354 @@
    ]
   },
   {
+   "id": "weiqi-zhang--gamma",
+   "creator_ids": [
+    "weiqi-zhang"
+   ],
+   "title": "GAMMA: A Feed-Forward 4D Gaussian Reconstruction Model for Novel View Synthesis of Monocular Videos",
+   "year": 2026,
+   "date": "2026-12-03",
+   "field": "spatial-4d",
+   "sub": "feed-forward",
+   "modalities": [
+    "dynamic-4d",
+    "splats"
+   ],
+   "inputs": [
+    "video"
+   ],
+   "timing": "offline",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "perceptual-realism",
+    "authoring"
+   ],
+   "kind": "research",
+   "description": "A feed-forward model from Tsinghua University and Li Auto (NeurIPS 2026) that turns an ordinary single-camera video into 4D Gaussian splats within seconds, with no per-scene optimisation; the result plays back in real time and can be viewed from nearby new viewpoints at any moment of the clip.",
+   "description_zh": "清华大学与理想汽车提出的前馈模型（NeurIPS 2026）：几秒钟内把普通的单目视频变成 4D 高斯泼溅，不需要逐场景优化；结果可以实时播放，并在片段的任意时刻从附近的新视角观看。",
+   "idea_en": "Any phone clip becomes a small moving 3D scene almost immediately, which lowers the cost of capturing dynamic material for immersive playback; the viewpoint can move only locally.",
+   "idea_zh": "任何一段手机视频几乎立刻就能变成一个小型的动态三维场景，降低了为沉浸式播放采集动态素材的成本；不过视角只能在局部范围内移动。",
+   "method": "A unified Gaussian reconstruction model jointly estimates temporally consistent geometry, appearance and motion and predicts 4D Gaussian primitives in a single forward pass, trained on a mixture of synthetic and real-world videos.",
+   "method_zh": "统一的高斯重建模型联合估计时间上一致的几何、外观和运动，一次前向直接预测 4D 高斯基元，训练数据混合了合成视频与真实视频。",
+   "keywords": [
+    "4D Gaussian splatting",
+    "feed-forward reconstruction",
+    "monocular video",
+    "dynamic novel view synthesis",
+    "NeurIPS 2026"
+   ],
+   "video": {
+    "url": "https://weiqi-zhang.github.io/GAMMA/static/clips/nv-dance.mp4",
+    "platform": "mp4",
+    "id": "https://weiqi-zhang.github.io/GAMMA/static/clips/nv-dance.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "images": [
+    "https://weiqi-zhang.github.io/GAMMA/static/img/og.jpg"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.04905",
+    "arxiv": "2612.04905",
+    "venue": "NeurIPS 2026",
+    "title": "GAMMA: A Feed-Forward 4D Gaussian Reconstruction Model for Novel View Synthesis of Monocular Videos"
+   },
+   "source_url": "https://weiqi-zhang.github.io/GAMMA",
+   "collections": [
+    "trend-feed-forward",
+    "trend-4d-media",
+    "ml-conf"
+   ],
+   "also": [],
+   "title_zh": "GAMMA：从单目视频前馈重建 4D 高斯并合成新视角",
+   "disciplines": [
+    "graphics",
+    "ml"
+   ]
+  },
+  {
+   "id": "kaining-ying--wbench-long",
+   "creator_ids": [
+    "kaining-ying",
+    "meituan"
+   ],
+   "title": "WBench-Long: Benchmarking Interactive World Models from Minute to Hour",
+   "year": 2026,
+   "date": "2026-12-03",
+   "field": "infra",
+   "sub": "benchmarks",
+   "also": [
+    "world-models"
+   ],
+   "modalities": [
+    "frame-stream"
+   ],
+   "inputs": [
+    "action",
+    "camera"
+   ],
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "persistence",
+    "control"
+   ],
+   "kind": "dataset",
+   "description": "A benchmark from Fudan University and Meituan's LongCat team that tests interactive world models over long sessions: 840 first-person navigation sessions in 120 environments, lasting from one minute to one hour. Of 17 open-weight models, nearly half hit their generation limit within minutes; the strongest passes 82.52% of revisits to a place within 2 minutes but only 19.39% after more than 10 minutes. Code and data are public.",
+   "description_zh": "复旦大学与美团 LongCat 团队推出的基准，专门测试交互世界模型在长时间体验中的表现：120 个环境中的 840 段第一人称导航，时长从一分钟到一小时。受测的 17 个开源权重模型中，近一半在几分钟内就达到生成上限；最强的模型在 2 分钟内重访同一地点时通过率为 82.52%，超过 10 分钟后只有 19.39%。代码和数据均已公开。",
+   "idea_en": "Measures how long a generated world remembers a place and keeps obeying the controls, and finds that after ten minutes even the best model has mostly forgotten.",
+   "idea_zh": "测量一个生成的世界能把一个地点记住多久、能持续听从操控多久；结果是十分钟之后，即使最好的模型也大多已经忘了。",
+   "method": "All models receive the same equal-duration inverse-action scripts, so returning to the start is a built-in test; local motion estimation limits accumulated pose drift, gated revisit verification excludes stationary or collapsed rollouts, and the metrics are validated with controlled failure tests and human studies.",
+   "method_zh": "所有模型接受同样时长的逆动作脚本，回到起点本身就是一项测试；局部运动估计用来抑制位姿漂移的累积，带门控的重访校验排除静止或崩溃的生成结果，各项指标经过受控失效测试和人工研究的验证。",
+   "specs": "840 sessions · 120 environments · 1 min to 1 h · 17 open-weight models · best revisit success 82.52% within 2 min, 19.39% beyond 10 min",
+   "keywords": [
+    "benchmark",
+    "interactive world model",
+    "long-horizon",
+    "spatial memory",
+    "revisit consistency",
+    "navigation",
+    "LongCat"
+   ],
+   "video": {
+    "url": "https://meituan-longcat.github.io/WBench/long/static/hero.mp4",
+    "platform": "mp4",
+    "id": "https://meituan-longcat.github.io/WBench/long/static/hero.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "images": [
+    "https://meituan-longcat.github.io/WBench/long/static/teaser.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.05396",
+    "arxiv": "2612.05396",
+    "venue": "arXiv 2026",
+    "title": "WBench-Long: Benchmarking Interactive World Models from Minute to Hour"
+   },
+   "source_url": "https://meituan-longcat.github.io/WBench/long/",
+   "code_url": "https://github.com/meituan-longcat/WBench",
+   "collections": [
+    "trend-world-simulators"
+   ],
+   "title_zh": "WBench-Long：从一分钟到一小时的交互世界模型基准",
+   "disciplines": [
+    "ml"
+   ]
+  },
+  {
+   "id": "google-deepmind--gemini-4-live",
+   "creator_ids": [
+    "google-deepmind",
+    "google"
+   ],
+   "title": "Gemini 4 Live and Gemini 4 Live Translate",
+   "year": 2026,
+   "date": "2026-12-02",
+   "field": "audio",
+   "sub": "duplex-speech",
+   "also": [
+    "agents"
+   ],
+   "modalities": [
+    "speech",
+    "dialogue"
+   ],
+   "inputs": [
+    "speech",
+    "video",
+    "text"
+   ],
+   "timing": "turn-based",
+   "access": [
+    "api",
+    "product"
+   ],
+   "lenses": [
+    "responsiveness",
+    "reactivity"
+   ],
+   "kind": "model",
+   "description": "Google's real-time voice models announced on 2 December 2026. Gemini 4 Live starts speaking about 0.39 s after the user stops, can watch a live camera feed and speak up on its own (proactive video), acknowledges a request at once while tool calls run in the background, and offers more than 2,000 preset voices plus custom voice replication to developers. Gemini 4 Live Translate translates speech to speech in more than 70 languages and starts in under two seconds. Both are rolling out in Google AI Studio and the Gemini Live API, the Gemini app, Search, Translate and Meet, and are announced for Google's intelligent eyewear launching on 10 December.",
+   "description_zh": "Google 于 2026 年 12 月 2 日发布的实时语音模型。Gemini 4 Live 在用户说完约 0.39 秒后开始回应，可以观看实时摄像头画面并主动开口（主动视频），在后台执行工具调用的同时先口头应答，并向开发者提供 2000 多种预设音色和自定义声音复制。Gemini 4 Live Translate 支持 70 多种语言的语音到语音翻译，不到两秒即可开始输出。两个模型正在 Google AI Studio、Gemini Live API、Gemini 应用、搜索、翻译和 Meet 中陆续上线，并将用于 12 月 10 日发售的 Google 智能眼镜。",
+   "idea_en": "A conversational partner that answers within human turn-taking gaps and keeps talking while it works makes spoken characters in a scenario feel less like a query box; Google's figures are its own, and the model still takes turns rather than speaking over the user.",
+   "idea_zh": "回应时间落在人类对话换手的间隙之内，并且边办事边说话，让情境中的语音角色不再像一个查询框；这些数字来自 Google 自己，而模型仍是轮流发言，不会与用户同时说话。",
+   "method": "A native audio model with adjustable thinking levels: low for fast turns, high for multi-step tool use, during which it acknowledges the user and continues the conversation while calls complete in parallel; audio output carries a SynthID watermark.",
+   "method_zh": "原生音频模型，思考等级可调：低等级用于快速应答，高等级用于多步工具调用，其间模型先回应用户并继续对话，调用在后台并行完成；输出音频带有 SynthID 水印。",
+   "specs": "0.39 s time to first audio, over 3× faster than Gemini 3.8 Live · 79.6% on Tau Voice v2 at high thinking (65.1% before) · 2,000+ preset voices · Live Translate: 70+ languages, start under 2 s (developer-reported)",
+   "keywords": [
+    "voice agent",
+    "speech-to-speech",
+    "low latency",
+    "proactive video",
+    "live translation",
+    "voice cloning",
+    "Gemini Live API",
+    "SynthID",
+    "smart glasses"
+   ],
+   "video": {
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/aira_blog_top3_16x9_v13_gemini_4_live_with_end_card.mp4",
+    "platform": "mp4",
+    "id": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/aira_blog_top3_16x9_v13_gemini_4_live_with_end_card.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "images": [
+    "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__light__static_.width-1300.png"
+   ],
+   "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+   "api_url": "https://ai.google.dev/gemini-api/docs/live-api/live-translate",
+   "collections": [
+    "trend-realtime",
+    "trend-provenance"
+   ],
+   "paper": {},
+   "title_zh": "Gemini 4 Live 与 Gemini 4 Live Translate",
+   "disciplines": [
+    "graphics",
+    "ml"
+   ]
+  },
+  {
+   "id": "pico--space-pro",
+   "creator_ids": [
+    "pico"
+   ],
+   "title": "PICO Space Pro",
+   "year": 2026,
+   "date": "2026-12-02",
+   "field": "infra",
+   "sub": "devices",
+   "modalities": [
+    "immersive-video",
+    "scene-3d"
+   ],
+   "inputs": [
+    "body",
+    "surroundings"
+   ],
+   "access": [
+    "product"
+   ],
+   "lenses": [
+    "perceptual-realism",
+    "situational-reach"
+   ],
+   "kind": "device",
+   "description": "ByteDance-owned PICO's mixed reality headset, launched in China on 2 December 2026 after a cancelled September event: a 264 g visor with two micro-OLED displays of 3,840 × 3,552 pixels per eye, colour passthrough and eye, hand and face tracking, tethered to a 390 g puck that holds the processor and battery. It costs ¥15,999 (256 GB) or ¥17,499 (512 GB), with an enterprise version from ¥25,000; an international release is planned for 2027.",
+   "description_zh": "字节跳动旗下 PICO 的混合现实头显，在 9 月发布会取消之后，于 2026 年 12 月 2 日在中国发售：头显本体重 264 克，配两块单眼 3840 × 3552 的 Micro-OLED 屏、彩色透视以及眼动、手部和面部追踪，通过线缆连接一个容纳处理器和电池的 390 克主机。256 GB 版售价 15,999 元，512 GB 版 17,499 元，企业版 25,000 元起；计划 2027 年在海外发售。",
+   "idea_en": "A light visor with near-4K-per-eye displays for less than Apple Vision Pro widens the set of headsets on which generated and captured scenes can be shown at high fidelity; the puck and a battery life of about two hours are the price.",
+   "idea_zh": "价格低于 Apple Vision Pro、单眼接近 4K 的轻量头显，让能高保真呈现生成与实拍场景的设备多了一种选择；代价是外接主机和大约两小时的续航。",
+   "method": "Split design: displays, pancake optics, six tracking cameras, a depth sensor and four eye-tracking cameras sit in the visor, while the Snapdragon processor, 16 GB of memory and a 7,000 mAh battery sit in a tethered compute puck; default input is eyes and hands, with optional controllers.",
+   "method_zh": "分体式设计：显示屏、Pancake 光学、六个追踪摄像头、深度传感器和四个眼动摄像头在头显内，骁龙处理器、16 GB 内存和 7000 mAh 电池放在有线连接的主机里；默认用眼睛和双手操作，可选配手柄。",
+   "specs": "264 g headset + 390 g puck · 2 × 1.35-inch micro-OLED, 3,840 × 3,552 per eye, 3,875 PPI, 90 Hz · 105° × 85° field of view · 16 GB RAM · 2–2.5 h battery · ¥15,999 / ¥17,499",
+   "keywords": [
+    "mixed reality headset",
+    "micro-OLED",
+    "passthrough",
+    "eye tracking",
+    "compute puck",
+    "PICO OS",
+    "ByteDance",
+    "third-party video"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=QihUhbDRV0M",
+    "platform": "youtube",
+    "id": "QihUhbDRV0M",
+    "thumbnail": "https://i.ytimg.com/vi/QihUhbDRV0M/maxresdefault.jpg",
+    "embeddable": true
+   },
+   "images": [
+    "https://i0.wp.com/roadtovr.com/wp-content/uploads/2026/12/pico-space-pro-lifestyle.jpg?fit=1800%2C1200&quality=89&ssl=1"
+   ],
+   "source_url": "https://roadtovr.com/pico-space-pro-launch-date-specs-price/",
+   "collections": [
+    "trend-in-situ-xr"
+   ],
+   "paper": {},
+   "also": [],
+   "disciplines": [
+    "games",
+    "hci"
+   ]
+  },
+  {
+   "id": "zun-wang--synchro",
+   "creator_ids": [
+    "zun-wang",
+    "adobe"
+   ],
+   "title": "Synchro: Learning a Unified Video World Model with View-Time Autoregression",
+   "year": 2026,
+   "date": "2026-12-02",
+   "field": "world-models",
+   "sub": "general",
+   "modalities": [
+    "frame-stream"
+   ],
+   "inputs": [
+    "image",
+    "video",
+    "action"
+   ],
+   "timing": "real-time",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "persistence",
+    "co-creation",
+    "responsiveness"
+   ],
+   "kind": "research",
+   "description": "A video world model from UNC Chapel Hill, Adobe Research and Roblox that handles single-player, multi-player and video-based exploration with one network: starting from an open-domain image or video, it generates up to four synchronised views in real time over long rollouts, so several players can move through the same generated world, or one player can see it in first and third person at once.",
+   "description_zh": "北卡罗来纳大学教堂山分校、Adobe Research 与 Roblox 提出的视频世界模型，用同一个网络处理单人、多人以及基于视频的探索：从任意领域的图像或视频出发，长时间实时生成最多四个同步视角，因此几名玩家可以在同一个生成世界中活动，一名玩家也可以同时看到第一人称和第三人称画面。",
+   "idea_en": "Makes a generated world shared: several viewpoints stay consistent with one another and with what was seen before, including events that happen out of sight.",
+   "idea_zh": "让生成的世界可以共享：多个视角之间，以及与此前所见之间保持一致，包括发生在视野之外的事件。",
+   "method": "View-time autoregression generates one video chunk of one view at a time, conditioned on a shared memory of all given and generated observations, with sparse view-time attention for retrieval; a many-view student is distilled from a two-view teacher, and training uses SyncOpenVid, real videos re-rendered into synchronised multi-view groups.",
+   "method_zh": "视角—时间自回归每次生成某一视角的一个视频块，以所有已给定和已生成观测构成的共享记忆为条件，并用稀疏的视角—时间注意力检索记忆；多视角学生模型由双视角教师模型蒸馏而来，训练数据 SyncOpenVid 把真实视频重新渲染成同步的多视角组。",
+   "specs": "up to 4 views in real time · 1.3B backbone (developer-reported)",
+   "keywords": [
+    "world model",
+    "multi-player",
+    "multi-view",
+    "autoregressive video",
+    "shared memory",
+    "distillation",
+    "real-time"
+   ],
+   "video": {
+    "url": "https://videos.zunwang.org/sizzle.mp4",
+    "platform": "mp4",
+    "id": "https://videos.zunwang.org/sizzle.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.04228",
+    "arxiv": "2612.04228",
+    "venue": "arXiv 2026",
+    "title": "Synchro: Learning a Unified Video World Model with View-Time Autoregression"
+   },
+   "source_url": "https://synchro-world-model.github.io/",
+   "collections": [
+    "trend-world-simulators",
+    "trend-realtime"
+   ],
+   "images": [],
+   "also": [],
+   "title_zh": "Synchro：用视角—时间自回归学习统一的视频世界模型",
+   "disciplines": [
+    "graphics",
+    "ml"
+   ]
+  },
+  {
    "id": "asu-nem--open4dgs",
    "creator_ids": [
     "asu-nem"
@@ -16581,6 +17068,547 @@
    ]
   },
   {
+   "id": "alibaba-tongyi--qwen-audio-3-1-live",
+   "creator_ids": [
+    "alibaba-tongyi"
+   ],
+   "title": "Qwen-Audio-3.1-Live",
+   "year": 2026,
+   "date": "2026-11-30",
+   "field": "audio",
+   "sub": "duplex-speech",
+   "also": [
+    "agents"
+   ],
+   "modalities": [
+    "speech",
+    "dialogue"
+   ],
+   "inputs": [
+    "speech",
+    "text"
+   ],
+   "timing": "full-duplex",
+   "access": [
+    "api"
+   ],
+   "lenses": [
+    "responsiveness",
+    "reactivity",
+    "behavioral-plausibility"
+   ],
+   "kind": "model",
+   "description": "Alibaba Qwen's full-duplex voice model, announced on 30 November 2026: it keeps listening while it speaks, so a user can add a condition, change a request or cancel a task mid-sentence, and it keeps the conversation going while a backend model or a company's own agent does slower reasoning and tool calls. It is offered only as a hosted API on Alibaba Cloud Model Studio, billed per second of session; no weights have been released.",
+   "description_zh": "阿里巴巴通义千问的全双工语音模型，2026 年 11 月 30 日发布：说话的同时仍在听，用户可以在它说到一半时补充条件、修改要求或取消任务；后台模型或企业自有的智能体处理较慢的推理与工具调用时，它继续维持对话。模型只通过阿里云百炼的托管 API 提供，按会话秒数计费，没有公开权重。",
+   "idea_en": "Separates the voice that stays present from the model that does the work, so a spoken character can be interrupted and redirected while a long task is running.",
+   "idea_zh": "把始终在场的声音与负责干活的模型分开，因此在耗时任务进行的过程中，语音角色仍可以被打断和改派。",
+   "method": "A dual-stream interleaved architecture places user audio (stream A) and the assistant's speaking, continuing or silent state (stream S) on one timeline, so the model decides both what to say and when; a Real-time Collaboration Harness passes tasks to a backend model in Client or Responses mode and returns progress to the conversation.",
+   "method_zh": "双流交织架构把用户音频（A 流）与助手的说话、续说或静默状态（S 流）排在同一条时间线上，模型因此同时决定说什么和何时说；实时协作 Harness 以 Client 或 Responses 模式把任务交给后台模型，并把进展带回对话。",
+   "specs": "$0.000710 per second (Singapore), $0.000471 per second (Beijing), 3 s minimum per session · FDB-V3 pass@1 58.0, Tool F1 92.1 · turn-taking rate 0.9916 on smooth handover (developer-reported)",
+   "keywords": [
+    "full-duplex",
+    "speech-to-speech",
+    "voice agent",
+    "task delegation",
+    "interruption",
+    "simultaneous interpretation",
+    "Model Studio",
+    "通义千问",
+    "third-party video"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=dkqtPqBfjXY",
+    "platform": "youtube",
+    "id": "dkqtPqBfjXY",
+    "thumbnail": "https://i.ytimg.com/vi/dkqtPqBfjXY/maxresdefault.jpg",
+    "embeddable": true
+   },
+   "source_url": "https://x.com/Alibaba_Qwen/status/2127335657353969688",
+   "api_url": "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-1-live",
+   "code_url": "https://github.com/QwenAudio/qwen-audio-agent",
+   "collections": [
+    "trend-full-duplex"
+   ],
+   "images": [],
+   "paper": {},
+   "disciplines": [
+    "ml",
+    "speech"
+   ]
+  },
+  {
+   "id": "florian-hahlbohm--4ever",
+   "creator_ids": [
+    "florian-hahlbohm"
+   ],
+   "title": "4EVER: Efficient and Exact Rendering for Volumetric Video with 4D Ellipsoids",
+   "year": 2026,
+   "date": "2026-11-27",
+   "field": "spatial-4d",
+   "sub": "volumetric",
+   "modalities": [
+    "dynamic-4d",
+    "splats"
+   ],
+   "inputs": [
+    "multi-view",
+    "video"
+   ],
+   "timing": "offline",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "perceptual-realism"
+   ],
+   "kind": "research",
+   "description": "A volumetric video method from TU Braunschweig, the University of Würzburg and the Max Planck Institute for Informatics that removes the popping, aliasing and flicker of 4D Gaussian splatting: recorded dynamic scenes, including fire, smoke and fast motion, play back in real time without primitives jumping as the viewer moves. Code and a viewer are announced.",
+   "description_zh": "不伦瑞克工业大学、维尔茨堡大学与马克斯·普朗克信息学研究所提出的体积视频方法，消除了 4D 高斯泼溅常见的跳变、锯齿和闪烁：实拍的动态场景（包括火焰、烟雾和快速运动）可以实时播放，观看者移动时基元不会突然跳动。代码和查看器已预告。",
+   "idea_en": "Stability under head motion is what makes captured 4D footage tolerable in a headset, and this gets it from a rasteriser rather than a ray tracer.",
+   "idea_zh": "头部移动时画面是否稳定，决定了实拍 4D 素材在头显里能不能看下去；这项工作用光栅化器而不是光线追踪器做到了这一点。",
+   "method": "The scene is represented with 4D ellipsoids whose time slices are 3D ellipsoids with soft Epanechnikov edges and anti-aliasing in space and time; the rasteriser integrates the nearest primitives of each pixel exactly, including their overlap, and blends the rest in per-tile depth order, while moving content is initialised densely with velocities.",
+   "method_zh": "场景用 4D 椭球表示，其时间切片是带柔和 Epanechnikov 边缘、在空间与时间上抗锯齿的三维椭球；光栅化器对每个像素最近的基元做精确积分（包括相互重叠的部分），其余基元按图块内的深度顺序混合；运动内容则用带速度的稠密初始化。",
+   "keywords": [
+    "volumetric video",
+    "4D Gaussian splatting",
+    "exact rendering",
+    "anti-aliasing",
+    "popping",
+    "real-time rendering",
+    "dynamic scenes"
+   ],
+   "video": {
+    "url": "https://fhahlbohm.github.io/4ever/assets/4ever_video.mp4",
+    "platform": "mp4",
+    "id": "https://fhahlbohm.github.io/4ever/assets/4ever_video.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "images": [
+    "https://fhahlbohm.github.io/4ever/assets/4ever_og.jpg"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.37956",
+    "arxiv": "2611.37956",
+    "venue": "arXiv 2026",
+    "title": "4EVER: Efficient and Exact Rendering for Volumetric Video with 4D Ellipsoids"
+   },
+   "source_url": "https://fhahlbohm.github.io/4ever",
+   "collections": [
+    "trend-4d-media"
+   ],
+   "also": [],
+   "title_zh": "4EVER：用 4D 椭球高效而精确地渲染体积视频",
+   "disciplines": [
+    "graphics"
+   ]
+  },
+  {
+   "id": "tencent-hunyuan--hy3d-3-6",
+   "creator_ids": [
+    "tencent-hunyuan"
+   ],
+   "title": "Hy3D 3.6",
+   "year": 2026,
+   "date": "2026-11-27",
+   "field": "assets",
+   "sub": "objects",
+   "modalities": [
+    "mesh"
+   ],
+   "inputs": [
+    "image",
+    "text"
+   ],
+   "timing": "offline",
+   "access": [
+    "api",
+    "product"
+   ],
+   "lenses": [
+    "perceptual-realism",
+    "authoring"
+   ],
+   "kind": "model",
+   "description": "Tencent's 3D asset model for professional work, released in late November 2026: from reference art or text it generates high-polygon meshes, 2 million faces by default against 500,000 before, with PBR textures up to 8K, aimed at characters, creatures, clothing and complex props. It is available through the Tencent Cloud TokenHub API and inside Tencent Design Miora, the games asset platform LAP and the film platform WorkRally; unlike earlier Hunyuan3D versions, no weights have been announced.",
+   "description_zh": "腾讯面向专业制作的三维资产模型，2026 年 11 月下旬发布：根据参考图或文字生成高面数网格，默认 200 万面（此前为 50 万面），PBR 贴图最高 8K，主要面向角色、生物、服装和复杂道具。模型通过腾讯云 TokenHub API 提供，并已接入 Tencent Design Miora、游戏资产平台 LAP 和影视平台 WorkRally；与此前的混元 3D 版本不同，腾讯没有宣布开放权重。",
+   "idea_en": "Generated assets reach the polygon and texture budgets of film close-ups and printed figurines, but this version of a lineage known for open weights is hosted only.",
+   "idea_zh": "生成的资产达到了影视特写和实体手办所需的面数与贴图精度；但这条以开源权重著称的产品线，这一版只提供托管服务。",
+   "method": "A native 3D generative model that learns geometry, textures and materials directly from 3D assets rather than from multi-view images, then outputs a high-poly mesh with PBR maps for refinement in standard tools.",
+   "method_zh": "原生三维生成模型，直接从三维资产而非多视角图像中学习几何、纹理和材质，输出带 PBR 贴图的高模网格，可在常用工具中继续精修。",
+   "specs": "2M faces by default (500K in Hy3D 3.1) · PBR textures at 2K, 4K or 8K · preferred in Tencent's blind tests with hundreds of 3D artists (developer-reported)",
+   "keywords": [
+    "image-to-3D",
+    "text-to-3D",
+    "high-poly mesh",
+    "PBR textures",
+    "3D printing",
+    "game assets",
+    "Hunyuan3D",
+    "腾讯混元"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=dhqZMu9e7AM",
+    "platform": "youtube",
+    "id": "dhqZMu9e7AM",
+    "thumbnail": "https://i.ytimg.com/vi/dhqZMu9e7AM/maxresdefault.jpg",
+    "embeddable": true
+   },
+   "source_url": "https://technode.com/2026/11/27/tencent-launches-hy3d-3-6-for-professional-3d-asset-generation/",
+   "api_url": "https://3d.hunyuan.tencent.com/",
+   "collections": [
+    "trend-platform-risk"
+   ],
+   "images": [],
+   "paper": {},
+   "also": [],
+   "disciplines": [
+    "graphics",
+    "ml"
+   ]
+  },
+  {
+   "id": "yihang-luo--mundo",
+   "creator_ids": [
+    "yihang-luo"
+   ],
+   "title": "Mundo: Towards Customizable World Models",
+   "year": 2026,
+   "date": "2026-11-27",
+   "field": "world-models",
+   "sub": "memory",
+   "also": [
+    "worlds-3d"
+   ],
+   "modalities": [
+    "flat-video",
+    "scene-3d"
+   ],
+   "inputs": [
+    "image",
+    "camera",
+    "spec"
+   ],
+   "timing": "offline",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "control",
+    "persistence",
+    "authoring"
+   ],
+   "kind": "research",
+   "description": "A world model that keeps a scene as an editable, executable program: from a few context views, a vision-language agent recovers the objects, their layout and their physical properties; a person can then move the camera, apply actions and forces or change the physics in code, and a video model renders the outcome in the look of the original images.",
+   "description_zh": "一个把场景保存为可编辑、可执行程序的世界模型：视觉语言智能体从几张上下文视图中恢复出物体、布局和物理属性；随后人可以移动镜头、施加动作和力，或在代码里修改物理设定，再由视频模型按原始图像的外观把结果渲染出来。",
+   "idea_en": "Puts the state of a generated world in code a person can read and change, so what happens after a push or a change of gravity is computed and inspectable rather than guessed by the video model.",
+   "idea_zh": "把生成世界的状态写在人能读、能改的代码里，于是推一下或改变重力之后会发生什么，是算出来并且可以检查的，而不是由视频模型猜的。",
+   "method": "An agent builds a scene program with coarse geometric proxies and refines it through automatic visual verification and numerical fitting; executing the program computes motion and contact, and the resulting proxy frames guide a video model that takes appearance from the context views.",
+   "method_zh": "智能体用粗略的几何代理搭建场景程序，并通过自动视觉校验和数值拟合加以修正；执行程序得到运动与接触，生成的代理帧用来引导视频模型，外观则取自上下文视图。",
+   "keywords": [
+    "world model",
+    "scene program",
+    "physical simulation",
+    "3D proxy",
+    "camera control",
+    "vision-language agent",
+    "editable world"
+   ],
+   "video": {
+    "url": "https://mundo-world-model.github.io/media/demo-film/film.mp4",
+    "platform": "mp4",
+    "id": "https://mundo-world-model.github.io/media/demo-film/film.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "images": [
+    "https://mundo-world-model.github.io/story/frames-atlas.jpg"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.37932",
+    "arxiv": "2611.37932",
+    "venue": "arXiv 2026",
+    "title": "Mundo: Towards Customizable World Models"
+   },
+   "source_url": "https://mundo-world-model.github.io/",
+   "collections": [
+    "trend-explicit-3d",
+    "trend-world-simulators"
+   ],
+   "title_zh": "Mundo：迈向可定制的世界模型",
+   "disciplines": [
+    "graphics",
+    "ml"
+   ]
+  },
+  {
+   "id": "tripo-ai--tripo-h3-5-preview",
+   "creator_ids": [
+    "tripo-ai"
+   ],
+   "title": "Tripo H3.5 Preview",
+   "year": 2026,
+   "date": "2026-11-25",
+   "field": "assets",
+   "sub": "objects",
+   "modalities": [
+    "mesh"
+   ],
+   "inputs": [
+    "image",
+    "text"
+   ],
+   "timing": "offline",
+   "access": [
+    "product",
+    "preview"
+   ],
+   "lenses": [
+    "perceptual-realism",
+    "authoring"
+   ],
+   "kind": "model",
+   "description": "The newest high-fidelity model in Tripo's H series, previewed at the Formnext trade fair and opened in Tripo Studio on 25 November 2026 as the 'Best Quality' option: one image or a text prompt becomes a detailed, textured triangle mesh of up to 5 million faces, tuned for 3D printing, visual art and hero assets. Tripo says it reproduces what is in the reference (folds, fur, cut-outs, lettering) where H3.1 approximated it; quad topology is not supported.",
+   "description_zh": "Tripo H 系列最新的高保真模型，先在 Formnext 展会上预览，2026 年 11 月 25 日在 Tripo Studio 中以“Best Quality”选项开放：一张图片或一段文字即可生成最多 500 万面的带纹理三角网格，面向 3D 打印、视觉艺术和主角级资产。Tripo 称它能还原参考图中实际存在的细节（褶皱、毛发、镂空、文字），而 H3.1 只是近似；不支持四边面拓扑。",
+   "idea_en": "Aims generated 3D at physical objects: a photo becomes a figurine-grade mesh that can go to a printer, which is a stricter test of geometry than a game engine is.",
+   "idea_zh": "把生成式三维对准实体物品：一张照片变成可以直接送去打印的手办级网格，这对几何质量的考验比游戏引擎更严格。",
+   "method": "Single-step image- or text-to-3D generation that outputs a high-poly textured triangle mesh; Tripo has not described the architecture, and its comparisons are self-reported.",
+   "method_zh": "从图片或文字一步生成带纹理的高面数三角网格；Tripo 没有公开模型架构，对比结果均为自述。",
+   "specs": "500 to 5,000,000 faces · triangle topology only · single image or text input · preview in Tripo Studio",
+   "keywords": [
+    "image-to-3D",
+    "text-to-3D",
+    "high-poly mesh",
+    "3D printing",
+    "Tripo Studio",
+    "Formnext",
+    "VAST"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=ladevRWZ6I8",
+    "platform": "youtube",
+    "id": "ladevRWZ6I8",
+    "thumbnail": "https://i.ytimg.com/vi/ladevRWZ6I8/maxresdefault.jpg",
+    "embeddable": true
+   },
+   "source_url": "https://www.tripo3d.ai/help/features/what-is-h3-5",
+   "images": [],
+   "paper": {},
+   "also": [],
+   "disciplines": [
+    "graphics",
+    "ml"
+   ]
+  },
+  {
+   "id": "zoooo--zoooo-wm",
+   "creator_ids": [
+    "zoooo"
+   ],
+   "title": "Zoooo-WM: Toward Social World Models",
+   "year": 2026,
+   "date": "2026-11-25",
+   "field": "agents",
+   "sub": "generative-agents",
+   "also": [
+    "world-models",
+    "genxr"
+   ],
+   "modalities": [
+    "behavior",
+    "flat-video",
+    "dialogue"
+   ],
+   "inputs": [
+    "text",
+    "spec",
+    "action"
+   ],
+   "timing": "turn-based",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "behavioral-plausibility",
+    "persistence",
+    "co-creation"
+   ],
+   "kind": "research",
+   "description": "A technical report from the Zoooo team with Banana Lab, HKUST and Stanford on a 'social world model': from a story premise, character profiles and an initial world, agents pursue goals and interact over a long simulated history; a story agent picks narrative arcs from that history, and the chosen events are rendered as cinematic video that can be watched from different characters' perspectives or changed by the user stepping in.",
+   "description_zh": "Zoooo 团队与 Banana Lab、香港科技大学和斯坦福大学合作的技术报告，提出“社会世界模型”：从故事前提、角色设定和初始世界出发，智能体在漫长的模拟历史中各自追求目标并相互交往；故事智能体从这段历史中挑出叙事线，选中的事件被渲染成电影感的视频，可以从不同角色的视角观看，也可以由用户介入改变。",
+   "idea_en": "Treats the social history, who did what to whom and why, as the state a world model must keep, and uses video only to show it.",
+   "idea_zh": "把社会历史，也就是谁对谁做了什么、为什么，当作世界模型必须保存的状态，视频只是用来呈现它。",
+   "method": "Social Evolving Agents with goals, memories and observations act in a persistent simulation with explicit world state; a Story Agent discovers arcs, coding agents translate selected events and user interventions into executable scenes, and a pretrained video renderer produces the final frames from those proxies.",
+   "method_zh": "带有目标、记忆和观察的社会演化智能体在具有显式世界状态的持久模拟中行动；故事智能体发现叙事线，编码智能体把选中的事件和用户介入转成可执行的场景，再由预训练的视频渲染器根据这些代理画面生成最终帧。",
+   "keywords": [
+    "social world model",
+    "generative agents",
+    "emergent narrative",
+    "interactive cinema",
+    "multi-agent simulation",
+    "explicit state",
+    "video renderer"
+   ],
+   "video": {
+    "url": "https://research.zoooo.ai/research/zoooo-wm/media/zoooo-wm-overview.mp4?v=77dc957a1547",
+    "platform": "mp4",
+    "id": "https://research.zoooo.ai/research/zoooo-wm/media/zoooo-wm-overview.mp4?v=77dc957a1547",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "images": [
+    "https://research.zoooo.ai/research/zoooo-wm/assets/figures/teaser.webp"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.35062",
+    "arxiv": "2611.35062",
+    "venue": "arXiv 2026",
+    "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds"
+   },
+   "source_url": "https://research.zoooo.ai/Zoooo-WM",
+   "collections": [
+    "trend-agents-in-worlds"
+   ],
+   "title_zh": "Zoooo-WM：迈向社会世界模型",
+   "disciplines": [
+    "games",
+    "ml"
+   ]
+  },
+  {
+   "id": "sand-ai--magi-2",
+   "creator_ids": [
+    "sand-ai"
+   ],
+   "title": "MAGI-2",
+   "year": 2026,
+   "date": "2026-11-24",
+   "field": "video",
+   "sub": "frontier",
+   "modalities": [
+    "flat-video",
+    "audio"
+   ],
+   "inputs": [
+    "text",
+    "image",
+    "video"
+   ],
+   "timing": "offline",
+   "access": [
+    "api",
+    "product"
+   ],
+   "lenses": [
+    "perceptual-realism",
+    "authoring"
+   ],
+   "kind": "model",
+   "description": "Sand.ai's flagship video model, released on 24 November 2026: it generates 1080p clips of 4 to 30 seconds with dialogue, sound effects and music in one pass, accepts up to 20 image, video and audio references, and can edit a chosen moment without regenerating the clip. It is served through Sand.ai's app and API; unlike MAGI-1 and the 114B MAGI-2 Preview of August 2026, the weights of the full model had not been published as of December 2026.",
+   "description_zh": "Sand.ai 于 2026 年 11 月 24 日发布的旗舰视频模型：一次生成 4 到 30 秒的 1080p 片段，同时带有对白、音效和音乐；最多接受 20 个图像、视频和音频参考，并能只修改片段中的某一刻而不必整段重做。模型通过 Sand.ai 的应用和 API 提供；与 MAGI-1 和 2026 年 8 月的 114B MAGI-2 Preview 不同，完整模型的权重截至 2026 年 12 月尚未公开。",
+   "idea_en": "Half-minute scenes with sound at about a seventh of the price of comparable models make it cheaper to produce many variants of a staged situation, though the result is still watched rather than acted in.",
+   "idea_zh": "带声音的半分钟场景，价格约为同类模型的七分之一，让批量制作同一情境的多个版本更便宜；但成品仍是用来看的，而不是可以在其中行动的。",
+   "method": "Sand.ai describes a 480-billion-parameter mixture-of-experts video-and-audio model, about four times the size of its August 2026 preview, with multimodal reference conditioning and timeline-level control.",
+   "method_zh": "Sand.ai 称这是一个 4800 亿参数的混合专家音视频模型，规模约为 2026 年 8 月预览版的四倍，支持多模态参考条件和时间线级别的控制。",
+   "specs": "480B parameters (mixture of experts) · 1080p · 4–30 s · native audio · up to 20 references · $0.08 per second via API · Artificial Analysis Video Arena v2.1 image-to-video with audio: 1,165 Elo on 2026-11-25, statistically tied for first (developer- and arena-reported)",
+   "keywords": [
+    "text-to-video",
+    "image-to-video",
+    "native audio",
+    "mixture of experts",
+    "multi-reference",
+    "video editing",
+    "Sand.ai",
+    "MAGI"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=in5bRvId5BM",
+    "platform": "youtube",
+    "id": "in5bRvId5BM",
+    "thumbnail": "https://i.ytimg.com/vi/in5bRvId5BM/maxresdefault.jpg",
+    "embeddable": true
+   },
+   "source_url": "https://sand.ai/blog/magi-2/",
+   "collections": [
+    "trend-native-audio",
+    "trend-cost"
+   ],
+   "images": [],
+   "paper": {},
+   "also": [],
+   "disciplines": [
+    "ml"
+   ]
+  },
+  {
+   "id": "xpeng--worldgpt",
+   "creator_ids": [
+    "xpeng"
+   ],
+   "title": "WorldGPT",
+   "year": 2026,
+   "date": "2026-11-24",
+   "field": "world-models",
+   "sub": "simulation",
+   "modalities": [
+    "flat-video",
+    "behavior",
+    "dialogue"
+   ],
+   "inputs": [
+    "video",
+    "text"
+   ],
+   "timing": "offline",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "situational-reach",
+    "behavioral-plausibility",
+    "diversity"
+   ],
+   "kind": "model",
+   "description": "A world action model in XPENG's Turing World Model family, unveiled on 24 November 2026 and trained across six kinds of machine: cars, boats, drones, single-arm robots, dual-arm robots and humanoids. Given earlier camera footage and a short instruction, it generates video of how the scene may develop, plans the actions for the task and explains its reasoning in language. It runs in the cloud as a teacher for smaller on-device models; there is no public access, and a technical report had not been published as of December 2026.",
+   "description_zh": "小鹏图灵世界模型家族中的世界动作模型，2026 年 11 月 24 日发布，跨六类机器训练：汽车、船、无人机、单臂机器人、双臂机器人和人形机器人。给定此前的摄像头画面和一条简短指令，它生成场景可能如何发展的视频，规划完成任务所需的动作，并用语言解释推理过程。模型在云端运行，用来教更小的端侧模型；目前没有公开访问方式，截至 2026 年 12 月技术报告尚未发布。",
+   "idea_en": "One model that predicts the future and plans actions for cars, boats, drones and robots treats physical prediction as shared knowledge rather than a per-machine skill; all results so far are XPENG's own.",
+   "idea_zh": "用同一个模型为汽车、船、无人机和机器人预测未来并规划动作，把物理预测当作可共享的知识，而不是每种机器各自的技能；目前所有结果都来自小鹏自己。",
+   "method": "A cloud-based teacher model learns from visual data of six embodiments and outputs future video, actions and natural-language reasoning; its knowledge is distilled into specialised models that run on each machine.",
+   "method_zh": "云端教师模型从六种机器形态的视觉数据中学习，输出未来视频、动作和自然语言推理；其知识再蒸馏到各类机器上运行的专用模型中。",
+   "specs": "6 embodiments · 12 first places on public benchmarks as of 2026-11-12, including NAVSIM v2 and VBench 2.0 · 95.2% average success on 50 single-arm manipulation tasks (developer-reported)",
+   "keywords": [
+    "world action model",
+    "cross-embodiment",
+    "physical AI",
+    "autonomous driving",
+    "robotics",
+    "teacher model",
+    "distillation",
+    "Turing World Model",
+    "小鹏"
+   ],
+   "video": {
+    "url": "https://s-cdn.xpeng.com/commoncms/prod/2026-11-24/44011e5f80be42d4800d9bd5d8ebaf69.mp4",
+    "platform": "mp4",
+    "id": "https://s-cdn.xpeng.com/commoncms/prod/2026-11-24/44011e5f80be42d4800d9bd5d8ebaf69.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "images": [
+    "https://s-cdn.xpeng.com/commoncms/prod/2026-11-24/78ea979b893e4d37aee7b8e0e2ac31a9.png?name=news261124"
+   ],
+   "source_url": "https://www.xpeng.com/news/01a20bcf44b3a1e838d68a02a2110153",
+   "collections": [
+    "trend-physical-ai"
+   ],
+   "paper": {},
+   "also": [],
+   "disciplines": [
+    "ml",
+    "robotics"
+   ]
+  },
+  {
    "id": "koichi-toida--immersive-video-effects-persist",
    "creator_ids": [
     "koichi-toida"
@@ -16633,6 +17661,71 @@
    "disciplines": [
     "behavioral",
     "hci"
+   ]
+  },
+  {
+   "id": "tesla--reality-view",
+   "creator_ids": [
+    "tesla"
+   ],
+   "title": "Tesla Reality View (FSD v15)",
+   "year": 2026,
+   "date": "2026-11-21",
+   "field": "world-models",
+   "sub": "simulation",
+   "also": [
+    "spatial-4d"
+   ],
+   "modalities": [
+    "frame-stream"
+   ],
+   "inputs": [
+    "surroundings",
+    "video"
+   ],
+   "timing": "real-time",
+   "access": [
+    "product"
+   ],
+   "lenses": [
+    "perceptual-realism",
+    "responsiveness"
+   ],
+   "kind": "product",
+   "description": "A generated driving visualisation that began rolling out with FSD (Supervised) v15.0.1 on 21 November 2026: the car's screen shows a lifelike live view of the surroundings from a virtual camera above the vehicle, with buildings, pavements and people, in place of the earlier hand-modelled 3D icons. It reached an initial group of cars with Tesla's AI4 hardware; a wider release was announced for December 2026.",
+   "description_zh": "随 FSD（Supervised）v15.0.1 于 2026 年 11 月 21 日开始推送的生成式驾驶可视化：车内屏幕以车辆上方虚拟摄像头的视角显示逼真的周围实时画面，包括建筑、人行道和行人，取代了以往手工建模的三维图标。首批推送给搭载特斯拉 AI4 硬件的部分车辆，更大范围的发布定于 2026 年 12 月。",
+   "idea_en": "The first generative view of a live environment to ship in a mass-market product: a diffusion model in the car redraws the world around it many times a second, and its maker says latency is still relatively high.",
+   "idea_zh": "第一个随大众消费产品落地的实时环境生成画面：车内的扩散模型每秒多次重绘周围世界，厂商也承认目前延迟仍然偏高。",
+   "method": "According to Elon Musk, features from the shared vision encoder (18 Hz) condition a roughly 1-billion-parameter diffusion model, a smaller conditional mean-flow version of Tesla's world model, which starts from the previous image and denoises groups of eight frames on half of one AI4 accelerator; Tesla has not published a technical description.",
+   "method_zh": "据埃隆·马斯克介绍，共享视觉编码器（18 Hz）的特征作为条件，输入一个约 10 亿参数的扩散模型，即特斯拉世界模型的缩小版条件 mean-flow 模型；它从上一帧图像出发，每次去噪生成八帧，占用 AI4 上一个加速器的一半算力。特斯拉尚未发布技术说明。",
+   "specs": "about 1B parameters · 36 fps in groups of 8 frames · runs on AI4 hardware · software update 2026.38.6.11 (reported by Tesla's CEO, not independently measured)",
+   "keywords": [
+    "driving visualisation",
+    "diffusion model",
+    "on-device generation",
+    "world model",
+    "FSD v15",
+    "virtual camera",
+    "Tesla"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=eNBqkc7V1nU",
+    "platform": "youtube",
+    "id": "eNBqkc7V1nU",
+    "thumbnail": "https://i.ytimg.com/vi/eNBqkc7V1nU/maxresdefault.jpg",
+    "embeddable": true
+   },
+   "source_url": "https://x.com/Tesla/status/2124222447855743019",
+   "collections": [
+    "trend-realtime",
+    "trend-physical-ai"
+   ],
+   "images": [],
+   "paper": {},
+   "title_zh": "特斯拉 Reality View（FSD v15）",
+   "disciplines": [
+    "ml",
+    "robotics"
    ]
   },
   {
@@ -16850,6 +17943,81 @@
    "disciplines": [
     "graphics",
     "hci"
+   ]
+  },
+  {
+   "id": "hangwei-zhang--plan4d",
+   "creator_ids": [
+    "hangwei-zhang"
+   ],
+   "title": "Plan4D: Generative Plannable 4D Worlds",
+   "year": 2026,
+   "date": "2026-11-19",
+   "field": "spatial-4d",
+   "sub": "generative-4d-scenes",
+   "also": [
+    "world-models"
+   ],
+   "modalities": [
+    "flat-video",
+    "dynamic-4d"
+   ],
+   "inputs": [
+    "video",
+    "text"
+   ],
+   "timing": "offline",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "behavioral-plausibility",
+    "persistence",
+    "control"
+   ],
+   "kind": "research",
+   "description": "A generative 4D world model from Nanyang Technological University and Alibaba's AMAP (NeurIPS 2026): from an observed scene and an action given in text, it predicts the future as video together with dense geometry, namely depth, camera poses, point clouds and scene flow, so the predicted future can be inspected in 3D as well as watched.",
+   "description_zh": "南洋理工大学与阿里巴巴高德提出的生成式 4D 世界模型（NeurIPS 2026）：给定观察到的场景和一条文字描述的动作，它在预测未来视频的同时给出稠密几何，即深度、相机位姿、点云和场景流，因此预测出的未来不仅能看，还能在三维中检查。",
+   "idea_en": "A predicted future that comes with its own geometry can be measured and planned in, not only viewed.",
+   "idea_zh": "自带几何的未来预测，不只可以观看，还可以测量并在其中做规划。",
+   "method": "Model stitching couples the Depth Anything 3 reconstructor with the LongCat-Video generator and adds a DPT head for scene flow, using the priors of both because data with paired actions and dense 4D annotation is scarce.",
+   "method_zh": "通过模型拼接把重建模型 Depth Anything 3 与视频生成模型 LongCat-Video 耦合起来，并增加一个预测场景流的 DPT 头；之所以借用两者的先验，是因为同时带有动作与稠密 4D 标注的数据很少。",
+   "keywords": [
+    "4D world model",
+    "future prediction",
+    "scene flow",
+    "depth",
+    "model stitching",
+    "Depth Anything 3",
+    "LongCat-Video",
+    "NeurIPS 2026"
+   ],
+   "video": {
+    "url": "https://fogradio.github.io/plan4d-project/results/teaser-future-20261015/dynamic-grid-4d-only-20261017/plan4d-future-teaser.mp4",
+    "platform": "mp4",
+    "id": "https://fogradio.github.io/plan4d-project/results/teaser-future-20261015/dynamic-grid-4d-only-20261017/plan4d-future-teaser.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "images": [
+    "https://fogradio.github.io/plan4d-project/results/teaser-future-20261015/dynamic-grid-4d-only-20261017/plan4d-future-teaser-poster.webp"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.26516",
+    "arxiv": "2611.26516",
+    "venue": "NeurIPS 2026",
+    "title": "Plan4D: Generative Plannable 4D Worlds"
+   },
+   "source_url": "https://fogradio.github.io/plan4d-project/",
+   "collections": [
+    "trend-4d-generation",
+    "trend-explicit-3d",
+    "ml-conf"
+   ],
+   "title_zh": "Plan4D：可规划的生成式 4D 世界",
+   "disciplines": [
+    "graphics",
+    "ml"
    ]
   },
   {
@@ -23982,6 +25150,80 @@
    "disciplines": [
     "media-art",
     "ml"
+   ]
+  },
+  {
+   "id": "nonny-de-la-pena--out-of-the-ashes",
+   "creator_ids": [
+    "nonny-de-la-pena",
+    "asu-nem",
+    "4dv-ai"
+   ],
+   "title": "Out of the Ashes",
+   "year": 2026,
+   "date": "2026-09",
+   "field": "spatial-4d",
+   "sub": "volumetric",
+   "also": [
+    "genxr"
+   ],
+   "modalities": [
+    "splats",
+    "dynamic-4d"
+   ],
+   "inputs": [
+    "multi-view",
+    "video"
+   ],
+   "timing": "offline",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "situational-reach",
+    "perceptual-realism"
+   ],
+   "kind": "experience",
+   "description": "A 26-minute immersive documentary on the January 2025 Los Angeles fires, directed by Rory Mitchell and Nonny de la Peña: in seven vignettes, families describe loss and renewal while the viewer walks through Gaussian-splat scans of the burned sites made in the days after the fires, family photos and videos rebuilt as 3D scenes, and people captured with 4D Gaussian splatting. It won the Venice Immersive Special Jury Prize in September 2026 and was selected on 3 December 2026 for New Frontier at the 2027 Sundance Film Festival.",
+   "description_zh": "一部关于 2025 年 1 月洛杉矶山火的 26 分钟沉浸式纪录片，由 Rory Mitchell 与 Nonny de la Peña 执导：七个片段里，受灾家庭讲述失去与重建，观众则走在火灾后数日内扫描的火场高斯泼溅场景中，其间还有由家庭照片和视频重建的三维场景，以及用 4D 高斯泼溅拍摄的人物。作品在 2026 年 9 月获威尼斯沉浸单元评审团特别奖，并于 2026 年 12 月 3 日入选 2027 年圣丹斯电影节 New Frontier 单元。",
+   "idea_en": "Shows captured 3D and 4D scenes used as testimony: a viewer stands in a real place that no longer exists while the people who lived there speak.",
+   "idea_zh": "把实拍的三维与四维场景当作证言：观众站在一个已经不存在的真实地点里，听曾经住在那里的人讲述。",
+   "method": "Students, staff and faculty of ASU's Narrative and Emerging Media program scanned the fire sites for more than a week with a four-camera rig, plus an aerial scan of more than 300 acres of Altadena; the splats were cleaned up for VR, family media were turned into 3D 'memory palace' scenes, and 4DV.ai provided the 4D Gaussian splatting.",
+   "method_zh": "亚利桑那州立大学叙事与新兴媒体项目的师生和工作人员用四机位装置在火场扫描了一个多星期，并对阿尔塔迪纳 300 多英亩区域做了航拍扫描；泼溅数据经清理后用于 VR，家庭影像被重建为三维的“记忆宫殿”场景，4D 高斯泼溅由 4DV.ai 提供。",
+   "specs": "26 min · 7 vignettes · 300+ acres scanned from the air",
+   "keywords": [
+    "immersive documentary",
+    "Gaussian splatting",
+    "4D Gaussian splatting",
+    "volumetric capture",
+    "VR",
+    "Los Angeles fires",
+    "Venice Immersive",
+    "Sundance New Frontier"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=RckPMj4_rXM",
+    "platform": "youtube",
+    "id": "RckPMj4_rXM",
+    "thumbnail": "https://i.ytimg.com/vi/RckPMj4_rXM/maxresdefault.jpg",
+    "embeddable": true
+   },
+   "images": [
+    "https://www.sundance.org/wp-content/uploads/2026/11/SFF27-New-Frontier-Press-Grid_1920x1080_261124.png"
+   ],
+   "source_url": "https://www.sundance.org/blogs/2027-sundance-film-festival-announces-new-frontier-program/",
+   "collections": [
+    "trend-4d-media"
+   ],
+   "exhibited": [
+    "Venice Immersive 2026, Special Jury Prize",
+    "Sundance Film Festival 2027, New Frontier"
+   ],
+   "paper": {},
+   "title_zh": "Out of the Ashes（灰烬之后）",
+   "disciplines": [
+    "graphics",
+    "media-art"
    ]
   },
   {
@@ -44980,7 +46222,7 @@
     "url": "https://www.youtube.com/watch?v=QebE-jVc0Ic",
     "platform": "youtube",
     "id": "QebE-jVc0Ic",
-    "thumbnail": "https://i.ytimg.com/vi/QebE-jVc0Ic/hqdefault.jpg",
+    "thumbnail": "https://i.ytimg.com/vi/QebE-jVc0Ic/maxresdefault.jpg",
     "embeddable": true
    },
    "images": [
@@ -85120,6 +86362,53 @@
   }
  ],
  "updates": [
+  {
+   "date": "2026-12-05",
+   "title_en": "Latest research, December 2026: faster voice, 4D capture and longer tests for world models",
+   "title_zh": "2026 年 12 月最新进展：更快的语音、4D 采集与更长时间的世界模型测试",
+   "summary_en": "Sweep of 24 November–5 December 2026: 16 new entries. Google and Alibaba shipped real-time voice models that keep talking while a task runs, Sand.ai released the 480B video model MAGI-2, Tencent and Tripo raised 3D asset detail, PICO launched Space Pro in China, and Tesla put a diffusion-generated view of the road on its dashboard. From research: an hour-long benchmark for interactive world models, multi-player and code-editable world models, and two 4D Gaussian methods.",
+   "summary_zh": "覆盖 2026 年 11 月 24 日至 12 月 5 日，新增 16 个条目。Google 与阿里巴巴发布了在任务执行期间持续对话的实时语音模型，Sand.ai 发布 4800 亿参数的视频模型 MAGI-2，腾讯与 Tripo 提高了三维资产的细节上限，PICO 在中国发售 Space Pro，特斯拉把扩散模型生成的道路画面放上了中控屏。研究方面：长达一小时的交互世界模型基准、支持多人和可用代码编辑的世界模型，以及两种 4D 高斯方法。",
+   "changes": [
+    {
+     "en": "Gemini 4 Live succeeded Gemini 3.8 Live on 2026-12-02: time to first audio fell from over a second to 0.39 s (Google's figure), and Gemini 4 Live Translate replaced Gemini 3.5 Live Translate, starting in under two seconds across 70+ languages.",
+     "zh": "Gemini 4 Live 于 2026-12-02 接替 Gemini 3.8 Live：首段音频的等待时间从一秒多降到 0.39 秒（Google 数据）；Gemini 4 Live Translate 接替 Gemini 3.5 Live Translate，支持 70 多种语言，不到两秒即可开始翻译。",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+    },
+    {
+     "en": "Snap's consumer Specs AR glasses began shipping to US pre-orders on 2026-12-03 at $2,195 (£1,995 in the UK, €2,295 in France); new orders are expected to ship in early 2027.",
+     "zh": "Snap 的消费级 AR 眼镜 Specs 于 2026-12-03 开始向美国预订用户发货，售价 2,195 美元（英国 1,995 英镑，法国 2,295 欧元）；新订单预计 2027 年初发货。",
+     "url": "https://roadtovr.com/specs-ar-glasses-shipping-date-us-uk-france-2027/"
+    },
+    {
+     "en": "PICO Space Pro, queued since its cancelled September event, launched in China on 2026-12-02 from ¥15,999; an international release is planned for 2027.",
+     "zh": "自 9 月发布会取消后一直待定的 PICO Space Pro 于 2026-12-02 在中国发售，15,999 元起；计划 2027 年在海外发售。",
+     "url": "https://roadtovr.com/pico-space-pro-launch-date-specs-price/"
+    },
+    {
+     "en": "Out of the Ashes, the Gaussian-splat documentary on the 2025 Los Angeles fires that won the Venice Immersive Special Jury Prize, was selected for Sundance 2027 New Frontier on 2026-12-03.",
+     "zh": "关于 2025 年洛杉矶山火的高斯泼溅纪录片《Out of the Ashes》曾获威尼斯沉浸单元评审团特别奖，2026-12-03 入选 2027 年圣丹斯电影节 New Frontier 单元。",
+     "url": "https://www.sundance.org/blogs/2027-sundance-film-festival-announces-new-frontier-program/"
+    }
+   ],
+   "works": [
+    "weiqi-zhang--gamma",
+    "kaining-ying--wbench-long",
+    "google-deepmind--gemini-4-live",
+    "pico--space-pro",
+    "zun-wang--synchro",
+    "alibaba-tongyi--qwen-audio-3-1-live",
+    "florian-hahlbohm--4ever",
+    "tencent-hunyuan--hy3d-3-6",
+    "yihang-luo--mundo",
+    "tripo-ai--tripo-h3-5-preview",
+    "zoooo--zoooo-wm",
+    "sand-ai--magi-2",
+    "xpeng--worldgpt",
+    "tesla--reality-view",
+    "hangwei-zhang--plan4d",
+    "nonny-de-la-pena--out-of-the-ashes"
+   ]
+  },
   {
    "date": "2026-11-24",
    "title_en": "Round 6: Genie 4 opens up, Marble winds down",

@@ -256,14 +256,6 @@
   "batch": "bytedance-2026-10"
  },
  {
-  "name": "PICO Space Pro (Project Swan) headset",
-  "why": "Rechecked 2026-11-24: still unreleased. Micro-OLED 4,000 PPI MR headset with a custom perception co-processor; the 2026-09-02 Beijing launch event was cancelled and release moved to Q4 2026 (PICO statement relayed by Road to VR, 2026-08-25). A Chinese XR outlet reported a 2026-12-02 launch on 2026-11-09, not confirmed by PICO. Add on launch as an infra/devices work.",
-  "link": "https://roadtovr.com/pico-vision-pro-competitor-delayed-cancelled-event/",
-  "found_via": "pico",
-  "status": "open",
-  "batch": "bytedance-2026-10"
- },
- {
   "name": "Seedance 2.5 tech report",
   "why": "Rechecked 2026-11-24: still no technical report for Seedance 2.5 (arXiv search lists none; 2.0 had arXiv 2604.14148); add paper to bytedance-seed--seedance-2-5 when it appears.",
   "link": "https://seed.bytedance.com/en/seedance2_5",
@@ -286,6 +278,70 @@
   "found_via": "tencent-arc",
   "status": "open",
   "batch": "china-worlds-2026-10"
+ },
+ {
+  "name": "TESLA: Native 4D Gaussian Splatting Generation with Temporally Structured Latents (Tsinghua, NeurIPS 2026, arXiv 2611.37387)",
+  "why": "Feed-forward generation of native 4DGS by separating coarse temporal geometry from appearance (posted 2026-11-27); the project page has a method figure but no video yet. Add under spatial-4d/generative-4d-objects when results videos appear.",
+  "link": "https://weiqi-zhang.github.io/TESLA",
+  "found_via": "weiqi-zhang",
+  "status": "open",
+  "batch": "latest-2026-12"
+ },
+ {
+  "name": "Sage-Interaction: an omni interaction model with agentic task delegation (arXiv 2612.02084)",
+  "why": "Full-duplex audio-video model that delegates long tasks to a backend while it keeps talking (FD-Bench V1.5 aggregate 80.73, posted 2026-12-01); no project page, weights or video found. The same front-end/back-end split as Qwen-Audio-3.1-Live and Gemini 4 Live.",
+  "link": "https://arxiv.org/abs/2612.02084",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12"
+ },
+ {
+  "name": "pi-H3 and pi-H3 1.5: 2- and 4-step adapters for MiniMax H3 (Stanford with Luma AI co-authors, 2026-11-21 and 2026-12-02)",
+  "why": "Distils MiniMax H3 video with audio to 2 or 4 steps (a 5 s 1344×768 clip in 3.81 s on one B200, developer-reported); weights, code and ComfyUI nodes are public. Candidate for video/realtime if a paper or project page with video is confirmed.",
+  "link": "https://huggingface.co/Lakonik/pi-H3",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12"
+ },
+ {
+  "name": "CounterStrike-25K: multi-view gameplay dataset for multi-agent imitation and shared world modeling (NeurIPS 2026 Evaluations and Datasets, arXiv 2612.01376)",
+  "why": "Large synchronised multi-player gameplay dataset posted 2026-12-01; check for a project page, release and video, then add under infra/benchmarks next to Synchro's multi-player setting.",
+  "link": "https://arxiv.org/abs/2612.01376",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12"
+ },
+ {
+  "name": "Reflex: Serving Interactive World Models in Real Time (arXiv 2612.05223) and Swerve: in-flight action response (arXiv 2611.40351)",
+  "why": "Two systems papers on the latency between an action and the frames that reflect it in streaming world models (posted 2026-12-03 and 2026-11-30); Swerve has a project page. Check videos and uptake.",
+  "link": "https://paprikkam9.github.io/swerve-project/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12"
+ },
+ {
+  "name": "Character.AI Chapter 11 sale (reported 2026-11-26)",
+  "why": "Press reports say Character.AI filed for Chapter 11 in Delaware, with a Disney affiliate bidding $20 million for a licence to its intellectual property and the sale due to close in early December; no court filing or company statement was checked. If confirmed, patch character-ai--ovi, character-ai--talkingmachines and character-ai--avatarfx and add to trend-platform-risk.",
+  "link": "https://dataconomy.com/2026/11/26/disney-bids-20-million-for-characterai-assets-in-bankruptcy/",
+  "found_via": "character-ai",
+  "status": "open",
+  "batch": "latest-2026-12"
+ },
+ {
+  "name": "NeurIPS 2026 awards and I/ITSEC 2026 papers",
+  "why": "Neither a NeurIPS 2026 best-paper list nor the I/ITSEC 2026 (from 2026-11-30) award and paper list was indexed on 2026-12-05; check both, and the SIGGRAPH Asia 2026 XR and Emerging Technologies programs (Kuala Lumpur, 2026-12-01 to 12-04), for generative world, 4D and virtual-human work with videos.",
+  "link": "https://blog.neurips.cc/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12"
+ },
+ {
+  "name": "Google intelligent eyewear with Gemini (launching 2026-12-10, US and South Korea)",
+  "why": "Announced with Gemini 4 Live and Live Translate built in; earlier reports describe the first Android XR glasses as camera-and-audio models without a display. Add under infra/devices if a display model ships.",
+  "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+  "found_via": "google-deepmind",
+  "status": "open",
+  "batch": "latest-2026-12"
  },
  {
   "name": "Frontier3DBench: Benchmarking Coding Agents for 3D Creation (arXiv 2611.09017)",
@@ -352,26 +408,10 @@
   "batch": "spatial-2026-11b"
  },
  {
-  "name": "Plan4D: Generative Plannable 4D Worlds (AMAP, arXiv 2611.26516)",
-  "why": "Predicts future video together with depth, cameras, point clouds and scene flow from text-specified actions by stitching Depth Anything 3 to LongCat-Video; project page with video, code repo has about 10 stars. For the world-models batch.",
-  "link": "https://fogradio.github.io/plan4d-project/",
-  "found_via": "seed",
-  "status": "open",
-  "batch": "spatial-2026-11b"
- },
- {
   "name": "4D Gaussian splat playback in mainstream tools (3ds Max 2027.3, SuperSplat 3.9, Splattic 4.0; 2026-11)",
   "why": "In one week Autodesk 3ds Max 2027.3 added a splat viewport shader, 4DGS file sequences and PLY export, SuperSplat 3.9.0 (2026-11-17) loads GSAF 4D files as timeline sequences, and Splattic 4.0 added 4D editing in the browser. Candidate infra/engines work for 3ds Max (official Autodesk video exists for 2027.2) and evidence for trend-4d-media.",
   "link": "https://radiancefields.com/3ds-max-2027-3-adds-splat-viewport-display-and-4dgs",
   "found_via": "playcanvas",
-  "status": "open",
-  "batch": "spatial-2026-11b"
- },
- {
-  "name": "Tesla Reality View (FSD v15, 2026-11)",
-  "why": "Tesla's FSD v15 release replaces the dashboard visualisation with a lifelike 3D reconstruction of the surroundings; only the X post, release notes and press coverage were found, no technical description. Check for an official explanation before adding (spatial-4d or world-models).",
-  "link": "https://x.com/Tesla/status/2124222447855743019",
-  "found_via": "tesla",
   "status": "open",
   "batch": "spatial-2026-11b"
  },
@@ -537,7 +577,7 @@
  },
  {
   "name": "NIO World Model NWM 3.0 (launch announced for NIO IN 2026 on 2026-11-25)",
-  "why": "Driving world model due the day after this sweep; seen only in a news flash, not yet on an official NIO page. Check for an official post and video, and whether it generates driving scenes for simulation or is only an on-vehicle planner.",
+  "why": "Rechecked 2026-12-05: launched at NIO IN 2026 on 2026-11-25 with NOMI Intelligence 4.0; coverage (CnEVPost, ifeng) describes an on-vehicle driving model trained with closed-loop reinforcement learning (control latency down 54%, interventions down about 40%, company-reported), to be pushed after regulatory filing. No official English page or video of generated driving scenes found; add only if NIO shows the model generating scenes for simulation.",
   "link": "https://www.kucoin.com/news/flash/nio-to-launch-nwm-3-0-world-model-at-nio-in-2026-on-november-25",
   "found_via": "seed",
   "status": "open",

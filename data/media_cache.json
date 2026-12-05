@@ -20316,9 +20316,9 @@
  },
  "ytmax:QebE-jVc0Ic": {
   "url": "https://i.ytimg.com/vi/QebE-jVc0Ic/maxresdefault.jpg",
-  "ok": false,
+  "ok": true,
   "type": "image",
-  "error": "HTTPError: HTTP Error 404: Not Found"
+  "content_type": "image/jpeg"
  },
  "ytmax:XYa4RH1BwuY": {
   "url": "https://i.ytimg.com/vi/XYa4RH1BwuY/maxresdefault.jpg",
@@ -21031,6 +21031,290 @@
  },
  "ytmax:EDp4IoAUsXY": {
   "url": "https://i.ytimg.com/vi/EDp4IoAUsXY/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:in5bRvId5BM": {
+  "url": "https://www.youtube.com/watch?v=in5bRvId5BM",
+  "ok": true,
+  "platform": "youtube",
+  "id": "in5bRvId5BM",
+  "title": "MAGI-2: A 480B Frontier Video Generation Model | Official Trailer | Sand.ai",
+  "author": "MAGI ",
+  "thumbnail": "https://i.ytimg.com/vi/in5bRvId5BM/hqdefault.jpg"
+ },
+ "video:mp4:https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/aira_blog_top3_16x9_v13_gemini_4_live_with_end_card.mp4": {
+  "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/aira_blog_top3_16x9_v13_gemini_4_live_with_end_card.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/aira_blog_top3_16x9_v13_gemini_4_live_with_end_card.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__light__static_.width-1300.png": {
+  "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__light__static_.width-1300.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "video:youtube:dkqtPqBfjXY": {
+  "url": "https://www.youtube.com/watch?v=dkqtPqBfjXY",
+  "ok": true,
+  "platform": "youtube",
+  "id": "dkqtPqBfjXY",
+  "title": "Qwen-Audio-3.1-Live｜「待って、青で」音声AIは在庫検索まで切り替える？",
+  "author": "長野陸 | AI伝道師",
+  "thumbnail": "https://i.ytimg.com/vi/dkqtPqBfjXY/hqdefault.jpg"
+ },
+ "video:mp4:https://s-cdn.xpeng.com/commoncms/prod/2026-11-24/44011e5f80be42d4800d9bd5d8ebaf69.mp4": {
+  "url": "https://s-cdn.xpeng.com/commoncms/prod/2026-11-24/44011e5f80be42d4800d9bd5d8ebaf69.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://s-cdn.xpeng.com/commoncms/prod/2026-11-24/44011e5f80be42d4800d9bd5d8ebaf69.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://s-cdn.xpeng.com/commoncms/prod/2026-11-24/78ea979b893e4d37aee7b8e0e2ac31a9.png?name=news261124": {
+  "url": "https://s-cdn.xpeng.com/commoncms/prod/2026-11-24/78ea979b893e4d37aee7b8e0e2ac31a9.png?name=news261124",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "video:youtube:eNBqkc7V1nU": {
+  "url": "https://www.youtube.com/watch?v=eNBqkc7V1nU",
+  "ok": true,
+  "platform": "youtube",
+  "id": "eNBqkc7V1nU",
+  "title": "Introducing Tesla Self-Driving V15",
+  "author": "Tesla",
+  "thumbnail": "https://i.ytimg.com/vi/eNBqkc7V1nU/hqdefault.jpg"
+ },
+ "video:youtube:QihUhbDRV0M": {
+  "url": "https://www.youtube.com/watch?v=QihUhbDRV0M",
+  "ok": true,
+  "platform": "youtube",
+  "id": "QihUhbDRV0M",
+  "title": "Pico Space Pro Chinese Launch Trailer!",
+  "author": "Skarredghost",
+  "thumbnail": "https://i.ytimg.com/vi/QihUhbDRV0M/hqdefault.jpg"
+ },
+ "img:https://i0.wp.com/roadtovr.com/wp-content/uploads/2026/12/pico-space-pro-lifestyle.jpg?fit=1800%2C1200&quality=89&ssl=1": {
+  "url": "https://i0.wp.com/roadtovr.com/wp-content/uploads/2026/12/pico-space-pro-lifestyle.jpg?fit=1800%2C1200&quality=89&ssl=1",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "video:youtube:dhqZMu9e7AM": {
+  "url": "https://www.youtube.com/watch?v=dhqZMu9e7AM",
+  "ok": true,
+  "platform": "youtube",
+  "id": "dhqZMu9e7AM",
+  "title": "A Closer Look at Hy3D 3.6, Tencent’s Latest AI Model for 3D Creation",
+  "author": "Tencent Global",
+  "thumbnail": "https://i.ytimg.com/vi/dhqZMu9e7AM/hqdefault.jpg"
+ },
+ "video:youtube:ladevRWZ6I8": {
+  "url": "https://www.youtube.com/watch?v=ladevRWZ6I8",
+  "ok": true,
+  "platform": "youtube",
+  "id": "ladevRWZ6I8",
+  "title": "Introducing Tripo H3.5 Preview",
+  "author": "Tripo AI",
+  "thumbnail": "https://i.ytimg.com/vi/ladevRWZ6I8/hqdefault.jpg"
+ },
+ "video:youtube:RckPMj4_rXM": {
+  "url": "https://www.youtube.com/watch?v=RckPMj4_rXM",
+  "ok": true,
+  "platform": "youtube",
+  "id": "RckPMj4_rXM",
+  "title": "OUT OF THE ASHES Trailer",
+  "author": "OutoftheAshes",
+  "thumbnail": "https://i.ytimg.com/vi/RckPMj4_rXM/hqdefault.jpg"
+ },
+ "img:https://www.sundance.org/wp-content/uploads/2026/11/SFF27-New-Frontier-Press-Grid_1920x1080_261124.png": {
+  "url": "https://www.sundance.org/wp-content/uploads/2026/11/SFF27-New-Frontier-Press-Grid_1920x1080_261124.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "video:mp4:https://mundo-world-model.github.io/media/demo-film/film.mp4": {
+  "url": "https://mundo-world-model.github.io/media/demo-film/film.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://mundo-world-model.github.io/media/demo-film/film.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://mundo-world-model.github.io/story/frames-atlas.jpg": {
+  "url": "https://mundo-world-model.github.io/story/frames-atlas.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2611.37932": {
+  "arxiv": "2611.37932",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Mundo: Towards Customizable World Models",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2611.37932"
+ },
+ "video:mp4:https://videos.zunwang.org/sizzle.mp4": {
+  "url": "https://videos.zunwang.org/sizzle.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://videos.zunwang.org/sizzle.mp4",
+  "content_type": "video/mp4"
+ },
+ "arxiv:2612.04228": {
+  "arxiv": "2612.04228",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Synchro: Learning a Unified Video World Model with View-Time Autoregression",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.04228"
+ },
+ "video:mp4:https://research.zoooo.ai/research/zoooo-wm/media/zoooo-wm-overview.mp4?v=77dc957a1547": {
+  "url": "https://research.zoooo.ai/research/zoooo-wm/media/zoooo-wm-overview.mp4?v=77dc957a1547",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://research.zoooo.ai/research/zoooo-wm/media/zoooo-wm-overview.mp4?v=77dc957a1547",
+  "content_type": "video/mp4"
+ },
+ "img:https://research.zoooo.ai/research/zoooo-wm/assets/figures/teaser.webp": {
+  "url": "https://research.zoooo.ai/research/zoooo-wm/assets/figures/teaser.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "arxiv:2611.35062": {
+  "arxiv": "2611.35062",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2611.35062"
+ },
+ "video:mp4:https://weiqi-zhang.github.io/GAMMA/static/clips/nv-dance.mp4": {
+  "url": "https://weiqi-zhang.github.io/GAMMA/static/clips/nv-dance.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://weiqi-zhang.github.io/GAMMA/static/clips/nv-dance.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://weiqi-zhang.github.io/GAMMA/static/img/og.jpg": {
+  "url": "https://weiqi-zhang.github.io/GAMMA/static/img/og.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2612.04905": {
+  "arxiv": "2612.04905",
+  "ok": true,
+  "type": "arxiv",
+  "title": "GAMMA: A Feed-Forward 4D Gaussian Reconstruction Model for Novel View Synthesis of Monocular Videos",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.04905"
+ },
+ "video:mp4:https://fhahlbohm.github.io/4ever/assets/4ever_video.mp4": {
+  "url": "https://fhahlbohm.github.io/4ever/assets/4ever_video.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://fhahlbohm.github.io/4ever/assets/4ever_video.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://fhahlbohm.github.io/4ever/assets/4ever_og.jpg": {
+  "url": "https://fhahlbohm.github.io/4ever/assets/4ever_og.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2611.37956": {
+  "arxiv": "2611.37956",
+  "ok": true,
+  "type": "arxiv",
+  "title": "4EVER: Efficient and Exact Rendering for Volumetric Video with 4D Ellipsoids",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2611.37956"
+ },
+ "video:mp4:https://fogradio.github.io/plan4d-project/results/teaser-future-20261015/dynamic-grid-4d-only-20261017/plan4d-future-teaser.mp4": {
+  "url": "https://fogradio.github.io/plan4d-project/results/teaser-future-20261015/dynamic-grid-4d-only-20261017/plan4d-future-teaser.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://fogradio.github.io/plan4d-project/results/teaser-future-20261015/dynamic-grid-4d-only-20261017/plan4d-future-teaser.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://fogradio.github.io/plan4d-project/results/teaser-future-20261015/dynamic-grid-4d-only-20261017/plan4d-future-teaser-poster.webp": {
+  "url": "https://fogradio.github.io/plan4d-project/results/teaser-future-20261015/dynamic-grid-4d-only-20261017/plan4d-future-teaser-poster.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "arxiv:2611.26516": {
+  "arxiv": "2611.26516",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Plan4D: Generative Plannable 4D Worlds",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2611.26516"
+ },
+ "video:mp4:https://meituan-longcat.github.io/WBench/long/static/hero.mp4": {
+  "url": "https://meituan-longcat.github.io/WBench/long/static/hero.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://meituan-longcat.github.io/WBench/long/static/hero.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://meituan-longcat.github.io/WBench/long/static/teaser.png": {
+  "url": "https://meituan-longcat.github.io/WBench/long/static/teaser.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2612.05396": {
+  "arxiv": "2612.05396",
+  "ok": true,
+  "type": "arxiv",
+  "title": "WBench-Long: Benchmarking Interactive World Models from Minute to Hour",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.05396"
+ },
+ "ytmax:in5bRvId5BM": {
+  "url": "https://i.ytimg.com/vi/in5bRvId5BM/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:dkqtPqBfjXY": {
+  "url": "https://i.ytimg.com/vi/dkqtPqBfjXY/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:eNBqkc7V1nU": {
+  "url": "https://i.ytimg.com/vi/eNBqkc7V1nU/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:QihUhbDRV0M": {
+  "url": "https://i.ytimg.com/vi/QihUhbDRV0M/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:dhqZMu9e7AM": {
+  "url": "https://i.ytimg.com/vi/dhqZMu9e7AM/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:ladevRWZ6I8": {
+  "url": "https://i.ytimg.com/vi/ladevRWZ6I8/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:RckPMj4_rXM": {
+  "url": "https://i.ytimg.com/vi/RckPMj4_rXM/maxresdefault.jpg",
   "ok": true,
   "type": "image",
   "content_type": "image/jpeg"

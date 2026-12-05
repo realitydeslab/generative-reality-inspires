@@ -1083,10 +1083,10 @@
   },
   {
    "name": "PICO Space Pro (Project Swan) headset",
-   "why": "Rechecked 2026-11-24: still unreleased. Micro-OLED 4,000 PPI MR headset with a custom perception co-processor; the 2026-09-02 Beijing launch event was cancelled and release moved to Q4 2026 (PICO statement relayed by Road to VR, 2026-08-25). A Chinese XR outlet reported a 2026-12-02 launch on 2026-11-09, not confirmed by PICO. Add on launch as an infra/devices work.",
+   "why": "Added in latest-2026-12 as pico--space-pro after the China launch on 2026-12-02.",
    "link": "https://roadtovr.com/pico-vision-pro-competitor-delayed-cancelled-event/",
    "found_via": "pico",
-   "status": "open"
+   "status": "duplicate"
   },
   {
    "name": "LiveGS: Live Free-Viewpoint Video via High-Performance Gaussian Splatting for Mobile Devices (ByteDance, SIGGRAPH 2025 E-Tech)",

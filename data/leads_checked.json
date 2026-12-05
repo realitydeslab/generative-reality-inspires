@@ -2296,6 +2296,14 @@
   "batch": "behavioral"
  },
  {
+  "name": "PICO Space Pro (Project Swan) headset",
+  "why": "Added in latest-2026-12 as pico--space-pro after the China launch on 2026-12-02.",
+  "link": "https://roadtovr.com/pico-vision-pro-competitor-delayed-cancelled-event/",
+  "found_via": "pico",
+  "status": "duplicate",
+  "batch": "bytedance-2026-10"
+ },
+ {
   "name": "LiveGS: Live Free-Viewpoint Video via High-Performance Gaussian Splatting for Mobile Devices (ByteDance, SIGGRAPH 2025 E-Tech)",
   "why": "Real-time feed-forward 4DGS streaming at 10–20 Mbps with ~30 fps iPhone 15 playback; DOI verified (10.1145/3721257.3734033), still no official video or project page as of 2026-10-26.",
   "link": "https://doi.org/10.1145/3721257.3734033",
@@ -3324,6 +3332,22 @@
   "why": "Added in round 6 as parallel-domain--pd-forma; the official launch page now documents representation (Gaussian splats, separate dynamic actors), quality reports and weather variants.",
   "link": "https://paralleldomain.com/resources/pd-forma-launch",
   "found_via": "parallel-domain",
+  "status": "duplicate",
+  "batch": "spatial-2026-11b"
+ },
+ {
+  "name": "Plan4D: Generative Plannable 4D Worlds (AMAP, arXiv 2611.26516)",
+  "why": "Added in latest-2026-12 as hangwei-zhang--plan4d (accepted to NeurIPS 2026).",
+  "link": "https://fogradio.github.io/plan4d-project/",
+  "found_via": "seed",
+  "status": "duplicate",
+  "batch": "spatial-2026-11b"
+ },
+ {
+  "name": "Tesla Reality View (FSD v15, 2026-11)",
+  "why": "Added in latest-2026-12 as tesla--reality-view with Tesla's official FSD v15 video.",
+  "link": "https://x.com/Tesla/status/2124222447855743019",
+  "found_via": "tesla",
   "status": "duplicate",
   "batch": "spatial-2026-11b"
  },

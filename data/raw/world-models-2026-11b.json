@@ -377,7 +377,7 @@
   },
   {
    "name": "NIO World Model NWM 3.0 (launch announced for NIO IN 2026 on 2026-11-25)",
-   "why": "Driving world model due the day after this sweep; seen only in a news flash, not yet on an official NIO page. Check for an official post and video, and whether it generates driving scenes for simulation or is only an on-vehicle planner.",
+   "why": "Rechecked 2026-12-05: launched at NIO IN 2026 on 2026-11-25 with NOMI Intelligence 4.0; coverage (CnEVPost, ifeng) describes an on-vehicle driving model trained with closed-loop reinforcement learning (control latency down 54%, interventions down about 40%, company-reported), to be pushed after regulatory filing. No official English page or video of generated driving scenes found; add only if NIO shows the model generating scenes for simulation.",
    "link": "https://www.kucoin.com/news/flash/nio-to-launch-nwm-3-0-world-model-at-nio-in-2026-on-november-25",
    "found_via": "seed",
    "status": "open"
