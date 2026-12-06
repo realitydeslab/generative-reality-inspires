@@ -1,0 +1,357 @@
+{
+ "batch": "latest-2026-12b",
+ "creators": [
+  {
+   "id": "geon-yeong-park",
+   "name": "Geon Yeong Park",
+   "kind": "person",
+   "role": "PhD researcher, KAIST AI",
+   "role_zh": "KAIST AI 博士研究者",
+   "based": "Daejeon, South Korea",
+   "based_zh": "韩国大田",
+   "bio": "First author of Seoul World Model 2, a real-city world simulator built with NAVER AI Lab and NAVER LABS.",
+   "bio_zh": "Seoul World Model 2 的第一作者，该真实城市世界模拟器与 NAVER AI Lab 和 NAVER LABS 合作完成。",
+   "why": "Works on world models grounded in the geography of a real city.",
+   "why_zh": "研究以真实城市地理为依据的世界模型。",
+   "disciplines": [
+    "ml",
+    "graphics"
+   ],
+   "links": {
+    "site": "https://seoul-world-model-2.github.io/"
+   },
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "guoxi-huang",
+   "name": "Guoxi Huang",
+   "kind": "person",
+   "role": "Researcher, interactive video world models",
+   "role_zh": "交互式视频世界模型研究者",
+   "based": "",
+   "based_zh": "",
+   "bio": "Sole author of Nostos, a place memory for streaming video world models.",
+   "bio_zh": "Nostos 的唯一作者，该工作为流式视频世界模型加入地点记忆。",
+   "why": "Addresses whether a generated world is still there when a person comes back to it.",
+   "why_zh": "研究人回到原处时，生成的世界是否还在。",
+   "disciplines": [
+    "ml"
+   ],
+   "links": {
+    "github": "https://github.com/BinCVER"
+   },
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "moxu-duan",
+   "name": "Moxu Duan",
+   "kind": "person",
+   "role": "Researcher, Beijing Jiaotong University",
+   "role_zh": "北京交通大学研究者",
+   "based": "Beijing, China",
+   "based_zh": "中国北京",
+   "bio": "First author of Swerve, a training-free method that shortens the delay between a key press and the response of an interactive video world model; with Zhongguancun Academy and Tsinghua University.",
+   "bio_zh": "Swerve 的第一作者，该方法无需训练，缩短了按键与交互式视频世界模型作出回应之间的延迟；合作单位为中关村学院和清华大学。",
+   "why": "Works on the latency that decides whether a generated world feels controllable.",
+   "why_zh": "研究决定生成世界是否\"跟手\"的延迟问题。",
+   "disciplines": [
+    "ml"
+   ],
+   "links": {
+    "site": "https://paprikkam9.github.io/swerve-project/"
+   },
+   "connected_to": [],
+   "discovered_via": "seed"
+  }
+ ],
+ "works": [
+  {
+   "id": "amap--abot-world-0-5",
+   "creator_ids": [
+    "amap"
+   ],
+   "title": "ABot-World-0.5",
+   "year": 2026,
+   "date": "2026-11",
+   "field": "world-models",
+   "sub": "general",
+   "also": [
+    "audio"
+   ],
+   "modalities": [
+    "frame-stream",
+    "audio"
+   ],
+   "inputs": [
+    "image",
+    "text",
+    "action"
+   ],
+   "timing": "real-time",
+   "access": [
+    "open",
+    "product"
+   ],
+   "lenses": [
+    "behavioral-plausibility",
+    "reactivity",
+    "persistence"
+   ],
+   "kind": "model",
+   "description": "Amap's second-generation interactive world model, announced in late November 2026 with a technical report on 3 December: a person steers a scene from an image or prompt with the keyboard, including attacks, jumps and driving, and objects respond with physical consequences that carry forward. It comes as Iris-5B, released with open weights (Apache 2.0) for a single consumer GPU, and Halo-30B, which streams video with synchronised sound from the cloud through ABot World Studio.",
+   "description_zh": "高德的第二代交互式世界模型，2026 年 11 月下旬发布，12 月 3 日公开技术报告：人可以从一张图或一段提示出发，用键盘操控场景，包括攻击、跳跃和驾驶，物体会作出物理反应，而且后果会延续下去。模型分为 Iris-5B 和 Halo-30B：前者开放权重（Apache 2.0），可在单张消费级显卡上运行；后者通过 ABot World Studio 在云端生成带同步声音的画面流。",
+   "idea_en": "Frames the goal of a world model as consequences that hold, where a dropped object stays dropped and shapes what happens next, and adds sound generated in step with the picture.",
+   "idea_zh": "把世界模型的目标定为\"后果站得住\"：掉下去的东西就留在那里，并影响接下来发生的事；同时生成与画面同步的声音。",
+   "method": "Iris-5B (action-conditioned video) and Halo-30B (joint audio-video diffusion transformer) are trained on up to 1.2 million causally annotated interaction clips curated by PhysTracer, with failures from rollouts recycled as training data; few-step causal distillation and a streaming decoder serve Halo in real time.",
+   "method_zh": "Iris-5B（动作条件视频）和 Halo-30B（音视频联合扩散 Transformer）在多达 120 万段由 PhysTracer 筛选并标注因果事件的交互片段上训练，并把推演中的失败样例回收为训练数据；少步因果蒸馏和流式解码器让 Halo 能够实时运行。",
+   "specs": "Iris 5B (open weights) · Halo 30B · Halo 720p · 24 fps with synchronised audio on 4× B200 · 1.2M interaction clips (developer-reported)",
+   "keywords": [
+    "world model",
+    "action-conditioned",
+    "physical consistency",
+    "audio-visual",
+    "open weights",
+    "Amap",
+    "Alibaba",
+    "third-party video"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=4Fr4jEAvu1A"
+   },
+   "images": [
+    "https://amap-cvlab.github.io/ABot-World/assets/world-05/ABot-World-0.5-poster.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.05986",
+    "arxiv": "2612.05986",
+    "venue": "Technical report 2026",
+    "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling"
+   },
+   "source_url": "https://amap-cvlab.github.io/ABot-World/",
+   "code_url": "https://huggingface.co/acvlab/ABot-World-0-5-5B-Iris",
+   "collections": [
+    "trend-world-simulators",
+    "trend-native-audio",
+    "trend-china-open",
+    "trend-open-weights"
+   ]
+  },
+  {
+   "id": "geon-yeong-park--seoul-world-model-2",
+   "creator_ids": [
+    "geon-yeong-park"
+   ],
+   "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
+   "year": 2026,
+   "date": "2026-12-03",
+   "field": "world-models",
+   "sub": "simulation",
+   "also": [
+    "agents"
+   ],
+   "modalities": [
+    "flat-video"
+   ],
+   "inputs": [
+    "text"
+   ],
+   "timing": "offline",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "situational-reach",
+    "control"
+   ],
+   "kind": "research",
+   "description": "From a question such as \"what would Namsan look like under 100 mm/h of rain?\", an agent looks up terrain, buildings and other city records for Seoul, picks where and from what height to watch, and a video world model renders the scenario from street level up to aerial views while keeping the real surroundings. KAIST AI, NAVER AI Lab and NAVER LABS report that the sun in generated sunrise flights lies within about 1.3° of its computed position.",
+   "description_zh": "输入一个问题，比如\"南山在每小时 100 毫米的降雨下会是什么样子？\"，智能体会查询首尔的地形、建筑等城市数据，决定从哪里、在多高的位置观看，再由视频世界模型从街道到航拍视角渲染出这一情景，同时保留真实的周边街景。KAIST AI、NAVER AI Lab 和 NAVER LABS 报告，生成的日出航拍中太阳位置与计算值相差约 1.3°。",
+   "idea_en": "Grounds a generated scenario in a real place and its records, so a flood or a snowfall can be shown where it would actually happen, which matters when people are asked to respond to a familiar location.",
+   "idea_zh": "把生成的情景落在真实地点和它的数据上，让洪水或降雪出现在它真正会发生的地方；当研究要求人们对熟悉的地点作出反应时，这一点很重要。",
+   "method": "An agentic workflow uses multimodal retrieval over street-view and aerial imagery plus geospatial metadata to derive scenario constraints and a camera route, edits retrieved references into a simulation draft, and a world model trained jointly on street and synthesised aerial videos generates the dynamics between draft states.",
+   "method_zh": "智能体流程在街景、航拍图像和地理元数据上做多模态检索，推出情景约束和镜头路线，把检索到的参考画面编辑成模拟草稿；世界模型在街景视频和合成航拍视频上联合训练，生成草稿各状态之间的动态。",
+   "specs": "Seoul · street level to aerial · sun position median 1.3° from computed (developer-reported)",
+   "keywords": [
+    "world model",
+    "real city",
+    "geospatial grounding",
+    "agentic workflow",
+    "retrieval-augmented generation",
+    "aerial video",
+    "NAVER",
+    "KAIST"
+   ],
+   "video": {
+    "url": "https://seoul-world-model-2.github.io/media/v2/v/comp_flood.mp4"
+   },
+   "images": [
+    "https://seoul-world-model-2.github.io/media/v2/i/hero_palace_v5.jpg"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.05086",
+    "arxiv": "2612.05086",
+    "venue": "arXiv 2026",
+    "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky"
+   },
+   "source_url": "https://seoul-world-model-2.github.io/",
+   "code_url": "https://github.com/naver-ai/seoul-world-model-2",
+   "collections": [
+    "trend-grounded",
+    "trend-world-simulators"
+   ]
+  },
+  {
+   "id": "guoxi-huang--nostos",
+   "creator_ids": [
+    "guoxi-huang"
+   ],
+   "title": "Nostos: Towards Place Permanence in Interactive World Generation",
+   "year": 2026,
+   "date": "2026-12-03",
+   "field": "world-models",
+   "sub": "memory",
+   "modalities": [
+    "frame-stream"
+   ],
+   "inputs": [
+    "text",
+    "image",
+    "camera"
+   ],
+   "timing": "real-time",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "persistence"
+   ],
+   "kind": "research",
+   "description": "A place memory for streaming video world models: a person steers the camera through a generated world, leaves a spot and comes back, and the buildings and landscape are still there while characters and vehicles keep moving. Added to a frozen Hy-Nomas model, it raises background PSNR on revisits from 10.78 to 16.46 dB in third-person game loops (author-reported).",
+   "description_zh": "为流式视频世界模型加入的地点记忆：人在生成的世界中操控镜头，离开一个地方再回来时，建筑和景观仍在原处，而人物和车辆照常移动。加到冻结的 Hy-Nomas 模型上后，第三人称游戏回环中回访背景的 PSNR 从 10.78 dB 提高到 16.46 dB（作者报告）。",
+   "idea_en": "Separates what should stay (the place) from what should move on (the people in it), which is the kind of persistence a world needs before anyone can return to the scene of an earlier event.",
+   "idea_zh": "把应当留下的（地点）和应当继续变化的（其中的人）分开处理；只有做到这种持久性，人才能回到先前事件发生的地方。",
+   "method": "Past views are retrieved by 3D frustum overlap, warped into the live camera, re-encoded with reliability cues and read by a small cross-attention module (0.115% extra parameters) that uses a static-surface prior and conditions only the high-noise denoising steps.",
+   "method_zh": "按三维视锥重叠检索过去的视图，把它们变换到当前镜头下，附上可靠性线索重新编码，再由一个小型交叉注意力模块读取（仅增加 0.115% 参数）；该模块利用静态表面先验，只在高噪声去噪步中施加条件。",
+   "specs": "+0.115% parameters on frozen Hy-Nomas · revisit background PSNR 10.78 → 16.46 dB (game loops), 8.55 → 14.46 dB (author-reported)",
+   "keywords": [
+    "world model",
+    "memory",
+    "place permanence",
+    "revisit consistency",
+    "KV cache",
+    "streaming video diffusion",
+    "Hy-Nomas"
+   ],
+   "video": {
+    "url": "https://bincver.github.io/nostos/assets/video/nostos_demo.mp4"
+   },
+   "images": [
+    "https://bincver.github.io/nostos/assets/img/og.jpg"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.04759",
+    "arxiv": "2612.04759",
+    "venue": "arXiv 2026",
+    "title": "Nostos: Towards Place Permanence in Interactive World Generation"
+   },
+   "source_url": "https://bincver.github.io/nostos/",
+   "code_url": "https://github.com/BinCVER/nostos",
+   "collections": [
+    "trend-world-simulators"
+   ]
+  },
+  {
+   "id": "moxu-duan--swerve",
+   "creator_ids": [
+    "moxu-duan"
+   ],
+   "title": "Swerve, Don't Wait: In-Flight Action Response for Interactive World Models",
+   "year": 2026,
+   "date": "2026-11-30",
+   "field": "world-models",
+   "sub": "game",
+   "also": [
+    "infra"
+   ],
+   "modalities": [
+    "frame-stream"
+   ],
+   "inputs": [
+    "action"
+   ],
+   "timing": "real-time",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "responsiveness",
+    "reactivity"
+   ],
+   "kind": "research",
+   "description": "Interactive video world models generate a chunk of frames at a time, so a key pressed mid-chunk is normally ignored until the next one. Swerve applies the new action inside the chunk being generated, without retraining; on minWM and HY-WorldPlay the authors report the first response arriving 2.61× and 1.87× sooner at the same compute and visual quality.",
+   "description_zh": "交互式视频世界模型每次生成一段帧，所以在一段帧生成过程中按下的键，通常要等到下一段才会生效。Swerve 无需重新训练，就能把新动作用到正在生成的这一段里；作者报告，在 minWM 和 HY-WorldPlay 上，首次响应分别提前 2.61 倍和 1.87 倍，计算量和画质不变。",
+   "idea_en": "Shows that much of the lag in a playable world comes from how chunks are scheduled, not from raw model speed, and that short taps and rapid inputs can be honoured within a chunk.",
+   "idea_zh": "说明可玩世界的延迟有很大一部分来自分段的调度方式，而不只是模型本身的速度；短促的按键和快速连按也能在一段帧之内得到响应。",
+   "method": "Finding that in few-step samplers the first denoising step largely fixes the action trajectory, Swerve rewrites that step under the new action, keeps part of the refinement already computed and reallocates the remaining steps within the original budget, with a frame mask for sub-chunk control.",
+   "method_zh": "作者发现在少步采样中，第一步去噪基本决定了动作轨迹；Swerve 据此在新动作下重写这一步，保留已算好的部分细化结果，并在原有预算内重新分配剩余步数，再用帧掩码实现段内的精细控制。",
+   "specs": "Training-free · first response 2.61× (minWM) and 1.87× (HY-WorldPlay) sooner at equal compute (author-reported)",
+   "keywords": [
+    "world model",
+    "latency",
+    "action response",
+    "few-step sampling",
+    "training-free",
+    "interactive video"
+   ],
+   "video": {
+    "url": "https://paprikkam9.github.io/swerve-project/assets/swerve-introduction.mp4"
+   },
+   "images": [
+    "https://paprikkam9.github.io/swerve-project/assets/introduction-poster.jpg"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.40351",
+    "arxiv": "2611.40351",
+    "venue": "arXiv 2026",
+    "title": "Swerve, Don't Wait: In-Flight Action Response for Interactive World Models"
+   },
+   "source_url": "https://paprikkam9.github.io/swerve-project/",
+   "code_url": "https://github.com/PaprikkaM9/Swerve",
+   "collections": [
+    "trend-realtime"
+   ]
+  }
+ ],
+ "leads": [
+  {
+   "name": "Wayfarer: expanding explorable 3D worlds via consistency-driven image generation (arXiv 2612.04915)",
+   "why": "Training-free 3DGS world expansion from an image or text with a VLM agent checking consistency (posted 2026-12-03); no project page or video found on 2026-12-06.",
+   "link": "https://arxiv.org/abs/2612.04915",
+   "found_via": "seed",
+   "status": "no_media"
+  },
+  {
+   "name": "AwakenWM (arXiv 2612.05175) and WDDQ: a Minecraft world model trained from scratch in under 50 GPU hours (arXiv 2612.06312)",
+   "why": "Two world-model training papers posted 2026-12-03; WDDQ has a project page (plan-lab.github.io/wddq). Check videos and uptake.",
+   "link": "https://plan-lab.github.io/wddq",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Reflex: Serving Interactive World Models in Real Time (arXiv 2612.05223)",
+   "why": "Systems companion to Swerve on action-to-frame latency (posted 2026-12-03); no project page or video found on 2026-12-06.",
+   "link": "https://arxiv.org/abs/2612.05223",
+   "found_via": "moxu-duan",
+   "status": "open"
+  },
+  {
+   "name": "NeurIPS 2026 awards",
+   "why": "No 2026 best-paper list was published as of 2026-12-06; check after the conference.",
+   "link": "https://blog.neurips.cc/",
+   "found_via": "seed",
+   "status": "open"
+  }
+ ]
+}

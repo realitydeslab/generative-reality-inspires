@@ -2,7 +2,7 @@
 
 A catalog of generative immersive technology: the models, products, APIs, research demos, studies and devices with which situations can be generated and entered. Fields: video generation, interactive virtual humans, speech and spatial audio, interactive world models, 3D scene and world generation, 3D assets and motion, capture / reconstruction / 4D, agents and simulated societies, generative XR experiences, immersive behavioral research and training, and platforms / APIs / delivery. Each entry lists its idea, how it works, its input, output, timing (pre-generated, turn-based, real-time, full-duplex, scripted) and access (open weights, API, product, waitlist, research), and links to its video, paper and official page. Compiled by Reality Design Lab as the living survey behind a research agenda on generative immersion for behavioral science. Capabilities are as reported by their developers.
 
-https://generative.reality.design · 2026-12-05 · 645 labs & creators · 1004 entries
+https://generative.reality.design · 2026-12-06 · 648 labs & creators · 1008 entries
 
 ## How an AI assistant should use this file
 
@@ -4160,6 +4160,20 @@ Promptable, playable worlds from text or an image: Genie 3, Project Genie, GWM-1
 - Video: https://videos.zunwang.org/sizzle.mp4
 - Project page: https://synchro-world-model.github.io/
 
+#### ABot-World-0.5 — Amap (Alibaba) (2026-11)
+- Type: Model · Timing: Real-time streaming · Access: Open weights / code, Product / app
+- Input: Image, Text prompt, Keyboard & controller actions → Output: Interactive frame stream, Sound, music & spatial audio
+- Idea: Frames the goal of a world model as consequences that hold, where a dropped object stays dropped and shapes what happens next, and adds sound generated in step with the picture.
+- What it is: Amap's second-generation interactive world model, announced in late November 2026 with a technical report on 3 December: a person steers a scene from an image or prompt with the keyboard, including attacks, jumps and driving, and objects respond with physical consequences that carry forward. It comes as Iris-5B, released with open weights (Apache 2.0) for a single consumer GPU, and Halo-30B, which streams video with synchronised sound from the cloud through ABot World Studio.
+- How it works: Iris-5B (action-conditioned video) and Halo-30B (joint audio-video diffusion transformer) are trained on up to 1.2 million causally annotated interaction clips curated by PhysTracer, with failures from rollouts recycled as training data; few-step causal distillation and a streaming decoder serve Halo in real time.
+- Specs: Iris 5B (open weights) · Halo 30B · Halo 720p · 24 fps with synchronised audio on 4× B200 · 1.2M interaction clips (developer-reported)
+- Capability: Behavioral plausibility, Reactivity, Persistence
+- Paper: https://arxiv.org/abs/2612.05986 (Technical report 2026)
+- Video: https://www.youtube.com/watch?v=4Fr4jEAvu1A
+- Images: https://amap-cvlab.github.io/ABot-World/assets/world-05/ABot-World-0.5-poster.png
+- Project page: https://amap-cvlab.github.io/ABot-World/
+- Code: https://huggingface.co/acvlab/ABot-World-0-5-5B-Iris
+
 #### Project Genie with Genie 4, the Project Genie agent and a community gallery — Google DeepMind, Google (2026-11-18)
 - Type: Product / app · Timing: Real-time streaming · Access: Product / app, Waitlist / early access
 - Input: Text prompt, Image, Keyboard & controller actions → Output: Interactive frame stream, Sound, music & spatial audio
@@ -4822,6 +4836,20 @@ Promptable, playable worlds from text or an image: Genie 3, Project Genie, GWM-1
 
 Games rendered frame by frame by a network: GameNGen, DIAMOND, Oasis, Muse / WHAM, WHAMM…
 
+#### Swerve, Don't Wait: In-Flight Action Response for Interactive World Models — Moxu Duan (2026-11-30)
+- Type: Research demo · Timing: Real-time streaming · Access: Research only
+- Input: Keyboard & controller actions → Output: Interactive frame stream
+- Idea: Shows that much of the lag in a playable world comes from how chunks are scheduled, not from raw model speed, and that short taps and rapid inputs can be honoured within a chunk.
+- What it is: Interactive video world models generate a chunk of frames at a time, so a key pressed mid-chunk is normally ignored until the next one. Swerve applies the new action inside the chunk being generated, without retraining; on minWM and HY-WorldPlay the authors report the first response arriving 2.61× and 1.87× sooner at the same compute and visual quality.
+- How it works: Finding that in few-step samplers the first denoising step largely fixes the action trajectory, Swerve rewrites that step under the new action, keeps part of the refinement already computed and reallocates the remaining steps within the original budget, with a frame mask for sub-chunk control.
+- Specs: Training-free · first response 2.61× (minWM) and 1.87× (HY-WorldPlay) sooner at equal compute (author-reported)
+- Capability: Temporal responsiveness, Reactivity
+- Paper: https://arxiv.org/abs/2611.40351 (arXiv 2026)
+- Video: https://paprikkam9.github.io/swerve-project/assets/swerve-introduction.mp4
+- Images: https://paprikkam9.github.io/swerve-project/assets/introduction-poster.jpg
+- Project page: https://paprikkam9.github.io/swerve-project/
+- Code: https://github.com/PaprikkaM9/Swerve
+
 #### Zing-1.0 — Seedleap.ai (2026-11-20)
 - Type: Research demo · Timing: Real-time streaming · Access: Research only
 - Input: Keyboard & controller actions, Text prompt, Scene spec, code & rules → Output: Interactive frame stream
@@ -5242,6 +5270,20 @@ Games rendered frame by frame by a network: GameNGen, DIAMOND, Oasis, Muse / WHA
 
 Physical-AI simulators that predict how the world responds to an agent: Cosmos, GAIA, V-JEPA 2, UniSim…
 
+#### Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky — Geon Yeong Park (2026-12-03)
+- Type: Research demo · Timing: Pre-generated · Access: Research only
+- Input: Text prompt → Output: Flat video
+- Idea: Grounds a generated scenario in a real place and its records, so a flood or a snowfall can be shown where it would actually happen, which matters when people are asked to respond to a familiar location.
+- What it is: From a question such as "what would Namsan look like under 100 mm/h of rain?", an agent looks up terrain, buildings and other city records for Seoul, picks where and from what height to watch, and a video world model renders the scenario from street level up to aerial views while keeping the real surroundings. KAIST AI, NAVER AI Lab and NAVER LABS report that the sun in generated sunrise flights lies within about 1.3° of its computed position.
+- How it works: An agentic workflow uses multimodal retrieval over street-view and aerial imagery plus geospatial metadata to derive scenario constraints and a camera route, edits retrieved references into a simulation draft, and a world model trained jointly on street and synthesised aerial videos generates the dynamics between draft states.
+- Specs: Seoul · street level to aerial · sun position median 1.3° from computed (developer-reported)
+- Capability: Situational reach, Experimental control
+- Paper: https://arxiv.org/abs/2612.05086 (arXiv 2026)
+- Video: https://seoul-world-model-2.github.io/media/v2/v/comp_flood.mp4
+- Images: https://seoul-world-model-2.github.io/media/v2/i/hero_palace_v5.jpg
+- Project page: https://seoul-world-model-2.github.io/
+- Code: https://github.com/naver-ai/seoul-world-model-2
+
 #### WorldGPT — XPeng (2026-11-24)
 - Type: Model · Timing: Pre-generated · Access: Research only
 - Input: Video, Text prompt → Output: Flat video, Agent behaviour & actions, Dialogue / text
@@ -5587,6 +5629,20 @@ Physical-AI simulators that predict how the world responds to an agent: Cosmos, 
 ### Memory, consistency & control
 
 Research on keeping a generated world coherent: spatial memory, long context, promptable events, state.
+
+#### Nostos: Towards Place Permanence in Interactive World Generation — Guoxi Huang (2026-12-03)
+- Type: Research demo · Timing: Real-time streaming · Access: Research only
+- Input: Text prompt, Image, Camera path / pose → Output: Interactive frame stream
+- Idea: Separates what should stay (the place) from what should move on (the people in it), which is the kind of persistence a world needs before anyone can return to the scene of an earlier event.
+- What it is: A place memory for streaming video world models: a person steers the camera through a generated world, leaves a spot and comes back, and the buildings and landscape are still there while characters and vehicles keep moving. Added to a frozen Hy-Nomas model, it raises background PSNR on revisits from 10.78 to 16.46 dB in third-person game loops (author-reported).
+- How it works: Past views are retrieved by 3D frustum overlap, warped into the live camera, re-encoded with reliability cues and read by a small cross-attention module (0.115% extra parameters) that uses a static-surface prior and conditions only the high-noise denoising steps.
+- Specs: +0.115% parameters on frozen Hy-Nomas · revisit background PSNR 10.78 → 16.46 dB (game loops), 8.55 → 14.46 dB (author-reported)
+- Capability: Persistence
+- Paper: https://arxiv.org/abs/2612.04759 (arXiv 2026)
+- Video: https://bincver.github.io/nostos/assets/video/nostos_demo.mp4
+- Images: https://bincver.github.io/nostos/assets/img/og.jpg
+- Project page: https://bincver.github.io/nostos/
+- Code: https://github.com/BinCVER/nostos
 
 #### Mundo: Towards Customizable World Models — Yihang Luo (2026-11-27)
 - Type: Research demo · Timing: Pre-generated · Access: Research only
@@ -12975,6 +13031,7 @@ The data these models learn from and the tests they are compared on.
 - **Wayve** (4) — Embodied-AI driving company. London company building end-to-end driving models, and the GAIA line of generative driving world models since 2023. https://wayve.ai
 - **4DV.ai** (3) — 4D Gaussian video startup. Startup building capture, playback and editing tools for 4D video based on Gaussian splatting; its CEO Jiaming Sun co-authored FreeTimeGS. Its Infinite Studio demo won Best in Show at SIGGRAPH 2025 Real-Time Live, as reported by Radiancefields.com. https://www.4dv.ai
 - **Alibaba Token Hub (ATH)** (3) — Alibaba Group business group behind HappyHorse and HappyOyster. Alibaba Group business group whose AI Innovation Unit (formerly the Future Life Lab of Taobao and Tmall Group) builds the HappyHorse audio-video models served through Alibaba Cloud Model Studio; it also launched the HappyOyster world-model product in 2026. https://www.happyoyster.cn/
+- **Amap (Alibaba)** (3) — Alibaba Group's mapping and navigation service, whose CV Lab builds generative 3D Earth and world models. Amap (Gaode) is the digital map and navigation service of Alibaba Group; its CV Lab released the ABot-Earth generative 3D Earth model in 2026. https://abot-earth.amap.com/
 - **Artificial Analysis** (3) — Independent AI benchmarking company. Benchmarks model quality, price and speed across providers, including blind-vote image and video arenas. https://artificialanalysis.ai
 - **Character.AI** (3) — Consumer AI character platform. Character.AI runs a large consumer platform for chatting with AI characters and develops video models (AvatarFX, TalkingMachines) to give them faces. https://character.ai
 - **Doron Friedman** (3) — Head of the Advanced Reality Lab, Reichman University. Studies virtual humans, telepresence and VR for mental health; his lab builds LLM-driven virtual humans and automated scenario pipelines.
@@ -12995,7 +13052,6 @@ The data these models learn from and the tests they are compared on.
 - **Agora** (2) — Real-time engagement platform. Runs a global real-time network for voice and video SDKs, the Conversational AI Engine, and backs the open-source TEN Framework. https://www.agora.io
 - **Akio Kodaira** (2) — Developer of real-time diffusion pipelines. Lead author of StreamDiffusion, developed with collaborators including UC Berkeley researchers.
 - **Albert "Skip" Rizzo** (2) — Director of Medical Virtual Reality, USC Institute for Creative Technologies. Clinical psychologist who built Virtual Iraq/Afghanistan and Bravemind for PTSD exposure therapy and led virtual-patient research.
-- **Amap (Alibaba)** (2) — Alibaba Group's mapping and navigation service, whose CV Lab builds generative 3D Earth and world models. Amap (Gaode) is the digital map and navigation service of Alibaba Group; its CV Lab released the ABot-Earth generative 3D Earth model in 2026. https://abot-earth.amap.com/
 - **Baidu** (2) — Chinese search and AI company (ERNIE). Baidu develops the ERNIE model family and Baidu AI Cloud, and its researchers co-authored open portrait-animation models such as Fudan's Hallo series. https://www.baidu.com/
 - **Bernhard Kerbl** (2) — Researcher, Inria / TU Wien. Co-first author of 3D Gaussian Splatting (SIGGRAPH 2023) and first author of its hierarchical version for very large scenes.
 - **Botao 'Amber' Hu** (2) — Researcher, University of Oxford; founder of Reality Design Lab; inventor of HoloKit. Designer and researcher (Tsinghua BS, Stanford MS in AI) who leads Reality Design Lab's work on embodied, social mixed reality, speculative design and generative futuring; the lab's works have been shown at SIGGRAPH, CHI, TEI and Ars Electronica. https://reality.design
@@ -13194,6 +13250,7 @@ The data these models learn from and the tests they are compared on.
 - **Gene Chou** (1) — PhD researcher, Cornell University (work done at Apple). Gene Chou is a Cornell University PhD researcher and first author of FastFrames (2026), written at Apple with Guandao Yang, Lars Mescheder, Stephan Richter and Vladlen Koltun. https://genechou.com/
 - **General Intuition** (1) — AI lab for agents acting in space and time. AI lab spun out of the game-clip platform Medal that trains agents and world models on large archives of gameplay video. https://generalintuition.com
 - **Genmo** (1) — Open video-model startup. Startup that released Mochi 1, a 10B-parameter open text-to-video model under Apache 2.0. https://www.genmo.ai
+- **Geon Yeong Park** (1) — PhD researcher, KAIST AI. First author of Seoul World Model 2, a real-city world simulator built with NAVER AI Lab and NAVER LABS. https://seoul-world-model-2.github.io/
 - **Georgy Savva** (1) — Researcher at New York University; first author of Solaris. First author of Solaris (2026), a multiplayer video world model for Minecraft built with an automated multi-agent data-collection system at New York University. https://solaris-wm.github.io/
 - **Giacomo Vallasciani** (1) — Researcher at the University of Bologna. First author of the ISMAR 2026 VRdrobe study, with Pasquale Cascarano, Riccardo Bovo, Daniele Giunchi, Gustavo Marfia and colleagues.
 - **GoodAI** (1) — AI research company and game developer. Prague-based AI research company founded by Marek Rosa (Keen Software House); it developed AI People, a sandbox game of LLM-driven NPCs. https://www.goodai.com/
@@ -13204,6 +13261,7 @@ The data these models learn from and the tests they are compared on.
 - **Guanzhi Wang** (1) — AI researcher (Caltech, NVIDIA). Caltech PhD researcher working with NVIDIA; first author of Voyager (2023), an LLM agent that explores Minecraft by writing and storing code skills.
 - **Guibao Shen** (1) — Researcher in stereo conversion. HKUST (Guangzhou) researcher, first author of StereoPilot, developed during an internship with Kuaishou's Kling team.
 - **Guido Makransky** (1) — Professor of educational psychology, University of Copenhagen. Studies learning in immersive VR; co-authored CAMIL, which explains when presence and agency help or hurt learning.
+- **Guoxi Huang** (1) — Researcher, interactive video world models. Sole author of Nostos, a place memory for streaming video world models.
 - **Gustav Bøg Petersen** (1) — Researcher working with Stanford's Virtual Human Interaction Lab. Studies learning and environmental attitudes in VR; first author of the OceanSpeak conversational-AI study.
 - **Guying Lin** (1) — PhD researcher, Carnegie Mellon University. First author of PAT3D (ICLR 2026), developed at Carnegie Mellon University with The University of Hong Kong and HKUST.
 - **Habin Lim** (1) — Researcher, Korea University. Habin Lim is co-first author of FacePlex (2026), a full-duplex speech and facial-motion model with Gaussian-splatting rendering, from Korea University and Klleon. https://hahminlew.github.io/faceplex
@@ -13336,6 +13394,7 @@ The data these models learn from and the tests they are compared on.
 - **Moonvalley** (1) — Video-generation company for filmmakers. Builds Marey, a video model trained only on licensed footage, together with the studio Asteria. https://www.moonvalley.com
 - **Moreah Zisquit** (1) — Researcher, Reichman University. First author of a 2025 formative study that adds an AI agent to VR self-talk counselling.
 - **Moxin** (1) — World-model company building on NPUs. Company behind MoWorld (2026), which it describes as the first real-time interactive world model built on neural processing units; shown at WAIC 2026 and open-sourced in September 2026. https://moxin-tech.github.io/moworld/
+- **Moxu Duan** (1) — Researcher, Beijing Jiaotong University. First author of Swerve, a training-free method that shortens the delay between a key press and the response of an interactive video world model; with Zhongguancun Academy and Tsinghua University. https://paprikkam9.github.io/swerve-project/
 - **Murea Labs** (1) — Lab building agent-driven interactive audiovisual worlds. Research lab that released Murea-Inworld in October 2026; its site does not state where it is based, and its demos are in Chinese. https://murea.ai
 - **Mursion** (1) — Immersive simulation training company. Grew out of research on human-in-the-loop teaching simulators; trained simulation specialists voice and steer avatars live, and the company now markets AI-powered simulations. https://www.mursion.com/
 - **Muyao Niu** (1) — PhD researcher, The University of Tokyo; works with Alaya Lab. First author of WorldSculpt (2026), a joint project of Alaya Lab and the University of Tokyo. https://alaya-lab.github.io/WorldSculpt/

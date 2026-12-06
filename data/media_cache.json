@@ -21318,5 +21318,97 @@
   "ok": true,
   "type": "image",
   "content_type": "image/jpeg"
+ },
+ "video:youtube:4Fr4jEAvu1A": {
+  "url": "https://www.youtube.com/watch?v=4Fr4jEAvu1A",
+  "ok": true,
+  "platform": "youtube",
+  "id": "4Fr4jEAvu1A",
+  "title": "高徳地図、物理現象をリアルタイムに再現する世界モデル「ABot-World 0.5」発表――物理性・総合評価で首位、ロボットの学習環境にも活用",
+  "author": "CHINA CASE",
+  "thumbnail": "https://i.ytimg.com/vi/4Fr4jEAvu1A/hqdefault.jpg"
+ },
+ "img:https://amap-cvlab.github.io/ABot-World/assets/world-05/ABot-World-0.5-poster.png": {
+  "url": "https://amap-cvlab.github.io/ABot-World/assets/world-05/ABot-World-0.5-poster.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2612.05986": {
+  "arxiv": "2612.05986",
+  "ok": true,
+  "type": "arxiv",
+  "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.05986"
+ },
+ "video:mp4:https://seoul-world-model-2.github.io/media/v2/v/comp_flood.mp4": {
+  "url": "https://seoul-world-model-2.github.io/media/v2/v/comp_flood.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://seoul-world-model-2.github.io/media/v2/v/comp_flood.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://seoul-world-model-2.github.io/media/v2/i/hero_palace_v5.jpg": {
+  "url": "https://seoul-world-model-2.github.io/media/v2/i/hero_palace_v5.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2612.05086": {
+  "arxiv": "2612.05086",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.05086"
+ },
+ "video:mp4:https://bincver.github.io/nostos/assets/video/nostos_demo.mp4": {
+  "url": "https://bincver.github.io/nostos/assets/video/nostos_demo.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://bincver.github.io/nostos/assets/video/nostos_demo.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://bincver.github.io/nostos/assets/img/og.jpg": {
+  "url": "https://bincver.github.io/nostos/assets/img/og.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2612.04759": {
+  "arxiv": "2612.04759",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Nostos: Towards Place Permanence in Interactive World Generation",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.04759"
+ },
+ "video:mp4:https://paprikkam9.github.io/swerve-project/assets/swerve-introduction.mp4": {
+  "url": "https://paprikkam9.github.io/swerve-project/assets/swerve-introduction.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://paprikkam9.github.io/swerve-project/assets/swerve-introduction.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://paprikkam9.github.io/swerve-project/assets/introduction-poster.jpg": {
+  "url": "https://paprikkam9.github.io/swerve-project/assets/introduction-poster.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2611.40351": {
+  "arxiv": "2611.40351",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Swerve, Don't Wait: In-Flight Action Response for Interactive World Models",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2611.40351"
+ },
+ "ytmax:4Fr4jEAvu1A": {
+  "url": "https://i.ytimg.com/vi/4Fr4jEAvu1A/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
  }
 }

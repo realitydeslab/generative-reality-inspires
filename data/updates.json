@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-06",
+  "title_en": "Latest research, December 2026: physical consequences, real cities and faster response in world models",
+  "title_zh": "最新研究（2026 年 12 月）：世界模型中的物理后果、真实城市与更快响应",
+  "summary_en": "Sweep of 5–6 December 2026: four new world-model entries. Amap published the technical report for ABot-World-0.5, whose 5B Iris model has open weights and whose 30B Halo model streams sound with the picture. From research: Seoul World Model 2 stages scenarios in the real city of Seoul, from street level to aerial views; Nostos keeps places intact when a person returns to them; and Swerve applies a key press within the chunk being generated.",
+  "summary_zh": "覆盖 2026 年 12 月 5 日至 6 日：新增四个世界模型条目。高德公开了 ABot-World-0.5 的技术报告，其中 5B 的 Iris 模型开放权重，30B 的 Halo 模型能生成与画面同步的声音。研究方面：Seoul World Model 2 在真实的首尔城市中从街道到航拍视角模拟情景；Nostos 让人回到原处时地点保持不变；Swerve 让按键在正在生成的这一段画面中就得到响应。",
+  "changes": [],
+  "works": [
+   "amap--abot-world-0-5",
+   "geon-yeong-park--seoul-world-model-2",
+   "guoxi-huang--nostos",
+   "moxu-duan--swerve"
+  ]
+ },
+ {
   "date": "2026-12-05",
   "title_en": "Latest research, December 2026: faster voice, 4D capture and longer tests for world models",
   "title_zh": "2026 年 12 月最新进展：更快的语音、4D 采集与更长时间的世界模型测试",

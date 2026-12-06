@@ -23,7 +23,7 @@ alibaba-tongyi | Alibaba Tongyi (Qwen) | 24 works
 alon-shoa | Alon Shoa | 1 works
 altera | Altera (Fundamental Research Labs) | 1 works
 alvaro-collet | Alvaro Collet | 1 works
-amap | Amap (Alibaba) | 2 works
+amap | Amap (Alibaba) | 3 works
 amazon | Amazon | 1 works
 amina-kobenova | Amina Kobenova | 1 works
 amir-bar | Amir Bar | 1 works
@@ -157,6 +157,7 @@ gavriel-habib | Gavriel Habib | 1 works
 gene-chou | Gene Chou | 1 works
 general-intuition | General Intuition | 1 works
 genmo | Genmo | 1 works
+geon-yeong-park | Geon Yeong Park | 1 works
 georgy-savva | Georgy Savva | 1 works
 giacomo-vallasciani | Giacomo Vallasciani | 1 works
 goodai | GoodAI | 1 works
@@ -169,6 +170,7 @@ guanjun-wu | Guanjun Wu | 1 works
 guanzhi-wang | Guanzhi Wang | 1 works
 guibao-shen | Guibao Shen | 1 works
 guido-makransky | Guido Makransky | 1 works
+guoxi-huang | Guoxi Huang | 1 works
 gustav-bog-petersen | Gustav Bøg Petersen | 1 works
 guy-tevet | Guy Tevet | 2 works
 guying-lin | Guying Lin | 1 works
@@ -350,6 +352,7 @@ moonshot-ai | Moonshot AI | 1 works
 moonvalley | Moonvalley | 1 works
 moreah-zisquit | Moreah Zisquit | 1 works
 moxin | Moxin | 1 works
+moxu-duan | Moxu Duan | 1 works
 murea-labs | Murea Labs | 1 works
 mursion | Mursion | 1 works
 muyao-niu | Muyao Niu | 1 works

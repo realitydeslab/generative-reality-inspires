@@ -344,6 +344,30 @@
   "batch": "latest-2026-12"
  },
  {
+  "name": "AwakenWM (arXiv 2612.05175) and WDDQ: a Minecraft world model trained from scratch in under 50 GPU hours (arXiv 2612.06312)",
+  "why": "Two world-model training papers posted 2026-12-03; WDDQ has a project page (plan-lab.github.io/wddq). Check videos and uptake.",
+  "link": "https://plan-lab.github.io/wddq",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12b"
+ },
+ {
+  "name": "Reflex: Serving Interactive World Models in Real Time (arXiv 2612.05223)",
+  "why": "Systems companion to Swerve on action-to-frame latency (posted 2026-12-03); no project page or video found on 2026-12-06.",
+  "link": "https://arxiv.org/abs/2612.05223",
+  "found_via": "moxu-duan",
+  "status": "open",
+  "batch": "latest-2026-12b"
+ },
+ {
+  "name": "NeurIPS 2026 awards",
+  "why": "No 2026 best-paper list was published as of 2026-12-06; check after the conference.",
+  "link": "https://blog.neurips.cc/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12b"
+ },
+ {
   "name": "Frontier3DBench: Benchmarking Coding Agents for 3D Creation (arXiv 2611.09017)",
   "why": "Rechecked 2026-11-24: still a single arXiv version (2026-11-06) with no public repository found. Several coding-agent game-building benchmarks appeared in the same weeks (3D GameDev Arena arXiv 2611.24073, GameAnything-Bench arXiv 2611.29238, OCTAVE arXiv 2611.17681, Movie2Game-Bench arXiv 2611.24669); add whichever becomes the reference. Candidate for infra/benchmarks.",
   "link": "https://arxiv.org/abs/2611.09017",

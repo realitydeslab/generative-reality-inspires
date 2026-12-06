@@ -2,7 +2,7 @@
 
 生成式沉浸技术目录：可以用来生成并进入情境的模型、产品、API、研究演示、研究与设备。领域包括：视频生成、交互式虚拟人、语音与空间音频、交互式世界模型、三维场景与世界生成、三维资产与动作、捕捉/重建与 4D、智能体与模拟社会、生成式扩展现实体验、沉浸式行为研究与训练，以及平台/API/交付。每个条目都列出核心想法、实现方式、输入、输出、时序（预先生成、回合制、实时、全双工、脚本驱动）与获取方式（开源权重、API、产品、候补、仅研究），并附视频、论文和官方页面链接。由 Reality Design Lab 整理，是一项面向行为科学的生成式沉浸研究议程背后持续更新的综述。技术能力以开发者公布为准。
 
-https://generative.reality.design · 2026-12-05 · 645 个机构与创作者 · 1004 个条目
+https://generative.reality.design · 2026-12-06 · 648 个机构与创作者 · 1008 个条目
 
 ## AI 助手应如何使用这个文件
 
@@ -4160,6 +4160,20 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - 视频: https://videos.zunwang.org/sizzle.mp4
 - 项目主页: https://synchro-world-model.github.io/
 
+#### ABot-World-0.5 — 高德地图 (2026-11)
+- 类型: 模型 · 时序: 实时流式 · 获取方式: 开源权重 / 代码, 产品 / 应用
+- 输入: 图像, 文字提示, 键盘与手柄动作 → 输出: 交互式帧流, 音效、音乐与空间音频
+- 核心想法: 把世界模型的目标定为"后果站得住"：掉下去的东西就留在那里，并影响接下来发生的事；同时生成与画面同步的声音。
+- 内容: 高德的第二代交互式世界模型，2026 年 11 月下旬发布，12 月 3 日公开技术报告：人可以从一张图或一段提示出发，用键盘操控场景，包括攻击、跳跃和驾驶，物体会作出物理反应，而且后果会延续下去。模型分为 Iris-5B 和 Halo-30B：前者开放权重（Apache 2.0），可在单张消费级显卡上运行；后者通过 ABot World Studio 在云端生成带同步声音的画面流。
+- 实现方式: Iris-5B（动作条件视频）和 Halo-30B（音视频联合扩散 Transformer）在多达 120 万段由 PhysTracer 筛选并标注因果事件的交互片段上训练，并把推演中的失败样例回收为训练数据；少步因果蒸馏和流式解码器让 Halo 能够实时运行。
+- 参数: Iris 5B (open weights) · Halo 30B · Halo 720p · 24 fps with synchronised audio on 4× B200 · 1.2M interaction clips (developer-reported)
+- 能力维度: 行为似真性, 反应性, 持久性
+- 论文: https://arxiv.org/abs/2612.05986 (Technical report 2026)
+- 视频: https://www.youtube.com/watch?v=4Fr4jEAvu1A
+- 图片: https://amap-cvlab.github.io/ABot-World/assets/world-05/ABot-World-0.5-poster.png
+- 项目主页: https://amap-cvlab.github.io/ABot-World/
+- 代码: https://huggingface.co/acvlab/ABot-World-0-5-5B-Iris
+
 #### Project Genie：接入 Genie 4、Project Genie 智能体与社区画廊（Project Genie with Genie 4, the Project Genie agent and a community gallery） — 谷歌 DeepMind, 谷歌 (2026-11-18)
 - 类型: 产品 / 应用 · 时序: 实时流式 · 获取方式: 产品 / 应用, 候补 / 抢先体验
 - 输入: 文字提示, 图像, 键盘与手柄动作 → 输出: 交互式帧流, 音效、音乐与空间音频
@@ -4822,6 +4836,20 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 
 由神经网络逐帧渲染的游戏：GameNGen、DIAMOND、Oasis、Muse / WHAM、WHAMM……
 
+#### Swerve：交互式世界模型的生成中动作响应（Swerve, Don't Wait: In-Flight Action Response for Interactive World Models） — Moxu Duan (2026-11-30)
+- 类型: 研究演示 · 时序: 实时流式 · 获取方式: 仅限研究
+- 输入: 键盘与手柄动作 → 输出: 交互式帧流
+- 核心想法: 说明可玩世界的延迟有很大一部分来自分段的调度方式，而不只是模型本身的速度；短促的按键和快速连按也能在一段帧之内得到响应。
+- 内容: 交互式视频世界模型每次生成一段帧，所以在一段帧生成过程中按下的键，通常要等到下一段才会生效。Swerve 无需重新训练，就能把新动作用到正在生成的这一段里；作者报告，在 minWM 和 HY-WorldPlay 上，首次响应分别提前 2.61 倍和 1.87 倍，计算量和画质不变。
+- 实现方式: 作者发现在少步采样中，第一步去噪基本决定了动作轨迹；Swerve 据此在新动作下重写这一步，保留已算好的部分细化结果，并在原有预算内重新分配剩余步数，再用帧掩码实现段内的精细控制。
+- 参数: Training-free · first response 2.61× (minWM) and 1.87× (HY-WorldPlay) sooner at equal compute (author-reported)
+- 能力维度: 时间响应性, 反应性
+- 论文: https://arxiv.org/abs/2611.40351 (arXiv 2026)
+- 视频: https://paprikkam9.github.io/swerve-project/assets/swerve-introduction.mp4
+- 图片: https://paprikkam9.github.io/swerve-project/assets/introduction-poster.jpg
+- 项目主页: https://paprikkam9.github.io/swerve-project/
+- 代码: https://github.com/PaprikkaM9/Swerve
+
 #### Zing-1.0 — 涌跃智能 (2026-11-20)
 - 类型: 研究演示 · 时序: 实时流式 · 获取方式: 仅限研究
 - 输入: 键盘与手柄动作, 文字提示, 场景规格、代码与规则 → 输出: 交互式帧流
@@ -5242,6 +5270,20 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 
 预测世界如何回应智能体的物理 AI 模拟器：Cosmos、GAIA、V-JEPA 2、UniSim……
 
+#### 首尔世界模型 2：从地面到空中的真实城市智能体模拟（Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky） — Geon Yeong Park (2026-12-03)
+- 类型: 研究演示 · 时序: 预先生成 · 获取方式: 仅限研究
+- 输入: 文字提示 → 输出: 平面视频
+- 核心想法: 把生成的情景落在真实地点和它的数据上，让洪水或降雪出现在它真正会发生的地方；当研究要求人们对熟悉的地点作出反应时，这一点很重要。
+- 内容: 输入一个问题，比如"南山在每小时 100 毫米的降雨下会是什么样子？"，智能体会查询首尔的地形、建筑等城市数据，决定从哪里、在多高的位置观看，再由视频世界模型从街道到航拍视角渲染出这一情景，同时保留真实的周边街景。KAIST AI、NAVER AI Lab 和 NAVER LABS 报告，生成的日出航拍中太阳位置与计算值相差约 1.3°。
+- 实现方式: 智能体流程在街景、航拍图像和地理元数据上做多模态检索，推出情景约束和镜头路线，把检索到的参考画面编辑成模拟草稿；世界模型在街景视频和合成航拍视频上联合训练，生成草稿各状态之间的动态。
+- 参数: Seoul · street level to aerial · sun position median 1.3° from computed (developer-reported)
+- 能力维度: 情境可达性, 实验控制
+- 论文: https://arxiv.org/abs/2612.05086 (arXiv 2026)
+- 视频: https://seoul-world-model-2.github.io/media/v2/v/comp_flood.mp4
+- 图片: https://seoul-world-model-2.github.io/media/v2/i/hero_palace_v5.jpg
+- 项目主页: https://seoul-world-model-2.github.io/
+- 代码: https://github.com/naver-ai/seoul-world-model-2
+
 #### WorldGPT — 小鹏汽车 (2026-11-24)
 - 类型: 模型 · 时序: 预先生成 · 获取方式: 仅限研究
 - 输入: 视频, 文字提示 → 输出: 平面视频, 智能体行为与动作, 对话 / 文本
@@ -5587,6 +5629,20 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 ### 记忆、一致性与控制
 
 让生成的世界保持连贯的研究：空间记忆、长上下文、可提示事件与状态。
+
+#### Nostos：交互式世界生成中的地点恒存（Nostos: Towards Place Permanence in Interactive World Generation） — Guoxi Huang (2026-12-03)
+- 类型: 研究演示 · 时序: 实时流式 · 获取方式: 仅限研究
+- 输入: 文字提示, 图像, 镜头路径 / 位姿 → 输出: 交互式帧流
+- 核心想法: 把应当留下的（地点）和应当继续变化的（其中的人）分开处理；只有做到这种持久性，人才能回到先前事件发生的地方。
+- 内容: 为流式视频世界模型加入的地点记忆：人在生成的世界中操控镜头，离开一个地方再回来时，建筑和景观仍在原处，而人物和车辆照常移动。加到冻结的 Hy-Nomas 模型上后，第三人称游戏回环中回访背景的 PSNR 从 10.78 dB 提高到 16.46 dB（作者报告）。
+- 实现方式: 按三维视锥重叠检索过去的视图，把它们变换到当前镜头下，附上可靠性线索重新编码，再由一个小型交叉注意力模块读取（仅增加 0.115% 参数）；该模块利用静态表面先验，只在高噪声去噪步中施加条件。
+- 参数: +0.115% parameters on frozen Hy-Nomas · revisit background PSNR 10.78 → 16.46 dB (game loops), 8.55 → 14.46 dB (author-reported)
+- 能力维度: 持久性
+- 论文: https://arxiv.org/abs/2612.04759 (arXiv 2026)
+- 视频: https://bincver.github.io/nostos/assets/video/nostos_demo.mp4
+- 图片: https://bincver.github.io/nostos/assets/img/og.jpg
+- 项目主页: https://bincver.github.io/nostos/
+- 代码: https://github.com/BinCVER/nostos
 
 #### Mundo：迈向可定制的世界模型（Mundo: Towards Customizable World Models） — Yihang Luo (2026-11-27)
 - 类型: 研究演示 · 时序: 预先生成 · 获取方式: 仅限研究
@@ -12975,6 +13031,7 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **Wayve** (4) — 具身智能自动驾驶公司. 总部位于伦敦的公司，开发端到端驾驶模型，并自 2023 年起推出 GAIA 系列生成式驾驶世界模型。 https://wayve.ai
 - **4DV.ai** (3) — 4D 高斯视频创业公司. 基于高斯泼溅开发 4D 视频拍摄、播放与编辑工具的创业公司，CEO 孙佳明是 FreeTimeGS 的合著者。据 Radiancefields.com 报道，其 Infinite Studio 演示获得 SIGGRAPH 2025 Real-Time Live 最佳展示奖。 https://www.4dv.ai
 - **Alibaba Token Hub (ATH)** (3) — 阿里巴巴集团旗下推出 HappyHorse 与 HappyOyster 的事业群. 阿里巴巴集团旗下事业群，其 AI 创新事业部（前身为淘天集团未来生活实验室）研发通过阿里云百炼提供的 HappyHorse 音视频模型；2026 年还推出了世界模型产品 HappyOyster。 https://www.happyoyster.cn/
+- **Amap (Alibaba)** (3) — 阿里巴巴集团旗下的地图与导航服务，其视觉实验室（CV Lab）研发生成式三维地球与世界模型. 高德是阿里巴巴集团的数字地图与导航服务；其视觉实验室于 2026 年发布了生成式三维地球模型 ABot-Earth。 https://abot-earth.amap.com/
 - **Artificial Analysis** (3) — 独立 AI 基准评测公司. 跨服务商评测模型的质量、价格与速度，并运营图像与视频盲投竞技场。 https://artificialanalysis.ai
 - **Character.AI** (3) — 面向大众的 AI 角色平台. Character.AI 运营一个大型 AI 角色聊天平台，并开发视频模型（AvatarFX、TalkingMachines）为角色配上面孔。 https://character.ai
 - **Doron Friedman** (3) — 赖克曼大学先进现实实验室负责人. 研究虚拟人、远程临场与面向心理健康的 VR；其实验室开发由大语言模型驱动的虚拟人和自动化情境生成流程。
@@ -12995,7 +13052,6 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **Agora** (2) — 实时互动平台. 运营面向音视频 SDK 的全球实时网络，推出对话式 AI 引擎，并支持开源 TEN Framework。 https://www.agora.io
 - **Akio Kodaira** (2) — 实时扩散流水线开发者. StreamDiffusion 的主要作者，与 UC Berkeley 等研究者合作完成。
 - **Albert "Skip" Rizzo** (2) — 南加州大学创意技术研究所医学虚拟现实部门主任. 临床心理学家，开发了用于 PTSD 暴露疗法的 Virtual Iraq/Afghanistan 与 Bravemind，并主持虚拟病人研究。
-- **Amap (Alibaba)** (2) — 阿里巴巴集团旗下的地图与导航服务，其视觉实验室（CV Lab）研发生成式三维地球与世界模型. 高德是阿里巴巴集团的数字地图与导航服务；其视觉实验室于 2026 年发布了生成式三维地球模型 ABot-Earth。 https://abot-earth.amap.com/
 - **Baidu** (2) — 中国搜索与人工智能公司（文心）. 百度开发文心（ERNIE）系列模型和百度智能云，其研究人员参与了复旦 Hallo 系列等开源人像动画模型的研发。 https://www.baidu.com/
 - **Bernhard Kerbl** (2) — Inria / 维也纳工业大学研究者. 3D 高斯泼溅（SIGGRAPH 2023）共同第一作者，也是其超大场景层级版本的第一作者。
 - **Botao 'Amber' Hu** (2) — 牛津大学研究者；Reality Design Lab 创始人；HoloKit 发明者. 设计师与研究者（清华大学本科、斯坦福大学人工智能硕士），主持 Reality Design Lab 在具身与社交混合现实、思辨设计和生成式未来构想方面的研究；实验室作品曾在 SIGGRAPH、CHI、TEI 与 Ars Electronica 展出。 https://reality.design
@@ -13194,6 +13250,7 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **Gene Chou** (1) — 康奈尔大学博士研究者（工作完成于 Apple）. Gene Chou 是康奈尔大学的博士研究者，FastFrames（2026）的第一作者；该工作在 Apple 完成，合作者包括 Guandao Yang、Lars Mescheder、Stephan Richter 和 Vladlen Koltun。 https://genechou.com/
 - **General Intuition** (1) — 研究在时空中行动的智能体的 AI 实验室. 从游戏片段平台 Medal 分拆出来的 AI 实验室，利用大规模游戏视频档案训练智能体与世界模型。 https://generalintuition.com
 - **Genmo** (1) — 开源视频模型初创公司. 发布了 100 亿参数、Apache 2.0 许可的开源文生视频模型 Mochi 1。 https://www.genmo.ai
+- **Geon Yeong Park** (1) — KAIST AI 博士研究者. Seoul World Model 2 的第一作者，该真实城市世界模拟器与 NAVER AI Lab 和 NAVER LABS 合作完成。 https://seoul-world-model-2.github.io/
 - **Georgy Savva** (1) — 纽约大学研究者，Solaris 第一作者. Solaris（2026）的第一作者。Solaris 是纽约大学推出的《我的世界》多人视频世界模型，配套一套自动化的多智能体数据采集系统。 https://solaris-wm.github.io/
 - **Giacomo Vallasciani** (1) — 博洛尼亚大学研究者. ISMAR 2026 VRdrobe 研究的第一作者，合作者包括 Pasquale Cascarano、Riccardo Bovo、Daniele Giunchi、Gustavo Marfia 等。
 - **GoodAI** (1) — 人工智能研究公司与游戏开发商. 总部位于布拉格的人工智能研究公司，由 Marek Rosa（Keen Software House 创始人）创办；开发了由大语言模型驱动 NPC 的沙盒游戏 AI People。 https://www.goodai.com/
@@ -13204,6 +13261,7 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **Guanzhi Wang** (1) — 人工智能研究者（加州理工学院、英伟达）. 加州理工学院博士研究者，与英伟达合作；Voyager（2023）的第一作者，该智能体通过编写并保存代码技能来探索 Minecraft。
 - **Guibao Shen** (1) — 立体转换研究者. 香港科技大学（广州）研究者，StereoPilot 第一作者，该工作在快手可灵团队实习期间完成。
 - **Guido Makransky** (1) — 哥本哈根大学教育心理学教授. 研究沉浸式 VR 中的学习，合作提出 CAMIL 模型，解释临场感与能动性何时促进、何时妨碍学习。
+- **Guoxi Huang** (1) — 交互式视频世界模型研究者. Nostos 的唯一作者，该工作为流式视频世界模型加入地点记忆。
 - **Gustav Bøg Petersen** (1) — 与斯坦福虚拟人交互实验室合作的研究者. 研究 VR 中的学习与环境态度，OceanSpeak 对话式 AI 研究的第一作者。
 - **Guying Lin** (1) — 卡内基梅隆大学博士研究者. PAT3D（ICLR 2026）第一作者，该工作由卡内基梅隆大学与香港大学、香港科技大学合作完成。
 - **Habin Lim** (1) — 高丽大学研究者. Habin Lim 是 FacePlex（2026）的共同第一作者。该模型来自高丽大学与 Klleon，可全双工地生成语音与面部动作，并用高斯泼溅渲染。 https://hahminlew.github.io/faceplex
@@ -13336,6 +13394,7 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **Moonvalley** (1) — 面向影视创作者的视频生成公司. 与工作室 Asteria 一同开发只用授权素材训练的视频模型 Marey。 https://www.moonvalley.com
 - **Moreah Zisquit** (1) — 赖克曼大学研究员. 2025 年一项在 VR 自我对话咨询中加入 AI 智能体的形成性研究的第一作者。
 - **Moxin** (1) — 基于 NPU 构建世界模型的公司. MoWorld（2026）的开发公司；它称 MoWorld 是首个基于神经网络处理器（NPU）构建的实时交互世界模型，曾在 2026 年世界人工智能大会展出，并于 2026 年 9 月开源。 https://moxin-tech.github.io/moworld/
+- **Moxu Duan** (1) — 北京交通大学研究者. Swerve 的第一作者，该方法无需训练，缩短了按键与交互式视频世界模型作出回应之间的延迟；合作单位为中关村学院和清华大学。 https://paprikkam9.github.io/swerve-project/
 - **Murea Labs** (1) — 构建智能体驱动的交互式音视频世界的实验室. 2026 年 10 月发布 Murea-Inworld 的研究实验室；官网未说明所在地，演示内容为中文。 https://murea.ai
 - **Mursion** (1) — 沉浸式模拟训练公司. 源于“人在回路”教学模拟器的研究；由受过训练的模拟专员实时为化身配音并操控其行为，公司如今主打 AI 驱动的模拟。 https://www.mursion.com/
 - **Muyao Niu** (1) — 东京大学博士研究者，与 Alaya Lab 合作. WorldSculpt（2026）的第一作者，该项目由 Alaya Lab 与东京大学合作完成。 https://alaya-lab.github.io/WorldSculpt/

@@ -3304,6 +3304,14 @@
   "batch": "interactive-2026-10"
  },
  {
+  "name": "Wayfarer: expanding explorable 3D worlds via consistency-driven image generation (arXiv 2612.04915)",
+  "why": "Training-free 3DGS world expansion from an image or text with a VLM agent checking consistency (posted 2026-12-03); no project page or video found on 2026-12-06.",
+  "link": "https://arxiv.org/abs/2612.04915",
+  "found_via": "seed",
+  "status": "no_media",
+  "batch": "latest-2026-12b"
+ },
+ {
   "name": "Niantic Spatial Gaussian splat relighting (beta, 2026-09-19)",
   "why": "Covered in round 5 by niantic-spatial--scene-variation (relighting plus object interaction, 2026-11-10).",
   "link": "https://radiancefields.com/niantic-spatial-launches-gaussian-splat-relighting",
