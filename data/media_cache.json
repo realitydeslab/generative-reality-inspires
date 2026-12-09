@@ -21410,5 +21410,111 @@
   "ok": true,
   "type": "image",
   "content_type": "image/jpeg"
+ },
+ "video:youtube:sVLOHUBJg8E": {
+  "url": "https://www.youtube.com/watch?v=sVLOHUBJg8E",
+  "ok": true,
+  "platform": "youtube",
+  "id": "sVLOHUBJg8E",
+  "title": "Vidu S3 is now open source!",
+  "author": "Vidu AI Official",
+  "thumbnail": "https://i.ytimg.com/vi/sVLOHUBJg8E/hqdefault.jpg"
+ },
+ "img:https://raw.githubusercontent.com/shengshu-ai/Vidu-S3/main/assets/vidu-s3-overview.png": {
+  "url": "https://raw.githubusercontent.com/shengshu-ai/Vidu-S3/main/assets/vidu-s3-overview.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2612.05429": {
+  "arxiv": "2612.05429",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.05429"
+ },
+ "video:mp4:https://twin-in-the-loop.github.io/media/compare_ours.mp4": {
+  "url": "https://twin-in-the-loop.github.io/media/compare_ours.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://twin-in-the-loop.github.io/media/compare_ours.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://twin-in-the-loop.github.io/media/og.jpg": {
+  "url": "https://twin-in-the-loop.github.io/media/og.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://twin-in-the-loop.github.io/media/method.png": {
+  "url": "https://twin-in-the-loop.github.io/media/method.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2612.13701": {
+  "arxiv": "2612.13701",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.13701"
+ },
+ "video:mp4:https://sjtuplayer.github.io/projects/CoWorld/assets/hero/G007.mp4": {
+  "url": "https://sjtuplayer.github.io/projects/CoWorld/assets/hero/G007.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://sjtuplayer.github.io/projects/CoWorld/assets/hero/G007.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://sjtuplayer.github.io/projects/CoWorld/assets/figures/coworld-statistics.webp?v=ba77a8d": {
+  "url": "https://sjtuplayer.github.io/projects/CoWorld/assets/figures/coworld-statistics.webp?v=ba77a8d",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "arxiv:2612.11927": {
+  "arxiv": "2612.11927",
+  "ok": true,
+  "type": "arxiv",
+  "title": "CoWorld: Expanding World Modeling to Diverse and Realistic Multi-Agent Environments",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.11927"
+ },
+ "video:mp4:https://nagara214.github.io/JanusWorld/assets/videos/JanusWorld-demo-56s-worldplay.mp4": {
+  "url": "https://nagara214.github.io/JanusWorld/assets/videos/JanusWorld-demo-56s-worldplay.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://nagara214.github.io/JanusWorld/assets/videos/JanusWorld-demo-56s-worldplay.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://nagara214.github.io/JanusWorld/assets/images/memory-overview.png": {
+  "url": "https://nagara214.github.io/JanusWorld/assets/images/memory-overview.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2612.13205": {
+  "arxiv": "2612.13205",
+  "ok": true,
+  "type": "arxiv",
+  "title": "JanusWorld: Your World Generator is Also a World Memorizer",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.13205"
+ },
+ "arxiv:2612.12474": {
+  "arxiv": "2612.12474",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Atlas: Autoregressive View Synthesis from Reconstruction to Generation",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.12474"
+ },
+ "ytmax:sVLOHUBJg8E": {
+  "url": "https://i.ytimg.com/vi/sVLOHUBJg8E/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
  }
 }

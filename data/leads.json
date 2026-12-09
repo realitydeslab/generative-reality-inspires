@@ -368,6 +368,38 @@
   "batch": "latest-2026-12b"
  },
  {
+  "name": "Plan2Stream: Real-Time Long Audio-Video Generation with Continuous Planning (Adobe Research and Northeastern, arXiv 2612.12018, 2026-12-07)",
+  "why": "Hour-scale streaming video and audio at 58 fps (640×352) or 24 fps (960×544) on four H100s, eight tasks in one model. The project page loads its demos through script; no direct video URL or YouTube video confirmed yet.",
+  "link": "https://lin-zhao-resolve.github.io/Plan2Stream/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12c"
+ },
+ {
+  "name": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds (arXiv 2612.11222, 2026-12-07)",
+  "why": "Couples a city-scale traffic simulation of Seoul with video generation; an LLM agent turns what-if requests into executable programs. Sibling of Seoul World Model 2. No project page or video found yet.",
+  "link": "https://arxiv.org/abs/2612.11222",
+  "found_via": "geon-yeong-park",
+  "status": "open",
+  "batch": "latest-2026-12c"
+ },
+ {
+  "name": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent (CUHK-Shenzhen Amphion, arXiv 2612.13684, 2026-12-08)",
+  "why": "Open data (EmiliaDuplex, 55.8k hours), models and a live harness for a full-duplex spoken front end that delegates to a backend agent. The project page had no demo video when checked on 2026-12-09.",
+  "link": "https://github.com/AmphionTeam/AmphionLive",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12c"
+ },
+ {
+  "name": "WorldRehearsal: A Training-Free Agent System for Control and Memory in Video World Models (arXiv 2612.13168, 2026-12-08)",
+  "why": "An agent keeps a renderable world state and steers five frozen video backbones (reports +47.78 points WorldMark navigation). Project page has interactive comparisons but no direct video file found; code coming soon.",
+  "link": "https://worldrehearsal.github.io",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12c"
+ },
+ {
   "name": "Frontier3DBench: Benchmarking Coding Agents for 3D Creation (arXiv 2611.09017)",
   "why": "Rechecked 2026-11-24: still a single arXiv version (2026-11-06) with no public repository found. Several coding-agent game-building benchmarks appeared in the same weeks (3D GameDev Arena arXiv 2611.24073, GameAnything-Bench arXiv 2611.29238, OCTAVE arXiv 2611.17681, Movie2Game-Bench arXiv 2611.24669); add whichever becomes the reference. Candidate for infra/benchmarks.",
   "link": "https://arxiv.org/abs/2611.09017",

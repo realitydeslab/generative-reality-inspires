@@ -2,7 +2,7 @@
 
 A catalog of generative immersive technology: the models, products, APIs, research demos, studies and devices with which situations can be generated and entered. Fields: video generation, interactive virtual humans, speech and spatial audio, interactive world models, 3D scene and world generation, 3D assets and motion, capture / reconstruction / 4D, agents and simulated societies, generative XR experiences, immersive behavioral research and training, and platforms / APIs / delivery. Each entry lists its idea, how it works, its input, output, timing (pre-generated, turn-based, real-time, full-duplex, scripted) and access (open weights, API, product, waitlist, research), and links to its video, paper and official page. Compiled by Reality Design Lab as the living survey behind a research agenda on generative immersion for behavioral science. Capabilities are as reported by their developers.
 
-https://generative.reality.design · 2026-12-06 · 648 labs & creators · 1008 entries
+https://generative.reality.design · 2026-12-09 · 651 labs & creators · 1012 entries
 
 ## How an AI assistant should use this file
 
@@ -1027,6 +1027,21 @@ Camera paths, motion transfer, reference characters, video-to-video editing and 
 ### Real-time & long video
 
 Causal, autoregressive and distilled models that stream video live or keep generating for minutes.
+
+#### Vidu S3 — Shengshu Technology (Vidu) (2026-12-07)
+- Type: Model · Timing: Real-time streaming · Access: Open weights / code, Public API, Product / app
+- Input: Speech & audio, Video, Text prompt → Output: Interactive frame stream, Virtual human (face / body), 360° / stereo video
+- Idea: An open-weight stack in which a character you talk to can act on your requests while it speaks, and in which game logic is kept as code so the video model only has to draw it.
+- What it is: Shengshu's third real-time Vidu S family, released with weights and code on 7 December 2026. S3-Avatar animates a portrait that a viewer talks to and can ask to move, pick up props or change clothes mid-stream; S3-Editing restyles a live camera feed or video from text and reference images; S3-Game has coding agents write the game logic while a streaming video model renders the gameplay. All three can output synchronised left- and right-eye views. Shengshu reports 1080p in real time; the bundled live setup uses 8 GPUs.
+- How it works: Mixture-of-experts video backbones (Avatar Pro 132.8B total / 23.6B active; Editing Pro 125.0B / 15.8B; dense Mini variants of 19.2B and 12.8B) feed task-specific refiners; a director service handles viewer speech and staged prompts, and an engine streams H.264.
+- Specs: 1080p real-time (developer-reported) · Avatar Pro 132.8B MoE (23.6B active) · Editing Pro 125.0B MoE (15.8B active) · Mini 19.2B / 12.8B · stereo output · Vidu S3 Community License
+- Capability: Temporal responsiveness, Reactivity, Authoring accessibility
+- Paper: https://arxiv.org/abs/2612.05429 (Technical report (arXiv))
+- Video: https://www.youtube.com/watch?v=sVLOHUBJg8E
+- Images: https://raw.githubusercontent.com/shengshu-ai/Vidu-S3/main/assets/vidu-s3-overview.png
+- Project page: https://www.vidu.com/vidu-stream/avatar
+- API docs: https://platform.vidu.com/vidu-stream/doc/s3-avatar/realtime/quick-start
+- Code: https://github.com/shengshu-ai/Vidu-S3
 
 #### Pika Enact — Pika (2026-11-18)
 - Type: Research demo · Timing: Real-time streaming · Access: Research only
@@ -4836,6 +4851,19 @@ Promptable, playable worlds from text or an image: Genie 3, Project Genie, GWM-1
 
 Games rendered frame by frame by a network: GameNGen, DIAMOND, Oasis, Muse / WHAM, WHAMM…
 
+#### CoWorld: Expanding World Modeling to Diverse and Realistic Multi-Agent Environments — Teng Hu (2026-12-07)
+- Type: Research demo · Timing: Pre-generated · Access: Research only
+- Input: Keyboard & controller actions, Camera path / pose, Text prompt → Output: Interactive frame stream
+- Idea: Moves world models from one player's view to several people acting in the same scene, using real two-person recordings as well as games.
+- What it is: A dataset and model for world models with several players at once. CoWorld Data has 415 view-hours of annotated video: two people wearing cameras in everyday interactions, instrumented GTA V sessions, and player views from Minecraft, Counter-Strike and It Takes Two. CoWorld Model generates the participants' views side by side so they stay consistent with each other; the authors report that it generalises to unseen multiplayer games.
+- How it works: A unified annotation protocol puts participant actions, shared scene events and per-view camera motion on one timeline; the model packs synchronised views side by side and serialises heterogeneous controls into one timed text prompt for a pretrained video generator.
+- Specs: 415 view-hours · 80 h two-wearer real first-person · 80 h GTA V · 255 h Minecraft, Counter-Strike, It Takes Two
+- Capability: Situational reach, Behavioral plausibility, Situation diversity
+- Paper: https://arxiv.org/abs/2612.11927 (arXiv 2026)
+- Video: https://sjtuplayer.github.io/projects/CoWorld/assets/hero/G007.mp4
+- Images: https://sjtuplayer.github.io/projects/CoWorld/assets/figures/coworld-statistics.webp?v=ba77a8d
+- Project page: https://sjtuplayer.github.io/projects/CoWorld/
+
 #### Swerve, Don't Wait: In-Flight Action Response for Interactive World Models — Moxu Duan (2026-11-30)
 - Type: Research demo · Timing: Real-time streaming · Access: Research only
 - Input: Keyboard & controller actions → Output: Interactive frame stream
@@ -5630,6 +5658,32 @@ Physical-AI simulators that predict how the world responds to an agent: Cosmos, 
 
 Research on keeping a generated world coherent: spatial memory, long context, promptable events, state.
 
+#### JanusWorld: Your World Generator is Also a World Memorizer — Zhengxuan Wei (2026-12-08)
+- Type: Research demo · Timing: Pre-generated · Access: Research only
+- Input: Image, Camera path / pose → Output: Interactive frame stream
+- Idea: Lets the generator decide what to remember about a place instead of keeping frames by a fixed rule, so a world looks the same when you walk back.
+- What it is: A video world model that remembers places by itself: the same transformer that generates each chunk also writes compact memory tokens about it, and reads them when the camera returns. On out-and-back camera paths the authors compare it with HY-WorldPlay and LingBot-World v2, and report +7.56 points on MBench and 16.7% lower LPIPS on MIND than the strongest baselines. By Nanjing University with ShanghaiTech, Tsinghua and USTC.
+- How it works: Learnable tokens gather information from the current chunk in the final denoising call and become a memory block that later chunks attend to at every step; two-pass training encodes history chunks in parallel, then uses the accumulated memory for joint prediction and reconstruction.
+- Specs: MBench +7.56 over strongest baseline · MIND LPIPS −16.7% (developer-reported) · no extra memory encoder
+- Capability: Persistence, Perceptual realism
+- Paper: https://arxiv.org/abs/2612.13205 (arXiv 2026)
+- Video: https://nagara214.github.io/JanusWorld/assets/videos/JanusWorld-demo-56s-worldplay.mp4
+- Images: https://nagara214.github.io/JanusWorld/assets/images/memory-overview.png
+- Project page: https://nagara214.github.io/JanusWorld/
+
+#### Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models — Byungjun Kim, NVIDIA (2026-12-08)
+- Type: Research demo · Timing: Pre-generated · Access: Research only
+- Input: Body, face & gaze tracking, Multi-view capture / scan → Output: Interactive frame stream
+- Idea: Lets a generated world be shared: what one person changes is stored outside the video model and shows up for everyone who looks later.
+- What it is: Two people act in the same generated room, each seeing their own first-person view. A video model generates what their hands do to objects, and a digital twin of the room stores where those objects end up, so a cup moved by one person is still there when the other looks later. Demonstrated in rooms reconstructed from real captures; by Seoul National University and NVIDIA.
+- How it works: Renders of the twin and both participants' body motion condition joint generation of two egocentric views; a geometry interpreter predicts object IDs, NOCS maps and depth to match generated pixels to known object geometry, recovers object poses across views and writes them back into the twin.
+- Specs: 2 participants · synchronised egocentric views · object state persisted in a digital twin
+- Capability: Persistence, Co-creation & agency, Behavioral plausibility
+- Paper: https://arxiv.org/abs/2612.13701 (arXiv 2026)
+- Video: https://twin-in-the-loop.github.io/media/compare_ours.mp4
+- Images: https://twin-in-the-loop.github.io/media/og.jpg https://twin-in-the-loop.github.io/media/method.png
+- Project page: https://twin-in-the-loop.github.io/
+
 #### Nostos: Towards Place Permanence in Interactive World Generation — Guoxi Huang (2026-12-03)
 - Type: Research demo · Timing: Real-time streaming · Access: Research only
 - Input: Text prompt, Image, Camera path / pose → Output: Interactive frame stream
@@ -6047,10 +6101,11 @@ Text or image to a navigable 3D world: Marble, Atlas, HunyuanWorld, WonderWorld,
 - Type: Model · Timing: Pre-generated · Access: Product / app, Public API
 - Input: Image, Camera path / pose, Video → Output: Flat video, Gaussian splats / radiance field, Image / panorama
 - Idea: One model now spans imagined and real places: the more photos of a site you give it, the less it invents, which makes 'grounded versus imagined' a dial a study can set.
-- What it is: World Labs' 'omni' world model, pretrained from scratch on text, images, video and 3D: from one to a few reference images and a hand-designed camera path it generates up to one minute of 1440p video, reconstructs real places from one to over a hundred photos, and outputs point clouds or Gaussian splats. Released to everyone on 12 November 2026 with the tools Viewfinder, Chisel, Splats to Mesh and Relight and a developer API; World Labs says it powers Marble.
+- What it is: World Labs' 'omni' world model, pretrained from scratch on text, images, video and 3D: from one to a few reference images and a hand-designed camera path it generates up to one minute of 1440p video, reconstructs real places from one to over a hundred photos, and outputs point clouds or Gaussian splats. Released to everyone on 12 November 2026 with the tools Viewfinder, Chisel, Splats to Mesh and Relight and a developer API; World Labs says it powers Marble. A technical report followed on 8 December 2026, and World Labs (now part of AMD) says it plans to release the code and weights in early 2027.
 - How it works: A multimodal autoregressive diffusion transformer encodes every input image at a 3D position in a shared spatial context and generates new frames and depth maps conditioned on it with pixel-exact camera geometry; depth is fused into point clouds and completed into 3D Gaussian splats.
 - Specs: up to 60 s video at 1440p · 1–6 reference images for generation · reconstruction from 1 to 100+ images · point cloud / 3DGS output
 - Capability: Persistence, Experimental control, Perceptual realism
+- Paper: https://arxiv.org/abs/2612.12474 (Technical report (arXiv))
 - Video: https://www.youtube.com/watch?v=hzvXRHBInx0
 - Images: https://www.worldlabs.ai/images/atlas-og.jpg
 - Project page: https://www.worldlabs.ai/blog/atlas
@@ -12982,7 +13037,7 @@ The data these models learn from and the tests they are compared on.
 
 ## Labs & creators
 
-- **NVIDIA** (45) — GPU and AI computing company. Maker of GPUs and of ACE, a stack of speech, language and facial-animation models for game characters; its research groups also built the Voyager and NitroGen game agents. https://research.nvidia.com
+- **NVIDIA** (46) — GPU and AI computing company. Maker of GPUs and of ACE, a stack of speech, language and facial-animation models for game characters; its research groups also built the Voyager and NitroGen game agents. https://research.nvidia.com
 - **Google DeepMind** (44) — AI research lab of Google. Google's AI lab (Gemini, Genie, Veo). Its SIMA project trains agents that follow language instructions in commercial 3D games and, with SIMA 2, in worlds generated by Genie 3; it also maintains the Concordia library for generative social simulation. https://deepmind.google
 - **Meta** (43) — Meta AI / FAIR / Reality Labs. Meta's AI research (FAIR) and Reality Labs groups; in 3D assets they released Meta 3D Gen, SAM 3D Objects and Body, ShapeR and the Meta Motivo humanoid model. https://ai.meta.com
 - **ByteDance Seed** (41) — ByteDance's foundation-model research team. Research team building ByteDance's foundation models (Doubao, Seedance, UI-TARS); in 2025 it released the game agents Game-TARS and Lumine. https://seed.bytedance.com
@@ -13008,13 +13063,13 @@ The data these models learn from and the tests they are compared on.
 - **Jeremy Bailenson** (7) — Founding director of the Virtual Human Interaction Lab (VHIL), Stanford University. Communication scholar who studies how avatars, virtual bodies and immersive media change attitudes and behavior, from the Proteus effect to large VR field studies. https://vhil.stanford.edu/
 - **MiniMax** (7) — Foundation-model company (Hailuo). Chinese AI company behind the Hailuo video models, the MiniMax language models and speech models; it released the H3 video model with open weights in July 2026. https://www.minimax.io
 - **Roblox** (7) — Online game platform. Platform where users build and play experiences; its Foundation AI team develops the Cube 3D foundation model, open-sourced in part, and in-experience 3D and 4D generation. https://corp.roblox.com
+- **Shengshu Technology (Vidu)** (7) — Video-generation company spun out of Tsinghua University. Founded by Tsinghua researchers; launched Vidu in April 2024 and later the Q-series and real-time S-series models. https://www.vidu.com
 - **Decart** (6) — AI lab building real-time generative video and world models. Start-up behind Oasis (a real-time generated Minecraft-like world) and the MirageLSD live video-to-video model, offered through an API. https://decart.ai
 - **Deemos (Hyper3D Rodin)** (6) — 3D generation company behind Hyper3D Rodin. ShanghaiTech-rooted company that builds the Rodin 3D generators (Gen-1 based on the CLAY research model, Gen-1.5, Gen-2, Gen-2.5) and the ChatAvatar face generator, sold through hyper3d.ai and an API. https://hyper3d.ai
 - **ElevenLabs** (6) — AI audio company. ElevenLabs builds text-to-speech, voice cloning, conversational agents, sound effects and music models used widely in media production. https://elevenlabs.io
 - **Meituan** (6) — Technology company (MeiGen / LongCat teams). Meituan's MeiGen team released MultiTalk and InfiniteTalk, open models for audio-driven talking video and dubbing. https://www.meituan.com
 - **Meshy** (6) — AI 3D generation company. Startup behind Meshy, a web, app and API product for text-to-3D, image-to-3D, AI texturing, auto-rigging and animation; it shipped model generations from Meshy-1 (2023) to Meshy 7.1 (September 2026). https://www.meshy.ai/
 - **Shanghai AI Laboratory** (6) — Public AI research institute in Shanghai. Large state-backed research institute (also known as PJLab) working on foundation models, embodied AI and 3D vision; home of the π³ reconstruction model. https://www.shlab.org.cn/
-- **Shengshu Technology (Vidu)** (6) — Video-generation company spun out of Tsinghua University. Founded by Tsinghua researchers; launched Vidu in April 2024 and later the Q-series and real-time S-series models. https://www.vidu.com
 - **StepFun** (6) — Chinese foundation-model company. StepFun develops the Step series of language, multimodal and audio models and open-sources several of them. https://www.stepfun.com
 - **USC Institute for Creative Technologies** (6) — University-affiliated research center of the University of Southern California. Research institute founded in 1999 with US Army funding to combine AI, graphics and storytelling for training and health; home of the Virtual Human Toolkit, SimSensei and Bravemind. https://ict.usc.edu/
 - **Epic Games** (5) — Game developer and engine maker (Fortnite, Unreal Engine). Developer of Fortnite and Unreal Engine; launched a voice-chat AI Darth Vader in Fortnite in 2025 and opened the technology to creators as the Persona device, later called Conversations. https://www.unrealengine.com
@@ -13186,6 +13241,7 @@ The data these models learn from and the tests they are compared on.
 - **Bowen Zhang** (1) — PhD researcher, University of Science and Technology of China. First author of Gaussian Variation Field Diffusion (ICCV 2025), a video-to-4D diffusion model developed with Microsoft Research Asia.
 - **Boyuan Chen** (1) — Researcher at MIT, first author of Diffusion Forcing. PhD researcher at MIT working on video world models and robot learning. https://boyuan.space
 - **Brian Nlong Zhao** (1) — PhD researcher, University of Illinois Urbana-Champaign. Researcher with James M. Rehg at UIUC and co-first author of Kirin (ECCV 2026), with Stanford's Jiajun Wu and Cambridge's Shangzhe Wu. https://briannlongzhao.github.io/
+- **Byungjun Kim** (1) — PhD researcher, Seoul National University. First author of Twin-in-the-Loop, built at Hanbyul Joo's lab at Seoul National University with NVIDIA researchers. https://twin-in-the-loop.github.io/
 - **CAMEL-AI** (1) — Open-source multi-agent research community. Open-source community behind the CAMEL multi-agent framework and OASIS, a social-media simulator for up to one million LLM agents. https://www.camel-ai.org/
 - **Chan In Sio** (1) — Researcher at The Hong Kong Polytechnic University. First author, with Lik-Hang Lee, of an ISMAR 2026 study comparing messaging, web-memorial and VR-ritual farewells for a digital pet.
 - **Chang Hoon Lee** (1) — Researcher and producer at the New Content Academy, Korea Creative Content Agency (KOCCA). Led a three-person team that built an installation joining a film, a navigable 3D space and an LLM chatbot, and wrote it up with presence theorist Kwan Min Lee (NTU Singapore).
@@ -13512,6 +13568,7 @@ The data these models learn from and the tests they are compared on.
 - **Talespin** (1) — Immersive soft-skills training company, now part of Cornerstone. Built VR soft-skills simulations with virtual humans and the no-code authoring tool CoPilot Designer; talespin.com now redirects to Cornerstone's immersive-learning platform. https://www.cornerstoneondemand.com/platform/immersive-learning/
 - **Tareq Alsaleh** (1) — Researcher, Laboratory of Innovations in Transportation (LiTrans), Toronto Metropolitan University. Transportation researcher in Bilal Farooq's LiTrans lab, which uses VR and XR for behavioural travel experiments.
 - **Tencent Music Lyra Lab** (1) — AI lab of Tencent Music Entertainment. Lyra Lab is the audio and multimedia AI lab of Tencent Music Entertainment; it released the open MuseV video model and the MuseTalk real-time lip-sync model in 2024.
+- **Teng Hu** (1) — PhD researcher, Shanghai Jiao Tong University. First author of CoWorld, a dataset and model for multi-agent video world modelling across real first-person recordings and multiplayer games. https://sjtuplayer.github.io/projects/CoWorld/
 - **The Khronos Group** (1) — Graphics and spatial-computing standards consortium. Open industry consortium behind glTF, OpenXR, Vulkan and WebGL. https://www.khronos.org
 - **Thomas Müller** (1) — Researcher, NVIDIA. NVIDIA researcher, first author of Instant Neural Graphics Primitives (instant-ngp).
 - **Tianqi Liu** (1) — PhD researcher, Huazhong University of Science and Technology and NTU S-Lab. First author of Free4D (ICCV 2025) and Light-X, on 4D scene generation and rendering with video models.
@@ -13605,6 +13662,7 @@ The data these models learn from and the tests they are compared on.
 - **Zhan Xu** (1) — Researcher (UMass Amherst, later Adobe). First author of RigNet (SIGGRAPH 2020), done at UMass Amherst with Evangelos Kalogerakis. https://zhan-xu.github.io/
 - **Zhen Xu** (1) — Researcher, Zhejiang University. ZJU3DV researcher behind EasyVolcap and first author of Representing Long Volumetric Video with Temporal Gaussian Hierarchy (SIGGRAPH Asia 2024).
 - **Zhengqi Li** (1) — Research scientist, Google DeepMind. Google researcher working on dynamic scene reconstruction, first author of MegaSaM (CVPR 2025).
+- **Zhengxuan Wei** (1) — Researcher, Nanjing University. Co-first author of JanusWorld, a video world model that writes its own memory. https://nagara214.github.io/JanusWorld/
 - **Zhexiao Xiong** (1) — Researcher at Washington University in St. Louis; first author of ActWorld. First author of ActWorld (NeurIPS 2026), an interactive world model with object interaction, written during an internship with ByteDance's Intelligent Creation team. https://interactwm.github.io/ActWorld/
 - **Zhibing Li** (1) — PhD researcher, The Chinese University of Hong Kong. Researcher in Dahua Lin's group at CUHK and co-first author of SS4D (SIGGRAPH Asia 2025), with Shanghai AI Laboratory. https://lizb6626.github.io/
 - **Zhifei Chen** (1) — Researcher at HKUST (Guangzhou); first author of ReWorld. First author of ReWorld (2026), a real-time interactive world model with long-horizon memory developed at HKUST (Guangzhou) with Alibaba's ATH group. https://zhifeichen097.github.io/ReWorld/

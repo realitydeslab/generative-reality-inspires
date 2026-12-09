@@ -77,6 +77,7 @@ bowen-zhang | Bowen Zhang | 1 works
 boyuan-chen | Boyuan Chen | 1 works
 brian-nlong-zhao | Brian Nlong Zhao | 1 works
 bytedance-seed | ByteDance Seed | 41 works
+byungjun-kim | Byungjun Kim | 1 works
 camel-ai | CAMEL-AI | 1 works
 chan-in-sio | Chan In Sio | 1 works
 chang-hoon-lee | Chang Hoon Lee | 1 works
@@ -372,7 +373,7 @@ noiz-ai | Noiz AI | 1 works
 nonny-de-la-pena | Nonny de la Peña | 1 works
 nozomu-iwai | Nozomu Iwai | 1 works
 nuance-labs | Nuance Labs | 1 works
-nvidia | NVIDIA | 45 works
+nvidia | NVIDIA | 46 works
 odyssey | Odyssey | 8 works
 openai | OpenAI | 11 works
 openbmb | OpenBMB | 1 works
@@ -451,7 +452,7 @@ shanghai-ai-lab | Shanghai AI Laboratory | 6 works
 shaoting-peng | Shaoting Peng | 1 works
 shenghai-yuan | Shenghai Yuan | 1 works
 shengjun-zhang | Shengjun Zhang | 1 works
-shengshu | Shengshu Technology (Vidu) | 6 works
+shengshu | Shengshu Technology (Vidu) | 7 works
 shenhan-qian | Shenhan Qian | 1 works
 shenyuan-gao | Shenyuan Gao | 2 works
 sherry-yang | Sherry Yang | 1 works
@@ -508,6 +509,7 @@ tavus | Tavus | 8 works
 tencent | Tencent | 4 works
 tencent-arc | Tencent ARC Lab | 10 works
 tencent-hunyuan | Tencent Hunyuan | 25 works
+teng-hu | Teng Hu | 1 works
 tesla | Tesla | 2 works
 thomas-muller | Thomas Müller | 1 works
 tianqi-liu | Tianqi Liu | 1 works
@@ -620,6 +622,7 @@ zhaoxi-chen | Zhaoxi Chen | 2 works
 zhen-xu | Zhen Xu | 1 works
 zheng-hui-huang | Zheng-Hui Huang | 2 works
 zhengqi-li | Zhengqi Li | 1 works
+zhengxuan-wei | Zhengxuan Wei | 1 works
 zhexiao-xiong | Zhexiao Xiong | 1 works
 zhibing-li | Zhibing Li | 1 works
 zhifei-chen | Zhifei Chen | 1 works

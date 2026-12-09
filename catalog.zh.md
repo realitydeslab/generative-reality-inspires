@@ -2,7 +2,7 @@
 
 生成式沉浸技术目录：可以用来生成并进入情境的模型、产品、API、研究演示、研究与设备。领域包括：视频生成、交互式虚拟人、语音与空间音频、交互式世界模型、三维场景与世界生成、三维资产与动作、捕捉/重建与 4D、智能体与模拟社会、生成式扩展现实体验、沉浸式行为研究与训练，以及平台/API/交付。每个条目都列出核心想法、实现方式、输入、输出、时序（预先生成、回合制、实时、全双工、脚本驱动）与获取方式（开源权重、API、产品、候补、仅研究），并附视频、论文和官方页面链接。由 Reality Design Lab 整理，是一项面向行为科学的生成式沉浸研究议程背后持续更新的综述。技术能力以开发者公布为准。
 
-https://generative.reality.design · 2026-12-06 · 648 个机构与创作者 · 1008 个条目
+https://generative.reality.design · 2026-12-09 · 651 个机构与创作者 · 1012 个条目
 
 ## AI 助手应如何使用这个文件
 
@@ -1027,6 +1027,21 @@ Wan、HunyuanVideo、LTX、CogVideoX、Mochi、Open-Sora 等可以本地运行�
 ### 实时与长视频
 
 因果、自回归与蒸馏模型：实时流式生成视频，或持续生成数分钟。
+
+#### Vidu S3 — 生数科技（Vidu） (2026-12-07)
+- 类型: 模型 · 时序: 实时流式 · 获取方式: 开源权重 / 代码, 公开 API, 产品 / 应用
+- 输入: 语音与音频, 视频, 文字提示 → 输出: 交互式帧流, 虚拟人（脸 / 身体）, 360° / 立体视频
+- 核心想法: 一套开放权重的系统：与你对话的角色能边说边照你的要求行动；游戏逻辑以代码保存，视频模型只负责把它画出来。
+- 内容: 生数科技第三代实时 Vidu S 系列，2026 年 12 月 7 日公开权重与代码。S3-Avatar 让一张肖像变成可以对话的角色，观众可在直播中让它走动、拿起道具或换装；S3-Editing 根据文字和参考图实时改变摄像头画面或视频；S3-Game 由编程智能体编写游戏逻辑，再由流式视频模型渲染游戏画面。三者都能输出同步的左右眼视图。生数称可实时输出 1080p；随附的实时配置需要 8 张 GPU。
+- 实现方式: 混合专家视频主干（Avatar Pro 总参数 1328 亿、激活 236 亿；Editing Pro 1250 亿 / 158 亿；另有 192 亿和 128 亿参数的稠密 Mini 版本）后接各任务专用的精修模型；导演服务处理观众语音与分阶段提示，推理引擎以 H.264 推流。
+- 参数: 1080p real-time (developer-reported) · Avatar Pro 132.8B MoE (23.6B active) · Editing Pro 125.0B MoE (15.8B active) · Mini 19.2B / 12.8B · stereo output · Vidu S3 Community License
+- 能力维度: 时间响应性, 反应性, 创作可及性
+- 论文: https://arxiv.org/abs/2612.05429 (Technical report (arXiv))
+- 视频: https://www.youtube.com/watch?v=sVLOHUBJg8E
+- 图片: https://raw.githubusercontent.com/shengshu-ai/Vidu-S3/main/assets/vidu-s3-overview.png
+- 项目主页: https://www.vidu.com/vidu-stream/avatar
+- API 文档: https://platform.vidu.com/vidu-stream/doc/s3-avatar/realtime/quick-start
+- 代码: https://github.com/shengshu-ai/Vidu-S3
 
 #### Pika Enact — Pika (2026-11-18)
 - 类型: 研究演示 · 时序: 实时流式 · 获取方式: 仅限研究
@@ -4836,6 +4851,19 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 
 由神经网络逐帧渲染的游戏：GameNGen、DIAMOND、Oasis、Muse / WHAM、WHAMM……
 
+#### CoWorld：把世界模型扩展到多样而真实的多智能体环境（CoWorld: Expanding World Modeling to Diverse and Realistic Multi-Agent Environments） — Teng Hu (2026-12-07)
+- 类型: 研究演示 · 时序: 预先生成 · 获取方式: 仅限研究
+- 输入: 键盘与手柄动作, 镜头路径 / 位姿, 文字提示 → 输出: 交互式帧流
+- 核心想法: 把世界模型从单个玩家的视角推进到多人在同一场景中行动，既用游戏数据，也用真实的双人录像。
+- 内容: 面向多人同时参与的世界模型的数据集与模型。CoWorld Data 包含 415 个视角小时的标注视频：两人佩戴相机的日常互动、带埋点的 GTA V 对局，以及 Minecraft、Counter-Strike 和 It Takes Two 的玩家视角。CoWorld Model 把各参与者的视角并排生成，使它们彼此一致；作者报告它可零样本推广到未见过的多人游戏。
+- 实现方式: 统一的标注规范把参与者动作、共享场景事件和各视角相机运动放在同一时间线上；模型把同步视角并排拼接，并将不同来源的操控序列化为一条带时间的文本提示，交给预训练视频生成器。
+- 参数: 415 view-hours · 80 h two-wearer real first-person · 80 h GTA V · 255 h Minecraft, Counter-Strike, It Takes Two
+- 能力维度: 情境可达性, 行为似真性, 情境多样性
+- 论文: https://arxiv.org/abs/2612.11927 (arXiv 2026)
+- 视频: https://sjtuplayer.github.io/projects/CoWorld/assets/hero/G007.mp4
+- 图片: https://sjtuplayer.github.io/projects/CoWorld/assets/figures/coworld-statistics.webp?v=ba77a8d
+- 项目主页: https://sjtuplayer.github.io/projects/CoWorld/
+
 #### Swerve：交互式世界模型的生成中动作响应（Swerve, Don't Wait: In-Flight Action Response for Interactive World Models） — Moxu Duan (2026-11-30)
 - 类型: 研究演示 · 时序: 实时流式 · 获取方式: 仅限研究
 - 输入: 键盘与手柄动作 → 输出: 交互式帧流
@@ -5630,6 +5658,32 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 
 让生成的世界保持连贯的研究：空间记忆、长上下文、可提示事件与状态。
 
+#### JanusWorld：世界生成器也是世界记忆器（JanusWorld: Your World Generator is Also a World Memorizer） — Zhengxuan Wei (2026-12-08)
+- 类型: 研究演示 · 时序: 预先生成 · 获取方式: 仅限研究
+- 输入: 图像, 镜头路径 / 位姿 → 输出: 交互式帧流
+- 核心想法: 让生成器自己决定记住一个地点的哪些内容，而不是按固定规则保留画面，这样走回原处时世界还是原来的样子。
+- 内容: 一个自己记住地点的视频世界模型：生成每一段画面的同一个 Transformer 也会为这段画面写下紧凑的记忆 token，镜头回来时再读取它们。作者在往返镜头路径上与 HY-WorldPlay、LingBot-World v2 对比，报告在 MBench 上比最强基线高 7.56 分，在 MIND 上 LPIPS 降低 16.7%。由南京大学与上海科技大学、清华大学和中国科学技术大学合作完成。
+- 实现方式: 在最后一次去噪调用中，可学习 token 汇集当前片段的信息，形成记忆块，后续片段在每一步去噪时都会读取；两遍训练先并行编码历史片段，再用累积的记忆做联合预测与重建。
+- 参数: MBench +7.56 over strongest baseline · MIND LPIPS −16.7% (developer-reported) · no extra memory encoder
+- 能力维度: 持久性, 感知真实感
+- 论文: https://arxiv.org/abs/2612.13205 (arXiv 2026)
+- 视频: https://nagara214.github.io/JanusWorld/assets/videos/JanusWorld-demo-56s-worldplay.mp4
+- 图片: https://nagara214.github.io/JanusWorld/assets/images/memory-overview.png
+- 项目主页: https://nagara214.github.io/JanusWorld/
+
+#### Twin-in-the-Loop：以数字孪生作为多智能体视频世界模型的持久共享状态（Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models） — Byungjun Kim, 英伟达 (2026-12-08)
+- 类型: 研究演示 · 时序: 预先生成 · 获取方式: 仅限研究
+- 输入: 身体、面部与视线追踪, 多视角拍摄 / 扫描 → 输出: 交互式帧流
+- 核心想法: 让生成的世界可以共享：一个人做出的改变保存在视频模型之外，之后谁看过来都能看到。
+- 内容: 两个人在同一个生成的房间里行动，各自看到自己的第一人称画面。视频模型生成他们用手操作物体的过程，房间的数字孪生记录物体最后的位置，因此一个人挪动的杯子，另一个人稍后看过去时它仍在那里。演示在由真实扫描重建的房间中进行；由首尔大学与英伟达完成。
+- 实现方式: 以数字孪生的渲染和两位参与者的身体动作为条件，联合生成两路第一人称画面；几何解析器预测物体编号、NOCS 图和深度，把生成像素对应到已知物体几何，跨视角恢复物体位姿并写回孪生。
+- 参数: 2 participants · synchronised egocentric views · object state persisted in a digital twin
+- 能力维度: 持久性, 共创与能动性, 行为似真性
+- 论文: https://arxiv.org/abs/2612.13701 (arXiv 2026)
+- 视频: https://twin-in-the-loop.github.io/media/compare_ours.mp4
+- 图片: https://twin-in-the-loop.github.io/media/og.jpg https://twin-in-the-loop.github.io/media/method.png
+- 项目主页: https://twin-in-the-loop.github.io/
+
 #### Nostos：交互式世界生成中的地点恒存（Nostos: Towards Place Permanence in Interactive World Generation） — Guoxi Huang (2026-12-03)
 - 类型: 研究演示 · 时序: 实时流式 · 获取方式: 仅限研究
 - 输入: 文字提示, 图像, 镜头路径 / 位姿 → 输出: 交互式帧流
@@ -6047,10 +6101,11 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - 类型: 模型 · 时序: 预先生成 · 获取方式: 产品 / 应用, 公开 API
 - 输入: 图像, 镜头路径 / 位姿, 视频 → 输出: 平面视频, 高斯泼溅 / 辐射场, 图像 / 全景图
 - 核心想法: 同一个模型既能想象也能重建：给它的现场照片越多，它编造的就越少，“真实与想象”的比例变成研究可以设定的一个旋钮。
-- 内容: World Labs 的“全模态”世界模型，从零开始在文本、图像、视频和三维数据上预训练：给定一到几张参考图和手工设计的镜头路径，可生成最长一分钟的 1440p 视频；能用一张到一百多张照片重建真实地点，并输出点云或高斯泼溅。2026 年 11 月 12 日向所有人开放，附带 Viewfinder、Chisel、Splats to Mesh 和 Relight 等工具及开发者 API；World Labs 表示它驱动着 Marble。
+- 内容: World Labs 的“全模态”世界模型，从零开始在文本、图像、视频和三维数据上预训练：给定一到几张参考图和手工设计的镜头路径，可生成最长一分钟的 1440p 视频；能用一张到一百多张照片重建真实地点，并输出点云或高斯泼溅。2026 年 11 月 12 日向所有人开放，附带 Viewfinder、Chisel、Splats to Mesh 和 Relight 等工具及开发者 API；World Labs 表示它驱动着 Marble。2026 年 12 月 8 日发布技术报告；World Labs（现属 AMD）表示计划于 2027 年初公开代码和权重。
 - 实现方式: 多模态自回归扩散 Transformer 把每张输入图像放在共享空间上下文中的三维位置上，再以像素级精确的相机几何为条件生成新画面与深度图；深度被融合成点云，并补全为三维高斯泼溅。
 - 参数: up to 60 s video at 1440p · 1–6 reference images for generation · reconstruction from 1 to 100+ images · point cloud / 3DGS output
 - 能力维度: 持久性, 实验控制, 感知真实感
+- 论文: https://arxiv.org/abs/2612.12474 (Technical report (arXiv))
 - 视频: https://www.youtube.com/watch?v=hzvXRHBInx0
 - 图片: https://www.worldlabs.ai/images/atlas-og.jpg
 - 项目主页: https://www.worldlabs.ai/blog/atlas
@@ -12982,7 +13037,7 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 
 ## 机构与创作者
 
-- **NVIDIA** (45) — GPU 与人工智能计算公司. GPU 厂商，并推出 ACE：一套面向游戏角色的语音、语言与面部动画模型；其研究团队还开发了 Voyager 与 NitroGen 等游戏智能体。 https://research.nvidia.com
+- **NVIDIA** (46) — GPU 与人工智能计算公司. GPU 厂商，并推出 ACE：一套面向游戏角色的语音、语言与面部动画模型；其研究团队还开发了 Voyager 与 NitroGen 等游戏智能体。 https://research.nvidia.com
 - **Google DeepMind** (44) — 谷歌旗下的人工智能研究实验室. 谷歌的人工智能实验室（Gemini、Genie、Veo）。其 SIMA 项目训练能在商业三维游戏中听从语言指令的智能体，SIMA 2 还进入了 Genie 3 生成的世界；它也维护用于生成式社会模拟的 Concordia 库。 https://deepmind.google
 - **Meta** (43) — Meta AI 研究院 / FAIR / Reality Labs 现实实验室. Meta 的 AI 研究（FAIR）与 Reality Labs 团队；在三维资产方面发布了 Meta 3D Gen、SAM 3D Objects 与 Body、ShapeR 以及 Meta Motivo 人形模型。 https://ai.meta.com
 - **ByteDance Seed** (41) — 字节跳动的基础模型研究团队. 构建字节跳动基础模型（豆包、Seedance、UI-TARS）的研究团队；2025 年发布游戏智能体 Game-TARS 与 Lumine。 https://seed.bytedance.com
@@ -13008,13 +13063,13 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **Jeremy Bailenson** (7) — 斯坦福大学虚拟人交互实验室（VHIL）创始主任. 传播学学者，研究化身、虚拟身体与沉浸式媒体如何改变态度与行为，从“普罗透斯效应”到大规模 VR 实地研究。 https://vhil.stanford.edu/
 - **MiniMax** (7) — 大模型公司（海螺 AI）. 海螺视频模型、MiniMax 语言模型与语音模型的开发者；2026 年 7 月以开源权重发布 H3 视频模型。 https://www.minimax.io
 - **Roblox** (7) — 在线游戏平台. 用户在此搭建并游玩各类体验的平台；其基础 AI 团队开发了部分开源的 Cube 三维基础模型，以及在游戏内使用的三维与 4D 生成功能。 https://corp.roblox.com
+- **Shengshu Technology (Vidu)** (7) — 源自清华大学的视频生成公司. 由清华大学研究者创立；2024 年 4 月发布 Vidu，此后推出 Q 系列与实时 S 系列模型。 https://www.vidu.com
 - **Decart** (6) — 构建实时生成视频与世界模型的 AI 实验室. 初创公司，推出实时生成的类 Minecraft 世界 Oasis 与实时视频到视频模型 MirageLSD，并通过 API 提供。 https://decart.ai
 - **Deemos (Hyper3D Rodin)** (6) — Hyper3D Rodin 背后的三维生成公司. 源自上海科技大学的公司，开发 Rodin 系列三维生成模型（Gen-1 基于 CLAY 研究模型，之后有 Gen-1.5、Gen-2、Gen-2.5）和 ChatAvatar 人脸生成，通过 hyper3d.ai 和 API 提供服务。 https://hyper3d.ai
 - **ElevenLabs** (6) — AI 音频公司. ElevenLabs 开发语音合成、声音克隆、对话智能体、音效与音乐模型，在媒体制作中被广泛使用。 https://elevenlabs.io
 - **Meituan** (6) — 科技公司（MeiGen / LongCat 团队）. 美团的 MeiGen 团队发布了 MultiTalk 和 InfiniteTalk，这是用于音频驱动说话视频与配音的开源模型。 https://www.meituan.com
 - **Meshy** (6) — AI 三维生成公司. Meshy 的开发公司，提供文生三维、图生三维、AI 贴图、自动绑定与动画的网页、应用和 API；模型从 Meshy-1（2023 年）迭代到 Meshy 7.1（2026 年 9 月）。 https://www.meshy.ai/
 - **Shanghai AI Laboratory** (6) — 位于上海的公共人工智能研究机构. 大型公共科研机构（又称浦江实验室），研究基础模型、具身智能与三维视觉，π³ 重建模型出自这里。 https://www.shlab.org.cn/
-- **Shengshu Technology (Vidu)** (6) — 源自清华大学的视频生成公司. 由清华大学研究者创立；2024 年 4 月发布 Vidu，此后推出 Q 系列与实时 S 系列模型。 https://www.vidu.com
 - **StepFun** (6) — 中国基础模型公司. 阶跃星辰开发 Step 系列语言、多模态与音频模型，并开源了其中多款。 https://www.stepfun.com
 - **USC Institute for Creative Technologies** (6) — 南加州大学下属的大学附属研究中心. 1999 年在美国陆军资助下成立，把人工智能、图形与叙事结合用于训练和健康；虚拟人工具包、SimSensei 与 Bravemind 均出自这里。 https://ict.usc.edu/
 - **Epic Games** (5) — 游戏开发商与引擎厂商（Fortnite、Unreal Engine）. Fortnite 与 Unreal Engine 的开发商；2025 年在 Fortnite 中上线可语音对话的 AI 达斯·维达，随后以 Persona 装置（后更名 Conversations）向创作者开放这项技术。 https://www.unrealengine.com
@@ -13186,6 +13241,7 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **Bowen Zhang** (1) — 中国科学技术大学博士研究者. 与微软亚洲研究院合作的视频到 4D 扩散模型 Gaussian Variation Field Diffusion（ICCV 2025）的第一作者。
 - **Boyuan Chen** (1) — 麻省理工学院研究者，Diffusion Forcing 第一作者. 麻省理工学院的博士研究者，研究视频世界模型与机器人学习。 https://boyuan.space
 - **Brian Nlong Zhao** (1) — 伊利诺伊大学厄巴纳-香槟分校博士研究者. 伊利诺伊大学厄巴纳-香槟分校 James M. Rehg 课题组研究者，与斯坦福大学 Jiajun Wu、剑桥大学 Shangzhe Wu 合作完成的 Kirin（ECCV 2026）共同第一作者。 https://briannlongzhao.github.io/
+- **Byungjun Kim** (1) — 首尔大学博士研究者. Twin-in-the-Loop 的第一作者，该工作在首尔大学 Hanbyul Joo 实验室与英伟达研究者合作完成。 https://twin-in-the-loop.github.io/
 - **CAMEL-AI** (1) — 开源多智能体研究社区. CAMEL 多智能体框架与 OASIS 背后的开源社区；OASIS 是可容纳一百万个 LLM 智能体的社交媒体模拟器。 https://www.camel-ai.org/
 - **Chan In Sio** (1) — 香港理工大学研究者. 与 Lik-Hang Lee 合作，ISMAR 2026 一项比较消息、网页纪念与 VR 仪式三种数字宠物告别方式的研究的第一作者。
 - **Chang Hoon Lee** (1) — 韩国文化产业振兴院（KOCCA）新内容学院研究者、制作人. 带领三人团队制作了一件把电影、可漫游三维空间与大语言模型聊天机器人连在一起的装置，并与临场感理论学者 Kwan Min Lee（新加坡南洋理工大学）合作撰文分析。
@@ -13512,6 +13568,7 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **Talespin** (1) — 沉浸式软技能培训公司，现已并入 Cornerstone. 开发带虚拟人的 VR 软技能模拟和无代码创作工具 CoPilot Designer；talespin.com 现已跳转至 Cornerstone 的沉浸式学习平台。 https://www.cornerstoneondemand.com/platform/immersive-learning/
 - **Tareq Alsaleh** (1) — 多伦多都会大学交通创新实验室（LiTrans）研究者. Bilal Farooq 领导的 LiTrans 实验室的交通研究者，该实验室用 VR 与 XR 做出行行为实验。
 - **Tencent Music Lyra Lab** (1) — 腾讯音乐娱乐集团的 AI 实验室. 天琴实验室是腾讯音乐娱乐集团的音频与多媒体 AI 实验室，2024 年开源了视频模型 MuseV 和实时口型同步模型 MuseTalk。
+- **Teng Hu** (1) — 上海交通大学博士研究者. CoWorld 的第一作者，该工作为多智能体视频世界模型提供数据集与模型，涵盖真实第一人称录像与多人游戏。 https://sjtuplayer.github.io/projects/CoWorld/
 - **The Khronos Group** (1) — 图形与空间计算标准联盟. 制定 glTF、OpenXR、Vulkan 与 WebGL 的开放行业联盟。 https://www.khronos.org
 - **Thomas Müller** (1) — NVIDIA 研究者. NVIDIA 研究者，Instant Neural Graphics Primitives（instant-ngp）第一作者。
 - **Tianqi Liu** (1) — 华中科技大学与南洋理工大学 S-Lab 博士研究者. Free4D（ICCV 2025）与 Light-X 的第一作者，研究借助视频模型的 4D 场景生成与渲染。
@@ -13605,6 +13662,7 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **Zhan Xu** (1) — 研究者（马萨诸塞大学阿默斯特分校，后加入 Adobe）. RigNet（SIGGRAPH 2020）第一作者，该工作完成于马萨诸塞大学阿默斯特分校 Evangelos Kalogerakis 团队。 https://zhan-xu.github.io/
 - **Zhen Xu** (1) — 浙江大学研究者. 浙江大学三维视觉组研究者，EasyVolcap 的作者，《Representing Long Volumetric Video with Temporal Gaussian Hierarchy》（SIGGRAPH Asia 2024）第一作者。
 - **Zhengqi Li** (1) — Google DeepMind 研究科学家. 研究动态场景重建的 Google 研究者，MegaSaM（CVPR 2025）第一作者。
+- **Zhengxuan Wei** (1) — 南京大学研究者. JanusWorld 的共同第一作者，该视频世界模型自己写入记忆。 https://nagara214.github.io/JanusWorld/
 - **Zhexiao Xiong** (1) — 圣路易斯华盛顿大学研究者，ActWorld 第一作者. ActWorld（NeurIPS 2026）的第一作者。这是一个支持物体交互的交互式世界模型，完成于其在字节跳动智能创作团队实习期间。 https://interactwm.github.io/ActWorld/
 - **Zhibing Li** (1) — 香港中文大学博士研究者. 香港中文大学林达华课题组研究者，与上海人工智能实验室合作完成的 SS4D（SIGGRAPH Asia 2025）共同第一作者。 https://lizb6626.github.io/
 - **Zhifei Chen** (1) — 香港科技大学（广州）研究者，ReWorld 第一作者. ReWorld（2026）的第一作者。ReWorld 是香港科技大学（广州）与阿里巴巴 ATH 事业群合作开发的实时交互世界模型，具备长时记忆。 https://zhifeichen097.github.io/ReWorld/

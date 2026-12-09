@@ -1,5 +1,25 @@
 [
  {
+  "date": "2026-12-09",
+  "title_en": "Latest research, December 2026: an open real-time Vidu, and worlds shared by several people",
+  "title_zh": "最新研究（2026 年 12 月）：开放权重的实时 Vidu，以及多人共享的世界",
+  "summary_en": "Sweep of 6–9 December 2026: four new entries. Shengshu released Vidu S3 with open weights and code: a real-time avatar you can direct by speech, live video editing and code-driven games, all with stereo output. From research: Twin-in-the-Loop keeps a digital twin so changes one person makes persist for another; CoWorld trains world models on several players at once; and JanusWorld lets the generator write its own memory of places.",
+  "summary_zh": "覆盖 2026 年 12 月 6 日至 9 日：新增四个条目。生数科技开源 Vidu S3 的权重与代码：可用语音指挥的实时数字人、实时视频编辑和由代码驱动的游戏，均支持立体输出。研究方面：Twin-in-the-Loop 用数字孪生保存状态，让一个人做出的改变对另一个人持续可见；CoWorld 用多名玩家同时参与的数据训练世界模型；JanusWorld 让生成器自己写下关于地点的记忆。",
+  "changes": [
+   {
+    "en": "World Labs published the Atlas technical report on 8 December 2026 and, now part of AMD, says it plans to release Atlas's code and weights in early 2027.",
+    "zh": "World Labs 于 2026 年 12 月 8 日发布 Atlas 技术报告，并表示（现属 AMD）计划于 2027 年初公开 Atlas 的代码和权重。",
+    "url": "https://www.worldlabs.ai/blog/atlas-paper"
+   }
+  ],
+  "works": [
+   "shengshu--vidu-s3",
+   "byungjun-kim--twin-in-the-loop",
+   "teng-hu--coworld",
+   "zhengxuan-wei--janusworld"
+  ]
+ },
+ {
   "date": "2026-12-06",
   "title_en": "Latest research, December 2026: physical consequences, real cities and faster response in world models",
   "title_zh": "最新研究（2026 年 12 月）：世界模型中的物理后果、真实城市与更快响应",
