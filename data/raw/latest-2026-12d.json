@@ -1,0 +1,817 @@
+{
+ "batch": "latest-2026-12d",
+ "creators": [
+  {
+   "id": "canyu-zhao",
+   "name": "Canyu Zhao",
+   "kind": "person",
+   "role": "Researcher, Zhejiang University and Tencent ARC Lab",
+   "role_zh": "浙江大学与腾讯 ARC Lab 研究者",
+   "based": "Hangzhou, China",
+   "based_zh": "中国杭州",
+   "bio": "Co-first author of JiT-World, built at Zhejiang University with Tencent ARC Lab and Nanjing University.",
+   "bio_zh": "JiT-World 的共同第一作者，该工作由浙江大学与腾讯 ARC Lab、南京大学合作完成。",
+   "why": "Works on worlds that coding agents build on demand and video models render.",
+   "why_zh": "研究由编程智能体按需搭建、再由视频模型渲染的世界。",
+   "disciplines": [
+    "ml",
+    "graphics"
+   ],
+   "links": {
+    "site": "https://volcverse.github.io/JiT-World/"
+   },
+   "connected_to": [
+    "tencent-arc"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "khiem-vuong",
+   "name": "Khiem Vuong",
+   "kind": "person",
+   "role": "Researcher, Carnegie Mellon University",
+   "role_zh": "卡内基梅隆大学研究者",
+   "based": "Pittsburgh, USA",
+   "based_zh": "美国匹兹堡",
+   "bio": "First author of Surround, done during an internship at Meta with co-authors from Meta and Carnegie Mellon University.",
+   "bio_zh": "Surround 的第一作者，该工作在 Meta 实习期间完成，合作者来自 Meta 与卡内基梅隆大学。",
+   "why": "Works on turning a few photos of a real place into 360° video and explorable 3D.",
+   "why_zh": "研究如何把真实地点的几张照片变成 360° 视频和可探索的三维场景。",
+   "disciplines": [
+    "graphics",
+    "ml"
+   ],
+   "links": {
+    "site": "https://kvuong2711.github.io/"
+   },
+   "connected_to": [
+    "meta"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "guian-fang",
+   "name": "Guian Fang",
+   "kind": "person",
+   "role": "Researcher, National University of Singapore",
+   "role_zh": "新加坡国立大学研究者",
+   "based": "Singapore",
+   "based_zh": "新加坡",
+   "bio": "Co-first author of DONK, a multiplayer world model from the National University of Singapore and the Chinese University of Hong Kong.",
+   "bio_zh": "DONK 的共同第一作者；这个多人世界模型由新加坡国立大学与香港中文大学完成。",
+   "why": "Works on world models in which several players share one explicit, editable state.",
+   "why_zh": "研究多名玩家共享同一份可读取、可编辑的显式状态的世界模型。",
+   "disciplines": [
+    "ml",
+    "games"
+   ],
+   "links": {
+    "site": "https://enderfga.cn/"
+   },
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "aryan-vijay-bhosale",
+   "name": "Aryan Vijay Bhosale",
+   "kind": "person",
+   "role": "Researcher, University of Maryland, College Park",
+   "role_zh": "马里兰大学帕克分校研究者",
+   "based": "College Park, USA",
+   "based_zh": "美国马里兰州帕克分校",
+   "bio": "Co-first author of DuplexWorld-Omni, done during an internship at Centific with Dinesh Manocha's group at the University of Maryland.",
+   "bio_zh": "DuplexWorld-Omni 的共同第一作者，该工作在 Centific 实习期间与马里兰大学 Dinesh Manocha 团队合作完成。",
+   "why": "Builds live tests of voice assistants that must watch, listen, talk and act at once.",
+   "why_zh": "为必须同时看、听、说、做的语音助手搭建实时评测。",
+   "disciplines": [
+    "speech",
+    "ml"
+   ],
+   "links": {
+    "site": "https://aryanvib.github.io"
+   },
+   "connected_to": [],
+   "discovered_via": "seed"
+  }
+ ],
+ "works": [
+  {
+   "id": "fish-audio--realtime1-mini",
+   "creator_ids": [
+    "fish-audio"
+   ],
+   "title": "Realtime1-Mini",
+   "year": 2026,
+   "date": "2026-12-14",
+   "field": "audio",
+   "sub": "duplex-speech",
+   "also": [
+    "agents"
+   ],
+   "modalities": [
+    "dialogue",
+    "speech"
+   ],
+   "inputs": [
+    "speech"
+   ],
+   "timing": "full-duplex",
+   "access": [
+    "open",
+    "api",
+    "product"
+   ],
+   "lenses": [
+    "responsiveness",
+    "reactivity"
+   ],
+   "kind": "model",
+   "description": "The open-weight core of Fish Audio's full-duplex voice agent, released on 14 December 2026. Realtime1-Mini-Thinker listens to the caller's raw audio, reasons, and writes either a line to speak or a tool call, while a separate turn detector, Fish Audio ATD, decides every 320 ms whether the agent should answer, keep talking through an \"mm-hmm\" or stop for an interruption. The open release outputs text and needs a streaming text-to-speech model for the voice; Fish Audio's hosted agent speaks through its Live 3 model and, by the company's account, ranks fifth of 23 systems on the Artificial Analysis Speech-to-Speech index (84.9).",
+   "description_zh": "Fish Audio 全双工语音智能体的开放权重核心，2026 年 12 月 14 日发布。Realtime1-Mini-Thinker 直接听来电者的原始音频并进行推理，输出要说的话或一次工具调用；另一个轮次检测模型 Fish Audio ATD 每 320 毫秒判断一次：该回答、在对方“嗯嗯”时继续说，还是因被打断而停下。开源版本输出的是文本，需要搭配流式语音合成模型才能出声；Fish Audio 的托管服务用自家的 Live 3 模型发声，据该公司称在 Artificial Analysis 语音到语音指数上得 84.9 分，在 23 个系统中排第五。",
+   "idea_en": "Splits a phone-grade voice agent into two open models, one that understands and decides and one that times the turn, so a lab can host and pin the listening and reasoning side itself.",
+   "idea_zh": "把电话级语音智能体拆成两个开放模型：一个负责理解与决策，一个负责把握说话时机，实验室可以自己部署并固定“听和想”的这一半。",
+   "method": "A pretrained audio encoder converted to causal streaming (13 tokens per second) feeds a 35B hybrid linear-attention mixture-of-experts language model with 3B active parameters, trained with audio-text mid-training, supervised fine-tuning and three stages of reinforcement learning, the last on simulated noisy phone calls with interrupting callers; ATD (a 0.6B encoder with a 4B backbone) labels each 320 ms chunk with one of eight turn tokens.",
+   "method_zh": "把预训练音频编码器改造成因果流式编码器（每秒 13 个 token），接入一个 350 亿参数、每个 token 激活 30 亿参数的混合线性注意力混合专家语言模型；训练依次为音频-文本中期训练、监督微调和三个阶段的强化学习，最后一个阶段在带有打断的模拟嘈杂电话上进行。ATD（6 亿参数编码器加 40 亿参数主干）把每 320 毫秒的音频片段标成八种轮次标记之一。",
+   "specs": "35B total / 3B active · turn detection every 320 ms · time to first token 77–85 ms on 1× B200 (developer-reported) · turn detection tested in 10 languages · Fish Audio Community License v1.1",
+   "keywords": [
+    "full-duplex",
+    "voice agent",
+    "turn detection",
+    "speech-to-speech",
+    "audio reasoning",
+    "open weights",
+    "tool calling"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=ZeJdTK6iPks"
+   },
+   "images": [
+    "https://public-platform.r2.fish.audio/media/blog-images/e66c9cdcc4ec49c78a548dac3e31be69"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.21664",
+    "arxiv": "2612.21664",
+    "venue": "Technical report (arXiv)",
+    "title": "Fish Audio Realtime1-Mini Technical Report"
+   },
+   "source_url": "https://fish.audio/blog/fish-audio-realtime1-mini/",
+   "api_url": "https://docs.fish.audio/",
+   "code_url": "https://github.com/fishaudio/fish-realtime",
+   "collections": [
+    "trend-full-duplex",
+    "trend-open-weights"
+   ]
+  },
+  {
+   "id": "sensetime--sensenova-realita",
+   "creator_ids": [
+    "sensetime"
+   ],
+   "title": "SenseNova-Realita V1.0",
+   "year": 2026,
+   "date": "2026-12-10",
+   "field": "avatars",
+   "sub": "portrait",
+   "also": [
+    "video"
+   ],
+   "modalities": [
+    "avatar",
+    "speech",
+    "flat-video"
+   ],
+   "inputs": [
+    "image",
+    "text",
+    "speech"
+   ],
+   "timing": "real-time",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "responsiveness",
+    "persistence",
+    "control"
+   ],
+   "kind": "model",
+   "description": "SenseTime's streaming digital-human model: the inference code became public on 10 December 2026, with weights on Hugging Face. From one character image it generates video and speech together in 17-frame chunks, driven by text or by recorded audio, and the motion prompt can change every chunk (about 0.71 s at 24 fps) while the stream runs. SenseTime shows a dancer following 31 instructions in 22.2 seconds and a 24-hour run that keeps one character; in its benchmarks real-time speed takes four RTX 5090 cards at 544p and eight at 768p.",
+   "description_zh": "商汤科技的流式数字人模型：推理代码于 2026 年 12 月 10 日公开，权重发布在 Hugging Face。只需一张角色图，它就能以 17 帧为一段同时生成画面和语音，由文字或录音驱动；生成过程中每一段（24 帧/秒下约 0.71 秒）都可以更换动作提示。商汤展示了一名舞者在 22.2 秒内依次执行 31 条指令，以及连续 24 小时保持同一角色的生成；在其测试中，达到实时速度需要 4 张 RTX 5090（544p）或 8 张（768p）。",
+   "idea_en": "A character you can redirect mid-performance and keep on screen for a day: direction becomes a stream of short motion prompts rather than a new clip each time, though real-time speed still needs a multi-GPU server.",
+   "idea_zh": "一个可以在表演中途改口令、并能连续出镜一整天的角色：导演方式从“每次重新生成一段”变成“一连串简短的动作提示”，不过实时速度仍需要多卡服务器。",
+   "method": "Fine-tuned from MiniMax-H3: a reference image and a global prompt fix the character and scene, each audio-video chunk is generated from the stream so far and the current motion prompt, and four-step distillation keeps chunks fast enough to stream; three modes cover generated speech, driving audio and a reference voice.",
+   "method_zh": "在 MiniMax-H3 基础上微调：参考图和全局提示固定角色与场景，每一段音视频都依据此前已生成的内容和当前动作提示生成，四步蒸馏让每段的合成速度足以流式输出；三种模式分别对应生成语音、音频驱动和参考音色。",
+   "specs": "24 fps · 17-frame chunks (about 0.71 s) · 4 denoising steps · 27 fps at 544p on 4× RTX 5090, 25 fps at 768p on 8× (LightX2V FP8, offline benchmark) · code Apache-2.0, weights under the MiniMax H3 Community License",
+   "keywords": [
+    "digital human",
+    "streaming avatar",
+    "audio-video generation",
+    "motion prompts",
+    "long-form generation",
+    "open weights",
+    "商汤科技",
+    "数字人"
+   ],
+   "video": {
+    "url": "https://www.sensenova.ai/realita/media/prompt-switch-lehenga.mp4"
+   },
+   "images": [
+    "https://www.sensenova.ai/realita/media-small/p061.webp",
+    "https://www.sensenova.ai/realita/media-small/p055.webp"
+   ],
+   "source_url": "https://www.sensenova.ai/realita",
+   "code_url": "https://github.com/OpenSenseNova/SenseNova-Realita",
+   "collections": [
+    "trend-realtime",
+    "trend-open-weights",
+    "trend-china-open",
+    "trend-native-audio"
+   ]
+  },
+  {
+   "id": "pixverse--v7",
+   "creator_ids": [
+    "pixverse"
+   ],
+   "title": "PixVerse V7",
+   "year": 2026,
+   "date": "2026-12-15",
+   "field": "video",
+   "sub": "frontier",
+   "modalities": [
+    "flat-video",
+    "speech",
+    "audio"
+   ],
+   "inputs": [
+    "text",
+    "image",
+    "video"
+   ],
+   "timing": "offline",
+   "access": [
+    "product",
+    "api"
+   ],
+   "lenses": [
+    "authoring",
+    "perceptual-realism"
+   ],
+   "kind": "model",
+   "description": "PixVerse's flagship video model, launched on 15 December 2026 in its web and mobile apps and on its API platform. A beta mode generates up to 60 seconds of continuous video with sound in one pass, with up to 40 shots and output up to 2K, and timestamps written into the prompt (for example [0.5s]) place cuts, actions, dialogue and effects to a tenth of a second. One brief can carry up to 50 images, 5 video clips and 5 audio clips as references. PixVerse says the model ranked first in text-to-video on Artificial Analysis on launch day; the 60-second mode is still being tuned.",
+   "description_zh": "PixVerse 的旗舰视频模型，2026 年 12 月 15 日在其网页端、移动端应用和 API 平台上线。测试中的长视频模式可一次生成最长 60 秒、带声音的连续视频，最多 40 个镜头，最高输出 2K；在提示词里写入时间戳（如 [0.5s]），可以把剪辑点、动作、对白和音效精确安排到 0.1 秒。一次请求最多可带 50 张图片、5 段视频和 5 段音频作为参考。PixVerse 称该模型发布当天在 Artificial Analysis 文生视频榜上排名第一；60 秒模式仍在调优中。",
+   "idea_en": "A minute-long scene written as one timed script: what happens, and when, is set in the prompt to a tenth of a second instead of being stitched together from short clips.",
+   "idea_zh": "把一分钟的场景写成一份带时间点的脚本：发生什么、何时发生，都在提示词里精确到 0.1 秒，而不是靠拼接短片段完成。",
+   "method": "PixVerse describes a single backbone, OmniCore, that encodes text, images, video and audio into a shared representation for generation and editing, with in-house sparse attention and a mixture-of-experts design to cut computation; no paper has been published.",
+   "method_zh": "PixVerse 介绍其统一主干 OmniCore 把文本、图像、视频和音频编码到同一表示中，用于生成和编辑，并通过自研稀疏注意力和混合专家设计降低计算量；尚未发表论文。",
+   "specs": "3–60 s (60 s in beta) · 480p–2K · native audio · 0.1 s timestamp cues · up to 50 images, 5 videos and 5 audio clips as references · about 70 s for a 15 s clip at 480p image-to-video (developer-reported)",
+   "keywords": [
+    "text-to-video",
+    "long video",
+    "native audio",
+    "timestamp control",
+    "multi-reference",
+    "multi-shot",
+    "PixVerse OmniCore"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=VBmTo1SeVrM"
+   },
+   "images": [
+    "https://media.pixverse.ai/asset/blog/pixverse-v7-press-cover.png?x-oss-process=style/cover-webp-large"
+   ],
+   "source_url": "https://pixverse.ai/en/blog/pixverse-unveils-v7",
+   "api_url": "https://platform.pixverse.ai/",
+   "collections": [
+    "trend-native-audio",
+    "trend-omni"
+   ]
+  },
+  {
+   "id": "alibaba-ath--happywan",
+   "creator_ids": [
+    "alibaba-ath"
+   ],
+   "title": "HappyWan",
+   "year": 2026,
+   "date": "2026-12-07",
+   "field": "video",
+   "sub": "frontier",
+   "modalities": [
+    "flat-video",
+    "speech",
+    "audio"
+   ],
+   "inputs": [
+    "text",
+    "image",
+    "video"
+   ],
+   "timing": "offline",
+   "access": [
+    "api"
+   ],
+   "lenses": [
+    "authoring",
+    "perceptual-realism"
+   ],
+   "kind": "model",
+   "description": "The video model Alibaba's ATH group released after HappyHorse, on the Model Studio API since 7 December 2026. One model covers text-to-video, first- and last-frame control, reference-to-video, video editing and extension; it generates up to 45 seconds at 480p to 1080p and 24 fps with dialogue, music and sound effects, and accepts up to 70 reference files in one request (50 images, 10 videos and 10 audio clips). A faster variant, HappyWan Prime, has the same capabilities.",
+   "description_zh": "阿里巴巴 ATH 团队继 HappyHorse 之后发布的视频模型，2026 年 12 月 7 日上线百炼（Model Studio）API。一个模型涵盖文生视频、首帧与尾帧控制、参考生视频、视频编辑和续写；最长可生成 45 秒、480p 至 1080p、24 帧/秒的视频，并带有对白、配乐和音效，单次请求最多可传入 70 个参考文件（50 张图片、10 段视频、10 段音频）。更快的 HappyWan Prime 版本能力相同。",
+   "idea_en": "Forty-five seconds with sound from one request, steered by dozens of reference files: enough for a whole short scene with a recurring character, without stitching clips.",
+   "idea_zh": "一次请求生成 45 秒带声音的视频，并可用几十个参考文件来约束：足以一次做出一个角色贯穿始终的完整短场景，无需拼接片段。",
+   "method": "Alibaba has not published the architecture; the API exposes a single model with a task switch (auto, reference or edit) and typed reference media for images, video and audio.",
+   "method_zh": "阿里巴巴尚未公开模型架构；API 以单一模型提供服务，通过任务类型参数（自动、参考、编辑）切换，并分别标注图片、视频和音频参考素材的用途。",
+   "specs": "up to 45 s · 480p / 720p / 1080p · 24 fps · native audio · up to 70 references (50 images, 10 videos, 10 audio clips) · happywan and happywan-prime on Model Studio since 2026-12-07",
+   "keywords": [
+    "text-to-video",
+    "reference-to-video",
+    "video editing",
+    "video extension",
+    "native audio",
+    "long video",
+    "阿里巴巴",
+    "百炼"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=-WJvhER4bxs"
+   },
+   "source_url": "https://help.aliyun.com/en/model-studio/newly-released-models",
+   "api_url": "https://help.aliyun.com/en/model-studio/happywan-video-generation-api-reference",
+   "collections": [
+    "trend-native-audio",
+    "trend-omni"
+   ]
+  },
+  {
+   "id": "black-forest-labs--flux-3-1-video",
+   "creator_ids": [
+    "black-forest-labs"
+   ],
+   "title": "FLUX 3.1 Video",
+   "year": 2026,
+   "date": "2026-12-09",
+   "field": "video",
+   "sub": "control",
+   "modalities": [
+    "flat-video",
+    "audio",
+    "speech"
+   ],
+   "inputs": [
+    "image",
+    "video",
+    "text"
+   ],
+   "timing": "offline",
+   "access": [
+    "api"
+   ],
+   "lenses": [
+    "authoring",
+    "persistence"
+   ],
+   "kind": "model",
+   "description": "Black Forest Labs' reference-to-video model, released through the BFL API on 9 December 2026. One request can combine several images, video clips and an audio track, for example a clip for the choreography, images for the costume and setting and a soundtrack, and the model returns video with sound that keeps faces and products consistent from shot to shot; it also generates from text, animates a starting image and edits an existing clip from a prompt. BFL reports that it debuted first on both Design Arena reference-to-video leaderboards, and says very long videos and prompts with many references remain harder.",
+   "description_zh": "Black Forest Labs 的参考生视频模型，2026 年 12 月 9 日通过 BFL API 发布。一次请求可以组合多张图片、多段视频和一条音轨，例如用一段视频提供舞蹈动作、用图片提供服装和场景、再配上一段音乐；模型输出带声音的视频，并让人物面孔和产品在不同镜头之间保持一致。它也支持文生视频、图生视频和用提示词编辑已有视频。BFL 称该模型上线即登上 Design Arena 两个参考生视频榜单的第一名，同时承认很长的视频和带有大量参考素材的提示仍较难处理。",
+   "idea_en": "Builds a shot from material you already have: one clip gives the motion, photos give the person and the place, and the same face carries into the next shot.",
+   "idea_zh": "用手头已有的素材搭出一个镜头：一段视频给出动作，照片给出人物和地点，同一张脸还能延续到下一个镜头。",
+   "method": "Black Forest Labs has not published the architecture; the API offers text-to-video, image-to-video, video editing and multi-reference generation at fast and quality settings, with each reference's role stated in the prompt.",
+   "method_zh": "Black Forest Labs 尚未公开模型架构；API 提供文生视频、图生视频、视频编辑和多参考生成，分为快速和高质量两档，每个参考素材的作用在提示词中说明。",
+   "specs": "a 5 s 720p clip from two reference images in 28.1 s (BFL, quality setting) · fast and quality settings · BFL API only at launch",
+   "keywords": [
+    "reference-to-video",
+    "multi-reference",
+    "character consistency",
+    "video editing",
+    "native audio",
+    "virtual try-on"
+   ],
+   "video": {
+    "url": "https://cdn.sanity.io/files/2gpum2i6/production/a6a285a00599e6c57815c5094abe1fad36009a02.mp4"
+   },
+   "images": [
+    "https://cdn.sanity.io/images/2gpum2i6/production/e1fb7931efc1f69f0ba35a076a65dfbf2c37075f-2400x1260.webp?w=1200&h=630&q=85&fm=jpg"
+   ],
+   "source_url": "https://bfl.ai/blog/flux-3-1-video",
+   "api_url": "https://docs.bfl.ai/flux_3_1/flux31_video_overview",
+   "collections": [
+    "trend-native-audio",
+    "trend-omni"
+   ]
+  },
+  {
+   "id": "google-deepmind--lyria-4",
+   "creator_ids": [
+    "google-deepmind"
+   ],
+   "title": "Lyria 4",
+   "year": 2026,
+   "date": "2026-12-15",
+   "field": "audio",
+   "sub": "sound",
+   "modalities": [
+    "audio"
+   ],
+   "inputs": [
+    "text",
+    "speech"
+   ],
+   "timing": "offline",
+   "access": [
+    "api"
+   ],
+   "lenses": [
+    "authoring",
+    "co-creation"
+   ],
+   "kind": "model",
+   "description": "Google DeepMind's music model, generally available in the Gemini API since 15 December 2026 at $0.10 per request. It generates full songs of roughly 45 seconds to 5 minutes in 48 kHz stereo from a prompt, can build a track around an instrumental recording, a hummed melody or a single stem, and edits a song over several turns: extending it, repainting a time window, changing the lyrics, or adding, removing and swapping stems. Every output carries a SynthID watermark and C2PA metadata. On the same day Google shut down Lyria RealTime, its live-steerable music model, without a real-time replacement.",
+   "description_zh": "Google DeepMind 的音乐模型，2026 年 12 月 15 日起在 Gemini API 正式提供，每次请求 0.10 美元。它能根据提示生成约 45 秒到 5 分钟的完整歌曲（48 kHz 立体声），也能围绕一段器乐录音、一段哼唱旋律或单个分轨来编曲，并支持多轮修改：续写、重绘某个时间段、改歌词，或者添加、移除、替换分轨。所有输出都带有 SynthID 水印和 C2PA 元数据。同一天，Google 关停了可实时操控的音乐模型 Lyria RealTime，且没有提供实时替代方案。",
+   "idea_en": "Music for a generated scene becomes something you revise stem by stem rather than regenerate, with provenance attached by default; the price is that Google's live, steerable music stream is gone.",
+   "idea_zh": "为生成场景配的音乐可以逐个分轨地修改，而不必整首重来，并默认带有来源标记；代价是 Google 可实时操控的音乐流不复存在。",
+   "method": "Google has not published the architecture; DeepMind says the model plans a song before it plays, and the API carries state across edit turns through an interaction id or a thought signature.",
+   "method_zh": "Google 尚未公开模型架构；DeepMind 称该模型会先规划整首歌再生成，API 通过交互 ID 或思维签名在多轮编辑之间保留状态。",
+   "specs": "48 kHz stereo · about 45 s to 5 min · MP3 or WAV · $0.10 per request (paid tier) · SynthID and C2PA",
+   "keywords": [
+    "music generation",
+    "stem editing",
+    "audio reference",
+    "song editing",
+    "SynthID",
+    "C2PA",
+    "provenance"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=7xRooahzm-8"
+   },
+   "images": [
+    "https://lh3.googleusercontent.com/fzKg0MJMkfrxWC8xEttJXbLTegMfz4LwWqeTk8q72teWMcO5h5utoy4wJ4Qum7QT0cOJRcK2_KtmgCvgNQu3DmbEJpfgzcnW2AZBOXtmpKC42rwqwQ=w1440-rw-lo"
+   ],
+   "source_url": "https://deepmind.google/models/lyria/",
+   "api_url": "https://ai.google.dev/gemini-api/docs/music-generation",
+   "collections": [
+    "trend-provenance"
+   ]
+  },
+  {
+   "id": "canyu-zhao--jit-world",
+   "creator_ids": [
+    "canyu-zhao",
+    "tencent-arc"
+   ],
+   "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+   "year": 2026,
+   "date": "2026-12-14",
+   "field": "world-models",
+   "sub": "general",
+   "also": [
+    "agents",
+    "worlds-3d"
+   ],
+   "modalities": [
+    "frame-stream",
+    "behavior"
+   ],
+   "inputs": [
+    "action",
+    "camera",
+    "text"
+   ],
+   "timing": "real-time",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "persistence",
+    "behavioral-plausibility",
+    "reactivity"
+   ],
+   "kind": "research",
+   "description": "A world that is built just ahead of the person walking through it. Coding agents lay out each new region as labelled 3D boxes before the user arrives and write programs for non-player characters; a world engine runs those programs and stores every change, and a streaming video model renders the user's view from the boxes projected into 2D. What the user or a character changes stays changed, and characters keep acting while the camera looks away. By Zhejiang University, Tencent ARC Lab and Nanjing University, with code and a checkpoint released; the authors note that limited training shows in appearance and fine motion.",
+   "description_zh": "一个在人走到之前才搭建起来的世界。编程智能体在用户到达之前，用带标签的三维方框布置好每个新区域，并为非玩家角色编写行为程序；世界引擎执行这些程序并保存每一次改变，流式视频模型再根据投影到二维的方框渲染出用户看到的画面。用户或角色改动过的东西会保持改动后的样子，镜头移开时角色仍在继续行动。由浙江大学、腾讯 ARC Lab 和南京大学完成，代码和权重已公开；作者说明，受训练规模限制，画面外观和细微动作仍有瑕疵。",
+   "idea_en": "Keeps the world's state in boxes and code and leaves appearance to the video model, so the world can keep running out of view; the agents only have to say roughly where things are.",
+   "idea_zh": "把世界状态保存在方框和代码里，把外观交给视频模型，因此视线之外的世界也能继续运转；智能体只需要大致说明东西在哪里。",
+   "method": "A construction agent adds 16 m blocks of 3D boxes around and ahead of the user while NPC agents write behaviour programs; the engine projects visible boxes into 2D, and a streaming video model generates 17-frame blocks from the boxes, entity descriptions, the first frame, the previous block and two earlier blocks retrieved by camera pose, having learned the interface from about 100,000 in-the-wild clips with tracked 2D boxes and no 3D annotation.",
+   "method_zh": "建造智能体在用户周围和前进方向上不断添加 16 米见方的三维方框区块，NPC 智能体编写行为程序；引擎把可见的方框投影到二维，流式视频模型根据这些方框、实体描述、首帧、上一段画面以及按相机位姿检索出的两段更早画面，生成每段 17 帧的视频。模型用约 10 万段带有二维跟踪框的真实视频学会这种接口，不需要任何三维标注。",
+   "specs": "832×480 · one 17-frame block in 1.26 s with 4 denoising steps · about 100,000 training clips · released video checkpoint is a LoRA on MiniMax-H3",
+   "keywords": [
+    "agentic world model",
+    "coding agents",
+    "2D box conditioning",
+    "NPC",
+    "out-of-sight dynamics",
+    "persistent world state",
+    "streaming video"
+   ],
+   "video": {
+    "url": "https://volcverse.github.io/JiT-World/assets/demos/highlights-reel.mp4"
+   },
+   "images": [
+    "https://volcverse.github.io/JiT-World/assets/fig/fig1.webp",
+    "https://volcverse.github.io/JiT-World/assets/demos/highlights-reel.jpg"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.22951",
+    "arxiv": "2612.22951",
+    "venue": "arXiv 2026",
+    "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go"
+   },
+   "source_url": "https://volcverse.github.io/JiT-World/",
+   "code_url": "https://github.com/TencentARC/JiT-World",
+   "collections": [
+    "trend-world-simulators",
+    "trend-agents-in-worlds"
+   ]
+  },
+  {
+   "id": "khiem-vuong--surround",
+   "creator_ids": [
+    "khiem-vuong",
+    "meta"
+   ],
+   "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
+   "year": 2026,
+   "date": "2026-12-14",
+   "field": "video",
+   "sub": "immersive",
+   "also": [
+    "worlds-3d",
+    "spatial-4d"
+   ],
+   "modalities": [
+    "immersive-video",
+    "splats"
+   ],
+   "inputs": [
+    "image",
+    "camera",
+    "text"
+   ],
+   "timing": "offline",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "situational-reach",
+    "perceptual-realism"
+   ],
+   "kind": "research",
+   "description": "From one or a few ordinary photos of a real place, Surround generates a 360° video (2880×1440) that follows a chosen camera path, so the scene can be looked around in or reconstructed into Gaussian splats and explored freely. A distilled autoregressive version streams 1920×960 360° video at 6.8 frames per second on one B200 GPU and runs about four times longer than the training clips. By Meta and Carnegie Mellon University, with code and a model released.",
+   "description_zh": "只需真实地点的一张或几张普通照片，Surround 就能生成沿指定镜头路径移动的 360° 视频（2880×1440），可以环顾四周，也可以重建成高斯泼溅后自由探索。经过蒸馏的自回归版本在单张 B200 GPU 上以每秒 6.8 帧流式生成 1920×960 的 360° 视频，时长约为训练片段的四倍。由 Meta 与卡内基梅隆大学完成，代码和模型已公开。",
+   "idea_en": "A few photos become a look-around recording of a real room: generating the whole sphere at once keeps the reconstructed points in view, which holds the geometry steadier than narrow perspective video does.",
+   "idea_zh": "几张照片变成一段可以环顾的真实房间影像：一次生成整个球面，重建出的点始终留在画面内，几何结构比窄视角视频更稳定。",
+   "method": "A feed-forward 3D model estimates camera poses and a point cloud from the input views; the point cloud is rendered as panoramas along the camera path to condition a fine-tuned video diffusion model, which also takes the input images as context for appearance, and the result is distilled into a few-step autoregressive generator.",
+   "method_zh": "前馈三维模型先从输入视图估计相机位姿和点云；再沿镜头路径把点云渲染成全景图，作为条件输入微调后的视频扩散模型，同时把输入图像作为外观参考；最后蒸馏成少步数的自回归生成器。",
+   "specs": "2880×1440 360° video · streaming variant 1920×960 at 6.8 fps on 1× B200 · about 4× the 81-frame training length",
+   "keywords": [
+    "360° video",
+    "novel view synthesis",
+    "sparse views",
+    "camera control",
+    "panoramic video",
+    "Gaussian splatting",
+    "point-cloud conditioning"
+   ],
+   "video": {
+    "url": "https://facebookresearch.github.io/surround/assets/video/teaser.mp4"
+   },
+   "images": [
+    "https://facebookresearch.github.io/surround/assets/img/overview.jpg",
+    "https://facebookresearch.github.io/surround/assets/video/teaser.jpg"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.22924",
+    "arxiv": "2612.22924",
+    "venue": "arXiv 2026",
+    "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning"
+   },
+   "source_url": "https://facebookresearch.github.io/surround/",
+   "code_url": "https://github.com/facebookresearch/surround",
+   "collections": [
+    "trend-grounded",
+    "trend-open-weights"
+   ]
+  },
+  {
+   "id": "guian-fang--donk",
+   "creator_ids": [
+    "guian-fang"
+   ],
+   "title": "DONK: Multiplayer World Models with Generative World State",
+   "year": 2026,
+   "date": "2026-12-10",
+   "field": "world-models",
+   "sub": "game",
+   "modalities": [
+    "frame-stream"
+   ],
+   "inputs": [
+    "action"
+   ],
+   "timing": "real-time",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "persistence",
+    "control",
+    "reactivity"
+   ],
+   "kind": "research",
+   "description": "A world model for four players at once. It generates each player's view of a Rocket League match together with an explicit row of entity states for the ball and the cars, so all four views stay tied to one world state that can be read out or edited during a rollout: push the ball in the state and every view follows. The authors report that a one-step version runs in real time and holds up over one-minute rollouts, and that the same design transfers to Counter-Strike 2. By the National University of Singapore and the Chinese University of Hong Kong, with code, weights and an online demo.",
+   "description_zh": "一个同时服务四名玩家的世界模型。它在生成每名玩家的《火箭联盟》比赛画面时，同时生成一行显式的实体状态（球和各辆车），因此四个视角都对应同一份世界状态，而且这份状态在生成过程中可以读取和修改：在状态里推一下球，所有视角都会随之变化。作者报告单步版本可实时运行，并能支撑一分钟的连续生成，同样的设计也可迁移到《反恐精英 2》。由新加坡国立大学与香港中文大学完成，代码、权重和在线演示均已公开。",
+   "idea_en": "Generates the state of the game alongside the pixels, so a researcher can log where everything is, intervene on it, and have every player's view respect the change.",
+   "idea_zh": "在生成画面的同时生成游戏状态，研究者可以记录每样东西的位置、对它进行干预，并让每名玩家的画面都随之一致变化。",
+   "method": "Shared-state diffusion denoises the four views and a row of entity tokens at the same noise level in one network; shared-state distillation combines flow-map learning with on-policy distribution matching to produce video and state in a single step.",
+   "method_zh": "共享状态扩散在同一个网络中、以相同噪声水平同时去噪四路视角和一行实体 token；共享状态蒸馏把流映射学习与在策略分布匹配结合起来，一步生成视频和状态。",
+   "specs": "4 players · 1-step generation (real time, authors' report) · 60 s rollouts · Rocket League and Counter-Strike 2 · code Apache-2.0, weights CC BY-NC-SA 4.0",
+   "keywords": [
+    "multiplayer world model",
+    "explicit world state",
+    "state editing",
+    "one-step distillation",
+    "cross-view consistency",
+    "Rocket League",
+    "Counter-Strike 2"
+   ],
+   "video": {
+    "url": "https://enderfga.cn/DONK/media/long/l000_cl_hd.mp4"
+   },
+   "images": [
+    "https://enderfga.cn/DONK/brand/og.jpg",
+    "https://raw.githubusercontent.com/Enderfga/DONK/main/assets/teaser.gif"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.17162",
+    "arxiv": "2612.17162",
+    "venue": "Technical report (arXiv)",
+    "title": "DONK: Multiplayer World Models with Generative World State"
+   },
+   "source_url": "https://enderfga.cn/DONK/",
+   "code_url": "https://github.com/Enderfga/DONK",
+   "collections": [
+    "trend-world-simulators",
+    "trend-open-weights"
+   ]
+  },
+  {
+   "id": "aryan-vijay-bhosale--duplexworld-omni",
+   "creator_ids": [
+    "aryan-vijay-bhosale"
+   ],
+   "title": "DuplexWorld-Omni: Live Benchmarking of Full-Duplex Audio-Visual Agents on Everyday Tasks",
+   "year": 2026,
+   "date": "2026-12-09",
+   "field": "infra",
+   "sub": "benchmarks",
+   "also": [
+    "audio",
+    "agents"
+   ],
+   "modalities": [
+    "speech",
+    "behavior"
+   ],
+   "inputs": [
+    "speech",
+    "video"
+   ],
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "responsiveness",
+    "reactivity",
+    "control"
+   ],
+   "kind": "dataset",
+   "description": "A benchmark that puts voice assistants on live, full-duplex calls in which they must watch a video stream, listen, talk and use tools at the same time. It has 360 three-stage tasks in five simulated settings (desktop computer use, a smart home, Minecraft, guiding a pedestrian down a city street, and assisting a driver), each with audio and visual cues the agent has to tell apart from distractors. Across nine systems and 1,133 hours of live calls, the best audio-visual speech system finished all three stages in 31.7% of tasks and acted on 32.6% of the visual cues it should have. By the University of Maryland and Centific; code and data are public.",
+   "description_zh": "一个把语音助手放进实时全双工通话的基准：助手必须同时看视频流、听、说并调用工具。它包含 360 个三阶段任务，分布在五个模拟环境中（操作桌面电脑、智能家居、Minecraft、为行人在城市街道上引路、车内助手），每个任务都设有音频和视觉线索，助手需要把它们与干扰信息区分开。在九个系统、总计 1,133 小时的实时通话中，表现最好的视听语音系统只在 31.7% 的任务中完成全部三个阶段，对应当响应的视觉线索只响应了 32.6%。由马里兰大学与 Centific 完成，代码和数据已公开。",
+   "idea_en": "Tests whether an assistant can hold a conversation while the scene around it changes, and finds that current systems miss most of what they should see.",
+   "idea_zh": "检验助手能否在周围场景不断变化时把对话维持下去，结果发现现有系统漏掉了大部分本该看到的东西。",
+   "method": "Extends the τ²-bench framework with streaming video and interactive simulated environments; a simulated user calls each system over a live full-duplex connection, and tasks are scored on tool use across three stages and on the response to three audio-visual cues.",
+   "method_zh": "在 τ²-bench 框架上加入流式视频和可交互的模拟环境；由模拟用户通过实时全双工连接呼叫各个系统，按三个阶段的工具使用情况和对三个视听线索的响应来评分。",
+   "specs": "360 tasks · 5 simulated worlds · 9 systems · 1,133 hours of live evaluation · best full-task completion 31.7%",
+   "keywords": [
+    "full-duplex",
+    "audio-visual agents",
+    "live benchmark",
+    "tool use",
+    "voice assistant",
+    "simulated environments",
+    "τ²-bench"
+   ],
+   "video": {
+    "url": "https://duplexworld.github.io/omni/project_page/xp/sample/pedestrian/main.mp4"
+   },
+   "images": [
+    "https://duplexworld.github.io/omni/project_page/xp/poster.webp"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.14354",
+    "arxiv": "2612.14354",
+    "venue": "arXiv 2026",
+    "title": "DuplexWorld-Omni: Live benchmarking of full-duplex audio-visual agents on everyday tasks"
+   },
+   "source_url": "https://duplexworld.github.io/omni/",
+   "code_url": "https://github.com/duplexworld/duplexworld-benchmark",
+   "collections": [
+    "trend-full-duplex"
+   ]
+  }
+ ],
+ "leads": [
+  {
+   "name": "Alibaba next-generation video model (announced for November 2026)",
+   "why": "Added in latest-2026-12d as alibaba-ath--happywan: HappyWan and HappyWan Prime reached the Model Studio API on 2026-12-07.",
+   "link": "https://help.aliyun.com/en/model-studio/newly-released-models",
+   "found_via": "alibaba-tongyi",
+   "status": "duplicate"
+  },
+  {
+   "name": "Google intelligent eyewear with Gemini (launching 2026-12-10, US and South Korea)",
+   "why": "Rechecked 2026-12-15: on sale since 2026-12-10 through Warby Parker (from $395) and Gentle Monster (from $449) as camera-and-audio glasses with no display, so outside the gallery's device scope.",
+   "link": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/",
+   "found_via": "google-deepmind",
+   "status": "off_topic"
+  },
+  {
+   "name": "Android XR glasses from Warby Parker and Gentle Monster (Samsung / Google, ship 2026-12-10)",
+   "why": "Rechecked 2026-12-15: launched 2026-12-10 without a display; a display model has not shipped.",
+   "link": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/",
+   "found_via": "google",
+   "status": "off_topic"
+  },
+  {
+   "name": "NeurIPS 2026 awards",
+   "why": "Checked 2026-12-15: the awards were published on 2026-12-08 (representation similarity, Nemotron-Cascade, description length, learnability of real-valued functions, biodiversity surveys; Evaluations and Datasets: resume-screening evaluations, HABIT, MoveBench). None concerns generated worlds, video, avatars or XR.",
+   "link": "https://blog.neurips.cc/2026/12/08/neurips-2026-best-paper-awards/",
+   "found_via": "seed",
+   "status": "off_topic"
+  },
+  {
+   "name": "ReGen: Agentic Video World Modeling with Synergized Reasoning and Generation (Peking University and Tencent Hunyuan, NeurIPS 2026, arXiv 2612.21024)",
+   "why": "A streaming vision-language planner writes an action-state specification for each segment, a causal diffusion generator renders it, and the planner checks the result and continues, ends or regenerates; trained on over 2M action-grounded segments. Project page has a teaser video; add under world-models when code or a demo is released.",
+   "link": "https://chenguolin.github.io/projects/regen",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction (arXiv 2612.15307, 2026-12-09)",
+   "why": "Builds an executable, versioned scene from a photo, video or text, lets users edit it during real-time physics, and renders it with a few-step causal streaming model the authors report at over 30 fps. No project page, code or official video found on 2026-12-15.",
+   "link": "https://arxiv.org/abs/2612.15307",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "HiDream Video: HiDream-O1-Video and HiDream-A1 with API World Bench (HiDream.ai, arXiv 2612.22396, 2026-12-14)",
+   "why": "Technical report on two models: O1-Video (5–20 s at 1080p with audio; the report cites first place on VBench) and A1, in which a coding agent builds an editable Godot world whose semantic rollouts guide video diffusion. The API-World repository (benchmark of 38 task families, 1,064 episodes) had 28 stars on 2026-12-15; no official launch video checked.",
+   "link": "https://github.com/HiDream-ai/API-World",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Concordia Island: A Sandbox World for Evaluating Psychology with Generative Agents (Google DeepMind, arXiv 2612.16981, 2026-12-10)",
+   "why": "Hundreds of agents live in a simulated town and are assessed with validated psychometric instruments before and after life events such as job loss; reports partial similarity to human emotional structure and unrealistic attractor states in long runs. Paper and code only, no video; candidate for agents/generative-agents next to google-deepmind--concordia.",
+   "link": "https://arxiv.org/abs/2612.16981",
+   "found_via": "google-deepmind",
+   "status": "open"
+  },
+  {
+   "name": "TeachSim: Simulating Teachable Moments for Teacher Education with Decision-Centered Video Generation (Ouyang and Huang, arXiv 2612.17713, 2026-12-10)",
+   "why": "Generates fictional classroom films for special-education teacher training, staging timed actions around a teaching decision before rendering; raised an interaction-evidence score from 41.7 to 85.0 over plain prompting on ten classroom tasks. No project page or video yet; candidate for behavioral/training.",
+   "link": "https://arxiv.org/abs/2612.17713",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "4DCodeArena (arXiv 2612.22564) and EvolveWM (arXiv 2612.20739): code-built world state for video models",
+   "why": "4DCodeArena benchmarks coding agents on 158 tasks that reconstruct a scene in Blender and evolve it toward a goal; EvolveWM keeps world state in an executable program so it advances while unobserved, then conditions a frozen video generator. Posted 2026-12-14 and 2026-12-13; check for code and videos.",
+   "link": "https://sanity2023.github.io/EvolveWM_Webpage/",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "AutoHuman: Automatic MetaHuman Creation from a Smartphone Video (Han and Xu, arXiv 2612.21482, 2026-12-14)",
+   "why": "Automatic pipeline from one in-the-wild smartphone video to a personalised MetaHuman with geometry and material maps, removing the lighting constraints of manual capture; technical report with code release announced. Candidate for avatars/avatar-3d once the project page video is checked.",
+   "link": "https://yxuhan.github.io/AutoHuman/index.html",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "ACE Music V1 Flash (open weights, 2026-12-11)",
+   "why": "Local edition of a hosted song model: reported to produce songs of up to 10 minutes at 48 kHz on an 8 GB GPU, with native ComfyUI support; weights under a community licence. Found through a third-party roundup; the model card and an official video were not checked.",
+   "link": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "The Endless Museum (VR museum built from Wikipedia, announced 2026-12-15)",
+   "why": "Road to VR reports a VR experience that turns Wikipedia into explorable museum rooms, due in 2027; whether the rooms are generated at runtime was not checked.",
+   "link": "https://roadtovr.com/the-endless-museum-brings-wikipedia-to-life-in-vr-next-year/",
+   "found_via": "seed",
+   "status": "open"
+  }
+ ]
+}

@@ -3304,12 +3304,44 @@
   "batch": "interactive-2026-10"
  },
  {
+  "name": "Google intelligent eyewear with Gemini (launching 2026-12-10, US and South Korea)",
+  "why": "Rechecked 2026-12-15: on sale since 2026-12-10 through Warby Parker (from $395) and Gentle Monster (from $449) as camera-and-audio glasses with no display, so outside the gallery's device scope.",
+  "link": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/",
+  "found_via": "google-deepmind",
+  "status": "off_topic",
+  "batch": "latest-2026-12d"
+ },
+ {
   "name": "Wayfarer: expanding explorable 3D worlds via consistency-driven image generation (arXiv 2612.04915)",
   "why": "Training-free 3DGS world expansion from an image or text with a VLM agent checking consistency (posted 2026-12-03); no project page or video found on 2026-12-06.",
   "link": "https://arxiv.org/abs/2612.04915",
   "found_via": "seed",
   "status": "no_media",
   "batch": "latest-2026-12b"
+ },
+ {
+  "name": "NeurIPS 2026 awards",
+  "why": "Checked 2026-12-15: the awards were published on 2026-12-08 (representation similarity, Nemotron-Cascade, description length, learnability of real-valued functions, biodiversity surveys; Evaluations and Datasets: resume-screening evaluations, HABIT, MoveBench). None concerns generated worlds, video, avatars or XR.",
+  "link": "https://blog.neurips.cc/2026/12/08/neurips-2026-best-paper-awards/",
+  "found_via": "seed",
+  "status": "off_topic",
+  "batch": "latest-2026-12d"
+ },
+ {
+  "name": "Alibaba next-generation video model (announced for November 2026)",
+  "why": "Added in latest-2026-12d as alibaba-ath--happywan: HappyWan and HappyWan Prime reached the Model Studio API on 2026-12-07.",
+  "link": "https://help.aliyun.com/en/model-studio/newly-released-models",
+  "found_via": "alibaba-tongyi",
+  "status": "duplicate",
+  "batch": "latest-2026-12d"
+ },
+ {
+  "name": "Android XR glasses from Warby Parker and Gentle Monster (Samsung / Google, ship 2026-12-10)",
+  "why": "Rechecked 2026-12-15: launched 2026-12-10 without a display; a display model has not shipped.",
+  "link": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/",
+  "found_via": "google",
+  "status": "off_topic",
+  "batch": "latest-2026-12d"
  },
  {
   "name": "Niantic Spatial Gaussian splat relighting (beta, 2026-09-19)",

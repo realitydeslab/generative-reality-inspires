@@ -21516,5 +21516,225 @@
   "ok": true,
   "type": "image",
   "content_type": "image/jpeg"
+ },
+ "video:youtube:ZeJdTK6iPks": {
+  "url": "https://www.youtube.com/watch?v=ZeJdTK6iPks",
+  "ok": true,
+  "platform": "youtube",
+  "id": "ZeJdTK6iPks",
+  "title": "Introducing Fish Audio Realtime-1 Mini",
+  "author": "Fish Audio",
+  "thumbnail": "https://i.ytimg.com/vi/ZeJdTK6iPks/hqdefault.jpg"
+ },
+ "img:https://public-platform.r2.fish.audio/media/blog-images/e66c9cdcc4ec49c78a548dac3e31be69": {
+  "url": "https://public-platform.r2.fish.audio/media/blog-images/e66c9cdcc4ec49c78a548dac3e31be69",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2612.21664": {
+  "arxiv": "2612.21664",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Fish Audio Realtime1-Mini Technical Report",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.21664"
+ },
+ "video:mp4:https://www.sensenova.ai/realita/media/prompt-switch-lehenga.mp4": {
+  "url": "https://www.sensenova.ai/realita/media/prompt-switch-lehenga.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://www.sensenova.ai/realita/media/prompt-switch-lehenga.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://www.sensenova.ai/realita/media-small/p061.webp": {
+  "url": "https://www.sensenova.ai/realita/media-small/p061.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "img:https://www.sensenova.ai/realita/media-small/p055.webp": {
+  "url": "https://www.sensenova.ai/realita/media-small/p055.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "video:youtube:VBmTo1SeVrM": {
+  "url": "https://www.youtube.com/watch?v=VBmTo1SeVrM",
+  "ok": true,
+  "platform": "youtube",
+  "id": "VBmTo1SeVrM",
+  "title": "PixVerse V7 is now live",
+  "author": "PixVerse",
+  "thumbnail": "https://i.ytimg.com/vi/VBmTo1SeVrM/hqdefault.jpg"
+ },
+ "img:https://media.pixverse.ai/asset/blog/pixverse-v7-press-cover.png?x-oss-process=style/cover-webp-large": {
+  "url": "https://media.pixverse.ai/asset/blog/pixverse-v7-press-cover.png?x-oss-process=style/cover-webp-large",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "video:youtube:-WJvhER4bxs": {
+  "url": "https://www.youtube.com/watch?v=-WJvhER4bxs",
+  "ok": true,
+  "platform": "youtube",
+  "id": "-WJvhER4bxs",
+  "title": "We’re launching HappyWan, the next-generation video model from ATH at Alibaba.",
+  "author": "Alibaba Cloud",
+  "thumbnail": "https://i.ytimg.com/vi/-WJvhER4bxs/hqdefault.jpg"
+ },
+ "video:mp4:https://cdn.sanity.io/files/2gpum2i6/production/a6a285a00599e6c57815c5094abe1fad36009a02.mp4": {
+  "url": "https://cdn.sanity.io/files/2gpum2i6/production/a6a285a00599e6c57815c5094abe1fad36009a02.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://cdn.sanity.io/files/2gpum2i6/production/a6a285a00599e6c57815c5094abe1fad36009a02.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://cdn.sanity.io/images/2gpum2i6/production/e1fb7931efc1f69f0ba35a076a65dfbf2c37075f-2400x1260.webp?w=1200&h=630&q=85&fm=jpg": {
+  "url": "https://cdn.sanity.io/images/2gpum2i6/production/e1fb7931efc1f69f0ba35a076a65dfbf2c37075f-2400x1260.webp?w=1200&h=630&q=85&fm=jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:7xRooahzm-8": {
+  "url": "https://www.youtube.com/watch?v=7xRooahzm-8",
+  "ok": true,
+  "platform": "youtube",
+  "id": "7xRooahzm-8",
+  "title": "Making a track with Mathame and Lyria 4",
+  "author": "Google DeepMind",
+  "thumbnail": "https://i.ytimg.com/vi/7xRooahzm-8/hqdefault.jpg"
+ },
+ "img:https://lh3.googleusercontent.com/fzKg0MJMkfrxWC8xEttJXbLTegMfz4LwWqeTk8q72teWMcO5h5utoy4wJ4Qum7QT0cOJRcK2_KtmgCvgNQu3DmbEJpfgzcnW2AZBOXtmpKC42rwqwQ=w1440-rw-lo": {
+  "url": "https://lh3.googleusercontent.com/fzKg0MJMkfrxWC8xEttJXbLTegMfz4LwWqeTk8q72teWMcO5h5utoy4wJ4Qum7QT0cOJRcK2_KtmgCvgNQu3DmbEJpfgzcnW2AZBOXtmpKC42rwqwQ=w1440-rw-lo",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "video:mp4:https://volcverse.github.io/JiT-World/assets/demos/highlights-reel.mp4": {
+  "url": "https://volcverse.github.io/JiT-World/assets/demos/highlights-reel.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://volcverse.github.io/JiT-World/assets/demos/highlights-reel.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://volcverse.github.io/JiT-World/assets/fig/fig1.webp": {
+  "url": "https://volcverse.github.io/JiT-World/assets/fig/fig1.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "img:https://volcverse.github.io/JiT-World/assets/demos/highlights-reel.jpg": {
+  "url": "https://volcverse.github.io/JiT-World/assets/demos/highlights-reel.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2612.22951": {
+  "arxiv": "2612.22951",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.22951"
+ },
+ "video:mp4:https://facebookresearch.github.io/surround/assets/video/teaser.mp4": {
+  "url": "https://facebookresearch.github.io/surround/assets/video/teaser.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://facebookresearch.github.io/surround/assets/video/teaser.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://facebookresearch.github.io/surround/assets/img/overview.jpg": {
+  "url": "https://facebookresearch.github.io/surround/assets/img/overview.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://facebookresearch.github.io/surround/assets/video/teaser.jpg": {
+  "url": "https://facebookresearch.github.io/surround/assets/video/teaser.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2612.22924": {
+  "arxiv": "2612.22924",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.22924"
+ },
+ "video:mp4:https://enderfga.cn/DONK/media/long/l000_cl_hd.mp4": {
+  "url": "https://enderfga.cn/DONK/media/long/l000_cl_hd.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://enderfga.cn/DONK/media/long/l000_cl_hd.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://enderfga.cn/DONK/brand/og.jpg": {
+  "url": "https://enderfga.cn/DONK/brand/og.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://raw.githubusercontent.com/Enderfga/DONK/main/assets/teaser.gif": {
+  "url": "https://raw.githubusercontent.com/Enderfga/DONK/main/assets/teaser.gif",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/gif"
+ },
+ "arxiv:2612.17162": {
+  "arxiv": "2612.17162",
+  "ok": true,
+  "type": "arxiv",
+  "title": "DONK: Multiplayer World Models with Generative World State",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.17162"
+ },
+ "video:mp4:https://duplexworld.github.io/omni/project_page/xp/sample/pedestrian/main.mp4": {
+  "url": "https://duplexworld.github.io/omni/project_page/xp/sample/pedestrian/main.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://duplexworld.github.io/omni/project_page/xp/sample/pedestrian/main.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://duplexworld.github.io/omni/project_page/xp/poster.webp": {
+  "url": "https://duplexworld.github.io/omni/project_page/xp/poster.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "arxiv:2612.14354": {
+  "arxiv": "2612.14354",
+  "ok": true,
+  "type": "arxiv",
+  "title": "DuplexWorld-Omni: Live benchmarking of full-duplex audio-visual agents on everyday tasks",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.14354"
+ },
+ "ytmax:ZeJdTK6iPks": {
+  "url": "https://i.ytimg.com/vi/ZeJdTK6iPks/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:VBmTo1SeVrM": {
+  "url": "https://i.ytimg.com/vi/VBmTo1SeVrM/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:-WJvhER4bxs": {
+  "url": "https://i.ytimg.com/vi/-WJvhER4bxs/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:7xRooahzm-8": {
+  "url": "https://i.ytimg.com/vi/7xRooahzm-8/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
  }
 }

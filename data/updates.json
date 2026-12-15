@@ -1,5 +1,36 @@
 [
  {
+  "date": "2026-12-15",
+  "title_en": "Latest research, December 2026: minute-long video, an open full-duplex voice agent, and worlds that agents build as you walk",
+  "title_zh": "最新研究（2026 年 12 月）：一分钟长视频、开放权重的全双工语音智能体，以及边走边由智能体搭建的世界",
+  "summary_en": "Sweep of 9–15 December 2026: ten new entries. PixVerse V7 and Alibaba's HappyWan (7 December, queued from the last sweep) generate 45 to 60 seconds of video with sound in one pass, and FLUX 3.1 Video builds shots from mixed image, video and audio references. Fish Audio opened the weights of its full-duplex voice agent, SenseTime released a streaming avatar that takes new direction every 0.7 seconds, and Google DeepMind released Lyria 4. From research: JiT-World has coding agents build a world just ahead of the walker, DONK gives four players one editable game state, Surround turns a few photos into 360° video, and DuplexWorld-Omni tests voice assistants on live audio-visual calls.",
+  "summary_zh": "覆盖 2026 年 12 月 9 日至 15 日：新增十个条目。PixVerse V7 和阿里巴巴的 HappyWan（12 月 7 日发布，上一轮留待核实）可一次生成 45 至 60 秒带声音的视频，FLUX 3.1 Video 则用图片、视频和音频混合参考来搭建镜头。Fish Audio 开放了其全双工语音智能体的权重，商汤发布了每 0.7 秒可接受新指令的流式数字人，Google DeepMind 发布 Lyria 4。研究方面：JiT-World 让编程智能体在行走者到达之前搭好世界，DONK 让四名玩家共享一份可编辑的游戏状态，Surround 把几张照片变成 360° 视频，DuplexWorld-Omni 在实时视听通话中评测语音助手。",
+  "changes": [
+   {
+    "en": "Google shut down Lyria RealTime (lyria-realtime-exp) and the Live Music API on 2026-12-15, a week after announcing the deprecation on 2026-12-08, with no real-time replacement; Lyria 4, released the same day, generates and edits full songs but does not stream.",
+    "zh": "Google 于 2026-12-15 关停 Lyria RealTime（lyria-realtime-exp）和 Live Music API，距 2026-12-08 宣布弃用仅一周，且没有实时替代方案；同日发布的 Lyria 4 可生成并编辑完整歌曲，但不支持流式生成。",
+    "url": "https://ai.google.dev/gemini-api/docs/changelog"
+   },
+   {
+    "en": "Google deprecated gemini-omni-1.1-flash on 2026-12-10; requests to it now route to Gemini Omni 1.2 Flash at 1.2 Flash rates.",
+    "zh": "Google 于 2026-12-10 弃用 gemini-omni-1.1-flash；对它的请求现在会转到 Gemini Omni 1.2 Flash，并按 1.2 Flash 的价格计费。",
+    "url": "https://ai.google.dev/gemini-api/docs/changelog"
+   }
+  ],
+  "works": [
+   "pixverse--v7",
+   "alibaba-ath--happywan",
+   "black-forest-labs--flux-3-1-video",
+   "fish-audio--realtime1-mini",
+   "sensetime--sensenova-realita",
+   "google-deepmind--lyria-4",
+   "canyu-zhao--jit-world",
+   "guian-fang--donk",
+   "khiem-vuong--surround",
+   "aryan-vijay-bhosale--duplexworld-omni"
+  ]
+ },
+ {
   "date": "2026-12-09",
   "title_en": "Latest research, December 2026: an open real-time Vidu, and worlds shared by several people",
   "title_zh": "最新研究（2026 年 12 月）：开放权重的实时 Vidu，以及多人共享的世界",

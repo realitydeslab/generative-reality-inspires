@@ -336,14 +336,6 @@
   "batch": "latest-2026-12"
  },
  {
-  "name": "Google intelligent eyewear with Gemini (launching 2026-12-10, US and South Korea)",
-  "why": "Announced with Gemini 4 Live and Live Translate built in; earlier reports describe the first Android XR glasses as camera-and-audio models without a display. Add under infra/devices if a display model ships.",
-  "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-  "found_via": "google-deepmind",
-  "status": "open",
-  "batch": "latest-2026-12"
- },
- {
   "name": "AwakenWM (arXiv 2612.05175) and WDDQ: a Minecraft world model trained from scratch in under 50 GPU hours (arXiv 2612.06312)",
   "why": "Two world-model training papers posted 2026-12-03; WDDQ has a project page (plan-lab.github.io/wddq). Check videos and uptake.",
   "link": "https://plan-lab.github.io/wddq",
@@ -356,14 +348,6 @@
   "why": "Systems companion to Swerve on action-to-frame latency (posted 2026-12-03); no project page or video found on 2026-12-06.",
   "link": "https://arxiv.org/abs/2612.05223",
   "found_via": "moxu-duan",
-  "status": "open",
-  "batch": "latest-2026-12b"
- },
- {
-  "name": "NeurIPS 2026 awards",
-  "why": "No 2026 best-paper list was published as of 2026-12-06; check after the conference.",
-  "link": "https://blog.neurips.cc/",
-  "found_via": "seed",
   "status": "open",
   "batch": "latest-2026-12b"
  },
@@ -400,6 +384,78 @@
   "batch": "latest-2026-12c"
  },
  {
+  "name": "ReGen: Agentic Video World Modeling with Synergized Reasoning and Generation (Peking University and Tencent Hunyuan, NeurIPS 2026, arXiv 2612.21024)",
+  "why": "A streaming vision-language planner writes an action-state specification for each segment, a causal diffusion generator renders it, and the planner checks the result and continues, ends or regenerates; trained on over 2M action-grounded segments. Project page has a teaser video; add under world-models when code or a demo is released.",
+  "link": "https://chenguolin.github.io/projects/regen",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12d"
+ },
+ {
+  "name": "WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction (arXiv 2612.15307, 2026-12-09)",
+  "why": "Builds an executable, versioned scene from a photo, video or text, lets users edit it during real-time physics, and renders it with a few-step causal streaming model the authors report at over 30 fps. No project page, code or official video found on 2026-12-15.",
+  "link": "https://arxiv.org/abs/2612.15307",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12d"
+ },
+ {
+  "name": "HiDream Video: HiDream-O1-Video and HiDream-A1 with API World Bench (HiDream.ai, arXiv 2612.22396, 2026-12-14)",
+  "why": "Technical report on two models: O1-Video (5–20 s at 1080p with audio; the report cites first place on VBench) and A1, in which a coding agent builds an editable Godot world whose semantic rollouts guide video diffusion. The API-World repository (benchmark of 38 task families, 1,064 episodes) had 28 stars on 2026-12-15; no official launch video checked.",
+  "link": "https://github.com/HiDream-ai/API-World",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12d"
+ },
+ {
+  "name": "Concordia Island: A Sandbox World for Evaluating Psychology with Generative Agents (Google DeepMind, arXiv 2612.16981, 2026-12-10)",
+  "why": "Hundreds of agents live in a simulated town and are assessed with validated psychometric instruments before and after life events such as job loss; reports partial similarity to human emotional structure and unrealistic attractor states in long runs. Paper and code only, no video; candidate for agents/generative-agents next to google-deepmind--concordia.",
+  "link": "https://arxiv.org/abs/2612.16981",
+  "found_via": "google-deepmind",
+  "status": "open",
+  "batch": "latest-2026-12d"
+ },
+ {
+  "name": "TeachSim: Simulating Teachable Moments for Teacher Education with Decision-Centered Video Generation (Ouyang and Huang, arXiv 2612.17713, 2026-12-10)",
+  "why": "Generates fictional classroom films for special-education teacher training, staging timed actions around a teaching decision before rendering; raised an interaction-evidence score from 41.7 to 85.0 over plain prompting on ten classroom tasks. No project page or video yet; candidate for behavioral/training.",
+  "link": "https://arxiv.org/abs/2612.17713",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12d"
+ },
+ {
+  "name": "4DCodeArena (arXiv 2612.22564) and EvolveWM (arXiv 2612.20739): code-built world state for video models",
+  "why": "4DCodeArena benchmarks coding agents on 158 tasks that reconstruct a scene in Blender and evolve it toward a goal; EvolveWM keeps world state in an executable program so it advances while unobserved, then conditions a frozen video generator. Posted 2026-12-14 and 2026-12-13; check for code and videos.",
+  "link": "https://sanity2023.github.io/EvolveWM_Webpage/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12d"
+ },
+ {
+  "name": "AutoHuman: Automatic MetaHuman Creation from a Smartphone Video (Han and Xu, arXiv 2612.21482, 2026-12-14)",
+  "why": "Automatic pipeline from one in-the-wild smartphone video to a personalised MetaHuman with geometry and material maps, removing the lighting constraints of manual capture; technical report with code release announced. Candidate for avatars/avatar-3d once the project page video is checked.",
+  "link": "https://yxuhan.github.io/AutoHuman/index.html",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12d"
+ },
+ {
+  "name": "ACE Music V1 Flash (open weights, 2026-12-11)",
+  "why": "Local edition of a hosted song model: reported to produce songs of up to 10 minutes at 48 kHz on an 8 GB GPU, with native ComfyUI support; weights under a community licence. Found through a third-party roundup; the model card and an official video were not checked.",
+  "link": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12d"
+ },
+ {
+  "name": "The Endless Museum (VR museum built from Wikipedia, announced 2026-12-15)",
+  "why": "Road to VR reports a VR experience that turns Wikipedia into explorable museum rooms, due in 2027; whether the rooms are generated at runtime was not checked.",
+  "link": "https://roadtovr.com/the-endless-museum-brings-wikipedia-to-life-in-vr-next-year/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12d"
+ },
+ {
   "name": "Frontier3DBench: Benchmarking Coding Agents for 3D Creation (arXiv 2611.09017)",
   "why": "Rechecked 2026-11-24: still a single arXiv version (2026-11-06) with no public repository found. Several coding-agent game-building benchmarks appeared in the same weeks (3D GameDev Arena arXiv 2611.24073, GameAnything-Bench arXiv 2611.29238, OCTAVE arXiv 2611.17681, Movie2Game-Bench arXiv 2611.24669); add whichever becomes the reference. Candidate for infra/benchmarks.",
   "link": "https://arxiv.org/abs/2611.09017",
@@ -420,14 +476,6 @@
   "why": "Rechecked 2026-11-24: feed-forward metric-scale 3DGS from calibrated stereo video, weights on Hugging Face (CC BY-NC, 2026-11-03) and an author video on YouTube (D8KvC6o-aZI). Relevant to headset passthrough capture, but uptake is still low (about 15 GitHub stars, 1 Hugging Face like); revisit after NeurIPS 2026.",
   "link": "https://vladimiryugay.github.io/stereosplat/",
   "found_via": "meta",
-  "status": "open",
-  "batch": "spatial-2026-11"
- },
- {
-  "name": "Android XR glasses from Warby Parker and Gentle Monster (Samsung / Google, ship 2026-12-10)",
-  "why": "Pre-orders opened 2026-11-12; reported as camera-and-audio glasses without a display, so a weak fit for immersion. Add as infra/devices only if a display model ships.",
-  "link": "https://www.roadtovr.com/feed/",
-  "found_via": "google",
   "status": "open",
   "batch": "spatial-2026-11"
  },
@@ -494,14 +542,6 @@
   "found_via": "seed",
   "status": "open",
   "batch": "spatial-2026-11b"
- },
- {
-  "name": "Alibaba next-generation video model (announced for November 2026)",
-  "why": "Rechecked 2026-11-24: Alibaba said at the Apsara Conference (2026-09-22) that a longer, more controllable, story-level video model would ship in November; the Model Studio release list (last updated 2026-11-23) shows no new Wan or HappyHorse video model and the Wan-AI Hugging Face page has nothing new. Add when released.",
-  "link": "https://finance.sina.com.cn/roll/2026-09-22/doc-inissitf7078050.shtml",
-  "found_via": "alibaba-tongyi",
-  "status": "open",
-  "batch": "video-2026-11"
  },
  {
   "name": "MovieRoll: A Systematic Framework for Rolling Out Long-Form Videos (Ge, ... Li Yuan, arXiv 2611.21339, 2026-11-16)",

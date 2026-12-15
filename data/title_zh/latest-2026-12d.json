@@ -1,0 +1,18 @@
+{
+ "canyu-zhao--jit-world": {
+  "zh": "Just-in-Time Worlds：随你所到之处生长的智能体世界模型",
+  "src": "translated"
+ },
+ "khiem-vuong--surround": {
+  "zh": "Surround：由稀疏视角生成镜头可控的 360° 视频",
+  "src": "translated"
+ },
+ "guian-fang--donk": {
+  "zh": "DONK：带有生成式世界状态的多人世界模型",
+  "src": "translated"
+ },
+ "aryan-vijay-bhosale--duplexworld-omni": {
+  "zh": "DuplexWorld-Omni：在日常任务上实时评测全双工视听智能体",
+  "src": "translated"
+ }
+}

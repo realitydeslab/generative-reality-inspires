@@ -1972,7 +1972,6 @@
    ],
    "timing": "real-time",
    "access": [
-    "api",
     "product"
    ],
    "lenses": [
@@ -1980,8 +1979,8 @@
     "co-creation"
    ],
    "kind": "model",
-   "description": "A music model that produces a continuous stream of music which people steer live by blending and re-weighting text prompts, used in MusicFX DJ and offered in the Gemini API. Its open counterpart, Magenta RealTime, can run locally.",
-   "description_zh": "一个持续输出音乐流的模型，人们可以通过混合、调整文字提示的权重来实时引导音乐走向；它用于 MusicFX DJ，并在 Gemini API 中提供。其开源对应版本 Magenta RealTime 可在本地运行。",
+   "description": "A music model that produces a continuous stream of music which people steer live by blending and re-weighting text prompts, used in MusicFX DJ and offered in the Gemini API until 15 December 2026, when Google shut down the lyria-realtime-exp model and the Live Music API without a real-time replacement (deprecation was announced on 8 December). Its open counterpart, Magenta RealTime, can run locally.",
+   "description_zh": "一个持续输出音乐流的模型，人们可以通过混合、调整文字提示的权重来实时引导音乐走向；它用于 MusicFX DJ，并曾在 Gemini API 中提供，直到 2026 年 12 月 15 日 Google 关停 lyria-realtime-exp 模型和 Live Music API（12 月 8 日宣布弃用），且未提供实时替代方案。其开源对应版本 Magenta RealTime 可在本地运行。",
    "idea_en": "An adaptive score: music that changes with the scene as it unfolds rather than a track picked from a playlist.",
    "idea_zh": "自适应配乐：音乐随情境的展开而变化，而不是从歌单里挑一首。",
    "method": "Generates music chunk by chunk, conditioned on the preceding audio and on weighted, changeable text prompts (details largely unpublished; Magenta RealTime, the open counterpart, likely uses the same streaming scheme).",
@@ -1993,7 +1992,6 @@
     "MusicFX DJ"
    ],
    "source_url": "https://deepmind.google/models/lyria/lyria-realtime/",
-   "api_url": "https://ai.google.dev/gemini-api/docs/music-generation",
    "collections": [
     "trend-realtime"
    ],

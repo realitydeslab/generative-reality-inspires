@@ -16,7 +16,7 @@ albert-rizzo | Albert "Skip" Rizzo | 2 works
 alessio-grancini | Alessio Grancini | 1 works
 alexander-raistrick | Alexander Raistrick | 1 works
 alexander-scarlatos | Alexander Scarlatos | 1 works
-alibaba-ath | Alibaba Token Hub (ATH) | 3 works
+alibaba-ath | Alibaba Token Hub (ATH) | 4 works
 alibaba-quark | Alibaba Quark | 1 works
 alibaba-taobao | Alibaba Taobao & Tmall Group (TaoLive AIGC) | 1 works
 alibaba-tongyi | Alibaba Tongyi (Qwen) | 24 works
@@ -44,6 +44,7 @@ ars-electronica-futurelab | Ars Electronica Futurelab | 1 works
 art-from-the-machine | Art from the Machine | 1 works
 artificial-analysis | Artificial Analysis | 3 works
 arvore | ARVORE Immersive Experiences | 1 works
+aryan-vijay-bhosale | Aryan Vijay Bhosale | 1 works
 astronex | Astronex | 1 works
 asu-nem | ASU Narrative and Emerging Media Program | 2 works
 atlantic-studios | Atlantic Studios | 1 works
@@ -65,7 +66,7 @@ binbin-huang | Binbin Huang | 1 works
 bing-li-sdu | Bing Li | 1 works
 binyang-han | Binyang Han | 1 works
 bithuman | bitHuman | 1 works
-black-forest-labs | Black Forest Labs | 1 works
+black-forest-labs | Black Forest Labs | 2 works
 blender-foundation | Blender Foundation | 1 works
 blockade-labs | Blockade Labs | 1 works
 bodyswaps | Bodyswaps | 1 works
@@ -79,6 +80,7 @@ brian-nlong-zhao | Brian Nlong Zhao | 1 works
 bytedance-seed | ByteDance Seed | 41 works
 byungjun-kim | Byungjun Kim | 1 works
 camel-ai | CAMEL-AI | 1 works
+canyu-zhao | Canyu Zhao | 1 works
 chan-in-sio | Chan In Sio | 1 works
 chang-hoon-lee | Chang Hoon Lee | 1 works
 chaoyang-wang | Chaoyang Wang | 1 works
@@ -148,7 +150,7 @@ fangfu-liu | Fangfu Liu | 1 works
 fernanda-de-la-torre | Fernanda De La Torre | 1 works
 fernanda-herrera | Fernanda Herrera | 1 works
 figmin-xr | Figmin XR | 1 works
-fish-audio | Fish Audio | 2 works
+fish-audio | Fish Audio | 3 works
 floreo | Floreo | 1 works
 florian-hahlbohm | Florian Hahlbohm | 1 works
 franziska-griessenauer | Franziska Grießenauer | 1 works
@@ -163,12 +165,13 @@ georgy-savva | Georgy Savva | 1 works
 giacomo-vallasciani | Giacomo Vallasciani | 1 works
 goodai | GoodAI | 1 works
 google | Google | 30 works
-google-deepmind | Google DeepMind | 44 works
+google-deepmind | Google DeepMind | 45 works
 gracia-ai | Gracia | 1 works
 gradium | Gradium | 1 works
 guan-ting-lin | Guan-Ting Lin | 1 works
 guanjun-wu | Guanjun Wu | 1 works
 guanzhi-wang | Guanzhi Wang | 1 works
+guian-fang | Guian Fang | 1 works
 guibao-shen | Guibao Shen | 1 works
 guido-makransky | Guido Makransky | 1 works
 guoxi-huang | Guoxi Huang | 1 works
@@ -282,6 +285,7 @@ ke-xing | Ke Xing | 1 works
 keiichi-ihara | Keiichi Ihara | 2 works
 kevin-xie | Kevin Xie | 1 works
 keyframe-labs | Keyframe Labs | 1 works
+khiem-vuong | Khiem Vuong | 1 works
 khronos-group | The Khronos Group | 1 works
 kim-youwang | Kim Youwang | 1 works
 kiwhan-song | Kiwhan Song | 1 works
@@ -340,7 +344,7 @@ mel-slater | Mel Slater | 16 works
 meng-li-shih | Meng-Li Shih | 1 works
 mengxu-pan | Mengxu Pan | 1 works
 meshy | Meshy | 6 works
-meta | Meta | 43 works
+meta | Meta | 44 works
 michael-wiesing | Michael Wiesing | 2 works
 michal-geyer | Michal Geyer | 1 works
 microsoft | Microsoft | 18 works
@@ -395,7 +399,7 @@ pengjun-fang | Pengjun Fang | 1 works
 philippa-garety | Philippa Garety | 1 works
 pico | PICO | 2 works
 pika | Pika | 4 works
-pixverse | PixVerse | 4 works
+pixverse | PixVerse | 5 works
 playcanvas | PlayCanvas | 2 works
 polycam | Polycam | 1 works
 pratham-arora | Pratham Arora | 1 works
@@ -444,7 +448,7 @@ sandra-c-sandoval | Sandra C. Sandoval | 1 works
 sarah-rosskopf | Sarah Roßkopf | 1 works
 seedleap | Seedleap.ai | 2 works
 sensen-gao | Sensen Gao | 1 works
-sensetime | SenseTime | 1 works
+sensetime | SenseTime | 2 works
 sesame | Sesame | 2 works
 seung-wook-kim | Seung Wook Kim | 1 works
 shaira-berg | Shaira Berg | 1 works
@@ -507,7 +511,7 @@ talespin | Talespin | 1 works
 tareq-alsaleh | Tareq Alsaleh | 1 works
 tavus | Tavus | 8 works
 tencent | Tencent | 4 works
-tencent-arc | Tencent ARC Lab | 10 works
+tencent-arc | Tencent ARC Lab | 11 works
 tencent-hunyuan | Tencent Hunyuan | 25 works
 teng-hu | Teng Hu | 1 works
 tesla | Tesla | 2 works

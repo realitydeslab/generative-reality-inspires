@@ -9,5 +9,6 @@
  "talespin--copilot-designer",
  "unity--ai-tools",
  "openai--sora",
- "openai--sora-2"
+ "openai--sora-2",
+ "google-deepmind--lyria-realtime"
 ]
