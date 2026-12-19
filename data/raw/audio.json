@@ -829,8 +829,8 @@
     "perceptual-realism"
    ],
    "kind": "model",
-   "description": "OpenAI's first end-to-end audio model in ChatGPT: it hears tone, answers with emotion, laughter or singing, and stops when interrupted, with OpenAI reporting 320 ms average response time. Shown live in May 2024, it reached ChatGPT as Advanced Voice Mode later that year and developers through the Realtime API beta in October 2024.",
-   "description_zh": "OpenAI 在 ChatGPT 中的第一个端到端音频模型：能听出语气，用带情绪、笑声甚至歌唱的声音回答，被打断时会停下；OpenAI 报告平均响应时间为 320 毫秒。2024 年 5 月现场演示，同年晚些时候以“高级语音模式”进入 ChatGPT，并于 2024 年 10 月通过 Realtime API 测试版向开发者开放。",
+   "description": "OpenAI's first end-to-end audio model in ChatGPT: it hears tone, answers with emotion, laughter or singing, and stops when interrupted, with OpenAI reporting 320 ms average response time. Shown live in May 2024, it reached ChatGPT as Advanced Voice Mode later that year and developers through the Realtime API beta in October 2024. OpenAI retired Advanced Voice in ChatGPT in December 2026; live video and screen sharing there now run on GPT-Live-1.2.",
+   "description_zh": "OpenAI 在 ChatGPT 中的第一个端到端音频模型：能听出语气，用带情绪、笑声甚至歌唱的声音回答，被打断时会停下；OpenAI 报告平均响应时间为 320 毫秒。2024 年 5 月现场演示，同年晚些时候以“高级语音模式”进入 ChatGPT，并于 2024 年 10 月通过 Realtime API 测试版向开发者开放。OpenAI 已于 2026 年 12 月在 ChatGPT 中停用高级语音模式，其中的实时视频和屏幕共享改由 GPT-Live-1.2 提供。",
    "idea_en": "Collapsed the speech-to-text, LLM and TTS cascade into one model so that paralinguistic cues survive; OpenAI itself later called it turn-based because it waits for silence.",
    "idea_zh": "把“语音识别—大模型—语音合成”的级联压缩为一个模型，使副语言线索得以保留；但 OpenAI 后来自己也称其为回合制，因为它要等用户停下来。",
    "method": "A single multimodal Transformer trained end-to-end on text, vision and audio; the end of a turn is detected from silence by voice-activity detection.",
@@ -974,8 +974,8 @@
     "behavioral-plausibility"
    ],
    "kind": "model",
-   "description": "A full-duplex voice model that now powers ChatGPT Voice: it listens while it speaks, says 'mhmm' or 'yeah' to show attention and can stay quiet while the user thinks. Harder requests are handed to a frontier model (GPT-5.5 at launch) in the background while the conversation continues. GPT-Live-1 became generally available in the API on 10 September 2026, and GPT-Live-1.1 (15 October 2026) added voices and accents in ChatGPT.",
-   "description_zh": "一个全双工语音模型，现在驱动 ChatGPT 语音：它边说边听，会用“嗯哼”“对”表示在听，也能在用户思考时保持安静。较难的请求会在后台交给前沿模型（发布时为 GPT-5.5）处理，对话不中断。GPT-Live-1 于 2026 年 9 月 10 日在 API 中正式可用，GPT-Live-1.1（2026 年 10 月 15 日）为 ChatGPT 增加了新声音和口音。",
+   "description": "A full-duplex voice model that now powers ChatGPT Voice: it listens while it speaks, says 'mhmm' or 'yeah' to show attention and can stay quiet while the user thinks. Harder requests are handed to a frontier model (GPT-5.5 at launch) in the background while the conversation continues. GPT-Live-1 became generally available in the API on 10 September 2026, and GPT-Live-1.1 (15 October 2026) added voices and accents in ChatGPT. GPT-Live-1.2 (18 December 2026, a separate entry) added live video and is now the default voice model for paid ChatGPT plans.",
+   "description_zh": "一个全双工语音模型，现在驱动 ChatGPT 语音：它边说边听，会用“嗯哼”“对”表示在听，也能在用户思考时保持安静。较难的请求会在后台交给前沿模型（发布时为 GPT-5.5）处理，对话不中断。GPT-Live-1 于 2026 年 9 月 10 日在 API 中正式可用，GPT-Live-1.1（2026 年 10 月 15 日）为 ChatGPT 增加了新声音和口音。GPT-Live-1.2（2026 年 12 月 18 日，另有条目）加入了实时视频，现为 ChatGPT 付费套餐的默认语音模型。",
    "idea_en": "OpenAI's own break with turn-based voice: the mainstream ChatGPT voice now overlaps and backchannels, so full-duplex timing is no longer a research-only property.",
    "idea_zh": "OpenAI 自己告别了回合制语音：主流的 ChatGPT 语音如今会重叠发言、会附和，全双工的对话节奏不再只是研究原型的特性。",
    "method": "Full-duplex architecture that processes input continuously while generating output, with background delegation to a reasoning model; outputs carry SynthID watermarks since 31 July 2026.",

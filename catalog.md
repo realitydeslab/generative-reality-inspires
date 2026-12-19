@@ -2,7 +2,7 @@
 
 A catalog of generative immersive technology: the models, products, APIs, research demos, studies and devices with which situations can be generated and entered. Fields: video generation, interactive virtual humans, speech and spatial audio, interactive world models, 3D scene and world generation, 3D assets and motion, capture / reconstruction / 4D, agents and simulated societies, generative XR experiences, immersive behavioral research and training, and platforms / APIs / delivery. Each entry lists its idea, how it works, its input, output, timing (pre-generated, turn-based, real-time, full-duplex, scripted) and access (open weights, API, product, waitlist, research), and links to its video, paper and official page. Compiled by Reality Design Lab as the living survey behind a research agenda on generative immersion for behavioral science. Capabilities are as reported by their developers.
 
-https://generative.reality.design · 2026-12-15 · 655 labs & creators · 1022 entries
+https://generative.reality.design · 2026-12-19 · 663 labs & creators · 1038 entries
 
 ## How an AI assistant should use this file
 
@@ -19,6 +19,19 @@ Models that synthesise audiovisual events from text, images and references. The 
 
 Closed flagship models (Sora, Veo, Kling, Runway, Luma, Hailuo, Seedance…), many now with native audio.
 
+#### Muse Video 2 — Meta (2026-12-16)
+- Type: Model · Timing: Pre-generated · Access: Product / app, Public API
+- Input: Text prompt, Image, Video → Output: Flat video, Speech / voice, Sound, music & spatial audio
+- Idea: One model for making, continuing and editing clips from mixed references, priced by the second, so longer pieces are built by chaining clips rather than by one long generation.
+- What it is: Meta's video model with sound, released on 16 December 2026 together with Muse Image 2, in the Muse app and through the API. Muse Video 2 generates 720p clips of 4 to 30 seconds with sound, including voices and music, and can continue an earlier clip or edit one. A request can carry up to 20 reference images, five video clips and five audio clips. The API charges $0.08 per second for both input and output video, and a render takes one to four minutes. Meta's documentation notes that identity, voices and music can vary from clip to clip. According to The Decoder, Artificial Analysis ranked it first in five of its six video rankings at launch.
+- How it works: A single model (muse-video-2.0) works in three modes: create from text and references, continue from a previous_video, and edit an existing clip. References can mix images, video and audio in one request.
+- Specs: 720p · 4–30 s per clip with sound · up to 20 reference images, 5 video clips and 5 audio clips · $0.08 per second of input and output video · render time 1–4 min
+- Capability: Perceptual realism, Authoring accessibility, Experimental control
+- Video: https://about.fb.com/wp-content/uploads/2026/12/Muse_Header.mp4
+- Images: https://about.fb.com/wp-content/uploads/2026/12/Muse_Image2_Social-Share.png?w=1200 https://research.meta.ai/articles/introducing-muse-image-and-video-2/social/muse-video2-image2-social-v1.webp
+- Project page: https://research.meta.ai/blog/muse-video2-and-image2
+- API docs: https://dev.meta.ai/docs/muse-video
+
 #### PixVerse V7 — PixVerse (2026-12-15)
 - Type: Model · Timing: Pre-generated · Access: Product / app, Public API
 - Input: Text prompt, Image, Video → Output: Flat video, Speech / voice, Sound, music & spatial audio
@@ -31,6 +44,19 @@ Closed flagship models (Sora, Veo, Kling, Runway, Luma, Hailuo, Seedance…), ma
 - Images: https://media.pixverse.ai/asset/blog/pixverse-v7-press-cover.png?x-oss-process=style/cover-webp-large
 - Project page: https://pixverse.ai/en/blog/pixverse-unveils-v7
 - API docs: https://platform.pixverse.ai/
+
+#### Kling 4.5 Preview — Kuaishou (2026-12-14)
+- Type: Model · Timing: Pre-generated · Access: Product / app, Waitlist / early access
+- Input: Text prompt, Image → Output: Flat video, Speech / voice, Sound, music & spatial audio
+- Idea: Long prompts as scripts: with room for 16,000 tokens and 45 seconds per pass, a multi-shot scene is written once and drafted cheaply before the final render.
+- What it is: A preview of Kuaishou's next Kling video model, opened to subscribers on 14 December 2026. Kling 4.5 Preview generates 3 to 45 seconds of video in one pass with stereo music, sound and lip-synced dialogue, and accepts prompts of up to 16,000 tokens, long enough for a shot-by-shot script. A Draft Mode renders at 480p before the user commits to 1080p. API access, with an MCP server and a command-line tool, is limited to selected enterprise customers and developers and includes a Precision Mode. Kuaishou says the model is still being refined ahead of full release.
+- How it works: The preview pairs single-pass generation of up to 45 seconds with a 480p draft step before the 1080p render. Dialogue is lip-synced in many languages and the soundtrack is stereo. The Decoder reports prices from $0.014 per second at 480p and $0.072 per second at 1080p.
+- Specs: 3–45 s per pass · 480p draft, 1080p final · prompts up to 16,000 tokens · from $0.014/s (480p) and $0.072/s (1080p), per The Decoder · API for selected enterprise customers and developers
+- Capability: Perceptual realism, Authoring accessibility, Experimental control
+- Video: https://www.youtube.com/watch?v=-FIY1MrDv-Y
+- Images: https://static-44.klingai-cdn-aws.com/kling-blog/file/c9b0714088d7dcb8b5c2d0881f403940d8d250b4752b3e1d4b0c0446d6138850.png
+- Project page: https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access
+- API docs: https://kling.ai/dev
 
 #### HappyWan — Alibaba Token Hub (ATH) (2026-12-07)
 - Type: Model · Timing: Pre-generated · Access: Public API
@@ -110,7 +136,7 @@ Closed flagship models (Sora, Veo, Kling, Runway, Luma, Hailuo, Seedance…), ma
 - Type: Model · Timing: Pre-generated · Access: Product / app, Public API
 - Input: Text prompt, Image, Video → Output: Flat video, Speech / voice, Sound, music & spatial audio
 - Idea: Thirty-second takes with continuation are long enough to stage a whole exchange, from setup to consequence, without a visible cut, which turns a prompt into something closer to a rehearsed scene.
-- What it is: Seedance 2.5 generates up to 30 seconds of joint audio and video in one pass, twice the 15 s of Seedance 2.0, and can extend a clip in further rounds into multi-minute scenes; one prompt can carry up to 30 images, 10 video clips and 10 audio clips as references, and edits can target time-stamped parts of a clip. It launched in Jimeng and Doubao on 2026-07-31, followed by the BytePlus ModelArk API (dreamina-seedance-2-5-260628), a 480p draft mode (September), a 4K tier (October 2026) and a faster, lower-cost Seedance 2.5 Flash tier limited to 480p and 720p (dreamina-seedance-2-5-flash-261115, mid-November 2026).
+- What it is: Seedance 2.5 generates up to 30 seconds of joint audio and video in one pass, twice the 15 s of Seedance 2.0, and can extend a clip in further rounds into multi-minute scenes; one prompt can carry up to 30 images, 10 video clips and 10 audio clips as references, and edits can target time-stamped parts of a clip. It launched in Jimeng and Doubao on 2026-07-31, followed by the BytePlus ModelArk API (dreamina-seedance-2-5-260628), a 480p draft mode (September), a 4K tier (October 2026) and a faster, lower-cost Seedance 2.5 Flash tier limited to 480p and 720p (dreamina-seedance-2-5-flash-261115, mid-November 2026). ByteDance unveiled its successor, Seedance 2.6, in flagship and Flash versions at the Volcano Engine FORCE conference on 16 December 2026, with API access to follow.
 - How it works: Builds on the unified multimodal audio-video joint-generation architecture of Seedance 2.0, adding stronger reference understanding (clay-render, motion and creative references), timestamp-level audio and video editing, green-screen and camera-perspective editing, and multi-round extension (per ByteDance's launch post; no technical report as of October 2026).
 - Specs: 4–30 s per pass + multi-round extension · up to 50 references (30 images, 10 videos, 10 audio) · 480p / 720p / 1080p 10-bit, 4K tier (2026-10-23) · Flash tier 480p / 720p (2026-11) · 24 fps · ModelArk $10.70 per M tokens
 - Capability: Persistence, Experimental control, Authoring accessibility
@@ -798,6 +824,32 @@ Wan, HunyuanVideo, LTX, CogVideoX, Mochi, Open-Sora and others that can be run, 
 ### Control, editing & characters
 
 Camera paths, motion transfer, reference characters, video-to-video editing and performance-driven animation.
+
+#### Film World Model: Films as Observations of Executable Worlds — Jialong Zuo, Alibaba Token Hub (ATH) (2026-12-15)
+- Type: Research demo · Timing: Pre-generated · Access: Research only
+- Input: Text prompt → Output: Flat video, 3D scene / world
+- Idea: Continuity as inheritance: if every shot is an observation of one simulated story world, consistency across cuts comes from the world rather than from repeated descriptions.
+- What it is: Film World Model turns a novel into a multi-shot film by first building the story's world and then filming inside it. From the text it constructs a world graph of characters, objects and places whose states change over time, runs the scheduled events in a 3D simulator, and places cameras in that simulation; each shot is then synthesized as a camera's view of the same persistent world, so scene state carries across cuts instead of being described again for every shot. By Huazhong University of Science and Technology with Alibaba's HappyWan team and five other universities. No code has been released.
+- How it works: The system compiles the novel into a dynamic world graph of entity states and relations and into a cinematic schedule of events and camera moves. A 3D simulator executes the events and yields coarse 3D proxies seen from the planned cameras, which guide video synthesis. The authors introduce SceneWorldBench, which scores results on six dimensions.
+- Specs: Novel text in, multi-shot film out · dynamic world graph, 3D simulation and camera proxies · SceneWorldBench with six evaluation dimensions
+- Capability: Persistence, Authoring accessibility, Experimental control
+- Paper: https://arxiv.org/abs/2612.24488 (arXiv 2026)
+- Video: https://intern-data-wlcb.oss-cn-wulanchabu.aliyuncs.com/jlongzuo/filmworldmodel/project_page_videos/overview.mp4
+- Images: https://filmworldmodel.github.io/assets/images/pipeline.png https://filmworldmodel.github.io/assets/images/social-preview.png
+- Project page: https://filmworldmodel.github.io
+
+#### Tour the World Using Internet Photos — Laith Tahboub (2026-12-15)
+- Type: Research demo · Timing: Pre-generated · Access: Research only
+- Input: Image, Camera path / pose → Output: Flat video
+- Idea: Tourist photos already cover the world's landmarks, unevenly: a video model can fill the gaps between them while the photos keep it tied to the real place.
+- What it is: WorldTour turns a handful of Internet photos of a real landmark into a long, smooth camera tour, including full 360° orbits, in the look of one chosen reference photo. The photos may differ in lighting, weather and passers-by, and the method needs no per-scene optimization. In a user study on MegaScenes, viewers preferred its videos to Lyra 2.0 in 83% of comparisons and to 3D reconstruction baselines in 94–100%. By the University of Maryland, College Park; the project site places the tours on a globe, and code is announced but not yet released.
+- How it works: A pretrained video world model is fine-tuned to condition on the reference photo, the supporting photos and its own earlier frames, through point-cloud projections tagged by source and a spatial memory cache. Training uses DL3DV scenes with edited frames that imitate the changes in lighting and content found in Internet photo collections.
+- Specs: Long camera-controlled tours with 360° orbits · no per-scene optimization · preferred over Lyra 2.0 in 83% of comparisons and over 3D reconstruction in 94–100% (MegaScenes user study)
+- Capability: Situational reach, Persistence, Perceptual realism
+- Paper: https://arxiv.org/abs/2612.25140 (arXiv 2026)
+- Video: https://pub-d118e449a5df4c35a4b81f5b7121e40d.r2.dev/project/video/teaser.mp4
+- Images: https://worldtourglobe.pages.dev/project/video/teaser.jpg
+- Project page: https://tour-the-world.net/
 
 #### FLUX 3.1 Video — Black Forest Labs (2026-12-09)
 - Type: Model · Timing: Pre-generated · Access: Public API
@@ -1730,6 +1782,18 @@ Faces and bodies generated live for conversation: video avatars that listen whil
 ### Real-time conversational video
 
 Full-duplex audio-visual agents rendered as video: Tavus, HeyGen, D-ID, Character.AI, Anam, Hedra and others.
+
+#### Express-Live — Synthesia (2026-12-11)
+- Type: Model · Timing: Full-duplex · Access: Research only
+- Input: Speech & audio, Video → Output: Virtual human (face / body), Speech / voice, Dialogue / text
+- Idea: Splits a live avatar into deciding, speaking and showing, each streaming on its own clock, so face and voice can respond within a third of a second without waiting for a whole reply.
+- What it is: A research preview from Synthesia, published on 11 December 2026, of a video avatar that holds a full-duplex conversation: it listens to and watches the user while it speaks, and stops when cut in on. Three models work together: Live-Duplex decides every 160 ms what to do from raw audio and sampled video, Live-Voice speaks, and Live-Video renders the face at 832×480 and 25 frames per second. Synthesia reports about 300 ms median to the first audio and frame, first place on the Cekura turn-taking benchmark, and a preference over four commercial live avatars in comparisons run by New Measure. It is not in the product; a first release is planned for the first quarter of 2027.
+- How it works: Live-Duplex reads raw audio and sampled video frames and makes a decision every 160 ms. Live-Voice is a streaming text-to-speech model with 17 ms median latency when it has the full text and 121 ms when text arrives word by word. Live-Video is an autoregressive video diffusion model that takes two denoising steps per chunk and is trained with a Self-Forcing-style rollout. Synthesia notes that the system sees in less detail than it hears.
+- Specs: 832×480 at 25 fps · decision every 160 ms · about 300 ms median to first audio and frame · stops for 94% of cut-ins in a quiet room (Cekura benchmark, developer-reported) · preferred across 303 comparisons against Anam, HeyGen LiveAvatar, LemonSlice and Tavus (New Measure)
+- Capability: Temporal responsiveness, Reactivity, Behavioral plausibility
+- Video: https://synthesiaresearch.github.io/express-live/static/videos/intro.mp4
+- Images: https://synthesiaresearch.github.io/express-live/static/posters/intro.jpg
+- Project page: https://synthesiaresearch.github.io/express-live/
 
 #### Duo v1 — Ant Group (2026-11-11)
 - Type: Research demo · Timing: Full-duplex · Access: Research only
@@ -3083,6 +3147,57 @@ The audio half of audio-visual immersion: full-duplex speech models that can be 
 
 Speech-to-speech models that listen while they talk: Moshi, Sesame, GPT realtime, Gemini Live, Hume EVI…
 
+#### GPT-Live-1.2 — OpenAI (2026-12-18)
+- Type: Model · Timing: Full-duplex · Access: Product / app, Public API
+- Input: Speech & audio, Video → Output: Speech / voice, Dialogue / text
+- Idea: Adds sight to a duplex voice: the model follows the camera or the screen while it talks and listens, so it can guide a task as it happens instead of after a photo is sent.
+- What it is: OpenAI's second full-duplex voice model, released on 18 December 2026. GPT-Live-1.2 extends GPT-Live-1's simultaneous listening and speaking to live video: it can watch a phone camera or a shared phone screen while the conversation goes on. It is the default voice model for the paid ChatGPT plans (Plus, Pro, Business and Enterprise) and also powers voice in Codex; a smaller GPT-Live-1.2 Quip serves Free and Go users, and developers can use the model through the API. OpenAI reports the best or tied-best score on four of five video benchmarks and the best score on four of five voice benchmarks, and lists limits: the model may miss quick movements, misread small text, or say a step was done when it was skipped.
+- How it works: Built on GPT-Live-1's full-duplex audio model, with live video from the camera or a shared screen added as a continuous input. In the API a new speech_eagerness parameter sets how quickly the model responds: higher for fast back-and-forth, lower to leave the user time to pause and think. ChatGPT offers 41 voices in 11 languages and the API 40 voices. OpenAI published a system card with the release.
+- Specs: Live video and screen sharing on iOS and Android · 41 voices in 11 languages (ChatGPT), 40 API voices · speech_eagerness parameter · GPT-Live-1.2 Quip for Free and Go
+- Capability: Temporal responsiveness, Reactivity
+- Video: https://www.youtube.com/watch?v=gTyzGrtjL8Y
+- Images: https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill
+- Project page: https://openai.com/index/introducing-gpt-live-1-2/
+- API docs: https://developers.openai.com/api/docs/guides/live
+
+#### Inkling Interaction — Thinking Machines Lab (2026-12-17)
+- Type: Model · Timing: Full-duplex · Access: Waitlist / early access
+- Input: Speech & audio, Video, Text prompt → Output: Speech / voice, Dialogue / text
+- Idea: Makes interaction the model's native mode rather than a wrapper around a chat model: perception and speech advance together in small time steps, and slow work runs in a branch so the conversation does not pause.
+- What it is: Thinking Machines Lab's first interaction model open to the public, released on 17 December 2026 after the lab previewed the idea as research in May. Inkling Interaction is always on: it follows speech, the camera and the screen at once and answers in speech in 200 ms steps. While it keeps talking it can fork a branch that calls a tool or a slower backend model, then merge the result back into the conversation. The lab reports 86.9 on the Artificial Analysis Speech-to-Speech Index on its own, 87.4 with Inkling 2 as backend, and 0.55 seconds to first audio. A playground is live; the Interaction API has a waitlist and is offered first to design partners.
+- How it works: A model from the Inkling 2 family (about 410B parameters in total, about 11.6B active) takes vision features from Perception Encoder and dMel audio at 10 Hz, and works in 200 ms micro-turns of two audio tokens in and two out. Fork-based parallel decoding lets a branch call tools or a backend session and merge back. The lab reports 400B tokens of full-duplex pretraining data and 500B tokens in mid-training.
+- Specs: 200 ms micro-turns · about 410B total / 11.6B active parameters · time to first audio 0.55 s · Artificial Analysis Speech-to-Speech Index 86.9 (87.4 with Inkling 2 backend), developer-reported
+- Capability: Temporal responsiveness, Reactivity
+- Video: https://www.youtube.com/watch?v=fB_W1gU6L-4
+- Images: https://thinkingmachines.ai/news/inkling-interaction/images/cover-social.jpg
+- Project page: https://thinkingmachines.ai/news/inkling-interaction/
+
+#### Muse Realtime Voice — Meta (2026-12-17)
+- Type: Model · Timing: Turn-based · Access: Public API, Product / app
+- Input: Speech & audio → Output: Speech / voice, Dialogue / text
+- Idea: Keeps the talking model quick and lets it delegate: the voice answers at once while a larger model or the developer's agent works behind it, which is how a low hourly price and capable answers fit together.
+- What it is: Meta's speech-to-speech model for voice agents, opened to developers on 17 December 2026; it already powered the voice in the Muse app and the Muse Realtime Avatar. The model takes a short "fast thinking" step and answers within a few hundred milliseconds, and it hands longer work to a Muse text model or to the developer's own agent in the background while the conversation continues. Meta reports 87 on the Artificial Analysis Speech-to-Speech Index at $1.41 per hour of input audio when paired with Muse Ember 1.0 Max. It offers more than 200 voices and is available through the Meta Model API, LiveKit and Pipecat.
+- How it works: The speech-to-speech model takes a brief reasoning step before it speaks and can delegate asynchronously to a Muse text model or an external agent, speaking the result when it returns. It was trained on more than 70 languages, of which Meta has verified 11. In Meta's benchmark setup the price is $1.20 per hour for voice plus $0.21 of tokens for the delegated model.
+- Specs: $1.41 per hour of input audio with Muse Ember 1.0 Max ($1.20 voice + $0.21 tokens) · Artificial Analysis Speech-to-Speech Index 87 (Meta-reported) · 200+ voices · 11 verified languages of 70+ trained · Meta Model API, LiveKit, Pipecat
+- Capability: Temporal responsiveness, Experimental control
+- Video: https://www.youtube.com/watch?v=289AJWWmsw8
+- Images: https://research.meta.ai/articles/muse-realtime-voice/social/muse-realtime-voice-social-v2.webp
+- Project page: https://research.meta.ai/blog/muse-realtime-voice
+- API docs: https://dev.meta.ai/docs/muse-realtime-voice
+
+#### Gemini Live Duplex 1 and Gemini Live 1 — Google DeepMind, Google (2026-12-16)
+- Type: Model · Timing: Full-duplex · Access: Public API, Product / app
+- Input: Speech & audio, Video, Text prompt → Output: Speech / voice, Dialogue / text
+- Idea: Treats a conversation as one continuous stream instead of turns: the microphone, the camera and the model's own voice share a single timeline, so listening does not stop while it speaks.
+- What it is: Google's first full-duplex voice model, released on 16 December 2026 alongside Gemini Live 1. Gemini Live Duplex 1 listens, watches a live video feed and speaks at the same time: it gives short listening cues such as "mm-hmm", keeps talking when the user only murmurs agreement, and can interject on its own. It works mainly in English and offers more than 2,000 voices; Google reports an average of 88.4% on Full-Duplex-Bench v1.5, and the model entered the Artificial Analysis Speech-to-Speech Index in first place. Gemini Live 1, the turn-based sibling, covers more than 70 languages and runs in the Gemini app. Both are in Google AI Studio and the Live Interactions API, and all generated audio carries a SynthID watermark.
+- How it works: Google says the model weaves incoming audio, live video and its own speech into one continuous stream, on an upgraded foundation shared with Gemini 4 Live. With the release it introduced LiveAV-Bench for live audio-visual conversation. In the API the two models are gemini-live-duplex-1 and gemini-live-1, with implicit context caching that discounts cached input by 95%; Google reports 88.0% for Gemini Live 1 on Tau-Bench 3.0 Voice, up from 79.2%.
+- Specs: Full-Duplex-Bench v1.5 88.4% average (Google-reported) · first on the Artificial Analysis Speech-to-Speech Index at launch · 2,000+ voices, mainly English · Gemini Live 1: 70+ languages, Tau-Bench 3.0 Voice 88.0% · SynthID on all audio
+- Capability: Temporal responsiveness, Reactivity
+- Video: https://www.youtube.com/watch?v=fUG4HaMqnek
+- Images: https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png
+- Project page: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/
+- API docs: https://aistudio.google.com/docs/live-api/live-interactions
+
 #### Realtime1-Mini — Fish Audio (2026-12-14)
 - Type: Model · Timing: Full-duplex · Access: Open weights / code, Public API, Product / app
 - Input: Speech & audio → Output: Dialogue / text, Speech / voice
@@ -3242,7 +3357,7 @@ Speech-to-speech models that listen while they talk: Moshi, Sesame, GPT realtime
 - Type: Model · Timing: Turn-based · Access: Public API, Product / app
 - Input: Speech & audio → Output: Speech / voice, Dialogue / text
 - Idea: Floor management learned from both audio streams lets a voice character tell an acknowledgement from a correction, though the report does not show it backchanneling itself.
-- What it is: StepFun's 2026 voice-conversation model, built on a listen-converse-think-act loop: it keeps talking through a listener's 'right' or 'mm-hm', yields to real interruptions, reasons privately while it speaks and runs tools in the background. StepFun reports first place on Artificial Analysis's Full Duplex Bench (98.9 overall); it is offered through the StepFun Realtime API and Voice Studio.
+- What it is: StepFun's 2026 voice-conversation model, built on a listen-converse-think-act loop: it keeps talking through a listener's 'right' or 'mm-hm', yields to real interruptions, reasons privately while it speaks and runs tools in the background. StepFun reports first place on Artificial Analysis's Full Duplex Bench (98.9 overall); it is offered through the StepFun Realtime API and Voice Studio. StepAudio 3 Realtime became generally available on 18 December 2026, together with the Chat, Gen and Music models; the preview model IDs stop working on 31 December 2026.
 - How it works: Mixture-of-experts audio-language model (about 196B total, 11B active parameters) on a Step 3.7 Flash backbone with a Qwen3-Omni AuT audio encoder, user and model audio as two synchronized streams, and think-while-speaking. The report describes handling user backchannels but not producing them, so it is listed as turn-based.
 - Specs: ~196B MoE (11B active) · AA Full Duplex Bench 98.9 (developer-reported)
 - Capability: Temporal responsiveness, Reactivity, Behavioral plausibility
@@ -3293,7 +3408,7 @@ Speech-to-speech models that listen while they talk: Moshi, Sesame, GPT realtime
 - Type: Model · Timing: Full-duplex · Access: Product / app, Public API
 - Input: Speech & audio → Output: Speech / voice, Dialogue / text
 - Idea: OpenAI's own break with turn-based voice: the mainstream ChatGPT voice now overlaps and backchannels, so full-duplex timing is no longer a research-only property.
-- What it is: A full-duplex voice model that now powers ChatGPT Voice: it listens while it speaks, says 'mhmm' or 'yeah' to show attention and can stay quiet while the user thinks. Harder requests are handed to a frontier model (GPT-5.5 at launch) in the background while the conversation continues. GPT-Live-1 became generally available in the API on 10 September 2026, and GPT-Live-1.1 (15 October 2026) added voices and accents in ChatGPT.
+- What it is: A full-duplex voice model that now powers ChatGPT Voice: it listens while it speaks, says 'mhmm' or 'yeah' to show attention and can stay quiet while the user thinks. Harder requests are handed to a frontier model (GPT-5.5 at launch) in the background while the conversation continues. GPT-Live-1 became generally available in the API on 10 September 2026, and GPT-Live-1.1 (15 October 2026) added voices and accents in ChatGPT. GPT-Live-1.2 (18 December 2026, a separate entry) added live video and is now the default voice model for paid ChatGPT plans.
 - How it works: Full-duplex architecture that processes input continuously while generating output, with background delegation to a reasoning model; outputs carry SynthID watermarks since 31 July 2026.
 - Specs: GPT-Live-1 and GPT-Live-1 mini · ChatGPT · API GA 2026-09-10 (v1/live/sessions) · $0.05/min billed per second (backend model billed separately)
 - Capability: Temporal responsiveness, Behavioral plausibility
@@ -3574,7 +3689,7 @@ Speech-to-speech models that listen while they talk: Moshi, Sesame, GPT realtime
 - Type: Model · Timing: Turn-based · Access: Product / app, Public API
 - Input: Speech & audio, Video → Output: Speech / voice, Dialogue / text
 - Idea: Collapsed the speech-to-text, LLM and TTS cascade into one model so that paralinguistic cues survive; OpenAI itself later called it turn-based because it waits for silence.
-- What it is: OpenAI's first end-to-end audio model in ChatGPT: it hears tone, answers with emotion, laughter or singing, and stops when interrupted, with OpenAI reporting 320 ms average response time. Shown live in May 2024, it reached ChatGPT as Advanced Voice Mode later that year and developers through the Realtime API beta in October 2024.
+- What it is: OpenAI's first end-to-end audio model in ChatGPT: it hears tone, answers with emotion, laughter or singing, and stops when interrupted, with OpenAI reporting 320 ms average response time. Shown live in May 2024, it reached ChatGPT as Advanced Voice Mode later that year and developers through the Realtime API beta in October 2024. OpenAI retired Advanced Voice in ChatGPT in December 2026; live video and screen sharing there now run on GPT-Live-1.2.
 - How it works: A single multimodal Transformer trained end-to-end on text, vision and audio; the end of a turn is detected from silence by voice-activity detection.
 - Specs: 232 ms min / 320 ms avg audio response (OpenAI)
 - Capability: Temporal responsiveness, Perceptual realism
@@ -4254,6 +4369,46 @@ Action-conditioned models that generate the next moment of a world in response t
 ### General world models
 
 Promptable, playable worlds from text or an image: Genie 3, Project Genie, GWM-1, Mirage, Odyssey, Matrix-Game, Hunyuan-GameCraft…
+
+#### See as I Move, Move as I See: World Modeling with Human Motion — Jungbin Cho (2026-12-17)
+- Type: Research demo · Timing: Pre-generated · Access: Research only
+- Input: Body, face & gaze tracking, Image, Video → Output: Flat video, Motion / animation
+- Idea: Seeing and moving predict each other, so one model that learns both directions is a first-person world model driven by the whole body rather than by a few buttons.
+- What it is: SeeMo models what a person sees and how the person moves as one coupled process. Given body motion and a first view, it generates the egocentric video that the motion would produce; given egocentric video, it recovers the body motion behind it; and it can generate both together. The authors report 6.6% lower pose error (PA-MPJPE) than the strongest baseline that is given ground-truth camera poses, and 28.9% lower FVD than EgoControl for video. By the University of Pennsylvania with Yonsei University, KAIST, Carnegie Mellon University and LG AI Research. Code is not yet released.
+- How it works: A frozen video generator and a frozen motion generator are joined by trainable Visuomotor Bridges, whose Temporally Local Grouped attention lets video frames exchange information with the motion frames near them in time.
+- Specs: Motion-to-video, video-to-motion and joint generation · 6.6% lower PA-MPJPE than the strongest ground-truth-camera baseline · 28.9% lower FVD than EgoControl
+- Capability: Reactivity, Perceptual realism
+- Paper: https://arxiv.org/abs/2612.28024 (arXiv 2026)
+- Video: https://lgai-research.github.io/SeeMo/assets/nymeria/m2v01.mp4
+- Images: https://lgai-research.github.io/SeeMo/assets/teaser.jpg
+- Project page: https://lgai-research.github.io/SeeMo
+
+#### Seed-World 1.0 Preview — ByteDance Seed (2026-12-16)
+- Type: Model · Timing: Real-time streaming · Access: Waitlist / early access
+- Input: Text prompt, Image, Keyboard & controller actions → Output: Interactive frame stream, Flat video
+- Idea: Separates the world from the visit: a World is a reusable starting point and each Session a logged, replayable run, so an interactive generation becomes something that can be kept, compared and studied.
+- What it is: ByteDance's first officially announced world model under the Doubao name, unveiled at the Volcano Engine FORCE conference on 16 December 2026 and offered by invitation on Volcano Ark. From a text prompt, a first-frame image or both, Seed-World 1.0 Preview streams a world that the user steers in real time with the W/A/S/D keys and the mouse, and changes with typed instructions such as making the sky darker, by dragging a path, or by accepting the system's suggestions. A session lasts up to 60 seconds and ends with a 720p, 24 fps MP4 and a JSONL log of every interaction. A World can be kept and opened again in new Sessions.
+- How it works: The model (doubao-seed-world-1-0-preview-261215) is served as a real-time stream through Volcano Ark; a Web SDK (@volcengine/seed-world) sends key, mouse, text and drag-path events and receives frames. After a session the service returns the video and the interaction log.
+- Specs: Up to 60 s per session · output 720p, 16:9, 24 fps MP4 plus a JSONL interaction log · controls: W/A/S/D, mouse, text, drag path · invitation-only on Volcano Ark
+- Capability: Reactivity, Co-creation & agency, Experimental control
+- Video: https://asset.ark-doc-resources.cn/videos/seed-world/seed-world-kitchen.mp4
+- Images: https://asset.ark-doc-resources.cn/images/seed-world/seed-world-kitchen.png https://asset.ark-doc-resources.cn/images/seed-world/seed-world-prism.png
+- Project page: https://ark.volcengine.com/region:cn-beijing/docs/seed-world-1-0
+- API docs: https://ark.volcengine.com/region:cn-beijing/docs/seed-world-web-sdk
+
+#### CSVR: Code as a World Simulator, Video Models as Real-Time Renderers — Junhao Chen (2026-12-15)
+- Type: Research demo · Timing: Real-time streaming · Access: Open weights / code
+- Input: Keyboard & controller actions, Camera path / pose → Output: Interactive frame stream
+- Idea: A world model does not have to remember: ordinary code can keep the state and the rules, and the video model can be a renderer that makes the coarse picture look real.
+- What it is: CSVR keeps the world in code and uses a video model only to draw it. A persistent 3D simulation holds the state of the scene, including what happens outside the camera's view, and renders a coarse shaded image for each player's camera; a causal video model turns that stream into detailed video at about 24 frames per second on one H800 GPU. Because the state lives in the simulator, an action off screen still changes what a player sees later, and several players can share one world. By Tsinghua University with Nanyang Technological University, Nanjing University, the Hong Kong Polytechnic University and HKUST; code and adapter weights are released.
+- How it works: The simulator projects its state into shaded coarse RGB video for each camera. Rank-32 LoRA adapters turn LTX-2.5 into a causal renderer trained on paired engine videos; incoming guide frames are prioritized early in denoising, and generation overlaps with decoding. With two denoising steps it runs at 24.01 fps on one H800 with a median frame age of 1.62 s. Shaded RGB guides give a motion endpoint error of 0.70 px, against 0.87 for white meshes and 1.03 for a structural proxy, and correct event timing in 40 of 48 WorldDraft scenes.
+- Specs: 24.01 fps on 1× H800 (2 steps), 25.45 fps on 2× H800 with pre-encoded guides · median frame age 1.62 s · endpoint error 0.70 px · correct timing in 40 of 48 WorldDraft scenes · off-screen actions handled in 7 of 8 settings
+- Capability: Persistence, Experimental control, Temporal responsiveness
+- Paper: https://arxiv.org/abs/2612.25010 (arXiv 2026)
+- Video: https://yisuanwang.github.io/CSVR/demo.mp4
+- Images: https://yisuanwang.github.io/CSVR/film.jpg
+- Project page: https://yisuanwang.github.io/CSVR
+- Code: https://github.com/yisuanwang/CSVR
 
 #### Just-in-Time Worlds: An Agentic World Model That Grows Where You Go — Canyu Zhao, Tencent ARC Lab (2026-12-14)
 - Type: Research demo · Timing: Real-time streaming · Access: Open weights / code
@@ -6189,6 +6344,19 @@ Generated environments with explicit geometry (Gaussian splats, meshes, panorama
 
 Text or image to a navigable 3D world: Marble, Atlas, HunyuanWorld, WonderWorld, Lyra, Voyager…
 
+#### SceneRoll: Stable Unbounded 3D Gaussian Scene Generation with Diffusion Forcing — Leo Keber (2026-12-17)
+- Type: Research demo · Timing: Pre-generated · Access: Research only
+- Input:  → Output: Gaussian splats / radiance field, 3D scene / world
+- Idea: Give every piece of the scene its own noise level: a rolling front of denoising moves across the floor plan, and nothing is final until the front has passed.
+- What it is: SceneRoll generates indoor 3D scenes of unlimited size as Gaussian splats. Earlier methods grow a scene window by window and freeze what is already made, so early mistakes spread; SceneRoll keeps the overlapping regions partly noisy, so existing content can still be refined while new rooms are added. The same model generates from nothing, completes a partial scene and extends an existing one. By the Technical University of Munich; a code repository exists but held no code as of December 2026.
+- How it works: Diffusion Forcing is applied to a dense latent canvas of 4 m tiles encoded by a frozen TRELLIS encoder, with an individual noise level for every token. A wavefront sampler traverses the scene at a constant cost per window, and a training scheme called Wavefront Forcing accompanies it.
+- Specs: Unbounded indoor scenes as 3D Gaussians · 4 m latent tiles · constant cost per window · unconditional generation, completion and extension with one model
+- Capability: Situation diversity, Persistence
+- Paper: https://arxiv.org/abs/2612.29054 (arXiv 2026)
+- Video: https://www.youtube.com/watch?v=2KsjeGdhrvA
+- Images: https://leokeber.github.io/projects/SceneRoll/static/images/method.jpg
+- Project page: https://leokeber.github.io/projects/SceneRoll/
+
 #### L3G-World — Jinhyeok Choi (2026-10-29)
 - Type: Research demo · Timing: Real-time streaming · Access: Research only
 - Input: Image, Text prompt, Camera path / pose → Output: Interactive frame stream, Gaussian splats / radiance field
@@ -7065,6 +7233,18 @@ Objects, characters and animation generated on demand: the props and actors of a
 
 Meshes and textures from a prompt or photo: Meshy, Tripo, Rodin, Hunyuan3D, TRELLIS, SAM 3D…
 
+#### Seed3D 3.0 — ByteDance Seed (2026-12-14)
+- Type: Model · Timing: Pre-generated · Access: Product / app
+- Input: Image → Output: Mesh / 3D asset
+- Idea: Lets the maker choose how much to spend on an asset and where: a quick draft or a slow fine pass, and refinement aimed at one part rather than the whole object.
+- What it is: The third version of ByteDance Seed's image-to-3D model, announced on 14 December 2026. From one to six reference images, Seed3D 3.0 builds a textured mesh with geometry at up to 4K resolution and physically based materials at 4K or 8K. Five effort levels trade time for detail, from about ten seconds to several minutes, and an object can be split into parts so that selected parts are refined on their own. In ByteDance's own test, 120 professional evaluators preferred it to five other models. It can be tried in Jimeng and Dreamina, with an API scheduled on BytePlus; The Decoder notes it is still weak on faces, very small text and low-poly styles.
+- How it works: Geometry is generated at one of five effort levels (Low, Medium, High, XHigh, Ultra) that set how much compute is spent; textures follow as 4K or 8K physically based materials. Part decomposition splits the mesh so that chosen parts can be refined separately. The preference figure comes from ByteDance's internal evaluation.
+- Specs: 1–6 reference images · geometry up to 4K · PBR textures at 4K or 8K · five effort levels, about 10 s to several minutes · part decomposition
+- Capability: Perceptual realism, Authoring accessibility, Experimental control
+- Video: https://www.youtube.com/watch?v=ntD1yFFtstQ
+- Images: https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4xfa4mxn19hc9.png
+- Project page: https://seed.bytedance.com/en/blog/introducing-seed3d-3-0-finer-detail-more-control
+
 #### Hy3D 3.6 — Tencent Hunyuan (2026-11-27)
 - Type: Model · Timing: Pre-generated · Access: Public API, Product / app
 - Input: Image, Text prompt → Output: Mesh / 3D asset
@@ -7804,6 +7984,19 @@ Generated characters with skeletons, auto-rigging and animation ready for engine
 ### Human motion generation
 
 Text- and audio-to-motion models for bodies, hands and interaction.
+
+#### CrowdDirector: Controllable Multi-Human Motion Generation via Sparse Social Coordination — Yiming Huang, Meta (2026-12-17)
+- Type: Research demo · Timing: Pre-generated · Access: Research only
+- Input: Scene spec, code & rules → Output: Motion / animation, Agent behaviour & actions
+- Idea: Social coordination lives in a few signals (where each person is, where the head points, where the hands are), so a crowd can be coordinated there and the bodies added afterwards.
+- What it is: CrowdDirector generates the motion of many people who act as a group: who stands near whom, who looks at whom, who turns toward whom. A director sets these relations with commands for proximity, gaze and orientation. The model first plans a compact social layout for everyone at once and then fills in each full body, so cost grows slowly with group size: it runs at 24.4 frames per second for 32 people on one A100 GPU, and the project video shows 128 people. By the University of Pennsylvania and Meta, trained and evaluated on Meta's Embody 3D dataset. Code is announced but not yet released.
+- How it works: Two diffusion transformers form a hierarchy: SocialDiT jointly generates root, head and wrist trajectories for all people under relational commands, and BodyDiT then synthesizes each person's full-body motion conditioned on those trajectories.
+- Specs: 24.4 fps for 32-person scenes on 1× A100 · project demo with 128 people · relational commands: proximity, gaze, orientation · trained on Embody 3D
+- Capability: Behavioral plausibility, Experimental control, Situation diversity
+- Paper: https://arxiv.org/abs/2612.29413 (arXiv 2026)
+- Video: https://yh2371.github.io/crowddirector/assets/video/hero.mp4
+- Images: https://yh2371.github.io/crowddirector/assets/video/hero.jpg
+- Project page: https://yh2371.github.io/crowddirector
 
 #### Sonic-AMG — Jingcheng Ni (2026-10-09)
 - Type: Research demo · Timing: Real-time streaming · Access: Research only
@@ -12607,6 +12800,19 @@ The hardware generated worlds are delivered on.
 
 The data these models learn from and the tests they are compared on.
 
+#### WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence — Juanxi Tian (2026-12-17)
+- Type: Dataset / benchmark · Access: Open weights / code
+- Input: Image, Keyboard & controller actions, Camera path / pose → Output: Interactive frame stream, Flat video
+- Idea: Puts every kind of world generator on one scale, and scores the world behind the frames rather than how good single frames look.
+- What it is: WorldAtlas is a benchmark and public leaderboard that tests world generators of different kinds on the same tasks: general video models, camera-controlled video, 3D and 4D scene generators, and interactive world models. It asks whether a model's output behaves like one persistent world: whether the physics is plausible, space and time stay consistent, camera and action commands are obeyed, the picture holds up, and the scene is remembered when the camera returns. The release has 5,000 image-conditioned world specifications, 960 memory inputs and 4,961 reference videos, with 44 models and variants and 113 leaderboard runs so far. One finding: 18 of 19 models lose strict action accuracy when a run grows from 30 to 60 seconds. By the OpenEnvision research hub, led from Nanyang Technological University; the code is MIT-licensed and 35% of the data is public, with the rest held back for the leaderboard.
+- How it works: Each test case is a world specification built from a current observation, next-state prompts and a layout. Metrics fall into five groups: physical plausibility, spatiotemporal consistency, controllability (including keystroke action accuracy), generative quality and memory (object permanence and fidelity on revisiting a place). Tracks cover static worlds, dynamic worlds and long sequences of 30 and 60 seconds.
+- Specs: 5,000 core world specifications · 960 memory inputs · 4,961 reference videos · 44 models and variants, 113 leaderboard runs · 35% public / 65% private split · MIT-licensed code
+- Capability: Persistence, Experimental control
+- Paper: https://arxiv.org/abs/2612.29238 (Technical report (arXiv))
+- Images: https://arxiv.org/html/2612.29238v1/teaser.png https://arxiv.org/html/2612.29238v1/WorldAtlas_Overview.png
+- Project page: https://openenvision.org/WorldAtlas
+- Code: https://github.com/OpenEnvision/WorldAtlas
+
 #### DuplexWorld-Omni: Live Benchmarking of Full-Duplex Audio-Visual Agents on Everyday Tasks — Aryan Vijay Bhosale (2026-12-09)
 - Type: Dataset / benchmark · Access: Open weights / code
 - Input: Speech & audio, Video → Output: Speech / voice, Agent behaviour & actions
@@ -13171,18 +13377,18 @@ The data these models learn from and the tests they are compared on.
 
 ## Labs & creators
 
+- **Meta** (47) — Meta AI / FAIR / Reality Labs. Meta's AI research (FAIR) and Reality Labs groups; in 3D assets they released Meta 3D Gen, SAM 3D Objects and Body, ShapeR and the Meta Motivo humanoid model. https://ai.meta.com
+- **Google DeepMind** (46) — AI research lab of Google. Google's AI lab (Gemini, Genie, Veo). Its SIMA project trains agents that follow language instructions in commercial 3D games and, with SIMA 2, in worlds generated by Genie 3; it also maintains the Concordia library for generative social simulation. https://deepmind.google
 - **NVIDIA** (46) — GPU and AI computing company. Maker of GPUs and of ACE, a stack of speech, language and facial-animation models for game characters; its research groups also built the Voyager and NitroGen game agents. https://research.nvidia.com
-- **Google DeepMind** (45) — AI research lab of Google. Google's AI lab (Gemini, Genie, Veo). Its SIMA project trains agents that follow language instructions in commercial 3D games and, with SIMA 2, in worlds generated by Genie 3; it also maintains the Concordia library for generative social simulation. https://deepmind.google
-- **Meta** (44) — Meta AI / FAIR / Reality Labs. Meta's AI research (FAIR) and Reality Labs groups; in 3D assets they released Meta 3D Gen, SAM 3D Objects and Body, ShapeR and the Meta Motivo humanoid model. https://ai.meta.com
-- **ByteDance Seed** (41) — ByteDance's foundation-model research team. Research team building ByteDance's foundation models (Doubao, Seedance, UI-TARS); in 2025 it released the game agents Game-TARS and Lumine. https://seed.bytedance.com
-- **Google** (30) — Google Research, Google Labs and Google AR. Google's research and product groups outside DeepMind; Google Research authored DreamFusion, the 2022 paper that started text-to-3D via 2D diffusion. https://research.google
+- **ByteDance Seed** (43) — ByteDance's foundation-model research team. Research team building ByteDance's foundation models (Doubao, Seedance, UI-TARS); in 2025 it released the game agents Game-TARS and Lumine. https://seed.bytedance.com
+- **Google** (31) — Google Research, Google Labs and Google AR. Google's research and product groups outside DeepMind; Google Research authored DreamFusion, the 2022 paper that started text-to-3D via 2D diffusion. https://research.google
 - **Tencent Hunyuan** (25) — Tencent's foundation-model team. Tencent's Hunyuan team releases open and closed models across text, image, video, 3D (Hunyuan3D 1.0 to 3.x, HY 3D Studio) and motion (HY-Motion). https://hunyuan.tencent.com
 - **Alibaba Tongyi (Qwen)** (24) — Alibaba's Tongyi Lab and Qwen team. Alibaba's Tongyi Lab develops the Qwen model family, the Wan video models and the Fun-Audio / CosyVoice speech models, many released as open weights. https://wan.video
-- **Kuaishou** (19) — Short-video company (Kling team). Kuaishou develops the Kling video models and open-sourced LivePortrait; its Kling team also published MIDAS, a real-time autoregressive digital human. https://www.kuaishou.com
+- **Kuaishou** (20) — Short-video company (Kling team). Kuaishou develops the Kling video models and open-sourced LivePortrait; its Kling team also published MIDAS, a real-time autoregressive digital human. https://www.kuaishou.com
 - **Microsoft** (18) — Microsoft Research. Microsoft Research released TRELLIS (2024) and TRELLIS.2 (2025), MIT-licensed 3D generators built on structured 3D latents. https://www.microsoft.com/research
 - **Mel Slater** (16) — VR researcher, co-director of the EventLab, University of Barcelona. Computer scientist turned presence researcher who formulated place illusion and plausibility and ran the virtual Milgram, bystander and body-ownership experiments.
 - **Tripo AI (VAST)** (13) — 3D generation company (VAST). VAST builds the Tripo 3D generation models and Tripo Studio, and publishes open research such as TripoSR (with Stability AI), TripoSG, UniRig and TripoSplat. https://www.tripo3d.ai/
-- **OpenAI** (11) — AI research and deployment company. Developer of GPT, Sora and the realtime voice models; in 2019 its multi-agent hide-and-seek study showed agents inventing tool use in a 3D physics world. https://openai.com
+- **OpenAI** (12) — AI research and deployment company. Developer of GPT, Sora and the realtime voice models; in 2019 its multi-agent hide-and-seek study showed agents inventing tool use in a 3D physics world. https://openai.com
 - **Tencent ARC Lab** (11) — Applied research center of Tencent PCG. Tencent research lab working on visual generation and editing, including StereoCrafter and Rolling Forcing. https://arc.tencent.com
 - **Runway** (10) — AI video company. Maker of the Gen and Aleph video models and of world-model research (GWM-1); sells an app and a developer API. https://runwayml.com
 - **Snap Inc.** (10) — Camera company; Snapchat, Lens Studio and Spectacles / SPECS AR glasses. Maker of Snapchat Lenses, used billions of times a day, and of standalone AR glasses: Spectacles for developers (2024) and the consumer SPECS (2026). https://research.snap.com
@@ -13206,6 +13412,7 @@ The data these models learn from and the tests they are compared on.
 - **Shanghai AI Laboratory** (6) — Public AI research institute in Shanghai. Large state-backed research institute (also known as PJLab) working on foundation models, embodied AI and 3D vision; home of the π³ reconstruction model. https://www.shlab.org.cn/
 - **StepFun** (6) — Chinese foundation-model company. StepFun develops the Step series of language, multimodal and audio models and open-sources several of them. https://www.stepfun.com
 - **USC Institute for Creative Technologies** (6) — University-affiliated research center of the University of Southern California. Research institute founded in 1999 with US Army funding to combine AI, graphics and storytelling for training and health; home of the Virtual Human Toolkit, SimSensei and Bravemind. https://ict.usc.edu/
+- **Alibaba Token Hub (ATH)** (5) — Alibaba Group business group behind HappyHorse and HappyOyster. Alibaba Group business group whose AI Innovation Unit (formerly the Future Life Lab of Taobao and Tmall Group) builds the HappyHorse audio-video models served through Alibaba Cloud Model Studio; it also launched the HappyOyster world-model product in 2026. https://www.happyoyster.cn/
 - **Epic Games** (5) — Game developer and engine maker (Fortnite, Unreal Engine). Developer of Fortnite and Unreal Engine; launched a voice-chat AI Darth Vader in Fortnite in 2025 and opened the technology to creators as the Persona device, later called Conversations. https://www.unrealengine.com
 - **Jean-Louis van Gelder** (5) — Director at the Max Planck Institute for the Study of Crime, Security and Law; professor at Leiden University. Criminologist and psychologist who uses VR to study criminal decision-making (Virtual Burglary Project) and future-self interventions. https://csl.mpg.de/en
 - **Kyutai** (5) — Non-profit open-science AI lab. Kyutai is a Paris non-profit research lab funded by Iliad, CMA CGM and Schmidt Sciences that releases its speech models openly. https://kyutai.org
@@ -13213,7 +13420,6 @@ The data these models learn from and the tests they are compared on.
 - **PixVerse** (5) — AI video company (AIsphere). Beijing-based maker of the PixVerse video generator and app, developed by AIsphere; in 2026 it added the real-time R1 and R2 world models. https://pixverse.ai
 - **Skywork (Kunlun Tech)** (5) — AI unit of Kunlun Tech. Kunlun Tech's AI unit, which open-sources the SkyReels video models and the Matrix world models. https://www.skywork.ai
 - **ZJU3DV** (5) — 3D vision group at Zhejiang University. Computer vision group of Xiaowei Zhou and Sida Peng at Zhejiang University's State Key Lab of CAD&CG, active in dynamic human and scene capture. https://zju3dv.github.io/
-- **Alibaba Token Hub (ATH)** (4) — Alibaba Group business group behind HappyHorse and HappyOyster. Alibaba Group business group whose AI Innovation Unit (formerly the Future Life Lab of Taobao and Tmall Group) builds the HappyHorse audio-video models served through Alibaba Cloud Model Studio; it also launched the HappyOyster world-model product in 2026. https://www.happyoyster.cn/
 - **Hong-Xing (Koven) Yu** (4) — Researcher, Stanford University. Computer-vision researcher in Jiajun Wu's group at Stanford, first author of WonderJourney and WonderWorld. https://kovenyu.com
 - **Pika** (4) — Consumer video-generation startup. Founded in 2023 by Stanford PhD students; known for Pika 1.0 and playful editing effects. https://pika.art
 - **Robbyant** (4) — Embodied AI unit of Ant Group. Ant Group's embodied-intelligence company, which publishes the open LingBot family of models for robots and spatial perception. https://technology.robbyant.com
@@ -13299,6 +13505,7 @@ The data these models learn from and the tests they are compared on.
 - **Soul AI Lab** (2) — AI lab of the Soul social app. Soul AI Lab, the research arm of the Soul social platform, open-sourced SoulX-FlashTalk, a 14B real-time streaming avatar model.
 - **Stijn Spanhove** (2) — XR developer, In The Pocket; Snap Spectacles creator. Developer who publishes short proofs of concept that combine AR glasses, Vision Pro and generative models.
 - **Suno** (2) — AI music company. Suno makes a widely used song generator that writes and sings complete tracks from a prompt. https://suno.com
+- **Synthesia** (2) — Enterprise AI video and avatar platform. Synthesia makes AI avatar videos for corporate training and communication, and in 2026 added real-time Interactive Avatars and the Sessions platform for roleplay and interviews. https://www.synthesia.io
 - **Tabitha Peck** (2) — Computer scientist, Davidson College. Studies virtual embodiment and avatar effects; lead author of the 2013 black-avatar implicit-bias study with Mel Slater's group.
 - **Tesla** (2) — Electric-vehicle, energy and robotics company (Full Self-Driving, Optimus). Builds the end-to-end Full Self-Driving network and the Optimus humanoid robot, trained on video from its vehicle fleet; in 2025 it described a neural world simulator that generates all of a car's camera feeds in response to driving actions. https://www.tesla.com/AI
 - **Unity** (2) — Game engine company. Maker of the Unity engine, used by a large share of XR and mobile games and many VR research labs. https://unity.com
@@ -13502,6 +13709,7 @@ The data these models learn from and the tests they are compared on.
 - **Ji Xia** (1) — Researcher at the MBZUAI Institute of Foundation Models; first author of LOCI. First author of LOCI (2026), a streaming world model with a hybrid spatial memory, from the MBZUAI Institute of Foundation Models group that also published Memorizon. https://xiaji2021.github.io/LOCI/
 - **Jiacong Xu** (1) — Researcher at Johns Hopkins University working with Adobe Research. Co-first author of Wonder (2026), Adobe Research's real-time, camera-controlled video world model with long-horizon memory. https://wonder-world-model.github.io/
 - **Jiahao Lu** (1) — PhD researcher, The Hong Kong University of Science and Technology. Co-first author of GAE (2026), a geometry-native latent space for world generation developed with Tencent ARC Lab. https://jiah-cloud.github.io/GAE.github.io/
+- **Jialong Zuo** (1) — Researcher, Huazhong University of Science and Technology. First author of Film World Model, done at Huazhong University of Science and Technology with the HappyWan team at Alibaba Token Hub and five other universities. https://filmworldmodel.github.io
 - **Jianan Jiang** (1) — PhD researcher, SNeC Lab, The Pennsylvania State University. HCI researcher on generative 3D authoring in extended reality, working with Bin Li at Penn State. https://horizonjohn.github.io/
 - **Jianhong Bai** (1) — Researcher in camera-controlled video. Zhejiang University researcher who developed ReCamMaster with Kuaishou's Kling team. https://jianhongbai.github.io/
 - **Jianjie Fang** (1) — Researcher at Tsinghua University; first author of iWorld-Bench. First author of iWorld-Bench (ICML 2026), a benchmark and leaderboard for the interaction abilities of world models released under Tsinghua's EmbodiedCity project. http://iWorld-Bench.com
@@ -13520,7 +13728,10 @@ The data these models learn from and the tests they are compared on.
 - **Jonathan Steuer** (1) — Communication researcher (Stanford University, 1992). Wrote the 1992 paper that defined virtual reality by the experience of telepresence and its two determinants, vividness and interactivity.
 - **Jonathan Tseng** (1) — Researcher, Stanford University. Stanford researcher (with C. Karen Liu) and first author of EDGE, editable dance generation from music (CVPR 2023). https://edge-dance.github.io/
 - **Joseph P. McCleery** (1) — Autism researcher in Philadelphia. Clinical scientist who has tested Floreo's VR Police Safety Module with autistic teens and adults since 2018, in partnership with the Center for Autism Research at the Children's Hospital of Philadelphia.
+- **Juanxi Tian** (1) — Researcher, Nanyang Technological University and OpenEnvision. Project leader of WorldAtlas at OpenEnvision, a research hub that links universities and industry labs; designed its evaluation protocol and wrote the technical report. https://openenvision.org/WorldAtlas
 - **Juming Jiang** (1) — Health-education researcher at Hong Kong Metropolitan University. First author of a 2026 JMIR systematic review of generative-AI virtual patients in health care education.
+- **Jungbin Cho** (1) — Researcher, University of Pennsylvania. First author of SeeMo, done partly during an internship at LG AI Research, with co-authors from Yonsei University, KAIST and Carnegie Mellon University. https://lgai-research.github.io/SeeMo
+- **Junhao Chen** (1) — Researcher, Tsinghua University. Co-first author of CSVR, built at Tsinghua University with Nanyang Technological University, Nanjing University, the Hong Kong Polytechnic University and HKUST. https://yisuanwang.github.io/
 - **Junliang Guo** (1) — Researcher at Microsoft Research; first author of MineWorld. First author of MineWorld (2025), Microsoft Research's open real-time interactive world model of Minecraft.
 - **Junlong Chen** (1) — PhD researcher, Department of Engineering, University of Cambridge. Works with Per Ola Kristensson on LLM-assisted editing of immersive scenes.
 - **Junyi Chen** (1) — Researcher, Shanghai Jiao Tong University and Shanghai AI Laboratory. Researcher at Shanghai Jiao Tong University and Shanghai AI Laboratory working on 4D world models, in the group behind Aether.
@@ -13548,8 +13759,10 @@ The data these models learn from and the tests they are compared on.
 - **Krea** (1) — Real-time creative AI tools. Creative-tool company known for real-time image generation; released the open Krea Realtime 14B video model in October 2025. https://www.krea.ai
 - **Kunhao Liu** (1) — Researcher in streaming video generation. Nanyang Technological University researcher, first author of Rolling Forcing (ICLR 2026), developed with Tencent ARC Lab. https://kunhao-liu.github.io/
 - **Kyle Johnsen** (1) — Computer scientist (University of Florida, later University of Georgia). Built and validated life-size virtual patients for medical interview training with Benjamin Lok's group.
+- **Laith Tahboub** (1) — Researcher, University of Maryland, College Park. First author of WorldTour (Tour the World Using Internet Photos), from Jia-Bin Huang's group at the University of Maryland. https://tour-the-world.net/
 - **Leia Inc.** (1) — 3D display and spatial-AI company (Immersity). Maker of switchable 2D/3D lightfield displays and the Immersity platform, whose software estimates depth in ordinary photos and videos to show them in 3D. https://www.immersity.ai
 - **LemonSlice** (1) — Interactive avatar model company. LemonSlice builds real-time video diffusion models for interactive avatars (LemonSlice-2, 2025; Character World Model-1, 2026) that animate any character from one image. https://lemonslice.com
+- **Leo Keber** (1) — Researcher, Technical University of Munich. First author of SceneRoll, with Matthias Nießner and Yu Chi at the Technical University of Munich. https://leokeber.github.io/
 - **Li Hu** (1) — Researcher at Alibaba Tongyi Lab; first author of WanToFight. First author of WanToFight (2026), a real-time two-player fighting-game engine generated by a video model at Alibaba's Tongyi Lab. https://humanaigc.github.io/wantofight/
 - **Liangyang Ouyang** (1) — PhD researcher at the University of Tokyo; first author of HelloWorld. First author of HelloWorld (2026), a video world model with socially responsive characters, with Alaya Lab and Yoichi Sato's lab at the University of Tokyo.
 - **Light in the Head** (1) — Studio of Marc Da Costa and Matthew Niederhauser. Artist duo working with machine learning, VR and installations; also co-founders of Sensorium.
@@ -13701,13 +13914,13 @@ The data these models learn from and the tests they are compared on.
 - **Suibi Che-Chuan Weng** (1) — HCI researcher, ATLAS Institute, University of Colorado Boulder. Researcher in creative mixed reality and generative AI; first author of Editing Reality (DIS 2026).
 - **Sungnyun Kim** (1) — PhD researcher, Kim Jaechul Graduate School of AI, KAIST. Works with Se-Young Yun at KAIST AI on speech and dialogue models; first author of DyaFDB (2026).
 - **Sylvia Xueni Pan** (1) — Researcher in virtual social interaction, Goldsmiths, University of London. Studies social interaction with virtual characters and co-wrote, with Antonia Hamilton, the standard review on using VR to study social interaction.
-- **Synthesia** (1) — Enterprise AI video and avatar platform. Synthesia makes AI avatar videos for corporate training and communication, and in 2026 added real-time Interactive Avatars and the Sessions platform for roleplay and interviews. https://www.synthesia.io
 - **Taekyung Ki** (1) — PhD researcher, KAIST. Taekyung Ki is first author of Avatar Forcing (CVPR 2026), a real-time interactive head avatar that reacts to the user's voice and motion. https://taekyungki.github.io
 - **Talespin** (1) — Immersive soft-skills training company, now part of Cornerstone. Built VR soft-skills simulations with virtual humans and the no-code authoring tool CoPilot Designer; talespin.com now redirects to Cornerstone's immersive-learning platform. https://www.cornerstoneondemand.com/platform/immersive-learning/
 - **Tareq Alsaleh** (1) — Researcher, Laboratory of Innovations in Transportation (LiTrans), Toronto Metropolitan University. Transportation researcher in Bilal Farooq's LiTrans lab, which uses VR and XR for behavioural travel experiments.
 - **Tencent Music Lyra Lab** (1) — AI lab of Tencent Music Entertainment. Lyra Lab is the audio and multimedia AI lab of Tencent Music Entertainment; it released the open MuseV video model and the MuseTalk real-time lip-sync model in 2024.
 - **Teng Hu** (1) — PhD researcher, Shanghai Jiao Tong University. First author of CoWorld, a dataset and model for multi-agent video world modelling across real first-person recordings and multiplayer games. https://sjtuplayer.github.io/projects/CoWorld/
 - **The Khronos Group** (1) — Graphics and spatial-computing standards consortium. Open industry consortium behind glTF, OpenXR, Vulkan and WebGL. https://www.khronos.org
+- **Thinking Machines Lab** (1) — AI research and product company. Founded in 2025 by Mira Murati, formerly chief technology officer of OpenAI. It builds the Inkling family of multimodal models and released Inkling Interaction in December 2026. https://thinkingmachines.ai/
 - **Thomas Müller** (1) — Researcher, NVIDIA. NVIDIA researcher, first author of Instant Neural Graphics Primitives (instant-ngp).
 - **Tianqi Liu** (1) — PhD researcher, Huazhong University of Science and Technology and NTU S-Lab. First author of Free4D (ICCV 2025) and Light-X, on 4D scene generation and rendering with video models.
 - **Tianwei Yin** (1) — Researcher in fast generative models. MIT PhD researcher, first author of DMD distillation and CausVid.
@@ -13773,6 +13986,7 @@ The data these models learn from and the tests they are compared on.
 - **Yifan Wang** (1) — Researcher, HKUST (with Ant Group). Yifan Wang is a researcher at The Hong Kong University of Science and Technology and Ant Group, and first author of Découpage (2026) with Qifeng Chen and Yujun Shen. https://wyf0824.github.io/decoupage/
 - **Yijie Jin** (1) — Researcher, DENG Lab, Shanghai Jiao Tong University. Yijie Jin is first author of Wave Forcing (2026) in Zhijie Deng's lab at Shanghai Jiao Tong University, which works on efficient generative models. https://sjtu-deng-lab.github.io/WaveForcing/
 - **Yiliu Tang** (1) — Researcher, School of Information Sciences, University of Illinois Urbana-Champaign. Works with Yun Huang on generative AI in XR; first author of 'Empowered XR through Generative AI' (CHI 2026).
+- **Yiming Huang** (1) — Researcher, University of Pennsylvania. First author of CrowdDirector, with co-authors at Meta and Lingjie Liu at the University of Pennsylvania; also a co-author of SeeMo. https://yh2371.github.io/
 - **Yixuan Zhu** (1) — PhD researcher, Tsinghua University. Researcher in Jiwen Lu and Jie Zhou's group at Tsinghua University working on video world models, in collaboration with Kuaishou's Kling team. https://eternalevan.github.io/
 - **Yiyi Cai** (1) — Researcher, ShandaAI Research Tokyo. First author of FloodDiffusion (CVPR 2026) and FloodDiffusion 2 (2026), streaming text-to-motion models from ShandaAI Research Tokyo and the University of Tokyo; version 2 is published through Alaya Lab's GitHub and Hugging Face accounts.
 - **Yongzhen Hu** (1) — Researcher, Zhejiang University (ZJU3DV). Co-first author of InfiniSplat v2 (2026), a feed-forward Gaussian reconstructor for any number of input views.

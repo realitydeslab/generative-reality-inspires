@@ -21736,5 +21736,342 @@
   "ok": true,
   "type": "image",
   "content_type": "image/jpeg"
+ },
+ "video:youtube:fUG4HaMqnek": {
+  "url": "https://www.youtube.com/watch?v=fUG4HaMqnek",
+  "ok": true,
+  "platform": "youtube",
+  "id": "fUG4HaMqnek",
+  "title": "Introducing Gemini Live Duplex 1",
+  "author": "Google for Developers",
+  "thumbnail": "https://i.ytimg.com/vi/fUG4HaMqnek/hqdefault.jpg"
+ },
+ "img:https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png": {
+  "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "video:youtube:gTyzGrtjL8Y": {
+  "url": "https://www.youtube.com/watch?v=gTyzGrtjL8Y",
+  "ok": true,
+  "platform": "youtube",
+  "id": "gTyzGrtjL8Y",
+  "title": "GPT-Live 1.2 is here",
+  "author": "OpenAI",
+  "thumbnail": "https://i.ytimg.com/vi/gTyzGrtjL8Y/hqdefault.jpg"
+ },
+ "img:https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill": {
+  "url": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "video:youtube:fB_W1gU6L-4": {
+  "url": "https://www.youtube.com/watch?v=fB_W1gU6L-4",
+  "ok": true,
+  "platform": "youtube",
+  "id": "fB_W1gU6L-4",
+  "title": "Inkling Interaction | Thinking Machines",
+  "author": "Thinking Machines Lab",
+  "thumbnail": "https://i.ytimg.com/vi/fB_W1gU6L-4/hqdefault.jpg"
+ },
+ "img:https://thinkingmachines.ai/news/inkling-interaction/images/cover-social.jpg": {
+  "url": "https://thinkingmachines.ai/news/inkling-interaction/images/cover-social.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:289AJWWmsw8": {
+  "url": "https://www.youtube.com/watch?v=289AJWWmsw8",
+  "ok": true,
+  "platform": "youtube",
+  "id": "289AJWWmsw8",
+  "title": "Introducing Voice & Real-Time Avatars",
+  "author": "Muse",
+  "thumbnail": "https://i.ytimg.com/vi/289AJWWmsw8/hqdefault.jpg"
+ },
+ "img:https://research.meta.ai/articles/muse-realtime-voice/social/muse-realtime-voice-social-v2.webp": {
+  "url": "https://research.meta.ai/articles/muse-realtime-voice/social/muse-realtime-voice-social-v2.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "video:mp4:https://about.fb.com/wp-content/uploads/2026/12/Muse_Header.mp4": {
+  "url": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Header.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Header.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://about.fb.com/wp-content/uploads/2026/12/Muse_Image2_Social-Share.png?w=1200": {
+  "url": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Image2_Social-Share.png?w=1200",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "img:https://research.meta.ai/articles/introducing-muse-image-and-video-2/social/muse-video2-image2-social-v1.webp": {
+  "url": "https://research.meta.ai/articles/introducing-muse-image-and-video-2/social/muse-video2-image2-social-v1.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "video:youtube:-FIY1MrDv-Y": {
+  "url": "https://www.youtube.com/watch?v=-FIY1MrDv-Y",
+  "ok": true,
+  "platform": "youtube",
+  "id": "-FIY1MrDv-Y",
+  "title": "The City Has 45 Seconds | Kling 4.5 Preview",
+  "author": "Kling AI",
+  "thumbnail": "https://i.ytimg.com/vi/-FIY1MrDv-Y/hqdefault.jpg"
+ },
+ "img:https://static-44.klingai-cdn-aws.com/kling-blog/file/c9b0714088d7dcb8b5c2d0881f403940d8d250b4752b3e1d4b0c0446d6138850.png": {
+  "url": "https://static-44.klingai-cdn-aws.com/kling-blog/file/c9b0714088d7dcb8b5c2d0881f403940d8d250b4752b3e1d4b0c0446d6138850.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "video:youtube:ntD1yFFtstQ": {
+  "url": "https://www.youtube.com/watch?v=ntD1yFFtstQ",
+  "ok": true,
+  "platform": "youtube",
+  "id": "ntD1yFFtstQ",
+  "title": "Seed3D 3.0: A Native 3D Model Built for Production | BytePlus",
+  "author": "BytePlus",
+  "thumbnail": "https://i.ytimg.com/vi/ntD1yFFtstQ/hqdefault.jpg"
+ },
+ "img:https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4xfa4mxn19hc9.png": {
+  "url": "https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4xfa4mxn19hc9.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "video:mp4:https://asset.ark-doc-resources.cn/videos/seed-world/seed-world-kitchen.mp4": {
+  "url": "https://asset.ark-doc-resources.cn/videos/seed-world/seed-world-kitchen.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://asset.ark-doc-resources.cn/videos/seed-world/seed-world-kitchen.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://asset.ark-doc-resources.cn/images/seed-world/seed-world-kitchen.png": {
+  "url": "https://asset.ark-doc-resources.cn/images/seed-world/seed-world-kitchen.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "img:https://asset.ark-doc-resources.cn/images/seed-world/seed-world-prism.png": {
+  "url": "https://asset.ark-doc-resources.cn/images/seed-world/seed-world-prism.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "video:mp4:https://synthesiaresearch.github.io/express-live/static/videos/intro.mp4": {
+  "url": "https://synthesiaresearch.github.io/express-live/static/videos/intro.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://synthesiaresearch.github.io/express-live/static/videos/intro.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://synthesiaresearch.github.io/express-live/static/posters/intro.jpg": {
+  "url": "https://synthesiaresearch.github.io/express-live/static/posters/intro.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:mp4:https://yisuanwang.github.io/CSVR/demo.mp4": {
+  "url": "https://yisuanwang.github.io/CSVR/demo.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://yisuanwang.github.io/CSVR/demo.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://yisuanwang.github.io/CSVR/film.jpg": {
+  "url": "https://yisuanwang.github.io/CSVR/film.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2612.25010": {
+  "arxiv": "2612.25010",
+  "ok": true,
+  "type": "arxiv",
+  "title": "CSVR: Code as a World Simulator, Video Models as Real-Time Renderers",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.25010"
+ },
+ "video:mp4:https://pub-d118e449a5df4c35a4b81f5b7121e40d.r2.dev/project/video/teaser.mp4": {
+  "url": "https://pub-d118e449a5df4c35a4b81f5b7121e40d.r2.dev/project/video/teaser.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://pub-d118e449a5df4c35a4b81f5b7121e40d.r2.dev/project/video/teaser.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://worldtourglobe.pages.dev/project/video/teaser.jpg": {
+  "url": "https://worldtourglobe.pages.dev/project/video/teaser.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2612.25140": {
+  "arxiv": "2612.25140",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Tour the World Using Internet Photos",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.25140"
+ },
+ "video:mp4:https://intern-data-wlcb.oss-cn-wulanchabu.aliyuncs.com/jlongzuo/filmworldmodel/project_page_videos/overview.mp4": {
+  "url": "https://intern-data-wlcb.oss-cn-wulanchabu.aliyuncs.com/jlongzuo/filmworldmodel/project_page_videos/overview.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://intern-data-wlcb.oss-cn-wulanchabu.aliyuncs.com/jlongzuo/filmworldmodel/project_page_videos/overview.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://filmworldmodel.github.io/assets/images/pipeline.png": {
+  "url": "https://filmworldmodel.github.io/assets/images/pipeline.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "img:https://filmworldmodel.github.io/assets/images/social-preview.png": {
+  "url": "https://filmworldmodel.github.io/assets/images/social-preview.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2612.24488": {
+  "arxiv": "2612.24488",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Film World Model: Films as Observations of Executable Worlds",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.24488"
+ },
+ "video:youtube:2KsjeGdhrvA": {
+  "url": "https://www.youtube.com/watch?v=2KsjeGdhrvA",
+  "ok": true,
+  "platform": "youtube",
+  "id": "2KsjeGdhrvA",
+  "title": "SceneRoll: Stable Unbounded 3D Gaussian Scene Generation with Diffusion Forcing",
+  "author": "Matthias Niessner",
+  "thumbnail": "https://i.ytimg.com/vi/2KsjeGdhrvA/hqdefault.jpg"
+ },
+ "img:https://leokeber.github.io/projects/SceneRoll/static/images/method.jpg": {
+  "url": "https://leokeber.github.io/projects/SceneRoll/static/images/method.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2612.29054": {
+  "arxiv": "2612.29054",
+  "ok": true,
+  "type": "arxiv",
+  "title": "SceneRoll: Stable Unbounded 3D Gaussian Scene Generation with Diffusion Forcing",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.29054"
+ },
+ "img:https://arxiv.org/html/2612.29238v1/teaser.png": {
+  "url": "https://arxiv.org/html/2612.29238v1/teaser.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "img:https://arxiv.org/html/2612.29238v1/WorldAtlas_Overview.png": {
+  "url": "https://arxiv.org/html/2612.29238v1/WorldAtlas_Overview.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2612.29238": {
+  "arxiv": "2612.29238",
+  "ok": true,
+  "type": "arxiv",
+  "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.29238"
+ },
+ "video:mp4:https://lgai-research.github.io/SeeMo/assets/nymeria/m2v01.mp4": {
+  "url": "https://lgai-research.github.io/SeeMo/assets/nymeria/m2v01.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://lgai-research.github.io/SeeMo/assets/nymeria/m2v01.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://lgai-research.github.io/SeeMo/assets/teaser.jpg": {
+  "url": "https://lgai-research.github.io/SeeMo/assets/teaser.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2612.28024": {
+  "arxiv": "2612.28024",
+  "ok": true,
+  "type": "arxiv",
+  "title": "See as I Move, Move as I See: World Modeling with Human Motion",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.28024"
+ },
+ "video:mp4:https://yh2371.github.io/crowddirector/assets/video/hero.mp4": {
+  "url": "https://yh2371.github.io/crowddirector/assets/video/hero.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://yh2371.github.io/crowddirector/assets/video/hero.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://yh2371.github.io/crowddirector/assets/video/hero.jpg": {
+  "url": "https://yh2371.github.io/crowddirector/assets/video/hero.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2612.29413": {
+  "arxiv": "2612.29413",
+  "ok": true,
+  "type": "arxiv",
+  "title": "CrowdDirector: Controllable Multi-Human Motion Generation via Sparse Social Coordination",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.29413"
+ },
+ "ytmax:fUG4HaMqnek": {
+  "url": "https://i.ytimg.com/vi/fUG4HaMqnek/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:gTyzGrtjL8Y": {
+  "url": "https://i.ytimg.com/vi/gTyzGrtjL8Y/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:fB_W1gU6L-4": {
+  "url": "https://i.ytimg.com/vi/fB_W1gU6L-4/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:289AJWWmsw8": {
+  "url": "https://i.ytimg.com/vi/289AJWWmsw8/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:-FIY1MrDv-Y": {
+  "url": "https://i.ytimg.com/vi/-FIY1MrDv-Y/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:ntD1yFFtstQ": {
+  "url": "https://i.ytimg.com/vi/ntD1yFFtstQ/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:2KsjeGdhrvA": {
+  "url": "https://i.ytimg.com/vi/2KsjeGdhrvA/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
  }
 }

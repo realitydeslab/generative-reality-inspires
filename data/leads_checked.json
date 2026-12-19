@@ -2296,6 +2296,14 @@
   "batch": "behavioral"
  },
  {
+  "name": "ByteDance real-time 3D / spatial world model (Bloomberg report 2026-09-07)",
+  "why": "Added in latest-2026-12e as bytedance-seed--seed-world-1: Seed-World 1.0 Preview was unveiled at Volcano Engine FORCE on 2026-12-16 (invitation-only on Volcano Ark).",
+  "link": "https://thenextweb.com/news/bytedance-spatial-video-world-model-zhang-yiming",
+  "found_via": "bytedance-seed",
+  "status": "duplicate",
+  "batch": "latest-2026-12e"
+ },
+ {
   "name": "PICO Space Pro (Project Swan) headset",
   "why": "Added in latest-2026-12 as pico--space-pro after the China launch on 2026-12-02.",
   "link": "https://roadtovr.com/pico-vision-pro-competitor-delayed-cancelled-event/",
@@ -3342,6 +3350,30 @@
   "found_via": "google",
   "status": "off_topic",
   "batch": "latest-2026-12d"
+ },
+ {
+  "name": "The Endless Museum (VR museum built from Wikipedia, announced 2026-12-15)",
+  "why": "Rechecked 2026-12-19: by Treacle Fox Games, due on SteamVR in March 2027; every Wikipedia article becomes a room and its links become doors. The rooms are assembled procedurally from article content, not by a generative model, so it is outside the gallery's scope.",
+  "link": "https://roadtovr.com/the-endless-museum-brings-wikipedia-to-life-in-vr-next-year/",
+  "found_via": "seed",
+  "status": "off_topic",
+  "batch": "latest-2026-12e"
+ },
+ {
+  "name": "Meta Muse Video (previewed 2026-07)",
+  "why": "Added in latest-2026-12e as meta--muse-video-2: Muse Video 2 reached the Muse app and the Meta Model API on 2026-12-16.",
+  "link": "https://research.meta.ai/blog/muse-video2-and-image2",
+  "found_via": "meta",
+  "status": "duplicate",
+  "batch": "latest-2026-12e"
+ },
+ {
+  "name": "ByteDance real-time 3D world model (reported 2026-09-08)",
+  "why": "Added in latest-2026-12e as bytedance-seed--seed-world-1: Seed-World 1.0 Preview was unveiled at Volcano Engine FORCE on 2026-12-16 (invitation-only on Volcano Ark).",
+  "link": "https://tech-insider.org/bytedance-real-time-3d-world-model-meta-google-2026/",
+  "found_via": "bytedance-seed",
+  "status": "duplicate",
+  "batch": "latest-2026-12e"
  },
  {
   "name": "Niantic Spatial Gaussian splat relighting (beta, 2026-09-19)",

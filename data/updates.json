@@ -1,5 +1,47 @@
 [
  {
+  "date": "2026-12-19",
+  "title_en": "Latest research, December 2026: full-duplex voice learns to see, ByteDance's first real-time world model, and worlds kept in code",
+  "title_zh": "最新研究（2026 年 12 月）：全双工语音学会了“看”，字节跳动的首个实时世界模型，以及把状态存在代码里的世界",
+  "summary_en": "Sweep of 15–19 December 2026: sixteen new entries. Within three days Google (Gemini Live Duplex 1), OpenAI (GPT-Live-1.2) and Thinking Machines Lab (Inkling Interaction) each released a voice model that listens, watches live video and speaks at the same time; Meta opened Muse Realtime Voice to developers, and Synthesia previewed a full-duplex video avatar, Express-Live (11 December). ByteDance showed Seed-World 1.0 Preview, its first real-time world model, and Seed3D 3.0; Kling 4.5 Preview and Meta's Muse Video 2 generate up to 45 and 30 seconds of video with sound. From research: CSVR keeps the world in code and uses a video model as the renderer, WorldTour turns Internet photos into tours of landmarks, Film World Model films a novel inside a simulated story world, SceneRoll grows unbounded 3D interiors, WorldAtlas ranks 44 world generators on one benchmark, and SeeMo and CrowdDirector generate first-person views from body motion and coordinated crowds.",
+  "summary_zh": "覆盖 2026 年 12 月 15 日至 19 日：新增十六个条目。三天之内，Google（Gemini Live Duplex 1）、OpenAI（GPT-Live-1.2）和 Thinking Machines Lab（Inkling Interaction）各自发布了能同时听、看实时视频并说话的语音模型；Meta 向开发者开放 Muse Realtime Voice，Synthesia 预览了全双工视频数字人 Express-Live（12 月 11 日）。字节跳动展示了其首个实时世界模型 Seed-World 1.0 Preview，并发布 Seed3D 3.0；Kling 4.5 Preview 和 Meta 的 Muse Video 2 分别可生成最长 45 秒和 30 秒的带声音视频。研究方面：CSVR 把世界保存在代码里，让视频模型充当渲染器；WorldTour 把网络照片变成地标游览；Film World Model 在仿真的故事世界里拍摄小说；SceneRoll 生成不受大小限制的 3D 室内场景；WorldAtlas 用同一个基准为 44 个世界生成模型排名；SeeMo 和 CrowdDirector 分别根据身体动作生成第一人称视角、生成相互协调的人群动作。",
+  "changes": [
+   {
+    "en": "ByteDance unveiled Seedance 2.6, in flagship and Flash versions, at the Volcano Engine FORCE conference on 2026-12-16, citing steadier motion, closer prompt adherence, more consistent shots and stronger editing and extension than Seedance 2.5; API access is to follow, and Seedance 3.0 is expected around the 2027 Spring Festival.",
+    "zh": "字节跳动于 2026-12-16 在火山引擎 FORCE 大会上发布 Seedance 2.6（旗舰版和 Flash 版），称其运动稳定性、提示词遵循度和镜头间一致性均优于 Seedance 2.5，编辑和续写能力也有所加强；API 将随后开放，Seedance 3.0 预计在 2027 年春节前后推出。",
+    "url": "https://technode.com/2026/12/16/bytedance-launches-seedance-2-6-with-improved-video-editing-and-extension/"
+   },
+   {
+    "en": "StepFun made StepAudio 3 Realtime, Chat, Gen and Music generally available on 2026-12-18 (UTC+8); the four preview model IDs stop working on 2026-12-31.",
+    "zh": "阶跃星辰于 2026-12-18（UTC+8）正式发布 StepAudio 3 Realtime、Chat、Gen 和 Music；四个预览版模型 ID 将于 2026-12-31 停用。",
+    "url": "https://platform.stepfun.ai/docs/en/announcements/stepaudio-3-release"
+   },
+   {
+    "en": "OpenAI retired Advanced Voice in ChatGPT in December 2026; live video and screen sharing now run on GPT-Live-1.2, which also replaced GPT-Live-1.1 as the default voice model for paid plans on 2026-12-18.",
+    "zh": "OpenAI 于 2026 年 12 月在 ChatGPT 中停用高级语音模式；实时视频和屏幕共享改由 GPT-Live-1.2 提供，该模型也在 2026-12-18 取代 GPT-Live-1.1，成为付费套餐的默认语音模型。",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+   }
+  ],
+  "works": [
+   "google-deepmind--gemini-live-duplex-1",
+   "openai--gpt-live-1-2",
+   "thinking-machines--inkling-interaction",
+   "meta--muse-realtime-voice",
+   "meta--muse-video-2",
+   "kuaishou--kling-4-5-preview",
+   "bytedance-seed--seed3d-3",
+   "bytedance-seed--seed-world-1",
+   "synthesia--express-live",
+   "junhao-chen--csvr",
+   "laith-tahboub--worldtour",
+   "jialong-zuo--film-world-model",
+   "leo-keber--sceneroll",
+   "juanxi-tian--worldatlas",
+   "jungbin-cho--seemo",
+   "yiming-huang--crowddirector"
+  ]
+ },
+ {
   "date": "2026-12-15",
   "title_en": "Latest research, December 2026: minute-long video, an open full-duplex voice agent, and worlds that agents build as you walk",
   "title_zh": "最新研究（2026 年 12 月）：一分钟长视频、开放权重的全双工语音智能体，以及边走边由智能体搭建的世界",

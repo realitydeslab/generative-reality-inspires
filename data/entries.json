@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15",
+ "generated": "2026-12-19",
  "taxonomy": {
   "fields": [
    {
@@ -2054,7 +2054,7 @@
    "based": "London, UK",
    "based_zh": "英国伦敦",
    "name_zh": "谷歌 DeepMind",
-   "work_count": 45
+   "work_count": 46
   },
   {
    "id": "tsinghua-fib-lab",
@@ -2124,7 +2124,7 @@
    "discovered_via": "seed",
    "based": "San Francisco, CA, US",
    "based_zh": "美国加州旧金山",
-   "work_count": 11
+   "work_count": 12
   },
   {
    "id": "nvidia",
@@ -2246,7 +2246,7 @@
    "name_zh": "字节跳动 Seed",
    "based": "Beijing, China",
    "based_zh": "中国北京",
-   "work_count": 41
+   "work_count": 43
   },
   {
    "id": "convai",
@@ -3046,7 +3046,7 @@
    "why_zh": "多项三维与视频内容生成基础方法的出处。",
    "based_zh": "美国山景城",
    "discovered_via": "seed",
-   "work_count": 30
+   "work_count": 31
   },
   {
    "id": "meta",
@@ -3072,7 +3072,7 @@
    "why_zh": "既做生成模型，也做承载生成资产的头显（Quest）。",
    "based_zh": "美国门洛帕克",
    "discovered_via": "seed",
-   "work_count": 44
+   "work_count": 47
   },
   {
    "id": "microsoft",
@@ -4993,7 +4993,7 @@
    "discovered_via": "seed",
    "based": "London, UK",
    "based_zh": "英国伦敦",
-   "work_count": 1
+   "work_count": 2
   },
   {
    "id": "d-id",
@@ -5163,7 +5163,7 @@
    "name_zh": "快手 / 可灵",
    "based": "Beijing, China",
    "based_zh": "中国北京",
-   "work_count": 19
+   "work_count": 20
   },
   {
    "id": "alibaba-quark",
@@ -11140,6 +11140,193 @@
    "work_count": 1
   },
   {
+   "id": "thinking-machines",
+   "links": {
+    "site": "https://thinkingmachines.ai/"
+   },
+   "connected_to": [],
+   "name": "Thinking Machines Lab",
+   "kind": "company",
+   "role": "AI research and product company",
+   "role_zh": "人工智能研究与产品公司",
+   "based": "San Francisco, USA",
+   "based_zh": "美国旧金山",
+   "bio": "Founded in 2025 by Mira Murati, formerly chief technology officer of OpenAI. It builds the Inkling family of multimodal models and released Inkling Interaction in December 2026.",
+   "bio_zh": "2025 年由 OpenAI 前首席技术官 Mira Murati 创立，开发 Inkling 系列多模态模型，并于 2026 年 12 月发布 Inkling Interaction。",
+   "why": "Builds interaction models that listen, watch and speak continuously instead of taking turns.",
+   "why_zh": "开发持续地听、看、说，而不是一问一答的交互模型。",
+   "disciplines": [
+    "ml",
+    "hci"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "junhao-chen",
+   "links": {
+    "site": "https://yisuanwang.github.io/"
+   },
+   "connected_to": [],
+   "name": "Junhao Chen",
+   "kind": "person",
+   "role": "Researcher, Tsinghua University",
+   "role_zh": "清华大学研究者",
+   "based": "Beijing, China",
+   "based_zh": "中国北京",
+   "bio": "Co-first author of CSVR, built at Tsinghua University with Nanyang Technological University, Nanjing University, the Hong Kong Polytechnic University and HKUST.",
+   "bio_zh": "CSVR 的共同第一作者，该工作由清华大学与南洋理工大学、南京大学、香港理工大学、香港科技大学合作完成。",
+   "why": "Works on worlds whose state is kept by a code simulator and drawn in real time by a video model.",
+   "why_zh": "研究由代码仿真器保存状态、再由视频模型实时绘制的世界。",
+   "disciplines": [
+    "ml",
+    "graphics"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "laith-tahboub",
+   "links": {
+    "site": "https://tour-the-world.net/"
+   },
+   "connected_to": [],
+   "name": "Laith Tahboub",
+   "kind": "person",
+   "role": "Researcher, University of Maryland, College Park",
+   "role_zh": "马里兰大学帕克分校研究者",
+   "based": "College Park, USA",
+   "based_zh": "美国科利奇帕克",
+   "bio": "First author of WorldTour (Tour the World Using Internet Photos), from Jia-Bin Huang's group at the University of Maryland.",
+   "bio_zh": "WorldTour（Tour the World Using Internet Photos）的第一作者，来自马里兰大学 Jia-Bin Huang 的研究组。",
+   "why": "Works on turning sparse Internet photos of real landmarks into long camera-controlled video tours.",
+   "why_zh": "研究如何把网上零散的真实地标照片变成镜头可控的长视频游览。",
+   "disciplines": [
+    "graphics",
+    "ml"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "jialong-zuo",
+   "links": {
+    "site": "https://filmworldmodel.github.io"
+   },
+   "connected_to": [
+    "alibaba-ath"
+   ],
+   "name": "Jialong Zuo",
+   "kind": "person",
+   "role": "Researcher, Huazhong University of Science and Technology",
+   "role_zh": "华中科技大学研究者",
+   "based": "Wuhan, China",
+   "based_zh": "中国武汉",
+   "bio": "First author of Film World Model, done at Huazhong University of Science and Technology with the HappyWan team at Alibaba Token Hub and five other universities.",
+   "bio_zh": "Film World Model 的第一作者，该工作由华中科技大学与阿里巴巴 Token Hub 的 HappyWan 团队及另外五所高校合作完成。",
+   "why": "Works on film generation in which every shot is filmed inside one simulated story world.",
+   "why_zh": "研究让每个镜头都在同一个仿真故事世界里拍摄的影片生成方法。",
+   "disciplines": [
+    "ml",
+    "graphics"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "leo-keber",
+   "links": {
+    "site": "https://leokeber.github.io/"
+   },
+   "connected_to": [],
+   "name": "Leo Keber",
+   "kind": "person",
+   "role": "Researcher, Technical University of Munich",
+   "role_zh": "慕尼黑工业大学研究者",
+   "based": "Munich, Germany",
+   "based_zh": "德国慕尼黑",
+   "bio": "First author of SceneRoll, with Matthias Nießner and Yu Chi at the Technical University of Munich.",
+   "bio_zh": "SceneRoll 的第一作者，与慕尼黑工业大学的 Matthias Nießner、Yu Chi 合作完成。",
+   "why": "Works on generating 3D indoor scenes of unlimited size as Gaussian splats.",
+   "why_zh": "研究以高斯泼溅形式生成大小不受限制的室内 3D 场景。",
+   "disciplines": [
+    "graphics",
+    "ml"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "juanxi-tian",
+   "links": {
+    "site": "https://openenvision.org/WorldAtlas"
+   },
+   "connected_to": [],
+   "name": "Juanxi Tian",
+   "kind": "person",
+   "role": "Researcher, Nanyang Technological University and OpenEnvision",
+   "role_zh": "南洋理工大学与 OpenEnvision 研究者",
+   "based": "Singapore",
+   "based_zh": "新加坡",
+   "bio": "Project leader of WorldAtlas at OpenEnvision, a research hub that links universities and industry labs; designed its evaluation protocol and wrote the technical report.",
+   "bio_zh": "OpenEnvision（连接高校与产业实验室的研究社区）WorldAtlas 项目的负责人，设计了评测方案并撰写技术报告。",
+   "why": "Leads a benchmark that puts video models, 3D scene generators and interactive world models on one scale.",
+   "why_zh": "主持一个把视频模型、3D 场景生成器和交互式世界模型放在同一把尺子上衡量的基准。",
+   "disciplines": [
+    "ml"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "jungbin-cho",
+   "links": {
+    "site": "https://lgai-research.github.io/SeeMo"
+   },
+   "connected_to": [],
+   "name": "Jungbin Cho",
+   "kind": "person",
+   "role": "Researcher, University of Pennsylvania",
+   "role_zh": "宾夕法尼亚大学研究者",
+   "based": "Philadelphia, USA",
+   "based_zh": "美国费城",
+   "bio": "First author of SeeMo, done partly during an internship at LG AI Research, with co-authors from Yonsei University, KAIST and Carnegie Mellon University.",
+   "bio_zh": "SeeMo 的第一作者，部分工作在 LG AI Research 实习期间完成，合作者来自延世大学、KAIST 和卡内基梅隆大学。",
+   "why": "Works on models that couple a person's body motion with the first-person view it produces.",
+   "why_zh": "研究把人的身体动作与由此产生的第一人称视角耦合起来的模型。",
+   "disciplines": [
+    "ml",
+    "graphics"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "yiming-huang",
+   "links": {
+    "site": "https://yh2371.github.io/"
+   },
+   "connected_to": [
+    "meta"
+   ],
+   "name": "Yiming Huang",
+   "kind": "person",
+   "role": "Researcher, University of Pennsylvania",
+   "role_zh": "宾夕法尼亚大学研究者",
+   "based": "Philadelphia, USA",
+   "based_zh": "美国费城",
+   "bio": "First author of CrowdDirector, with co-authors at Meta and Lingjie Liu at the University of Pennsylvania; also a co-author of SeeMo.",
+   "bio_zh": "CrowdDirector 的第一作者，合作者来自 Meta，导师为宾夕法尼亚大学的 Lingjie Liu；同时是 SeeMo 的合作者。",
+   "why": "Works on generating the motion of many people who coordinate as a group.",
+   "why_zh": "研究生成多人作为群体相互协调的动作。",
+   "disciplines": [
+    "graphics",
+    "ml"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
    "id": "blender-foundation",
    "links": {
     "site": "https://www.blender.org",
@@ -13351,7 +13538,7 @@
    "why_zh": "HappyHorse 在 2026 年登上公开视频竞技场前列，成为阿里在 Wan 之外的第二条视频模型线。",
    "based_zh": "中国杭州",
    "discovered_via": "alibaba-tongyi",
-   "work_count": 4
+   "work_count": 5
   },
   {
    "id": "kandinsky-lab",
@@ -16884,6 +17071,839 @@
    ]
   },
   {
+   "id": "openai--gpt-live-1-2",
+   "creator_ids": [
+    "openai"
+   ],
+   "title": "GPT-Live-1.2",
+   "year": 2026,
+   "date": "2026-12-18",
+   "field": "audio",
+   "sub": "duplex-speech",
+   "also": [
+    "agents"
+   ],
+   "modalities": [
+    "speech",
+    "dialogue"
+   ],
+   "inputs": [
+    "speech",
+    "video"
+   ],
+   "timing": "full-duplex",
+   "access": [
+    "product",
+    "api"
+   ],
+   "lenses": [
+    "responsiveness",
+    "reactivity"
+   ],
+   "kind": "model",
+   "description": "OpenAI's second full-duplex voice model, released on 18 December 2026. GPT-Live-1.2 extends GPT-Live-1's simultaneous listening and speaking to live video: it can watch a phone camera or a shared phone screen while the conversation goes on. It is the default voice model for the paid ChatGPT plans (Plus, Pro, Business and Enterprise) and also powers voice in Codex; a smaller GPT-Live-1.2 Quip serves Free and Go users, and developers can use the model through the API. OpenAI reports the best or tied-best score on four of five video benchmarks and the best score on four of five voice benchmarks, and lists limits: the model may miss quick movements, misread small text, or say a step was done when it was skipped.",
+   "description_zh": "OpenAI 的第二代全双工语音模型，2026 年 12 月 18 日发布。GPT-Live-1.2 在 GPT-Live-1 边听边说的基础上加入了实时视频：对话进行时，它可以同时看手机摄像头或用户共享的手机屏幕。它是 ChatGPT 付费套餐（Plus、Pro、Business 和 Enterprise）的默认语音模型，也用于 Codex 的语音功能；免费版和 Go 用户使用较小的 GPT-Live-1.2 Quip，开发者可通过 API 调用。OpenAI 称它在五项视频基准中的四项上排名第一或并列第一，在五项语音基准中的四项上排名第一；同时列出了局限：可能漏看快速动作、读错小字，或把跳过的步骤说成已经完成。",
+   "idea_en": "Adds sight to a duplex voice: the model follows the camera or the screen while it talks and listens, so it can guide a task as it happens instead of after a photo is sent.",
+   "idea_zh": "给全双工语音加上“看”的能力：模型一边听说一边跟随摄像头或屏幕，可以在事情进行的当下给出指导，而不是等用户发来一张照片之后。",
+   "method": "Built on GPT-Live-1's full-duplex audio model, with live video from the camera or a shared screen added as a continuous input. In the API a new speech_eagerness parameter sets how quickly the model responds: higher for fast back-and-forth, lower to leave the user time to pause and think. ChatGPT offers 41 voices in 11 languages and the API 40 voices. OpenAI published a system card with the release.",
+   "method_zh": "在 GPT-Live-1 的全双工音频模型基础上，把来自摄像头或共享屏幕的实时视频作为连续输入加入。API 中新增的 speech_eagerness 参数用来设定模型回应的快慢：调高适合快速的一来一往，调低则给用户留出停顿和思考的时间。ChatGPT 提供 11 种语言的 41 种声音，API 提供 40 种声音。OpenAI 随模型发布了系统卡。",
+   "specs": "Live video and screen sharing on iOS and Android · 41 voices in 11 languages (ChatGPT), 40 API voices · speech_eagerness parameter · GPT-Live-1.2 Quip for Free and Go",
+   "keywords": [
+    "full-duplex",
+    "speech-to-speech",
+    "live video",
+    "screen sharing",
+    "voice agent",
+    "ChatGPT Voice"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=gTyzGrtjL8Y",
+    "platform": "youtube",
+    "id": "gTyzGrtjL8Y",
+    "thumbnail": "https://i.ytimg.com/vi/gTyzGrtjL8Y/maxresdefault.jpg",
+    "embeddable": true
+   },
+   "images": [
+    "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill"
+   ],
+   "source_url": "https://openai.com/index/introducing-gpt-live-1-2/",
+   "api_url": "https://developers.openai.com/api/docs/guides/live",
+   "collections": [
+    "trend-full-duplex"
+   ],
+   "paper": {},
+   "disciplines": [
+    "ml"
+   ]
+  },
+  {
+   "id": "yiming-huang--crowddirector",
+   "creator_ids": [
+    "yiming-huang",
+    "meta"
+   ],
+   "title": "CrowdDirector: Controllable Multi-Human Motion Generation via Sparse Social Coordination",
+   "year": 2026,
+   "date": "2026-12-17",
+   "field": "assets",
+   "sub": "motion",
+   "also": [
+    "agents"
+   ],
+   "modalities": [
+    "motion",
+    "behavior"
+   ],
+   "inputs": [
+    "spec"
+   ],
+   "timing": "offline",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "behavioral-plausibility",
+    "control",
+    "diversity"
+   ],
+   "kind": "research",
+   "description": "CrowdDirector generates the motion of many people who act as a group: who stands near whom, who looks at whom, who turns toward whom. A director sets these relations with commands for proximity, gaze and orientation. The model first plans a compact social layout for everyone at once and then fills in each full body, so cost grows slowly with group size: it runs at 24.4 frames per second for 32 people on one A100 GPU, and the project video shows 128 people. By the University of Pennsylvania and Meta, trained and evaluated on Meta's Embody 3D dataset. Code is announced but not yet released.",
+   "description_zh": "CrowdDirector 生成多人作为一个群体行动时的动作：谁站在谁旁边，谁看着谁，谁朝向谁。使用者可以用距离、注视和朝向三类指令来设定这些关系。模型先为所有人一次性规划出紧凑的社交布局，再补出每个人的全身动作，因此计算量随人数增长较慢：32 人的场景在单张 A100 GPU 上可达每秒 24.4 帧，项目视频展示了 128 人的场景。由宾夕法尼亚大学与 Meta 合作完成，在 Meta 的 Embody 3D 数据集上训练和评测；代码已预告但尚未发布。",
+   "idea_en": "Social coordination lives in a few signals (where each person is, where the head points, where the hands are), so a crowd can be coordinated there and the bodies added afterwards.",
+   "idea_zh": "社交协调其实只体现在少数几个信号上（每个人在哪里、头朝哪里、手在哪里），所以可以先在这些信号上协调整个人群，再补上身体。",
+   "method": "Two diffusion transformers form a hierarchy: SocialDiT jointly generates root, head and wrist trajectories for all people under relational commands, and BodyDiT then synthesizes each person's full-body motion conditioned on those trajectories.",
+   "method_zh": "两个扩散 Transformer 组成层级结构：SocialDiT 在关系指令的约束下，为所有人联合生成根节点、头部和手腕的轨迹；BodyDiT 再以这些轨迹为条件，合成每个人的全身动作。",
+   "specs": "24.4 fps for 32-person scenes on 1× A100 · project demo with 128 people · relational commands: proximity, gaze, orientation · trained on Embody 3D",
+   "keywords": [
+    "multi-person motion",
+    "crowd generation",
+    "social coordination",
+    "gaze",
+    "proximity",
+    "diffusion transformer",
+    "Embody 3D"
+   ],
+   "video": {
+    "url": "https://yh2371.github.io/crowddirector/assets/video/hero.mp4",
+    "platform": "mp4",
+    "id": "https://yh2371.github.io/crowddirector/assets/video/hero.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "images": [
+    "https://yh2371.github.io/crowddirector/assets/video/hero.jpg"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.29413",
+    "arxiv": "2612.29413",
+    "venue": "arXiv 2026",
+    "title": "CrowdDirector: Controllable Multi-Human Motion Generation via Sparse Social Coordination"
+   },
+   "source_url": "https://yh2371.github.io/crowddirector",
+   "title_zh": "CrowdDirector：通过稀疏社交协调实现可控的多人动作生成",
+   "disciplines": [
+    "graphics",
+    "ml"
+   ]
+  },
+  {
+   "id": "thinking-machines--inkling-interaction",
+   "creator_ids": [
+    "thinking-machines"
+   ],
+   "title": "Inkling Interaction",
+   "year": 2026,
+   "date": "2026-12-17",
+   "field": "audio",
+   "sub": "duplex-speech",
+   "also": [
+    "agents"
+   ],
+   "modalities": [
+    "speech",
+    "dialogue"
+   ],
+   "inputs": [
+    "speech",
+    "video",
+    "text"
+   ],
+   "timing": "full-duplex",
+   "access": [
+    "preview"
+   ],
+   "lenses": [
+    "responsiveness",
+    "reactivity"
+   ],
+   "kind": "model",
+   "description": "Thinking Machines Lab's first interaction model open to the public, released on 17 December 2026 after the lab previewed the idea as research in May. Inkling Interaction is always on: it follows speech, the camera and the screen at once and answers in speech in 200 ms steps. While it keeps talking it can fork a branch that calls a tool or a slower backend model, then merge the result back into the conversation. The lab reports 86.9 on the Artificial Analysis Speech-to-Speech Index on its own, 87.4 with Inkling 2 as backend, and 0.55 seconds to first audio. A playground is live; the Interaction API has a waitlist and is offered first to design partners.",
+   "description_zh": "Thinking Machines Lab 首个向公众开放的交互模型，2026 年 12 月 17 日发布；该实验室曾在 5 月以研究预览的形式介绍过这一思路。Inkling Interaction 始终在线：同时跟随语音、摄像头和屏幕，并以 200 毫秒为一步用语音回应。说话的同时，它可以分出一个分支去调用工具或较慢的后端模型，再把结果并回对话。该实验室称，模型单独运行时在 Artificial Analysis 语音到语音指数上得 86.9 分，搭配 Inkling 2 后端为 87.4 分，首段音频延迟 0.55 秒。在线试用平台已开放，Interaction API 需排队申请，目前先向设计合作伙伴提供。",
+   "idea_en": "Makes interaction the model's native mode rather than a wrapper around a chat model: perception and speech advance together in small time steps, and slow work runs in a branch so the conversation does not pause.",
+   "idea_zh": "让交互成为模型的原生方式，而不是套在聊天模型外面的一层：感知和说话以很小的时间步一起推进，耗时的工作放到分支里做，对话不必停顿。",
+   "method": "A model from the Inkling 2 family (about 410B parameters in total, about 11.6B active) takes vision features from Perception Encoder and dMel audio at 10 Hz, and works in 200 ms micro-turns of two audio tokens in and two out. Fork-based parallel decoding lets a branch call tools or a backend session and merge back. The lab reports 400B tokens of full-duplex pretraining data and 500B tokens in mid-training.",
+   "method_zh": "模型属于 Inkling 2 系列（总参数约 4100 亿，激活参数约 116 亿），视觉特征来自 Perception Encoder，音频采用 10 Hz 的 dMel 表示，以 200 毫秒为一个微话轮：每次读入两个音频 token，输出两个。基于分叉的并行解码让一个分支去调用工具或后端会话，再合并回来。该实验室称，全双工预训练数据为 4000 亿 token，中期训练为 5000 亿 token。",
+   "specs": "200 ms micro-turns · about 410B total / 11.6B active parameters · time to first audio 0.55 s · Artificial Analysis Speech-to-Speech Index 86.9 (87.4 with Inkling 2 backend), developer-reported",
+   "keywords": [
+    "interaction model",
+    "full-duplex",
+    "speech-to-speech",
+    "live video",
+    "screen understanding",
+    "parallel decoding",
+    "tool calling"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=fB_W1gU6L-4",
+    "platform": "youtube",
+    "id": "fB_W1gU6L-4",
+    "thumbnail": "https://i.ytimg.com/vi/fB_W1gU6L-4/maxresdefault.jpg",
+    "embeddable": true
+   },
+   "images": [
+    "https://thinkingmachines.ai/news/inkling-interaction/images/cover-social.jpg"
+   ],
+   "source_url": "https://thinkingmachines.ai/news/inkling-interaction/",
+   "collections": [
+    "trend-full-duplex",
+    "trend-omni"
+   ],
+   "paper": {},
+   "disciplines": [
+    "hci",
+    "ml"
+   ]
+  },
+  {
+   "id": "meta--muse-realtime-voice",
+   "creator_ids": [
+    "meta"
+   ],
+   "title": "Muse Realtime Voice",
+   "year": 2026,
+   "date": "2026-12-17",
+   "field": "audio",
+   "sub": "duplex-speech",
+   "also": [
+    "agents"
+   ],
+   "modalities": [
+    "speech",
+    "dialogue"
+   ],
+   "inputs": [
+    "speech"
+   ],
+   "timing": "turn-based",
+   "access": [
+    "api",
+    "product"
+   ],
+   "lenses": [
+    "responsiveness",
+    "control"
+   ],
+   "kind": "model",
+   "description": "Meta's speech-to-speech model for voice agents, opened to developers on 17 December 2026; it already powered the voice in the Muse app and the Muse Realtime Avatar. The model takes a short \"fast thinking\" step and answers within a few hundred milliseconds, and it hands longer work to a Muse text model or to the developer's own agent in the background while the conversation continues. Meta reports 87 on the Artificial Analysis Speech-to-Speech Index at $1.41 per hour of input audio when paired with Muse Ember 1.0 Max. It offers more than 200 voices and is available through the Meta Model API, LiveKit and Pipecat.",
+   "description_zh": "Meta 面向语音智能体的语音到语音模型，2026 年 12 月 17 日向开发者开放；Muse 应用中的语音和 Muse Realtime Avatar 此前已在使用它。模型先做一步简短的“快思考”，在几百毫秒内开口回答；较费时的任务则在后台交给 Muse 文本模型或开发者自己的智能体，对话不中断。Meta 称，搭配 Muse Ember 1.0 Max 时，它在 Artificial Analysis 语音到语音指数上得 87 分，每小时输入音频的成本为 1.41 美元。模型提供 200 多种声音，可通过 Meta Model API、LiveKit 和 Pipecat 使用。",
+   "idea_en": "Keeps the talking model quick and lets it delegate: the voice answers at once while a larger model or the developer's agent works behind it, which is how a low hourly price and capable answers fit together.",
+   "idea_zh": "让负责说话的模型保持轻快，把重活委托出去：语音立刻作答，更大的模型或开发者的智能体在后台工作，低廉的小时价格和有分量的回答因此可以兼得。",
+   "method": "The speech-to-speech model takes a brief reasoning step before it speaks and can delegate asynchronously to a Muse text model or an external agent, speaking the result when it returns. It was trained on more than 70 languages, of which Meta has verified 11. In Meta's benchmark setup the price is $1.20 per hour for voice plus $0.21 of tokens for the delegated model.",
+   "method_zh": "这个语音到语音模型在开口前先做一步简短推理，并可异步委托 Muse 文本模型或外部智能体，等结果返回后再说出来。训练覆盖 70 多种语言，其中 11 种经 Meta 验证。在 Meta 的评测配置中，价格为每小时语音 1.20 美元，另加被委托模型约 0.21 美元的 token 费用。",
+   "specs": "$1.41 per hour of input audio with Muse Ember 1.0 Max ($1.20 voice + $0.21 tokens) · Artificial Analysis Speech-to-Speech Index 87 (Meta-reported) · 200+ voices · 11 verified languages of 70+ trained · Meta Model API, LiveKit, Pipecat",
+   "keywords": [
+    "speech-to-speech",
+    "voice agent",
+    "asynchronous delegation",
+    "low latency",
+    "voice API",
+    "LiveKit",
+    "Pipecat"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=289AJWWmsw8",
+    "platform": "youtube",
+    "id": "289AJWWmsw8",
+    "thumbnail": "https://i.ytimg.com/vi/289AJWWmsw8/maxresdefault.jpg",
+    "embeddable": true
+   },
+   "images": [
+    "https://research.meta.ai/articles/muse-realtime-voice/social/muse-realtime-voice-social-v2.webp"
+   ],
+   "source_url": "https://research.meta.ai/blog/muse-realtime-voice",
+   "api_url": "https://dev.meta.ai/docs/muse-realtime-voice",
+   "collections": [
+    "trend-cost",
+    "trend-realtime"
+   ],
+   "paper": {},
+   "disciplines": [
+    "graphics",
+    "ml"
+   ]
+  },
+  {
+   "id": "leo-keber--sceneroll",
+   "creator_ids": [
+    "leo-keber"
+   ],
+   "title": "SceneRoll: Stable Unbounded 3D Gaussian Scene Generation with Diffusion Forcing",
+   "year": 2026,
+   "date": "2026-12-17",
+   "field": "worlds-3d",
+   "sub": "explorable",
+   "modalities": [
+    "splats",
+    "scene-3d"
+   ],
+   "inputs": [],
+   "timing": "offline",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "diversity",
+    "persistence"
+   ],
+   "kind": "research",
+   "description": "SceneRoll generates indoor 3D scenes of unlimited size as Gaussian splats. Earlier methods grow a scene window by window and freeze what is already made, so early mistakes spread; SceneRoll keeps the overlapping regions partly noisy, so existing content can still be refined while new rooms are added. The same model generates from nothing, completes a partial scene and extends an existing one. By the Technical University of Munich; a code repository exists but held no code as of December 2026.",
+   "description_zh": "SceneRoll 以高斯泼溅的形式生成大小不受限制的室内 3D 场景。以往的方法一个窗口接一个窗口地扩展场景，已生成的部分固定不变，早期的错误会一路传下去；SceneRoll 让重叠区域保持部分带噪，这样在添加新房间的同时，已有内容仍可继续修正。同一个模型可以从零生成、补全残缺的场景，也可以向外扩展已有场景。由慕尼黑工业大学完成；代码仓库已建立，但截至 2026 年 12 月尚未放出代码。",
+   "idea_en": "Give every piece of the scene its own noise level: a rolling front of denoising moves across the floor plan, and nothing is final until the front has passed.",
+   "idea_zh": "给场景的每一小块各自的噪声水平：去噪的“波前”沿着平面一路推进，波前经过之前，一切都还可以修改。",
+   "method": "Diffusion Forcing is applied to a dense latent canvas of 4 m tiles encoded by a frozen TRELLIS encoder, with an individual noise level for every token. A wavefront sampler traverses the scene at a constant cost per window, and a training scheme called Wavefront Forcing accompanies it.",
+   "method_zh": "把 Diffusion Forcing 用在一张稠密的潜变量画布上：画布由 4 米见方的块组成，用冻结的 TRELLIS 编码器编码，每个 token 有各自的噪声水平。波前采样器以每个窗口恒定的开销遍历整个场景，并配有名为 Wavefront Forcing 的训练方案。",
+   "specs": "Unbounded indoor scenes as 3D Gaussians · 4 m latent tiles · constant cost per window · unconditional generation, completion and extension with one model",
+   "keywords": [
+    "unbounded scene generation",
+    "3D Gaussian splatting",
+    "Diffusion Forcing",
+    "indoor scenes",
+    "scene completion",
+    "scene extension",
+    "TRELLIS"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=2KsjeGdhrvA",
+    "platform": "youtube",
+    "id": "2KsjeGdhrvA",
+    "thumbnail": "https://i.ytimg.com/vi/2KsjeGdhrvA/maxresdefault.jpg",
+    "embeddable": true
+   },
+   "images": [
+    "https://leokeber.github.io/projects/SceneRoll/static/images/method.jpg"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.29054",
+    "arxiv": "2612.29054",
+    "venue": "arXiv 2026",
+    "title": "SceneRoll: Stable Unbounded 3D Gaussian Scene Generation with Diffusion Forcing"
+   },
+   "source_url": "https://leokeber.github.io/projects/SceneRoll/",
+   "collections": [
+    "trend-explicit-3d"
+   ],
+   "also": [],
+   "title_zh": "SceneRoll：用 Diffusion Forcing 稳定生成无边界的 3D 高斯场景",
+   "disciplines": [
+    "graphics",
+    "ml"
+   ]
+  },
+  {
+   "id": "jungbin-cho--seemo",
+   "creator_ids": [
+    "jungbin-cho"
+   ],
+   "title": "See as I Move, Move as I See: World Modeling with Human Motion",
+   "year": 2026,
+   "date": "2026-12-17",
+   "field": "world-models",
+   "sub": "general",
+   "also": [
+    "assets"
+   ],
+   "modalities": [
+    "flat-video",
+    "motion"
+   ],
+   "inputs": [
+    "body",
+    "image",
+    "video"
+   ],
+   "timing": "offline",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "reactivity",
+    "perceptual-realism"
+   ],
+   "kind": "research",
+   "description": "SeeMo models what a person sees and how the person moves as one coupled process. Given body motion and a first view, it generates the egocentric video that the motion would produce; given egocentric video, it recovers the body motion behind it; and it can generate both together. The authors report 6.6% lower pose error (PA-MPJPE) than the strongest baseline that is given ground-truth camera poses, and 28.9% lower FVD than EgoControl for video. By the University of Pennsylvania with Yonsei University, KAIST, Carnegie Mellon University and LG AI Research. Code is not yet released.",
+   "description_zh": "SeeMo 把“人看到什么”和“人怎么动”当作一个相互耦合的过程来建模。给定身体动作和起始视角，它生成这段动作会带来的第一人称视频；给定第一人称视频，它还原出背后的身体动作；也可以两者一起生成。作者报告，其姿态误差（PA-MPJPE）比使用真实相机位姿的最强基线低 6.6%，视频的 FVD 比 EgoControl 低 28.9%。由宾夕法尼亚大学与延世大学、KAIST、卡内基梅隆大学、LG AI Research 合作完成，代码尚未发布。",
+   "idea_en": "Seeing and moving predict each other, so one model that learns both directions is a first-person world model driven by the whole body rather than by a few buttons.",
+   "idea_zh": "看与动可以互相预测，所以同时学会这两个方向的模型，就是一个由全身而不是几个按键驱动的第一人称世界模型。",
+   "method": "A frozen video generator and a frozen motion generator are joined by trainable Visuomotor Bridges, whose Temporally Local Grouped attention lets video frames exchange information with the motion frames near them in time.",
+   "method_zh": "冻结的视频生成器和冻结的动作生成器之间，用可训练的 Visuomotor Bridges 连接；其中的 Temporally Local Grouped 注意力让视频帧与时间上邻近的动作帧交换信息。",
+   "specs": "Motion-to-video, video-to-motion and joint generation · 6.6% lower PA-MPJPE than the strongest ground-truth-camera baseline · 28.9% lower FVD than EgoControl",
+   "keywords": [
+    "SeeMo",
+    "egocentric video",
+    "human motion",
+    "motion-conditioned video",
+    "motion estimation",
+    "joint generation",
+    "embodied world model"
+   ],
+   "video": {
+    "url": "https://lgai-research.github.io/SeeMo/assets/nymeria/m2v01.mp4",
+    "platform": "mp4",
+    "id": "https://lgai-research.github.io/SeeMo/assets/nymeria/m2v01.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "images": [
+    "https://lgai-research.github.io/SeeMo/assets/teaser.jpg"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.28024",
+    "arxiv": "2612.28024",
+    "venue": "arXiv 2026",
+    "title": "See as I Move, Move as I See: World Modeling with Human Motion"
+   },
+   "source_url": "https://lgai-research.github.io/SeeMo",
+   "title_zh": "动则所见，见则所动：结合人体动作的世界建模",
+   "disciplines": [
+    "graphics",
+    "ml"
+   ]
+  },
+  {
+   "id": "juanxi-tian--worldatlas",
+   "creator_ids": [
+    "juanxi-tian"
+   ],
+   "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+   "year": 2026,
+   "date": "2026-12-17",
+   "field": "infra",
+   "sub": "benchmarks",
+   "also": [
+    "world-models"
+   ],
+   "modalities": [
+    "frame-stream",
+    "flat-video"
+   ],
+   "inputs": [
+    "image",
+    "action",
+    "camera"
+   ],
+   "timing": null,
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "persistence",
+    "control"
+   ],
+   "kind": "dataset",
+   "description": "WorldAtlas is a benchmark and public leaderboard that tests world generators of different kinds on the same tasks: general video models, camera-controlled video, 3D and 4D scene generators, and interactive world models. It asks whether a model's output behaves like one persistent world: whether the physics is plausible, space and time stay consistent, camera and action commands are obeyed, the picture holds up, and the scene is remembered when the camera returns. The release has 5,000 image-conditioned world specifications, 960 memory inputs and 4,961 reference videos, with 44 models and variants and 113 leaderboard runs so far. One finding: 18 of 19 models lose strict action accuracy when a run grows from 30 to 60 seconds. By the OpenEnvision research hub, led from Nanyang Technological University; the code is MIT-licensed and 35% of the data is public, with the rest held back for the leaderboard.",
+   "description_zh": "WorldAtlas 是一个基准和公开排行榜，用同一套任务测试不同类型的世界生成模型：通用视频模型、相机可控视频、3D 与 4D 场景生成，以及交互式世界模型。它考察的是模型的输出是否像同一个持久的世界：物理是否合理、时空是否一致、是否听从相机与动作指令、画质能否保持，以及镜头回来时是否还记得原来的场景。数据包括 5000 个以图像为条件的世界规格、960 个记忆测试输入和 4961 段参考视频，目前已评测 44 个模型及变体，排行榜上有 113 次运行。一项发现是：时长从 30 秒延长到 60 秒时，19 个模型中有 18 个的严格动作准确率下降。由 OpenEnvision 研究社区发起，南洋理工大学的研究者牵头；代码以 MIT 许可开源，数据公开 35%，其余留作排行榜的私有测试。",
+   "idea_en": "Puts every kind of world generator on one scale, and scores the world behind the frames rather than how good single frames look.",
+   "idea_zh": "把各类世界生成模型放到同一把尺子上，评的是画面背后的那个世界，而不是单帧好不好看。",
+   "method": "Each test case is a world specification built from a current observation, next-state prompts and a layout. Metrics fall into five groups: physical plausibility, spatiotemporal consistency, controllability (including keystroke action accuracy), generative quality and memory (object permanence and fidelity on revisiting a place). Tracks cover static worlds, dynamic worlds and long sequences of 30 and 60 seconds.",
+   "method_zh": "每个测试用例是一份世界规格，由当前观察、下一状态提示和布局组成。指标分为五组：物理合理性、时空一致性、可控性（包括按键动作准确率）、生成质量和记忆（物体恒存，以及重访某处时的还原度）。赛道包括静态世界、动态世界，以及 30 秒和 60 秒的长序列。",
+   "specs": "5,000 core world specifications · 960 memory inputs · 4,961 reference videos · 44 models and variants, 113 leaderboard runs · 35% public / 65% private split · MIT-licensed code",
+   "keywords": [
+    "benchmark",
+    "world generation",
+    "leaderboard",
+    "action accuracy",
+    "memory",
+    "long-horizon evaluation",
+    "camera control"
+   ],
+   "images": [
+    "https://arxiv.org/html/2612.29238v1/teaser.png",
+    "https://arxiv.org/html/2612.29238v1/WorldAtlas_Overview.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.29238",
+    "arxiv": "2612.29238",
+    "venue": "Technical report (arXiv)",
+    "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence"
+   },
+   "source_url": "https://openenvision.org/WorldAtlas",
+   "code_url": "https://github.com/OpenEnvision/WorldAtlas",
+   "collections": [
+    "trend-world-simulators"
+   ],
+   "video": {},
+   "title_zh": "WorldAtlas：面向世界智能的统一大规模世界生成基准",
+   "disciplines": [
+    "ml"
+   ]
+  },
+  {
+   "id": "google-deepmind--gemini-live-duplex-1",
+   "creator_ids": [
+    "google-deepmind",
+    "google"
+   ],
+   "title": "Gemini Live Duplex 1 and Gemini Live 1",
+   "year": 2026,
+   "date": "2026-12-16",
+   "field": "audio",
+   "sub": "duplex-speech",
+   "also": [
+    "agents"
+   ],
+   "modalities": [
+    "speech",
+    "dialogue"
+   ],
+   "inputs": [
+    "speech",
+    "video",
+    "text"
+   ],
+   "timing": "full-duplex",
+   "access": [
+    "api",
+    "product"
+   ],
+   "lenses": [
+    "responsiveness",
+    "reactivity"
+   ],
+   "kind": "model",
+   "description": "Google's first full-duplex voice model, released on 16 December 2026 alongside Gemini Live 1. Gemini Live Duplex 1 listens, watches a live video feed and speaks at the same time: it gives short listening cues such as \"mm-hmm\", keeps talking when the user only murmurs agreement, and can interject on its own. It works mainly in English and offers more than 2,000 voices; Google reports an average of 88.4% on Full-Duplex-Bench v1.5, and the model entered the Artificial Analysis Speech-to-Speech Index in first place. Gemini Live 1, the turn-based sibling, covers more than 70 languages and runs in the Gemini app. Both are in Google AI Studio and the Live Interactions API, and all generated audio carries a SynthID watermark.",
+   "description_zh": "Google 的第一个全双工语音模型，2026 年 12 月 16 日与 Gemini Live 1 一同发布。Gemini Live Duplex 1 可以同时听、看实时视频并说话：会用“嗯”之类的短促回应表示在听，用户只是随声附和时不会停下，也能主动插话。它目前主要支持英语，提供 2000 多种声音；据 Google 称，在 Full-Duplex-Bench v1.5 上平均得分 88.4%，发布时在 Artificial Analysis 语音到语音指数上排名第一。同时发布的 Gemini Live 1 是轮流对话的版本，支持 70 多种语言，已用于 Gemini 应用。两者都可在 Google AI Studio 和 Live Interactions API 中使用，生成的音频全部带有 SynthID 水印。",
+   "idea_en": "Treats a conversation as one continuous stream instead of turns: the microphone, the camera and the model's own voice share a single timeline, so listening does not stop while it speaks.",
+   "idea_zh": "把对话当作一条连续的流，而不是一轮一轮的问答：麦克风、摄像头和模型自己的声音共用一条时间线，说话时也不会停止倾听。",
+   "method": "Google says the model weaves incoming audio, live video and its own speech into one continuous stream, on an upgraded foundation shared with Gemini 4 Live. With the release it introduced LiveAV-Bench for live audio-visual conversation. In the API the two models are gemini-live-duplex-1 and gemini-live-1, with implicit context caching that discounts cached input by 95%; Google reports 88.0% for Gemini Live 1 on Tau-Bench 3.0 Voice, up from 79.2%.",
+   "method_zh": "据 Google 介绍，模型把传入的音频、实时视频和自己的语音编织成一条连续的流，其底座与 Gemini 4 Live 共用并做了升级。随模型一起发布的还有用于评测实时视听对话的 LiveAV-Bench。在 API 中两个模型分别为 gemini-live-duplex-1 和 gemini-live-1，并支持隐式上下文缓存，缓存的输入可享 95% 折扣；Google 称 Gemini Live 1 在 Tau-Bench 3.0 Voice 上得分 88.0%，此前为 79.2%。",
+   "specs": "Full-Duplex-Bench v1.5 88.4% average (Google-reported) · first on the Artificial Analysis Speech-to-Speech Index at launch · 2,000+ voices, mainly English · Gemini Live 1: 70+ languages, Tau-Bench 3.0 Voice 88.0% · SynthID on all audio",
+   "keywords": [
+    "full-duplex",
+    "speech-to-speech",
+    "live video",
+    "backchannel",
+    "voice agent",
+    "SynthID",
+    "Live Interactions API"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=fUG4HaMqnek",
+    "platform": "youtube",
+    "id": "fUG4HaMqnek",
+    "thumbnail": "https://i.ytimg.com/vi/fUG4HaMqnek/maxresdefault.jpg",
+    "embeddable": true
+   },
+   "images": [
+    "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png"
+   ],
+   "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+   "api_url": "https://aistudio.google.com/docs/live-api/live-interactions",
+   "collections": [
+    "trend-full-duplex",
+    "trend-provenance"
+   ],
+   "paper": {},
+   "disciplines": [
+    "graphics",
+    "ml"
+   ]
+  },
+  {
+   "id": "meta--muse-video-2",
+   "creator_ids": [
+    "meta"
+   ],
+   "title": "Muse Video 2",
+   "year": 2026,
+   "date": "2026-12-16",
+   "field": "video",
+   "sub": "frontier",
+   "modalities": [
+    "flat-video",
+    "speech",
+    "audio"
+   ],
+   "inputs": [
+    "text",
+    "image",
+    "video"
+   ],
+   "timing": "offline",
+   "access": [
+    "product",
+    "api"
+   ],
+   "lenses": [
+    "perceptual-realism",
+    "authoring",
+    "control"
+   ],
+   "kind": "model",
+   "description": "Meta's video model with sound, released on 16 December 2026 together with Muse Image 2, in the Muse app and through the API. Muse Video 2 generates 720p clips of 4 to 30 seconds with sound, including voices and music, and can continue an earlier clip or edit one. A request can carry up to 20 reference images, five video clips and five audio clips. The API charges $0.08 per second for both input and output video, and a render takes one to four minutes. Meta's documentation notes that identity, voices and music can vary from clip to clip. According to The Decoder, Artificial Analysis ranked it first in five of its six video rankings at launch.",
+   "description_zh": "Meta 的带声音视频模型，2026 年 12 月 16 日与 Muse Image 2 一同发布，可在 Muse 应用和 API 中使用。Muse Video 2 生成 4 至 30 秒的 720p 带声音片段（包括人声和音乐），也可以续写或编辑已有片段。一次请求最多可附 20 张参考图、5 段视频和 5 段音频。API 对输入和输出视频均按每秒 0.08 美元计费，一次渲染需要 1 至 4 分钟。Meta 的文档说明，不同片段之间人物形象、声音和音乐可能不一致。据 The Decoder 报道，发布时 Artificial Analysis 的六个视频榜单中它有五个排名第一。",
+   "idea_en": "One model for making, continuing and editing clips from mixed references, priced by the second, so longer pieces are built by chaining clips rather than by one long generation.",
+   "idea_zh": "用一个模型完成生成、续写和编辑，参考素材可以混用，按秒计价；更长的作品靠片段相接，而不是一次生成到底。",
+   "method": "A single model (muse-video-2.0) works in three modes: create from text and references, continue from a previous_video, and edit an existing clip. References can mix images, video and audio in one request.",
+   "method_zh": "同一个模型（muse-video-2.0）有三种用法：根据文字和参考素材生成、从 previous_video 续写、编辑已有片段。一次请求中的参考素材可以混合图像、视频和音频。",
+   "specs": "720p · 4–30 s per clip with sound · up to 20 reference images, 5 video clips and 5 audio clips · $0.08 per second of input and output video · render time 1–4 min",
+   "keywords": [
+    "text-to-video",
+    "native audio",
+    "video continuation",
+    "video editing",
+    "reference images",
+    "per-second pricing"
+   ],
+   "video": {
+    "url": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Header.mp4",
+    "platform": "mp4",
+    "id": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Header.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "images": [
+    "https://about.fb.com/wp-content/uploads/2026/12/Muse_Image2_Social-Share.png?w=1200",
+    "https://research.meta.ai/articles/introducing-muse-image-and-video-2/social/muse-video2-image2-social-v1.webp"
+   ],
+   "source_url": "https://research.meta.ai/blog/muse-video2-and-image2",
+   "api_url": "https://dev.meta.ai/docs/muse-video",
+   "collections": [
+    "trend-native-audio",
+    "trend-cost"
+   ],
+   "paper": {},
+   "also": [],
+   "disciplines": [
+    "graphics",
+    "ml"
+   ]
+  },
+  {
+   "id": "bytedance-seed--seed-world-1",
+   "creator_ids": [
+    "bytedance-seed"
+   ],
+   "title": "Seed-World 1.0 Preview",
+   "year": 2026,
+   "date": "2026-12-16",
+   "field": "world-models",
+   "sub": "general",
+   "modalities": [
+    "frame-stream",
+    "flat-video"
+   ],
+   "inputs": [
+    "text",
+    "image",
+    "action"
+   ],
+   "timing": "real-time",
+   "access": [
+    "preview"
+   ],
+   "lenses": [
+    "reactivity",
+    "co-creation",
+    "control"
+   ],
+   "kind": "model",
+   "description": "ByteDance's first officially announced world model under the Doubao name, unveiled at the Volcano Engine FORCE conference on 16 December 2026 and offered by invitation on Volcano Ark. From a text prompt, a first-frame image or both, Seed-World 1.0 Preview streams a world that the user steers in real time with the W/A/S/D keys and the mouse, and changes with typed instructions such as making the sky darker, by dragging a path, or by accepting the system's suggestions. A session lasts up to 60 seconds and ends with a 720p, 24 fps MP4 and a JSONL log of every interaction. A World can be kept and opened again in new Sessions.",
+   "description_zh": "字节跳动首个以豆包名义正式发布的世界模型，2026 年 12 月 16 日在火山引擎 FORCE 大会上亮相，目前在火山方舟上邀测。Seed-World 1.0 Preview 可根据一段文字、一张首帧图片或两者结合，实时生成一个可由用户操控的世界：用 W/A/S/D 键和鼠标移动与转动视角，用文字指令改变场景（例如“让天色变暗”），也可以拖出一条路径，或采纳系统给出的建议。每次会话最长 60 秒，结束后生成一段 720p、24 帧/秒的 MP4 和记录每次交互的 JSONL 日志。一个“世界”可以保存下来，在新的会话中再次打开。",
+   "idea_en": "Separates the world from the visit: a World is a reusable starting point and each Session a logged, replayable run, so an interactive generation becomes something that can be kept, compared and studied.",
+   "idea_zh": "把“世界”和“到访”分开：世界是可以反复使用的起点，每次会话则是一次有日志、可回放的运行，交互式生成因此成了可以保存、比较和研究的对象。",
+   "method": "The model (doubao-seed-world-1-0-preview-261215) is served as a real-time stream through Volcano Ark; a Web SDK (@volcengine/seed-world) sends key, mouse, text and drag-path events and receives frames. After a session the service returns the video and the interaction log.",
+   "method_zh": "模型（doubao-seed-world-1-0-preview-261215）通过火山方舟以实时流的形式提供；Web SDK（@volcengine/seed-world）发送按键、鼠标、文字和拖拽路径事件并接收画面。会话结束后，服务返回视频和交互日志。",
+   "specs": "Up to 60 s per session · output 720p, 16:9, 24 fps MP4 plus a JSONL interaction log · controls: W/A/S/D, mouse, text, drag path · invitation-only on Volcano Ark",
+   "keywords": [
+    "interactive world model",
+    "real-time generation",
+    "keyboard and mouse control",
+    "text-driven world events",
+    "session log",
+    "Doubao",
+    "Volcano Ark"
+   ],
+   "video": {
+    "url": "https://asset.ark-doc-resources.cn/videos/seed-world/seed-world-kitchen.mp4",
+    "platform": "mp4",
+    "id": "https://asset.ark-doc-resources.cn/videos/seed-world/seed-world-kitchen.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "images": [
+    "https://asset.ark-doc-resources.cn/images/seed-world/seed-world-kitchen.png",
+    "https://asset.ark-doc-resources.cn/images/seed-world/seed-world-prism.png"
+   ],
+   "source_url": "https://ark.volcengine.com/region:cn-beijing/docs/seed-world-1-0",
+   "api_url": "https://ark.volcengine.com/region:cn-beijing/docs/seed-world-web-sdk",
+   "collections": [
+    "trend-world-simulators",
+    "trend-realtime"
+   ],
+   "paper": {},
+   "also": [],
+   "disciplines": [
+    "ml"
+   ]
+  },
+  {
+   "id": "junhao-chen--csvr",
+   "creator_ids": [
+    "junhao-chen"
+   ],
+   "title": "CSVR: Code as a World Simulator, Video Models as Real-Time Renderers",
+   "year": 2026,
+   "date": "2026-12-15",
+   "field": "world-models",
+   "sub": "general",
+   "also": [
+    "video"
+   ],
+   "modalities": [
+    "frame-stream"
+   ],
+   "inputs": [
+    "action",
+    "camera"
+   ],
+   "timing": "real-time",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "persistence",
+    "control",
+    "responsiveness"
+   ],
+   "kind": "research",
+   "description": "CSVR keeps the world in code and uses a video model only to draw it. A persistent 3D simulation holds the state of the scene, including what happens outside the camera's view, and renders a coarse shaded image for each player's camera; a causal video model turns that stream into detailed video at about 24 frames per second on one H800 GPU. Because the state lives in the simulator, an action off screen still changes what a player sees later, and several players can share one world. By Tsinghua University with Nanyang Technological University, Nanjing University, the Hong Kong Polytechnic University and HKUST; code and adapter weights are released.",
+   "description_zh": "CSVR 把世界保存在代码里，视频模型只负责把它画出来。一个持久的 3D 仿真保存场景的全部状态，包括镜头之外发生的事，并为每名玩家的相机渲染一幅带明暗的粗糙画面；因果视频模型再把这路画面变成细致的视频，在单张 H800 GPU 上约为每秒 24 帧。由于状态保存在仿真器里，画面外的动作同样会改变玩家之后看到的内容，多名玩家也可以共享同一个世界。由清华大学与南洋理工大学、南京大学、香港理工大学、香港科技大学合作完成，代码和适配器权重已公开。",
+   "idea_en": "A world model does not have to remember: ordinary code can keep the state and the rules, and the video model can be a renderer that makes the coarse picture look real.",
+   "idea_zh": "世界模型不一定要自己记住一切：状态和规则可以交给普通代码，视频模型只当渲染器，把粗糙的画面变得真实。",
+   "method": "The simulator projects its state into shaded coarse RGB video for each camera. Rank-32 LoRA adapters turn LTX-2.5 into a causal renderer trained on paired engine videos; incoming guide frames are prioritized early in denoising, and generation overlaps with decoding. With two denoising steps it runs at 24.01 fps on one H800 with a median frame age of 1.62 s. Shaded RGB guides give a motion endpoint error of 0.70 px, against 0.87 for white meshes and 1.03 for a structural proxy, and correct event timing in 40 of 48 WorldDraft scenes.",
+   "method_zh": "仿真器把状态投影成每个相机的带明暗粗糙 RGB 视频。秩为 32 的 LoRA 适配器把 LTX-2.5 改造成因果渲染器，用成对的引擎视频训练；去噪早期优先处理新到的引导帧，生成与解码交叠进行。两步去噪时在单张 H800 上达到每秒 24.01 帧，帧龄中位数为 1.62 秒。使用带明暗的 RGB 引导时运动端点误差为 0.70 像素，白模为 0.87，结构代理为 1.03；48 个 WorldDraft 场景中有 40 个事件时序正确。",
+   "specs": "24.01 fps on 1× H800 (2 steps), 25.45 fps on 2× H800 with pre-encoded guides · median frame age 1.62 s · endpoint error 0.70 px · correct timing in 40 of 48 WorldDraft scenes · off-screen actions handled in 7 of 8 settings",
+   "keywords": [
+    "CSVR",
+    "code world model",
+    "video model as renderer",
+    "persistent simulation",
+    "multiplayer",
+    "LTX-2.5",
+    "LoRA",
+    "off-screen state"
+   ],
+   "video": {
+    "url": "https://yisuanwang.github.io/CSVR/demo.mp4",
+    "platform": "mp4",
+    "id": "https://yisuanwang.github.io/CSVR/demo.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "images": [
+    "https://yisuanwang.github.io/CSVR/film.jpg"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.25010",
+    "arxiv": "2612.25010",
+    "venue": "arXiv 2026",
+    "title": "CSVR: Code as a World Simulator, Video Models as Real-Time Renderers"
+   },
+   "source_url": "https://yisuanwang.github.io/CSVR",
+   "code_url": "https://github.com/yisuanwang/CSVR",
+   "collections": [
+    "trend-world-simulators",
+    "trend-realtime",
+    "trend-open-weights"
+   ],
+   "title_zh": "CSVR：代码作世界模拟器，视频模型作实时渲染器",
+   "disciplines": [
+    "graphics",
+    "ml"
+   ]
+  },
+  {
+   "id": "jialong-zuo--film-world-model",
+   "creator_ids": [
+    "jialong-zuo",
+    "alibaba-ath"
+   ],
+   "title": "Film World Model: Films as Observations of Executable Worlds",
+   "year": 2026,
+   "date": "2026-12-15",
+   "field": "video",
+   "sub": "control",
+   "also": [
+    "worlds-3d"
+   ],
+   "modalities": [
+    "flat-video",
+    "scene-3d"
+   ],
+   "inputs": [
+    "text"
+   ],
+   "timing": "offline",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "persistence",
+    "authoring",
+    "control"
+   ],
+   "kind": "research",
+   "description": "Film World Model turns a novel into a multi-shot film by first building the story's world and then filming inside it. From the text it constructs a world graph of characters, objects and places whose states change over time, runs the scheduled events in a 3D simulator, and places cameras in that simulation; each shot is then synthesized as a camera's view of the same persistent world, so scene state carries across cuts instead of being described again for every shot. By Huazhong University of Science and Technology with Alibaba's HappyWan team and five other universities. No code has been released.",
+   "description_zh": "Film World Model 把小说拍成多镜头影片的方式是：先搭出故事的世界，再在里面拍摄。它从文本构建一张世界图，记录人物、物体和地点及其随时间变化的状态；在 3D 仿真器里依次执行安排好的事件，并在仿真中架设摄影机；每个镜头都作为摄影机对同一个持久世界的观察来合成，因此场景状态可以跨镜头延续，而不必每个镜头重新描述一遍。由华中科技大学与阿里巴巴 HappyWan 团队及另外五所高校合作完成，代码尚未发布。",
+   "idea_en": "Continuity as inheritance: if every shot is an observation of one simulated story world, consistency across cuts comes from the world rather than from repeated descriptions.",
+   "idea_zh": "把连贯性变成“继承”：如果每个镜头都是对同一个仿真故事世界的观察，镜头之间的一致就来自这个世界本身，而不是一遍遍重复的描述。",
+   "method": "The system compiles the novel into a dynamic world graph of entity states and relations and into a cinematic schedule of events and camera moves. A 3D simulator executes the events and yields coarse 3D proxies seen from the planned cameras, which guide video synthesis. The authors introduce SceneWorldBench, which scores results on six dimensions.",
+   "method_zh": "系统把小说编译成一张记录实体状态与关系的动态世界图，以及一份包含事件和镜头运动的拍摄日程。3D 仿真器执行这些事件，并从规划好的机位输出粗糙的 3D 代理画面，用来引导视频合成。作者还提出了 SceneWorldBench，从六个维度为结果打分。",
+   "specs": "Novel text in, multi-shot film out · dynamic world graph, 3D simulation and camera proxies · SceneWorldBench with six evaluation dimensions",
+   "keywords": [
+    "novel-to-film",
+    "world graph",
+    "3D proxy",
+    "multi-shot video",
+    "story continuity",
+    "SceneWorldBench",
+    "HappyWan"
+   ],
+   "video": {
+    "url": "https://intern-data-wlcb.oss-cn-wulanchabu.aliyuncs.com/jlongzuo/filmworldmodel/project_page_videos/overview.mp4",
+    "platform": "mp4",
+    "id": "https://intern-data-wlcb.oss-cn-wulanchabu.aliyuncs.com/jlongzuo/filmworldmodel/project_page_videos/overview.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "images": [
+    "https://filmworldmodel.github.io/assets/images/pipeline.png",
+    "https://filmworldmodel.github.io/assets/images/social-preview.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.24488",
+    "arxiv": "2612.24488",
+    "venue": "arXiv 2026",
+    "title": "Film World Model: Films as Observations of Executable Worlds"
+   },
+   "source_url": "https://filmworldmodel.github.io",
+   "title_zh": "Film World Model：把电影看作对可执行世界的观察",
+   "disciplines": [
+    "graphics",
+    "ml"
+   ]
+  },
+  {
    "id": "google-deepmind--lyria-4",
    "creator_ids": [
     "google-deepmind"
@@ -17016,6 +18036,78 @@
    ]
   },
   {
+   "id": "laith-tahboub--worldtour",
+   "creator_ids": [
+    "laith-tahboub"
+   ],
+   "title": "Tour the World Using Internet Photos",
+   "year": 2026,
+   "date": "2026-12-15",
+   "field": "video",
+   "sub": "control",
+   "also": [
+    "worlds-3d"
+   ],
+   "modalities": [
+    "flat-video"
+   ],
+   "inputs": [
+    "image",
+    "camera"
+   ],
+   "timing": "offline",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "situational-reach",
+    "persistence",
+    "perceptual-realism"
+   ],
+   "kind": "research",
+   "description": "WorldTour turns a handful of Internet photos of a real landmark into a long, smooth camera tour, including full 360° orbits, in the look of one chosen reference photo. The photos may differ in lighting, weather and passers-by, and the method needs no per-scene optimization. In a user study on MegaScenes, viewers preferred its videos to Lyra 2.0 in 83% of comparisons and to 3D reconstruction baselines in 94–100%. By the University of Maryland, College Park; the project site places the tours on a globe, and code is announced but not yet released.",
+   "description_zh": "WorldTour 把网上关于某个真实地标的几张照片变成一段平滑的长镜头游览，包括完整的 360° 环绕，画面风格与选定的一张参考照片保持一致。这些照片的光照、天气和路人可以各不相同，方法也不需要针对每个场景单独优化。在 MegaScenes 上的用户研究中，观看者在 83% 的对比中更偏好它而不是 Lyra 2.0，在 94% 至 100% 的对比中更偏好它而不是三维重建方法。由马里兰大学帕克分校完成；项目网站把这些游览标在一个地球仪上，代码已预告但尚未发布。",
+   "idea_en": "Tourist photos already cover the world's landmarks, unevenly: a video model can fill the gaps between them while the photos keep it tied to the real place.",
+   "idea_zh": "游客照片早已覆盖了世界各地的地标，只是疏密不均：视频模型可以补上照片之间的空白，而照片让它始终贴着真实的地点。",
+   "method": "A pretrained video world model is fine-tuned to condition on the reference photo, the supporting photos and its own earlier frames, through point-cloud projections tagged by source and a spatial memory cache. Training uses DL3DV scenes with edited frames that imitate the changes in lighting and content found in Internet photo collections.",
+   "method_zh": "对预训练的视频世界模型做微调，使它以参考照片、辅助照片和自己先前生成的帧为条件：点云投影按来源打标签，并配有空间记忆缓存。训练使用 DL3DV 场景，并对其中的帧做编辑，以模拟网络照片集中光照和内容的变化。",
+   "specs": "Long camera-controlled tours with 360° orbits · no per-scene optimization · preferred over Lyra 2.0 in 83% of comparisons and over 3D reconstruction in 94–100% (MegaScenes user study)",
+   "keywords": [
+    "WorldTour",
+    "Internet photo collections",
+    "camera-controlled video",
+    "landmarks",
+    "novel view synthesis",
+    "point-cloud conditioning",
+    "spatial memory"
+   ],
+   "video": {
+    "url": "https://pub-d118e449a5df4c35a4b81f5b7121e40d.r2.dev/project/video/teaser.mp4",
+    "platform": "mp4",
+    "id": "https://pub-d118e449a5df4c35a4b81f5b7121e40d.r2.dev/project/video/teaser.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "images": [
+    "https://worldtourglobe.pages.dev/project/video/teaser.jpg"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.25140",
+    "arxiv": "2612.25140",
+    "venue": "arXiv 2026",
+    "title": "Tour the World Using Internet Photos"
+   },
+   "source_url": "https://tour-the-world.net/",
+   "collections": [
+    "trend-grounded"
+   ],
+   "title_zh": "用网络照片环游世界",
+   "disciplines": [
+    "graphics",
+    "ml"
+   ]
+  },
+  {
    "id": "canyu-zhao--jit-world",
    "creator_ids": [
     "canyu-zhao",
@@ -17089,6 +18181,74 @@
     "trend-agents-in-worlds"
    ],
    "title_zh": "Just-in-Time Worlds：随你所到之处生长的智能体世界模型",
+   "disciplines": [
+    "graphics",
+    "ml"
+   ]
+  },
+  {
+   "id": "kuaishou--kling-4-5-preview",
+   "creator_ids": [
+    "kuaishou"
+   ],
+   "title": "Kling 4.5 Preview",
+   "year": 2026,
+   "date": "2026-12-14",
+   "field": "video",
+   "sub": "frontier",
+   "modalities": [
+    "flat-video",
+    "speech",
+    "audio"
+   ],
+   "inputs": [
+    "text",
+    "image"
+   ],
+   "timing": "offline",
+   "access": [
+    "product",
+    "preview"
+   ],
+   "lenses": [
+    "perceptual-realism",
+    "authoring",
+    "control"
+   ],
+   "kind": "model",
+   "description": "A preview of Kuaishou's next Kling video model, opened to subscribers on 14 December 2026. Kling 4.5 Preview generates 3 to 45 seconds of video in one pass with stereo music, sound and lip-synced dialogue, and accepts prompts of up to 16,000 tokens, long enough for a shot-by-shot script. A Draft Mode renders at 480p before the user commits to 1080p. API access, with an MCP server and a command-line tool, is limited to selected enterprise customers and developers and includes a Precision Mode. Kuaishou says the model is still being refined ahead of full release.",
+   "description_zh": "快手下一代可灵视频模型的预览版，2026 年 12 月 14 日向订阅用户开放。Kling 4.5 Preview 一次可生成 3 至 45 秒的视频，同时生成立体声音乐、音效和口型同步的对白；提示词最长可达 16,000 个 token，足以写下逐镜头的脚本。草稿模式先以 480p 出片，确认后再生成 1080p。API（附带 MCP 服务和命令行工具）目前只向部分企业客户和开发者开放，并提供精确模式（Precision Mode）。快手表示，模型在正式发布前仍在打磨。",
+   "idea_en": "Long prompts as scripts: with room for 16,000 tokens and 45 seconds per pass, a multi-shot scene is written once and drafted cheaply before the final render.",
+   "idea_zh": "把长提示词当脚本用：16,000 个 token 的篇幅加上单次 45 秒的时长，一场多镜头的戏可以一次写完，先低成本出草稿，再做最终渲染。",
+   "method": "The preview pairs single-pass generation of up to 45 seconds with a 480p draft step before the 1080p render. Dialogue is lip-synced in many languages and the soundtrack is stereo. The Decoder reports prices from $0.014 per second at 480p and $0.072 per second at 1080p.",
+   "method_zh": "预览版把单次最长 45 秒的生成与“先出 480p 草稿、再渲染 1080p”的流程结合起来。对白支持多种语言的口型同步，配乐为立体声。据 The Decoder 报道，价格从 480p 每秒 0.014 美元、1080p 每秒 0.072 美元起。",
+   "specs": "3–45 s per pass · 480p draft, 1080p final · prompts up to 16,000 tokens · from $0.014/s (480p) and $0.072/s (1080p), per The Decoder · API for selected enterprise customers and developers",
+   "keywords": [
+    "text-to-video",
+    "native audio",
+    "long prompts",
+    "multi-shot",
+    "draft mode",
+    "lip sync",
+    "MCP"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=-FIY1MrDv-Y",
+    "platform": "youtube",
+    "id": "-FIY1MrDv-Y",
+    "thumbnail": "https://i.ytimg.com/vi/-FIY1MrDv-Y/maxresdefault.jpg",
+    "embeddable": true
+   },
+   "images": [
+    "https://static-44.klingai-cdn-aws.com/kling-blog/file/c9b0714088d7dcb8b5c2d0881f403940d8d250b4752b3e1d4b0c0446d6138850.png"
+   ],
+   "source_url": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access",
+   "api_url": "https://kling.ai/dev",
+   "collections": [
+    "trend-native-audio"
+   ],
+   "paper": {},
+   "also": [],
    "disciplines": [
     "graphics",
     "ml"
@@ -17170,6 +18330,68 @@
    ]
   },
   {
+   "id": "bytedance-seed--seed3d-3",
+   "creator_ids": [
+    "bytedance-seed"
+   ],
+   "title": "Seed3D 3.0",
+   "year": 2026,
+   "date": "2026-12-14",
+   "field": "assets",
+   "sub": "objects",
+   "modalities": [
+    "mesh"
+   ],
+   "inputs": [
+    "image"
+   ],
+   "timing": "offline",
+   "access": [
+    "product"
+   ],
+   "lenses": [
+    "perceptual-realism",
+    "authoring",
+    "control"
+   ],
+   "kind": "model",
+   "description": "The third version of ByteDance Seed's image-to-3D model, announced on 14 December 2026. From one to six reference images, Seed3D 3.0 builds a textured mesh with geometry at up to 4K resolution and physically based materials at 4K or 8K. Five effort levels trade time for detail, from about ten seconds to several minutes, and an object can be split into parts so that selected parts are refined on their own. In ByteDance's own test, 120 professional evaluators preferred it to five other models. It can be tried in Jimeng and Dreamina, with an API scheduled on BytePlus; The Decoder notes it is still weak on faces, very small text and low-poly styles.",
+   "description_zh": "字节跳动 Seed 团队图像生成 3D 模型的第三个版本，2026 年 12 月 14 日发布。Seed3D 3.0 可根据 1 至 6 张参考图生成带纹理的网格模型，几何精度最高为 4K，并配有 4K 或 8K 的 PBR 材质。五个精细度档位在时间和细节之间取舍，耗时从约十秒到几分钟不等；模型还能把物体拆成部件，只对选中的部件单独细化。在字节跳动的内部测试中，120 名专业评测者认为它优于另外五个模型。目前可在即梦和 Dreamina 中试用，API 计划在 BytePlus 上线；The Decoder 指出，它在人脸、极小的文字和低多边形风格上仍较弱。",
+   "idea_en": "Lets the maker choose how much to spend on an asset and where: a quick draft or a slow fine pass, and refinement aimed at one part rather than the whole object.",
+   "idea_zh": "让创作者决定在一件资产上花多少功夫、花在哪里：可以快速出草稿，也可以慢工出细活，还可以只细化某个部件而不是整个物体。",
+   "method": "Geometry is generated at one of five effort levels (Low, Medium, High, XHigh, Ultra) that set how much compute is spent; textures follow as 4K or 8K physically based materials. Part decomposition splits the mesh so that chosen parts can be refined separately. The preference figure comes from ByteDance's internal evaluation.",
+   "method_zh": "几何体按五个档位（Low、Medium、High、XHigh、Ultra）之一生成，档位决定投入多少计算；随后生成 4K 或 8K 的 PBR 材质。部件拆解把网格分开，选中的部件可以单独细化。上述偏好数据来自字节跳动的内部评测。",
+   "specs": "1–6 reference images · geometry up to 4K · PBR textures at 4K or 8K · five effort levels, about 10 s to several minutes · part decomposition",
+   "keywords": [
+    "image-to-3D",
+    "mesh generation",
+    "PBR textures",
+    "part decomposition",
+    "multi-image reference",
+    "3D assets"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=ntD1yFFtstQ",
+    "platform": "youtube",
+    "id": "ntD1yFFtstQ",
+    "thumbnail": "https://i.ytimg.com/vi/ntD1yFFtstQ/maxresdefault.jpg",
+    "embeddable": true
+   },
+   "images": [
+    "https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4xfa4mxn19hc9.png"
+   ],
+   "source_url": "https://seed.bytedance.com/en/blog/introducing-seed3d-3-0-finer-detail-more-control",
+   "collections": [
+    "trend-explicit-3d",
+    "trend-physical-ai"
+   ],
+   "paper": {},
+   "also": [],
+   "disciplines": [
+    "ml"
+   ]
+  },
+  {
    "id": "khiem-vuong--surround",
    "creator_ids": [
     "khiem-vuong",
@@ -17244,6 +18466,74 @@
    "title_zh": "Surround：由稀疏视角生成镜头可控的 360° 视频",
    "disciplines": [
     "graphics",
+    "ml"
+   ]
+  },
+  {
+   "id": "synthesia--express-live",
+   "creator_ids": [
+    "synthesia"
+   ],
+   "title": "Express-Live",
+   "year": 2026,
+   "date": "2026-12-11",
+   "field": "avatars",
+   "sub": "conversational",
+   "also": [
+    "audio"
+   ],
+   "modalities": [
+    "avatar",
+    "speech",
+    "dialogue"
+   ],
+   "inputs": [
+    "speech",
+    "video"
+   ],
+   "timing": "full-duplex",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "responsiveness",
+    "reactivity",
+    "behavioral-plausibility"
+   ],
+   "kind": "model",
+   "description": "A research preview from Synthesia, published on 11 December 2026, of a video avatar that holds a full-duplex conversation: it listens to and watches the user while it speaks, and stops when cut in on. Three models work together: Live-Duplex decides every 160 ms what to do from raw audio and sampled video, Live-Voice speaks, and Live-Video renders the face at 832×480 and 25 frames per second. Synthesia reports about 300 ms median to the first audio and frame, first place on the Cekura turn-taking benchmark, and a preference over four commercial live avatars in comparisons run by New Measure. It is not in the product; a first release is planned for the first quarter of 2027.",
+   "description_zh": "Synthesia 于 2026 年 12 月 11 日发布的研究预览：一个能进行全双工对话的视频数字人，说话的同时听着也看着用户，被打断时会停下。系统由三个模型组成：Live-Duplex 每 160 毫秒根据原始音频和抽样视频帧做一次决策，Live-Voice 负责发声，Live-Video 以 832×480、每秒 25 帧渲染面部画面。Synthesia 称，首段音频和首帧画面的延迟中位数约为 300 毫秒，在 Cekura 话轮转换基准上排名第一，在 New Measure 所做的对比中比四款商用实时数字人更受青睐。它尚未进入产品，首个版本计划于 2027 年第一季度发布。",
+   "idea_en": "Splits a live avatar into deciding, speaking and showing, each streaming on its own clock, so face and voice can respond within a third of a second without waiting for a whole reply.",
+   "idea_zh": "把实时数字人拆成“决策、说话、呈现”三部分，各自按自己的节奏流式运行，面部和声音因此能在三分之一秒内作出反应，不必等整段回答生成完。",
+   "method": "Live-Duplex reads raw audio and sampled video frames and makes a decision every 160 ms. Live-Voice is a streaming text-to-speech model with 17 ms median latency when it has the full text and 121 ms when text arrives word by word. Live-Video is an autoregressive video diffusion model that takes two denoising steps per chunk and is trained with a Self-Forcing-style rollout. Synthesia notes that the system sees in less detail than it hears.",
+   "method_zh": "Live-Duplex 读取原始音频和抽样视频帧，每 160 毫秒做一次决策。Live-Voice 是流式语音合成模型，拿到完整文本时延迟中位数为 17 毫秒，文本逐词到达时为 121 毫秒。Live-Video 是自回归视频扩散模型，每个片段只做两步去噪，训练时采用类似 Self-Forcing 的自回归展开。Synthesia 说明，目前系统“看”的细致程度不如“听”。",
+   "specs": "832×480 at 25 fps · decision every 160 ms · about 300 ms median to first audio and frame · stops for 94% of cut-ins in a quiet room (Cekura benchmark, developer-reported) · preferred across 303 comparisons against Anam, HeyGen LiveAvatar, LemonSlice and Tavus (New Measure)",
+   "keywords": [
+    "full-duplex",
+    "conversational avatar",
+    "real-time video diffusion",
+    "turn-taking",
+    "streaming text-to-speech",
+    "research preview"
+   ],
+   "video": {
+    "url": "https://synthesiaresearch.github.io/express-live/static/videos/intro.mp4",
+    "platform": "mp4",
+    "id": "https://synthesiaresearch.github.io/express-live/static/videos/intro.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "images": [
+    "https://synthesiaresearch.github.io/express-live/static/posters/intro.jpg"
+   ],
+   "source_url": "https://synthesiaresearch.github.io/express-live/",
+   "collections": [
+    "trend-full-duplex",
+    "trend-realtime"
+   ],
+   "paper": {},
+   "disciplines": [
+    "media-art",
     "ml"
    ]
   },
@@ -29227,8 +30517,8 @@
     "behavioral-plausibility"
    ],
    "kind": "model",
-   "description": "StepFun's 2026 voice-conversation model, built on a listen-converse-think-act loop: it keeps talking through a listener's 'right' or 'mm-hm', yields to real interruptions, reasons privately while it speaks and runs tools in the background. StepFun reports first place on Artificial Analysis's Full Duplex Bench (98.9 overall); it is offered through the StepFun Realtime API and Voice Studio.",
-   "description_zh": "阶跃星辰 2026 年的语音对话模型，围绕“听—说—想—做”的循环构建：听者说“对”“嗯”时它会继续讲，真正被打断时让出话轮，边说边在后台私下推理，并在后台调用工具。阶跃星辰报告其在 Artificial Analysis 的 Full Duplex Bench 上排名第一（总分 98.9）；通过阶跃 Realtime API 和 Voice Studio 提供。",
+   "description": "StepFun's 2026 voice-conversation model, built on a listen-converse-think-act loop: it keeps talking through a listener's 'right' or 'mm-hm', yields to real interruptions, reasons privately while it speaks and runs tools in the background. StepFun reports first place on Artificial Analysis's Full Duplex Bench (98.9 overall); it is offered through the StepFun Realtime API and Voice Studio. StepAudio 3 Realtime became generally available on 18 December 2026, together with the Chat, Gen and Music models; the preview model IDs stop working on 31 December 2026.",
+   "description_zh": "阶跃星辰 2026 年的语音对话模型，围绕“听—说—想—做”的循环构建：听者说“对”“嗯”时它会继续讲，真正被打断时让出话轮，边说边在后台私下推理，并在后台调用工具。阶跃星辰报告其在 Artificial Analysis 的 Full Duplex Bench 上排名第一（总分 98.9）；通过阶跃 Realtime API 和 Voice Studio 提供。StepAudio 3 Realtime 已于 2026 年 12 月 18 日与 Chat、Gen、Music 模型一同正式发布（GA），预览版模型 ID 将于 2026 年 12 月 31 日停用。",
    "idea_en": "Floor management learned from both audio streams lets a voice character tell an acknowledgement from a correction, though the report does not show it backchanneling itself.",
    "idea_zh": "从双方两路音频中学到的话轮管理，让语音角色能分辨对方是在附和还是在纠正；不过报告没有展示它自己发出附和。",
    "method": "Mixture-of-experts audio-language model (about 196B total, 11B active parameters) on a Step 3.7 Flash backbone with a Qwen3-Omni AuT audio encoder, user and model audio as two synchronized streams, and think-while-speaking. The report describes handling user backchannels but not producing them, so it is listed as turn-based.",
@@ -33544,8 +34834,8 @@
     "authoring"
    ],
    "kind": "model",
-   "description": "Seedance 2.5 generates up to 30 seconds of joint audio and video in one pass, twice the 15 s of Seedance 2.0, and can extend a clip in further rounds into multi-minute scenes; one prompt can carry up to 30 images, 10 video clips and 10 audio clips as references, and edits can target time-stamped parts of a clip. It launched in Jimeng and Doubao on 2026-07-31, followed by the BytePlus ModelArk API (dreamina-seedance-2-5-260628), a 480p draft mode (September), a 4K tier (October 2026) and a faster, lower-cost Seedance 2.5 Flash tier limited to 480p and 720p (dreamina-seedance-2-5-flash-261115, mid-November 2026).",
-   "description_zh": "Seedance 2.5 单次可生成最长 30 秒的音视频，是 Seedance 2.0（15 秒）的两倍，还可多轮续写成几分钟的连贯场景；一次提示最多可放入 30 张图像、10 段视频和 10 段音频作为参考，编辑也能精确到片段中的指定时间点。2026-07-31 在即梦和豆包上线，随后开放 BytePlus ModelArk API（dreamina-seedance-2-5-260628），9 月加入 480p 草稿模式，2026 年 10 月推出 4K 版本，11 月中旬又增加了速度更快、价格更低、仅支持 480p 和 720p 的 Seedance 2.5 Flash（dreamina-seedance-2-5-flash-261115）。",
+   "description": "Seedance 2.5 generates up to 30 seconds of joint audio and video in one pass, twice the 15 s of Seedance 2.0, and can extend a clip in further rounds into multi-minute scenes; one prompt can carry up to 30 images, 10 video clips and 10 audio clips as references, and edits can target time-stamped parts of a clip. It launched in Jimeng and Doubao on 2026-07-31, followed by the BytePlus ModelArk API (dreamina-seedance-2-5-260628), a 480p draft mode (September), a 4K tier (October 2026) and a faster, lower-cost Seedance 2.5 Flash tier limited to 480p and 720p (dreamina-seedance-2-5-flash-261115, mid-November 2026). ByteDance unveiled its successor, Seedance 2.6, in flagship and Flash versions at the Volcano Engine FORCE conference on 16 December 2026, with API access to follow.",
+   "description_zh": "Seedance 2.5 单次可生成最长 30 秒的音视频，是 Seedance 2.0（15 秒）的两倍，还可多轮续写成几分钟的连贯场景；一次提示最多可放入 30 张图像、10 段视频和 10 段音频作为参考，编辑也能精确到片段中的指定时间点。2026-07-31 在即梦和豆包上线，随后开放 BytePlus ModelArk API（dreamina-seedance-2-5-260628），9 月加入 480p 草稿模式，2026 年 10 月推出 4K 版本，11 月中旬又增加了速度更快、价格更低、仅支持 480p 和 720p 的 Seedance 2.5 Flash（dreamina-seedance-2-5-flash-261115）。2026 年 12 月 16 日，字节跳动在火山引擎 FORCE 大会上发布了后继版本 Seedance 2.6（旗舰版和 Flash 版），API 将随后开放。",
    "idea_en": "Thirty-second takes with continuation are long enough to stage a whole exchange, from setup to consequence, without a visible cut, which turns a prompt into something closer to a rehearsed scene.",
    "idea_zh": "30 秒的单镜头加上续写，足以在不露剪辑痕迹的情况下演完一段完整的互动，从铺垫到后果，让一条提示更接近一场排练过的戏。",
    "method": "Builds on the unified multimodal audio-video joint-generation architecture of Seedance 2.0, adding stronger reference understanding (clay-render, motion and creative references), timestamp-level audio and video editing, green-screen and camera-perspective editing, and multi-round extension (per ByteDance's launch post; no technical report as of October 2026).",
@@ -35058,8 +36348,8 @@
     "behavioral-plausibility"
    ],
    "kind": "model",
-   "description": "A full-duplex voice model that now powers ChatGPT Voice: it listens while it speaks, says 'mhmm' or 'yeah' to show attention and can stay quiet while the user thinks. Harder requests are handed to a frontier model (GPT-5.5 at launch) in the background while the conversation continues. GPT-Live-1 became generally available in the API on 10 September 2026, and GPT-Live-1.1 (15 October 2026) added voices and accents in ChatGPT.",
-   "description_zh": "一个全双工语音模型，现在驱动 ChatGPT 语音：它边说边听，会用“嗯哼”“对”表示在听，也能在用户思考时保持安静。较难的请求会在后台交给前沿模型（发布时为 GPT-5.5）处理，对话不中断。GPT-Live-1 于 2026 年 9 月 10 日在 API 中正式可用，GPT-Live-1.1（2026 年 10 月 15 日）为 ChatGPT 增加了新声音和口音。",
+   "description": "A full-duplex voice model that now powers ChatGPT Voice: it listens while it speaks, says 'mhmm' or 'yeah' to show attention and can stay quiet while the user thinks. Harder requests are handed to a frontier model (GPT-5.5 at launch) in the background while the conversation continues. GPT-Live-1 became generally available in the API on 10 September 2026, and GPT-Live-1.1 (15 October 2026) added voices and accents in ChatGPT. GPT-Live-1.2 (18 December 2026, a separate entry) added live video and is now the default voice model for paid ChatGPT plans.",
+   "description_zh": "一个全双工语音模型，现在驱动 ChatGPT 语音：它边说边听，会用“嗯哼”“对”表示在听，也能在用户思考时保持安静。较难的请求会在后台交给前沿模型（发布时为 GPT-5.5）处理，对话不中断。GPT-Live-1 于 2026 年 9 月 10 日在 API 中正式可用，GPT-Live-1.1（2026 年 10 月 15 日）为 ChatGPT 增加了新声音和口音。GPT-Live-1.2（2026 年 12 月 18 日，另有条目）加入了实时视频，现为 ChatGPT 付费套餐的默认语音模型。",
    "idea_en": "OpenAI's own break with turn-based voice: the mainstream ChatGPT voice now overlaps and backchannels, so full-duplex timing is no longer a research-only property.",
    "idea_zh": "OpenAI 自己告别了回合制语音：主流的 ChatGPT 语音如今会重叠发言、会附和，全双工的对话节奏不再只是研究原型的特性。",
    "method": "Full-duplex architecture that processes input continuously while generating output, with background delegation to a reasoning model; outputs carry SynthID watermarks since 31 July 2026.",
@@ -72763,8 +74053,8 @@
     "perceptual-realism"
    ],
    "kind": "model",
-   "description": "OpenAI's first end-to-end audio model in ChatGPT: it hears tone, answers with emotion, laughter or singing, and stops when interrupted, with OpenAI reporting 320 ms average response time. Shown live in May 2024, it reached ChatGPT as Advanced Voice Mode later that year and developers through the Realtime API beta in October 2024.",
-   "description_zh": "OpenAI 在 ChatGPT 中的第一个端到端音频模型：能听出语气，用带情绪、笑声甚至歌唱的声音回答，被打断时会停下；OpenAI 报告平均响应时间为 320 毫秒。2024 年 5 月现场演示，同年晚些时候以“高级语音模式”进入 ChatGPT，并于 2024 年 10 月通过 Realtime API 测试版向开发者开放。",
+   "description": "OpenAI's first end-to-end audio model in ChatGPT: it hears tone, answers with emotion, laughter or singing, and stops when interrupted, with OpenAI reporting 320 ms average response time. Shown live in May 2024, it reached ChatGPT as Advanced Voice Mode later that year and developers through the Realtime API beta in October 2024. OpenAI retired Advanced Voice in ChatGPT in December 2026; live video and screen sharing there now run on GPT-Live-1.2.",
+   "description_zh": "OpenAI 在 ChatGPT 中的第一个端到端音频模型：能听出语气，用带情绪、笑声甚至歌唱的声音回答，被打断时会停下；OpenAI 报告平均响应时间为 320 毫秒。2024 年 5 月现场演示，同年晚些时候以“高级语音模式”进入 ChatGPT，并于 2024 年 10 月通过 Realtime API 测试版向开发者开放。OpenAI 已于 2026 年 12 月在 ChatGPT 中停用高级语音模式，其中的实时视频和屏幕共享改由 GPT-Live-1.2 提供。",
    "idea_en": "Collapsed the speech-to-text, LLM and TTS cascade into one model so that paralinguistic cues survive; OpenAI itself later called it turn-based because it waits for silence.",
    "idea_zh": "把“语音识别—大模型—语音合成”的级联压缩为一个模型，使副语言线索得以保留；但 OpenAI 后来自己也称其为回合制，因为它要等用户停下来。",
    "method": "A single multimodal Transformer trained end-to-end on text, vision and audio; the end of a turn is detected from silence by voice-activity detection.",
@@ -87896,6 +89186,48 @@
   }
  ],
  "updates": [
+  {
+   "date": "2026-12-19",
+   "title_en": "Latest research, December 2026: full-duplex voice learns to see, ByteDance's first real-time world model, and worlds kept in code",
+   "title_zh": "最新研究（2026 年 12 月）：全双工语音学会了“看”，字节跳动的首个实时世界模型，以及把状态存在代码里的世界",
+   "summary_en": "Sweep of 15–19 December 2026: sixteen new entries. Within three days Google (Gemini Live Duplex 1), OpenAI (GPT-Live-1.2) and Thinking Machines Lab (Inkling Interaction) each released a voice model that listens, watches live video and speaks at the same time; Meta opened Muse Realtime Voice to developers, and Synthesia previewed a full-duplex video avatar, Express-Live (11 December). ByteDance showed Seed-World 1.0 Preview, its first real-time world model, and Seed3D 3.0; Kling 4.5 Preview and Meta's Muse Video 2 generate up to 45 and 30 seconds of video with sound. From research: CSVR keeps the world in code and uses a video model as the renderer, WorldTour turns Internet photos into tours of landmarks, Film World Model films a novel inside a simulated story world, SceneRoll grows unbounded 3D interiors, WorldAtlas ranks 44 world generators on one benchmark, and SeeMo and CrowdDirector generate first-person views from body motion and coordinated crowds.",
+   "summary_zh": "覆盖 2026 年 12 月 15 日至 19 日：新增十六个条目。三天之内，Google（Gemini Live Duplex 1）、OpenAI（GPT-Live-1.2）和 Thinking Machines Lab（Inkling Interaction）各自发布了能同时听、看实时视频并说话的语音模型；Meta 向开发者开放 Muse Realtime Voice，Synthesia 预览了全双工视频数字人 Express-Live（12 月 11 日）。字节跳动展示了其首个实时世界模型 Seed-World 1.0 Preview，并发布 Seed3D 3.0；Kling 4.5 Preview 和 Meta 的 Muse Video 2 分别可生成最长 45 秒和 30 秒的带声音视频。研究方面：CSVR 把世界保存在代码里，让视频模型充当渲染器；WorldTour 把网络照片变成地标游览；Film World Model 在仿真的故事世界里拍摄小说；SceneRoll 生成不受大小限制的 3D 室内场景；WorldAtlas 用同一个基准为 44 个世界生成模型排名；SeeMo 和 CrowdDirector 分别根据身体动作生成第一人称视角、生成相互协调的人群动作。",
+   "changes": [
+    {
+     "en": "ByteDance unveiled Seedance 2.6, in flagship and Flash versions, at the Volcano Engine FORCE conference on 2026-12-16, citing steadier motion, closer prompt adherence, more consistent shots and stronger editing and extension than Seedance 2.5; API access is to follow, and Seedance 3.0 is expected around the 2027 Spring Festival.",
+     "zh": "字节跳动于 2026-12-16 在火山引擎 FORCE 大会上发布 Seedance 2.6（旗舰版和 Flash 版），称其运动稳定性、提示词遵循度和镜头间一致性均优于 Seedance 2.5，编辑和续写能力也有所加强；API 将随后开放，Seedance 3.0 预计在 2027 年春节前后推出。",
+     "url": "https://technode.com/2026/12/16/bytedance-launches-seedance-2-6-with-improved-video-editing-and-extension/"
+    },
+    {
+     "en": "StepFun made StepAudio 3 Realtime, Chat, Gen and Music generally available on 2026-12-18 (UTC+8); the four preview model IDs stop working on 2026-12-31.",
+     "zh": "阶跃星辰于 2026-12-18（UTC+8）正式发布 StepAudio 3 Realtime、Chat、Gen 和 Music；四个预览版模型 ID 将于 2026-12-31 停用。",
+     "url": "https://platform.stepfun.ai/docs/en/announcements/stepaudio-3-release"
+    },
+    {
+     "en": "OpenAI retired Advanced Voice in ChatGPT in December 2026; live video and screen sharing now run on GPT-Live-1.2, which also replaced GPT-Live-1.1 as the default voice model for paid plans on 2026-12-18.",
+     "zh": "OpenAI 于 2026 年 12 月在 ChatGPT 中停用高级语音模式；实时视频和屏幕共享改由 GPT-Live-1.2 提供，该模型也在 2026-12-18 取代 GPT-Live-1.1，成为付费套餐的默认语音模型。",
+     "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+    }
+   ],
+   "works": [
+    "google-deepmind--gemini-live-duplex-1",
+    "openai--gpt-live-1-2",
+    "thinking-machines--inkling-interaction",
+    "meta--muse-realtime-voice",
+    "meta--muse-video-2",
+    "kuaishou--kling-4-5-preview",
+    "bytedance-seed--seed3d-3",
+    "bytedance-seed--seed-world-1",
+    "synthesia--express-live",
+    "junhao-chen--csvr",
+    "laith-tahboub--worldtour",
+    "jialong-zuo--film-world-model",
+    "leo-keber--sceneroll",
+    "juanxi-tian--worldatlas",
+    "jungbin-cho--seemo",
+    "yiming-huang--crowddirector"
+   ]
+  },
   {
    "date": "2026-12-15",
    "title_en": "Latest research, December 2026: minute-long video, an open full-duplex voice agent, and worlds that agents build as you walk",

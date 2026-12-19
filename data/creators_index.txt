@@ -16,7 +16,7 @@ albert-rizzo | Albert "Skip" Rizzo | 2 works
 alessio-grancini | Alessio Grancini | 1 works
 alexander-raistrick | Alexander Raistrick | 1 works
 alexander-scarlatos | Alexander Scarlatos | 1 works
-alibaba-ath | Alibaba Token Hub (ATH) | 4 works
+alibaba-ath | Alibaba Token Hub (ATH) | 5 works
 alibaba-quark | Alibaba Quark | 1 works
 alibaba-taobao | Alibaba Taobao & Tmall Group (TaoLive AIGC) | 1 works
 alibaba-tongyi | Alibaba Tongyi (Qwen) | 24 works
@@ -77,7 +77,7 @@ bowen-xue | Bowen Xue | 1 works
 bowen-zhang | Bowen Zhang | 1 works
 boyuan-chen | Boyuan Chen | 1 works
 brian-nlong-zhao | Brian Nlong Zhao | 1 works
-bytedance-seed | ByteDance Seed | 41 works
+bytedance-seed | ByteDance Seed | 43 works
 byungjun-kim | Byungjun Kim | 1 works
 camel-ai | CAMEL-AI | 1 works
 canyu-zhao | Canyu Zhao | 1 works
@@ -164,8 +164,8 @@ geon-yeong-park | Geon Yeong Park | 1 works
 georgy-savva | Georgy Savva | 1 works
 giacomo-vallasciani | Giacomo Vallasciani | 1 works
 goodai | GoodAI | 1 works
-google | Google | 30 works
-google-deepmind | Google DeepMind | 45 works
+google | Google | 31 works
+google-deepmind | Google DeepMind | 46 works
 gracia-ai | Gracia | 1 works
 gradium | Gradium | 1 works
 guan-ting-lin | Guan-Ting Lin | 1 works
@@ -235,6 +235,7 @@ ji-xia | Ji Xia | 1 works
 jia-peng-zhang | Jia-Peng Zhang | 2 works
 jiacong-xu | Jiacong Xu | 1 works
 jiahao-lu | Jiahao Lu | 1 works
+jialong-zuo | Jialong Zuo | 1 works
 jianan-jiang | Jianan Jiang | 1 works
 jianhong-bai | Jianhong Bai | 1 works
 jianjie-fang | Jianjie Fang | 1 works
@@ -262,8 +263,11 @@ jonathon-luiten | Jonathon Luiten | 2 works
 joon-sung-park | Joon Sung Park | 3 works
 joonghyuk-shin | Joonghyuk Shin | 2 works
 joseph-p-mccleery | Joseph P. McCleery | 1 works
+juanxi-tian | Juanxi Tian | 1 works
 juming-jiang | Juming Jiang | 1 works
 junchao-huang | Junchao Huang | 2 works
+jungbin-cho | Jungbin Cho | 1 works
+junhao-chen | Junhao Chen | 1 works
 junliang-guo | Junliang Guo | 1 works
 junlong-chen | Junlong Chen | 1 works
 junxuan-li | Junxuan Li | 2 works
@@ -295,13 +299,15 @@ koki-nagano | Koki Nagano | 1 works
 kolby-nottingham | Kolby Nottingham | 1 works
 krafton | KRAFTON | 2 works
 krea | Krea | 1 works
-kuaishou | Kuaishou | 19 works
+kuaishou | Kuaishou | 20 works
 kunhao-liu | Kunhao Liu | 1 works
 kyle-johnsen | Kyle Johnsen | 1 works
 kyutai | Kyutai | 5 works
+laith-tahboub | Laith Tahboub | 1 works
 lei-zhang | Lei Zhang | 3 works
 leia-inc | Leia Inc. | 1 works
 lemonslice | LemonSlice | 1 works
+leo-keber | Leo Keber | 1 works
 li-hu | Li Hu | 1 works
 liangyang-ouyang | Liangyang Ouyang | 1 works
 light-in-the-head | Light in the Head | 1 works
@@ -344,7 +350,7 @@ mel-slater | Mel Slater | 16 works
 meng-li-shih | Meng-Li Shih | 1 works
 mengxu-pan | Mengxu Pan | 1 works
 meshy | Meshy | 6 works
-meta | Meta | 44 works
+meta | Meta | 47 works
 michael-wiesing | Michael Wiesing | 2 works
 michal-geyer | Michal Geyer | 1 works
 microsoft | Microsoft | 18 works
@@ -379,7 +385,7 @@ nozomu-iwai | Nozomu Iwai | 1 works
 nuance-labs | Nuance Labs | 1 works
 nvidia | NVIDIA | 46 works
 odyssey | Odyssey | 8 works
-openai | OpenAI | 11 works
+openai | OpenAI | 12 works
 openbmb | OpenBMB | 1 works
 ophilus-ai | Ophilus.AI | 1 works
 orit-shaer | Orit Shaer | 1 works
@@ -504,7 +510,7 @@ suibi-che-chuan-weng | Suibi Che-Chuan Weng | 1 works
 sungnyun-kim | Sungnyun Kim | 1 works
 suno | Suno | 2 works
 sylvia-xueni-pan | Sylvia Xueni Pan | 1 works
-synthesia | Synthesia | 1 works
+synthesia | Synthesia | 2 works
 tabitha-peck | Tabitha Peck | 2 works
 taekyung-ki | Taekyung Ki | 1 works
 talespin | Talespin | 1 works
@@ -515,6 +521,7 @@ tencent-arc | Tencent ARC Lab | 11 works
 tencent-hunyuan | Tencent Hunyuan | 25 works
 teng-hu | Teng Hu | 1 works
 tesla | Tesla | 2 works
+thinking-machines | Thinking Machines Lab | 1 works
 thomas-muller | Thomas Müller | 1 works
 tianqi-liu | Tianqi Liu | 1 works
 tianwei-yin | Tianwei Yin | 1 works
@@ -597,6 +604,7 @@ yifan-wang-zju | Yifan Wang | 1 works
 yihang-luo | Yihang Luo | 2 works
 yijie-jin | Yijie Jin | 1 works
 yiliu-tang | Yiliu Tang | 1 works
+yiming-huang | Yiming Huang | 1 works
 yixuan-zhu | Yixuan Zhu | 1 works
 yiyi-cai | Yiyi Cai | 1 works
 yongzhen-hu | Yongzhen Hu | 1 works

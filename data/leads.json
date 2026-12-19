@@ -248,14 +248,6 @@
   "batch": "behavioral-2026-11b"
  },
  {
-  "name": "ByteDance real-time 3D / spatial world model (Bloomberg report 2026-09-07)",
-  "why": "Rechecked 2026-11-24: still press reports only (Bloomberg, 2026-09-07: a real-time spatial video / world model built on Seedance, aimed at PICO headsets, ~50 ms and ~20 fps targets); no official ByteDance or Seed announcement, model page or paper found. Add when official.",
-  "link": "https://thenextweb.com/news/bytedance-spatial-video-world-model-zhang-yiming",
-  "found_via": "bytedance-seed",
-  "status": "open",
-  "batch": "bytedance-2026-10"
- },
- {
   "name": "Seedance 2.5 tech report",
   "why": "Rechecked 2026-11-24: still no technical report for Seedance 2.5 (arXiv search lists none; 2.0 had arXiv 2604.14148); add paper to bytedance-seed--seedance-2-5 when it appears.",
   "link": "https://seed.bytedance.com/en/seedance2_5",
@@ -448,12 +440,140 @@
   "batch": "latest-2026-12d"
  },
  {
-  "name": "The Endless Museum (VR museum built from Wikipedia, announced 2026-12-15)",
-  "why": "Road to VR reports a VR experience that turns Wikipedia into explorable museum rooms, due in 2027; whether the rooms are generated at runtime was not checked.",
-  "link": "https://roadtovr.com/the-endless-museum-brings-wikipedia-to-life-in-vr-next-year/",
+  "name": "Seedance 2.6 and Seedance 2.6 Flash (ByteDance, unveiled 2026-12-16)",
+  "why": "Unveiled at Volcano Engine FORCE with steadier motion, closer prompt adherence, better editing and extension than Seedance 2.5; API access is to follow and Seedance 3.0 is expected around Spring Festival 2027. Recorded as a status change on bytedance-seed--seedance-2-5; add as its own entry once the API and an official launch video are out.",
+  "link": "https://technode.com/2026/12/16/bytedance-launches-seedance-2-6-with-improved-video-editing-and-extension/",
+  "found_via": "bytedance-seed",
+  "status": "open",
+  "batch": "latest-2026-12e"
+ },
+ {
+  "name": "Eleven Lipsync (ElevenLabs, 2026-12-17)",
+  "why": "ElevenLabs released a lip-sync model for dubbing and avatar video on 2026-12-17; check whether it runs live or only offline, and find an official demo video.",
+  "link": "https://elevenlabs.io/blog/eleven-lipsync",
+  "found_via": "elevenlabs",
+  "status": "open",
+  "batch": "latest-2026-12e"
+ },
+ {
+  "name": "OpenAI Skydive (ChatGPT sees and operates a Mac in real time, 2026-12-14)",
+  "why": "Announced 2026-12-14: Skydive lets ChatGPT see and operate a Mac in real time, guided by typed or voice instructions. It is a computer-use agent rather than generated media, so probably outside the gallery's scope; recheck if it is combined with live voice or an avatar.",
+  "link": "https://openai.com/index/meet-skydive",
+  "found_via": "openai",
+  "status": "open",
+  "batch": "latest-2026-12e"
+ },
+ {
+  "name": "MoWorld-1.5 (arXiv 2612.27264)",
+  "why": "Successor to MoWorld (moxin--moworld); arXiv paper only on 2026-12-19, no project page or video found yet.",
+  "link": "https://arxiv.org/abs/2612.27264",
   "found_via": "seed",
   "status": "open",
-  "batch": "latest-2026-12d"
+  "batch": "latest-2026-12e"
+ },
+ {
+  "name": "Pelican-Sim 2.0 (arXiv 2612.28983)",
+  "why": "World simulator with a project page and videos; weights are promised but not released as of 2026-12-19.",
+  "link": "https://zoushilong1024.github.io/Pelican-Sim2.0/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12e"
+ },
+ {
+  "name": "Causal PDD (NVIDIA, arXiv 2612.27215)",
+  "why": "NVIDIA research on causal distillation for streaming video generation, with a project page; check the demo videos and whether code is released.",
+  "link": "https://research.nvidia.com/labs/genair/causal-pdd",
+  "found_via": "nvidia",
+  "status": "open",
+  "batch": "latest-2026-12e"
+ },
+ {
+  "name": "BeST: Beyond the Window (arXiv 2612.25314)",
+  "why": "Video generation beyond the frame of a display, with a project page; check fit with immersive video and find a usable demo video.",
+  "link": "https://stopaimme.github.io/Beyond-the-Window/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12e"
+ },
+ {
+  "name": "Project Alicization / ALICE (arXiv 2612.28911)",
+  "why": "Open repository (135 stars on 2026-12-19) for agents living in a generated world; check for a demo video and how much of the world is generated.",
+  "link": "https://github.com/kkcc-1/Alicization",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12e"
+ },
+ {
+  "name": "FlexAvatar++ (arXiv 2612.23969)",
+  "why": "Animatable 3D head avatars from flexible inputs, with a project page; check videos and code release.",
+  "link": "https://pengc02.github.io/flexavatarpp/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12e"
+ },
+ {
+  "name": "Skydive Duo (arXiv 2612.27098)",
+  "why": "Full-duplex audio-visual interaction model; the project page returned 404 on 2026-12-19, so no video could be verified.",
+  "link": "https://arxiv.org/abs/2612.27098",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12e"
+ },
+ {
+  "name": "Duplex-Qwen3-4B (arXiv 2612.28729) and Bridge-Duplex (arXiv 2612.23558)",
+  "why": "Two small open full-duplex speech models from mid-December 2026; no demo videos found, check for audio demo pages and released weights.",
+  "link": "https://arxiv.org/abs/2612.28729",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12e"
+ },
+ {
+  "name": "LotusTea-Bench (arXiv 2612.28941), AuraWorld (arXiv 2612.26709) and EtherWM (arXiv 2612.26939)",
+  "why": "A world-model benchmark and two world-model papers from the week of 2026-12-15 with no project page or video found on 2026-12-19.",
+  "link": "https://arxiv.org/abs/2612.28941",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12e"
+ },
+ {
+  "name": "Characterizing Responsiveness in Interactive World Model Serving (arXiv 2612.25931)",
+  "why": "Systems study of latency when interactive world models are served to users; a candidate for infra / realtime-stack if a talk or figures are available.",
+  "link": "https://arxiv.org/abs/2612.25931",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12e"
+ },
+ {
+  "name": "Panode (arXiv 2612.28675) and ReCast (arXiv 2612.25882)",
+  "why": "Panoramic scene generation and video re-rendering papers from the week of 2026-12-15; project pages and videos not yet checked.",
+  "link": "https://arxiv.org/abs/2612.28675",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12e"
+ },
+ {
+  "name": "Can Video Generators Simulate Strategic Behavior? (arXiv 2612.27842)",
+  "why": "Tests whether video models reproduce strategic human behavior; a candidate for behavioral plausibility once a project page with examples is found.",
+  "link": "https://arxiv.org/abs/2612.27842",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12e"
+ },
+ {
+  "name": "The Non-Player Character Bank (ICLR 2027, arXiv 2612.28679)",
+  "why": "A dataset of non-player characters accepted at ICLR 2027; check the data release and whether there is any media.",
+  "link": "https://arxiv.org/abs/2612.28679",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12e"
+ },
+ {
+  "name": "Explorative AD (IUI 2027, arXiv 2612.27208) and the SyDH corpus (arXiv 2612.26353)",
+  "why": "An interactive audio-description system (IUI 2027) and a synthetic digital-human corpus; neither had a verified video on 2026-12-19.",
+  "link": "https://arxiv.org/abs/2612.27208",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12e"
  },
  {
   "name": "Frontier3DBench: Benchmarking Coding Agents for 3D Creation (arXiv 2611.09017)",
@@ -600,14 +720,6 @@
   "batch": "video-2026-11b"
  },
  {
-  "name": "Meta Muse Video (previewed 2026-07)",
-  "why": "Video model from Meta Superintelligence Labs previewed with Muse Image; secondary sources only, no official page, endpoint or date found as of 2026-11-24. Add when Meta publishes it.",
-  "link": "https://about.fb.com/news/",
-  "found_via": "meta",
-  "status": "open",
-  "batch": "video-2026-11b"
- },
- {
   "name": "Measured from the feed: the unsustainable growth of AI video generation (Coignion et al., arXiv 2611.17938, 2026-11-13)",
   "why": "Measures the yearly output of two commercial video platforms and projects that emissions rise nearly seventy-five-fold by 2030 under continued growth; a candidate paper for the cost trend, under journal review.",
   "link": "https://arxiv.org/abs/2611.17938",
@@ -622,14 +734,6 @@
   "found_via": "seed",
   "status": "open",
   "batch": "video-2026-11b"
- },
- {
-  "name": "ByteDance real-time 3D world model (reported 2026-09-08)",
-  "why": "Rechecked 2026-11-24: same report as the Bloomberg lead; still no official ByteDance source.",
-  "link": "https://tech-insider.org/bytedance-real-time-3d-world-model-meta-google-2026/",
-  "found_via": "bytedance-seed",
-  "status": "open",
-  "batch": "world-models-2026-11"
  },
  {
   "name": "XGEN Dual Exam: Controlled Evaluation of Multimodal Agents and World Models (XGEN Labs blog, by 2026-09-24)",

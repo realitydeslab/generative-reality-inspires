@@ -2,7 +2,7 @@
 
 生成式沉浸技术目录：可以用来生成并进入情境的模型、产品、API、研究演示、研究与设备。领域包括：视频生成、交互式虚拟人、语音与空间音频、交互式世界模型、三维场景与世界生成、三维资产与动作、捕捉/重建与 4D、智能体与模拟社会、生成式扩展现实体验、沉浸式行为研究与训练，以及平台/API/交付。每个条目都列出核心想法、实现方式、输入、输出、时序（预先生成、回合制、实时、全双工、脚本驱动）与获取方式（开源权重、API、产品、候补、仅研究），并附视频、论文和官方页面链接。由 Reality Design Lab 整理，是一项面向行为科学的生成式沉浸研究议程背后持续更新的综述。技术能力以开发者公布为准。
 
-https://generative.reality.design · 2026-12-15 · 655 个机构与创作者 · 1022 个条目
+https://generative.reality.design · 2026-12-19 · 663 个机构与创作者 · 1038 个条目
 
 ## AI 助手应如何使用这个文件
 
@@ -19,6 +19,19 @@ https://generative.reality.design · 2026-12-15 · 655 个机构与创作者 · 
 
 闭源旗舰模型（Sora、Veo、可灵、Runway、Luma、海螺、Seedance……），许多已能同时生成声音。
 
+#### Muse Video 2 — Meta (2026-12-16)
+- 类型: 模型 · 时序: 预先生成 · 获取方式: 产品 / 应用, 公开 API
+- 输入: 文字提示, 图像, 视频 → 输出: 平面视频, 语音 / 声音, 音效、音乐与空间音频
+- 核心想法: 用一个模型完成生成、续写和编辑，参考素材可以混用，按秒计价；更长的作品靠片段相接，而不是一次生成到底。
+- 内容: Meta 的带声音视频模型，2026 年 12 月 16 日与 Muse Image 2 一同发布，可在 Muse 应用和 API 中使用。Muse Video 2 生成 4 至 30 秒的 720p 带声音片段（包括人声和音乐），也可以续写或编辑已有片段。一次请求最多可附 20 张参考图、5 段视频和 5 段音频。API 对输入和输出视频均按每秒 0.08 美元计费，一次渲染需要 1 至 4 分钟。Meta 的文档说明，不同片段之间人物形象、声音和音乐可能不一致。据 The Decoder 报道，发布时 Artificial Analysis 的六个视频榜单中它有五个排名第一。
+- 实现方式: 同一个模型（muse-video-2.0）有三种用法：根据文字和参考素材生成、从 previous_video 续写、编辑已有片段。一次请求中的参考素材可以混合图像、视频和音频。
+- 参数: 720p · 4–30 s per clip with sound · up to 20 reference images, 5 video clips and 5 audio clips · $0.08 per second of input and output video · render time 1–4 min
+- 能力维度: 感知真实感, 创作可及性, 实验控制
+- 视频: https://about.fb.com/wp-content/uploads/2026/12/Muse_Header.mp4
+- 图片: https://about.fb.com/wp-content/uploads/2026/12/Muse_Image2_Social-Share.png?w=1200 https://research.meta.ai/articles/introducing-muse-image-and-video-2/social/muse-video2-image2-social-v1.webp
+- 项目主页: https://research.meta.ai/blog/muse-video2-and-image2
+- API 文档: https://dev.meta.ai/docs/muse-video
+
 #### PixVerse V7 — 爱诗科技 PixVerse (2026-12-15)
 - 类型: 模型 · 时序: 预先生成 · 获取方式: 产品 / 应用, 公开 API
 - 输入: 文字提示, 图像, 视频 → 输出: 平面视频, 语音 / 声音, 音效、音乐与空间音频
@@ -31,6 +44,19 @@ https://generative.reality.design · 2026-12-15 · 655 个机构与创作者 · 
 - 图片: https://media.pixverse.ai/asset/blog/pixverse-v7-press-cover.png?x-oss-process=style/cover-webp-large
 - 项目主页: https://pixverse.ai/en/blog/pixverse-unveils-v7
 - API 文档: https://platform.pixverse.ai/
+
+#### Kling 4.5 Preview — 快手 / 可灵 (2026-12-14)
+- 类型: 模型 · 时序: 预先生成 · 获取方式: 产品 / 应用, 候补 / 抢先体验
+- 输入: 文字提示, 图像 → 输出: 平面视频, 语音 / 声音, 音效、音乐与空间音频
+- 核心想法: 把长提示词当脚本用：16,000 个 token 的篇幅加上单次 45 秒的时长，一场多镜头的戏可以一次写完，先低成本出草稿，再做最终渲染。
+- 内容: 快手下一代可灵视频模型的预览版，2026 年 12 月 14 日向订阅用户开放。Kling 4.5 Preview 一次可生成 3 至 45 秒的视频，同时生成立体声音乐、音效和口型同步的对白；提示词最长可达 16,000 个 token，足以写下逐镜头的脚本。草稿模式先以 480p 出片，确认后再生成 1080p。API（附带 MCP 服务和命令行工具）目前只向部分企业客户和开发者开放，并提供精确模式（Precision Mode）。快手表示，模型在正式发布前仍在打磨。
+- 实现方式: 预览版把单次最长 45 秒的生成与“先出 480p 草稿、再渲染 1080p”的流程结合起来。对白支持多种语言的口型同步，配乐为立体声。据 The Decoder 报道，价格从 480p 每秒 0.014 美元、1080p 每秒 0.072 美元起。
+- 参数: 3–45 s per pass · 480p draft, 1080p final · prompts up to 16,000 tokens · from $0.014/s (480p) and $0.072/s (1080p), per The Decoder · API for selected enterprise customers and developers
+- 能力维度: 感知真实感, 创作可及性, 实验控制
+- 视频: https://www.youtube.com/watch?v=-FIY1MrDv-Y
+- 图片: https://static-44.klingai-cdn-aws.com/kling-blog/file/c9b0714088d7dcb8b5c2d0881f403940d8d250b4752b3e1d4b0c0446d6138850.png
+- 项目主页: https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access
+- API 文档: https://kling.ai/dev
 
 #### HappyWan — Alibaba Token Hub (ATH) (2026-12-07)
 - 类型: 模型 · 时序: 预先生成 · 获取方式: 公开 API
@@ -110,7 +136,7 @@ https://generative.reality.design · 2026-12-15 · 655 个机构与创作者 · 
 - 类型: 模型 · 时序: 预先生成 · 获取方式: 产品 / 应用, 公开 API
 - 输入: 文字提示, 图像, 视频 → 输出: 平面视频, 语音 / 声音, 音效、音乐与空间音频
 - 核心想法: 30 秒的单镜头加上续写，足以在不露剪辑痕迹的情况下演完一段完整的互动，从铺垫到后果，让一条提示更接近一场排练过的戏。
-- 内容: Seedance 2.5 单次可生成最长 30 秒的音视频，是 Seedance 2.0（15 秒）的两倍，还可多轮续写成几分钟的连贯场景；一次提示最多可放入 30 张图像、10 段视频和 10 段音频作为参考，编辑也能精确到片段中的指定时间点。2026-07-31 在即梦和豆包上线，随后开放 BytePlus ModelArk API（dreamina-seedance-2-5-260628），9 月加入 480p 草稿模式，2026 年 10 月推出 4K 版本，11 月中旬又增加了速度更快、价格更低、仅支持 480p 和 720p 的 Seedance 2.5 Flash（dreamina-seedance-2-5-flash-261115）。
+- 内容: Seedance 2.5 单次可生成最长 30 秒的音视频，是 Seedance 2.0（15 秒）的两倍，还可多轮续写成几分钟的连贯场景；一次提示最多可放入 30 张图像、10 段视频和 10 段音频作为参考，编辑也能精确到片段中的指定时间点。2026-07-31 在即梦和豆包上线，随后开放 BytePlus ModelArk API（dreamina-seedance-2-5-260628），9 月加入 480p 草稿模式，2026 年 10 月推出 4K 版本，11 月中旬又增加了速度更快、价格更低、仅支持 480p 和 720p 的 Seedance 2.5 Flash（dreamina-seedance-2-5-flash-261115）。2026 年 12 月 16 日，字节跳动在火山引擎 FORCE 大会上发布了后继版本 Seedance 2.6（旗舰版和 Flash 版），API 将随后开放。
 - 实现方式: 据字节跳动发布文章：沿用 Seedance 2.0 统一的多模态音视频联合生成架构，强化了对白模、动作和创意参考的理解，加入精确到时间点的音视频编辑、绿幕与机位编辑，以及多轮续写；截至 2026 年 10 月尚无技术报告。
 - 参数: 4–30 s per pass + multi-round extension · up to 50 references (30 images, 10 videos, 10 audio) · 480p / 720p / 1080p 10-bit, 4K tier (2026-10-23) · Flash tier 480p / 720p (2026-11) · 24 fps · ModelArk $10.70 per M tokens
 - 能力维度: 持久性, 实验控制, 创作可及性
@@ -798,6 +824,32 @@ Wan、HunyuanVideo、LTX、CogVideoX、Mochi、Open-Sora 等可以本地运行�
 ### 控制、编辑与角色
 
 镜头路径、动作迁移、参考角色、视频到视频编辑与表演驱动的动画。
+
+#### Film World Model：把电影看作对可执行世界的观察（Film World Model: Films as Observations of Executable Worlds） — Jialong Zuo, Alibaba Token Hub (ATH) (2026-12-15)
+- 类型: 研究演示 · 时序: 预先生成 · 获取方式: 仅限研究
+- 输入: 文字提示 → 输出: 平面视频, 三维场景 / 世界
+- 核心想法: 把连贯性变成“继承”：如果每个镜头都是对同一个仿真故事世界的观察，镜头之间的一致就来自这个世界本身，而不是一遍遍重复的描述。
+- 内容: Film World Model 把小说拍成多镜头影片的方式是：先搭出故事的世界，再在里面拍摄。它从文本构建一张世界图，记录人物、物体和地点及其随时间变化的状态；在 3D 仿真器里依次执行安排好的事件，并在仿真中架设摄影机；每个镜头都作为摄影机对同一个持久世界的观察来合成，因此场景状态可以跨镜头延续，而不必每个镜头重新描述一遍。由华中科技大学与阿里巴巴 HappyWan 团队及另外五所高校合作完成，代码尚未发布。
+- 实现方式: 系统把小说编译成一张记录实体状态与关系的动态世界图，以及一份包含事件和镜头运动的拍摄日程。3D 仿真器执行这些事件，并从规划好的机位输出粗糙的 3D 代理画面，用来引导视频合成。作者还提出了 SceneWorldBench，从六个维度为结果打分。
+- 参数: Novel text in, multi-shot film out · dynamic world graph, 3D simulation and camera proxies · SceneWorldBench with six evaluation dimensions
+- 能力维度: 持久性, 创作可及性, 实验控制
+- 论文: https://arxiv.org/abs/2612.24488 (arXiv 2026)
+- 视频: https://intern-data-wlcb.oss-cn-wulanchabu.aliyuncs.com/jlongzuo/filmworldmodel/project_page_videos/overview.mp4
+- 图片: https://filmworldmodel.github.io/assets/images/pipeline.png https://filmworldmodel.github.io/assets/images/social-preview.png
+- 项目主页: https://filmworldmodel.github.io
+
+#### 用网络照片环游世界（Tour the World Using Internet Photos） — Laith Tahboub (2026-12-15)
+- 类型: 研究演示 · 时序: 预先生成 · 获取方式: 仅限研究
+- 输入: 图像, 镜头路径 / 位姿 → 输出: 平面视频
+- 核心想法: 游客照片早已覆盖了世界各地的地标，只是疏密不均：视频模型可以补上照片之间的空白，而照片让它始终贴着真实的地点。
+- 内容: WorldTour 把网上关于某个真实地标的几张照片变成一段平滑的长镜头游览，包括完整的 360° 环绕，画面风格与选定的一张参考照片保持一致。这些照片的光照、天气和路人可以各不相同，方法也不需要针对每个场景单独优化。在 MegaScenes 上的用户研究中，观看者在 83% 的对比中更偏好它而不是 Lyra 2.0，在 94% 至 100% 的对比中更偏好它而不是三维重建方法。由马里兰大学帕克分校完成；项目网站把这些游览标在一个地球仪上，代码已预告但尚未发布。
+- 实现方式: 对预训练的视频世界模型做微调，使它以参考照片、辅助照片和自己先前生成的帧为条件：点云投影按来源打标签，并配有空间记忆缓存。训练使用 DL3DV 场景，并对其中的帧做编辑，以模拟网络照片集中光照和内容的变化。
+- 参数: Long camera-controlled tours with 360° orbits · no per-scene optimization · preferred over Lyra 2.0 in 83% of comparisons and over 3D reconstruction in 94–100% (MegaScenes user study)
+- 能力维度: 情境可达性, 持久性, 感知真实感
+- 论文: https://arxiv.org/abs/2612.25140 (arXiv 2026)
+- 视频: https://pub-d118e449a5df4c35a4b81f5b7121e40d.r2.dev/project/video/teaser.mp4
+- 图片: https://worldtourglobe.pages.dev/project/video/teaser.jpg
+- 项目主页: https://tour-the-world.net/
 
 #### FLUX 3.1 Video — Black Forest Labs (2026-12-09)
 - 类型: 模型 · 时序: 预先生成 · 获取方式: 公开 API
@@ -1730,6 +1782,18 @@ Wan、HunyuanVideo、LTX、CogVideoX、Mochi、Open-Sora 等可以本地运行�
 ### 实时对话视频
 
 以视频形式呈现的全双工视听智能体：Tavus、HeyGen、D-ID、Character.AI、Anam、Hedra 等。
+
+#### Express-Live — Synthesia (2026-12-11)
+- 类型: 模型 · 时序: 全双工 · 获取方式: 仅限研究
+- 输入: 语音与音频, 视频 → 输出: 虚拟人（脸 / 身体）, 语音 / 声音, 对话 / 文本
+- 核心想法: 把实时数字人拆成“决策、说话、呈现”三部分，各自按自己的节奏流式运行，面部和声音因此能在三分之一秒内作出反应，不必等整段回答生成完。
+- 内容: Synthesia 于 2026 年 12 月 11 日发布的研究预览：一个能进行全双工对话的视频数字人，说话的同时听着也看着用户，被打断时会停下。系统由三个模型组成：Live-Duplex 每 160 毫秒根据原始音频和抽样视频帧做一次决策，Live-Voice 负责发声，Live-Video 以 832×480、每秒 25 帧渲染面部画面。Synthesia 称，首段音频和首帧画面的延迟中位数约为 300 毫秒，在 Cekura 话轮转换基准上排名第一，在 New Measure 所做的对比中比四款商用实时数字人更受青睐。它尚未进入产品，首个版本计划于 2027 年第一季度发布。
+- 实现方式: Live-Duplex 读取原始音频和抽样视频帧，每 160 毫秒做一次决策。Live-Voice 是流式语音合成模型，拿到完整文本时延迟中位数为 17 毫秒，文本逐词到达时为 121 毫秒。Live-Video 是自回归视频扩散模型，每个片段只做两步去噪，训练时采用类似 Self-Forcing 的自回归展开。Synthesia 说明，目前系统“看”的细致程度不如“听”。
+- 参数: 832×480 at 25 fps · decision every 160 ms · about 300 ms median to first audio and frame · stops for 94% of cut-ins in a quiet room (Cekura benchmark, developer-reported) · preferred across 303 comparisons against Anam, HeyGen LiveAvatar, LemonSlice and Tavus (New Measure)
+- 能力维度: 时间响应性, 反应性, 行为似真性
+- 视频: https://synthesiaresearch.github.io/express-live/static/videos/intro.mp4
+- 图片: https://synthesiaresearch.github.io/express-live/static/posters/intro.jpg
+- 项目主页: https://synthesiaresearch.github.io/express-live/
 
 #### Duo v1：面向全双工交互的互惠世界模型（Duo v1） — 蚂蚁集团 (2026-11-11)
 - 类型: 研究演示 · 时序: 全双工 · 获取方式: 仅限研究
@@ -3083,6 +3147,57 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 
 边说边听的语音到语音模型：Moshi、Sesame、GPT realtime、Gemini Live、Hume EVI……
 
+#### GPT-Live-1.2 — OpenAI (2026-12-18)
+- 类型: 模型 · 时序: 全双工 · 获取方式: 产品 / 应用, 公开 API
+- 输入: 语音与音频, 视频 → 输出: 语音 / 声音, 对话 / 文本
+- 核心想法: 给全双工语音加上“看”的能力：模型一边听说一边跟随摄像头或屏幕，可以在事情进行的当下给出指导，而不是等用户发来一张照片之后。
+- 内容: OpenAI 的第二代全双工语音模型，2026 年 12 月 18 日发布。GPT-Live-1.2 在 GPT-Live-1 边听边说的基础上加入了实时视频：对话进行时，它可以同时看手机摄像头或用户共享的手机屏幕。它是 ChatGPT 付费套餐（Plus、Pro、Business 和 Enterprise）的默认语音模型，也用于 Codex 的语音功能；免费版和 Go 用户使用较小的 GPT-Live-1.2 Quip，开发者可通过 API 调用。OpenAI 称它在五项视频基准中的四项上排名第一或并列第一，在五项语音基准中的四项上排名第一；同时列出了局限：可能漏看快速动作、读错小字，或把跳过的步骤说成已经完成。
+- 实现方式: 在 GPT-Live-1 的全双工音频模型基础上，把来自摄像头或共享屏幕的实时视频作为连续输入加入。API 中新增的 speech_eagerness 参数用来设定模型回应的快慢：调高适合快速的一来一往，调低则给用户留出停顿和思考的时间。ChatGPT 提供 11 种语言的 41 种声音，API 提供 40 种声音。OpenAI 随模型发布了系统卡。
+- 参数: Live video and screen sharing on iOS and Android · 41 voices in 11 languages (ChatGPT), 40 API voices · speech_eagerness parameter · GPT-Live-1.2 Quip for Free and Go
+- 能力维度: 时间响应性, 反应性
+- 视频: https://www.youtube.com/watch?v=gTyzGrtjL8Y
+- 图片: https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill
+- 项目主页: https://openai.com/index/introducing-gpt-live-1-2/
+- API 文档: https://developers.openai.com/api/docs/guides/live
+
+#### Inkling Interaction — Thinking Machines Lab (2026-12-17)
+- 类型: 模型 · 时序: 全双工 · 获取方式: 候补 / 抢先体验
+- 输入: 语音与音频, 视频, 文字提示 → 输出: 语音 / 声音, 对话 / 文本
+- 核心想法: 让交互成为模型的原生方式，而不是套在聊天模型外面的一层：感知和说话以很小的时间步一起推进，耗时的工作放到分支里做，对话不必停顿。
+- 内容: Thinking Machines Lab 首个向公众开放的交互模型，2026 年 12 月 17 日发布；该实验室曾在 5 月以研究预览的形式介绍过这一思路。Inkling Interaction 始终在线：同时跟随语音、摄像头和屏幕，并以 200 毫秒为一步用语音回应。说话的同时，它可以分出一个分支去调用工具或较慢的后端模型，再把结果并回对话。该实验室称，模型单独运行时在 Artificial Analysis 语音到语音指数上得 86.9 分，搭配 Inkling 2 后端为 87.4 分，首段音频延迟 0.55 秒。在线试用平台已开放，Interaction API 需排队申请，目前先向设计合作伙伴提供。
+- 实现方式: 模型属于 Inkling 2 系列（总参数约 4100 亿，激活参数约 116 亿），视觉特征来自 Perception Encoder，音频采用 10 Hz 的 dMel 表示，以 200 毫秒为一个微话轮：每次读入两个音频 token，输出两个。基于分叉的并行解码让一个分支去调用工具或后端会话，再合并回来。该实验室称，全双工预训练数据为 4000 亿 token，中期训练为 5000 亿 token。
+- 参数: 200 ms micro-turns · about 410B total / 11.6B active parameters · time to first audio 0.55 s · Artificial Analysis Speech-to-Speech Index 86.9 (87.4 with Inkling 2 backend), developer-reported
+- 能力维度: 时间响应性, 反应性
+- 视频: https://www.youtube.com/watch?v=fB_W1gU6L-4
+- 图片: https://thinkingmachines.ai/news/inkling-interaction/images/cover-social.jpg
+- 项目主页: https://thinkingmachines.ai/news/inkling-interaction/
+
+#### Muse Realtime Voice — Meta (2026-12-17)
+- 类型: 模型 · 时序: 回合制 · 获取方式: 公开 API, 产品 / 应用
+- 输入: 语音与音频 → 输出: 语音 / 声音, 对话 / 文本
+- 核心想法: 让负责说话的模型保持轻快，把重活委托出去：语音立刻作答，更大的模型或开发者的智能体在后台工作，低廉的小时价格和有分量的回答因此可以兼得。
+- 内容: Meta 面向语音智能体的语音到语音模型，2026 年 12 月 17 日向开发者开放；Muse 应用中的语音和 Muse Realtime Avatar 此前已在使用它。模型先做一步简短的“快思考”，在几百毫秒内开口回答；较费时的任务则在后台交给 Muse 文本模型或开发者自己的智能体，对话不中断。Meta 称，搭配 Muse Ember 1.0 Max 时，它在 Artificial Analysis 语音到语音指数上得 87 分，每小时输入音频的成本为 1.41 美元。模型提供 200 多种声音，可通过 Meta Model API、LiveKit 和 Pipecat 使用。
+- 实现方式: 这个语音到语音模型在开口前先做一步简短推理，并可异步委托 Muse 文本模型或外部智能体，等结果返回后再说出来。训练覆盖 70 多种语言，其中 11 种经 Meta 验证。在 Meta 的评测配置中，价格为每小时语音 1.20 美元，另加被委托模型约 0.21 美元的 token 费用。
+- 参数: $1.41 per hour of input audio with Muse Ember 1.0 Max ($1.20 voice + $0.21 tokens) · Artificial Analysis Speech-to-Speech Index 87 (Meta-reported) · 200+ voices · 11 verified languages of 70+ trained · Meta Model API, LiveKit, Pipecat
+- 能力维度: 时间响应性, 实验控制
+- 视频: https://www.youtube.com/watch?v=289AJWWmsw8
+- 图片: https://research.meta.ai/articles/muse-realtime-voice/social/muse-realtime-voice-social-v2.webp
+- 项目主页: https://research.meta.ai/blog/muse-realtime-voice
+- API 文档: https://dev.meta.ai/docs/muse-realtime-voice
+
+#### Gemini Live Duplex 1 and Gemini Live 1 — 谷歌 DeepMind, 谷歌 (2026-12-16)
+- 类型: 模型 · 时序: 全双工 · 获取方式: 公开 API, 产品 / 应用
+- 输入: 语音与音频, 视频, 文字提示 → 输出: 语音 / 声音, 对话 / 文本
+- 核心想法: 把对话当作一条连续的流，而不是一轮一轮的问答：麦克风、摄像头和模型自己的声音共用一条时间线，说话时也不会停止倾听。
+- 内容: Google 的第一个全双工语音模型，2026 年 12 月 16 日与 Gemini Live 1 一同发布。Gemini Live Duplex 1 可以同时听、看实时视频并说话：会用“嗯”之类的短促回应表示在听，用户只是随声附和时不会停下，也能主动插话。它目前主要支持英语，提供 2000 多种声音；据 Google 称，在 Full-Duplex-Bench v1.5 上平均得分 88.4%，发布时在 Artificial Analysis 语音到语音指数上排名第一。同时发布的 Gemini Live 1 是轮流对话的版本，支持 70 多种语言，已用于 Gemini 应用。两者都可在 Google AI Studio 和 Live Interactions API 中使用，生成的音频全部带有 SynthID 水印。
+- 实现方式: 据 Google 介绍，模型把传入的音频、实时视频和自己的语音编织成一条连续的流，其底座与 Gemini 4 Live 共用并做了升级。随模型一起发布的还有用于评测实时视听对话的 LiveAV-Bench。在 API 中两个模型分别为 gemini-live-duplex-1 和 gemini-live-1，并支持隐式上下文缓存，缓存的输入可享 95% 折扣；Google 称 Gemini Live 1 在 Tau-Bench 3.0 Voice 上得分 88.0%，此前为 79.2%。
+- 参数: Full-Duplex-Bench v1.5 88.4% average (Google-reported) · first on the Artificial Analysis Speech-to-Speech Index at launch · 2,000+ voices, mainly English · Gemini Live 1: 70+ languages, Tau-Bench 3.0 Voice 88.0% · SynthID on all audio
+- 能力维度: 时间响应性, 反应性
+- 视频: https://www.youtube.com/watch?v=fUG4HaMqnek
+- 图片: https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png
+- 项目主页: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/
+- API 文档: https://aistudio.google.com/docs/live-api/live-interactions
+
 #### Realtime1-Mini — Fish Audio (2026-12-14)
 - 类型: 模型 · 时序: 全双工 · 获取方式: 开源权重 / 代码, 公开 API, 产品 / 应用
 - 输入: 语音与音频 → 输出: 对话 / 文本, 语音 / 声音
@@ -3242,7 +3357,7 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - 类型: 模型 · 时序: 回合制 · 获取方式: 公开 API, 产品 / 应用
 - 输入: 语音与音频 → 输出: 语音 / 声音, 对话 / 文本
 - 核心想法: 从双方两路音频中学到的话轮管理，让语音角色能分辨对方是在附和还是在纠正；不过报告没有展示它自己发出附和。
-- 内容: 阶跃星辰 2026 年的语音对话模型，围绕“听—说—想—做”的循环构建：听者说“对”“嗯”时它会继续讲，真正被打断时让出话轮，边说边在后台私下推理，并在后台调用工具。阶跃星辰报告其在 Artificial Analysis 的 Full Duplex Bench 上排名第一（总分 98.9）；通过阶跃 Realtime API 和 Voice Studio 提供。
+- 内容: 阶跃星辰 2026 年的语音对话模型，围绕“听—说—想—做”的循环构建：听者说“对”“嗯”时它会继续讲，真正被打断时让出话轮，边说边在后台私下推理，并在后台调用工具。阶跃星辰报告其在 Artificial Analysis 的 Full Duplex Bench 上排名第一（总分 98.9）；通过阶跃 Realtime API 和 Voice Studio 提供。StepAudio 3 Realtime 已于 2026 年 12 月 18 日与 Chat、Gen、Music 模型一同正式发布（GA），预览版模型 ID 将于 2026 年 12 月 31 日停用。
 - 实现方式: 混合专家音频语言模型（总参数约 1960 亿、激活 110 亿），以 Step 3.7 Flash 为主干，采用 Qwen3-Omni 的 AuT 音频编码器，用户与模型音频作为两路同步流，并支持边说边想。报告描述了如何处理用户的附和，但没有描述模型自己发出附和，因此按回合制归类。
 - 参数: ~196B MoE (11B active) · AA Full Duplex Bench 98.9 (developer-reported)
 - 能力维度: 时间响应性, 反应性, 行为似真性
@@ -3293,7 +3408,7 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - 类型: 模型 · 时序: 全双工 · 获取方式: 产品 / 应用, 公开 API
 - 输入: 语音与音频 → 输出: 语音 / 声音, 对话 / 文本
 - 核心想法: OpenAI 自己告别了回合制语音：主流的 ChatGPT 语音如今会重叠发言、会附和，全双工的对话节奏不再只是研究原型的特性。
-- 内容: 一个全双工语音模型，现在驱动 ChatGPT 语音：它边说边听，会用“嗯哼”“对”表示在听，也能在用户思考时保持安静。较难的请求会在后台交给前沿模型（发布时为 GPT-5.5）处理，对话不中断。GPT-Live-1 于 2026 年 9 月 10 日在 API 中正式可用，GPT-Live-1.1（2026 年 10 月 15 日）为 ChatGPT 增加了新声音和口音。
+- 内容: 一个全双工语音模型，现在驱动 ChatGPT 语音：它边说边听，会用“嗯哼”“对”表示在听，也能在用户思考时保持安静。较难的请求会在后台交给前沿模型（发布时为 GPT-5.5）处理，对话不中断。GPT-Live-1 于 2026 年 9 月 10 日在 API 中正式可用，GPT-Live-1.1（2026 年 10 月 15 日）为 ChatGPT 增加了新声音和口音。GPT-Live-1.2（2026 年 12 月 18 日，另有条目）加入了实时视频，现为 ChatGPT 付费套餐的默认语音模型。
 - 实现方式: 全双工架构：在生成输出的同时持续处理输入，并把推理任务委托给后台模型；自 2026 年 7 月 31 日起输出带有 SynthID 水印。
 - 参数: GPT-Live-1 and GPT-Live-1 mini · ChatGPT · API GA 2026-09-10 (v1/live/sessions) · $0.05/min billed per second (backend model billed separately)
 - 能力维度: 时间响应性, 行为似真性
@@ -3574,7 +3689,7 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - 类型: 模型 · 时序: 回合制 · 获取方式: 产品 / 应用, 公开 API
 - 输入: 语音与音频, 视频 → 输出: 语音 / 声音, 对话 / 文本
 - 核心想法: 把“语音识别—大模型—语音合成”的级联压缩为一个模型，使副语言线索得以保留；但 OpenAI 后来自己也称其为回合制，因为它要等用户停下来。
-- 内容: OpenAI 在 ChatGPT 中的第一个端到端音频模型：能听出语气，用带情绪、笑声甚至歌唱的声音回答，被打断时会停下；OpenAI 报告平均响应时间为 320 毫秒。2024 年 5 月现场演示，同年晚些时候以“高级语音模式”进入 ChatGPT，并于 2024 年 10 月通过 Realtime API 测试版向开发者开放。
+- 内容: OpenAI 在 ChatGPT 中的第一个端到端音频模型：能听出语气，用带情绪、笑声甚至歌唱的声音回答，被打断时会停下；OpenAI 报告平均响应时间为 320 毫秒。2024 年 5 月现场演示，同年晚些时候以“高级语音模式”进入 ChatGPT，并于 2024 年 10 月通过 Realtime API 测试版向开发者开放。OpenAI 已于 2026 年 12 月在 ChatGPT 中停用高级语音模式，其中的实时视频和屏幕共享改由 GPT-Live-1.2 提供。
 - 实现方式: 一个在文本、视觉和音频上端到端训练的多模态 Transformer；轮次结束由语音活动检测根据静音判断。
 - 参数: 232 ms min / 320 ms avg audio response (OpenAI)
 - 能力维度: 时间响应性, 感知真实感
@@ -4254,6 +4369,46 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 ### 通用世界模型
 
 由文字或一张图像生成可交互的世界：Genie 3、Project Genie、GWM-1、Mirage、Odyssey、Matrix-Game、Hunyuan-GameCraft……
+
+#### 动则所见，见则所动：结合人体动作的世界建模（See as I Move, Move as I See: World Modeling with Human Motion） — Jungbin Cho (2026-12-17)
+- 类型: 研究演示 · 时序: 预先生成 · 获取方式: 仅限研究
+- 输入: 身体、面部与视线追踪, 图像, 视频 → 输出: 平面视频, 动作 / 动画
+- 核心想法: 看与动可以互相预测，所以同时学会这两个方向的模型，就是一个由全身而不是几个按键驱动的第一人称世界模型。
+- 内容: SeeMo 把“人看到什么”和“人怎么动”当作一个相互耦合的过程来建模。给定身体动作和起始视角，它生成这段动作会带来的第一人称视频；给定第一人称视频，它还原出背后的身体动作；也可以两者一起生成。作者报告，其姿态误差（PA-MPJPE）比使用真实相机位姿的最强基线低 6.6%，视频的 FVD 比 EgoControl 低 28.9%。由宾夕法尼亚大学与延世大学、KAIST、卡内基梅隆大学、LG AI Research 合作完成，代码尚未发布。
+- 实现方式: 冻结的视频生成器和冻结的动作生成器之间，用可训练的 Visuomotor Bridges 连接；其中的 Temporally Local Grouped 注意力让视频帧与时间上邻近的动作帧交换信息。
+- 参数: Motion-to-video, video-to-motion and joint generation · 6.6% lower PA-MPJPE than the strongest ground-truth-camera baseline · 28.9% lower FVD than EgoControl
+- 能力维度: 反应性, 感知真实感
+- 论文: https://arxiv.org/abs/2612.28024 (arXiv 2026)
+- 视频: https://lgai-research.github.io/SeeMo/assets/nymeria/m2v01.mp4
+- 图片: https://lgai-research.github.io/SeeMo/assets/teaser.jpg
+- 项目主页: https://lgai-research.github.io/SeeMo
+
+#### Seed-World 1.0 Preview — 字节跳动 Seed (2026-12-16)
+- 类型: 模型 · 时序: 实时流式 · 获取方式: 候补 / 抢先体验
+- 输入: 文字提示, 图像, 键盘与手柄动作 → 输出: 交互式帧流, 平面视频
+- 核心想法: 把“世界”和“到访”分开：世界是可以反复使用的起点，每次会话则是一次有日志、可回放的运行，交互式生成因此成了可以保存、比较和研究的对象。
+- 内容: 字节跳动首个以豆包名义正式发布的世界模型，2026 年 12 月 16 日在火山引擎 FORCE 大会上亮相，目前在火山方舟上邀测。Seed-World 1.0 Preview 可根据一段文字、一张首帧图片或两者结合，实时生成一个可由用户操控的世界：用 W/A/S/D 键和鼠标移动与转动视角，用文字指令改变场景（例如“让天色变暗”），也可以拖出一条路径，或采纳系统给出的建议。每次会话最长 60 秒，结束后生成一段 720p、24 帧/秒的 MP4 和记录每次交互的 JSONL 日志。一个“世界”可以保存下来，在新的会话中再次打开。
+- 实现方式: 模型（doubao-seed-world-1-0-preview-261215）通过火山方舟以实时流的形式提供；Web SDK（@volcengine/seed-world）发送按键、鼠标、文字和拖拽路径事件并接收画面。会话结束后，服务返回视频和交互日志。
+- 参数: Up to 60 s per session · output 720p, 16:9, 24 fps MP4 plus a JSONL interaction log · controls: W/A/S/D, mouse, text, drag path · invitation-only on Volcano Ark
+- 能力维度: 反应性, 共创与能动性, 实验控制
+- 视频: https://asset.ark-doc-resources.cn/videos/seed-world/seed-world-kitchen.mp4
+- 图片: https://asset.ark-doc-resources.cn/images/seed-world/seed-world-kitchen.png https://asset.ark-doc-resources.cn/images/seed-world/seed-world-prism.png
+- 项目主页: https://ark.volcengine.com/region:cn-beijing/docs/seed-world-1-0
+- API 文档: https://ark.volcengine.com/region:cn-beijing/docs/seed-world-web-sdk
+
+#### CSVR：代码作世界模拟器，视频模型作实时渲染器（CSVR: Code as a World Simulator, Video Models as Real-Time Renderers） — Junhao Chen (2026-12-15)
+- 类型: 研究演示 · 时序: 实时流式 · 获取方式: 开源权重 / 代码
+- 输入: 键盘与手柄动作, 镜头路径 / 位姿 → 输出: 交互式帧流
+- 核心想法: 世界模型不一定要自己记住一切：状态和规则可以交给普通代码，视频模型只当渲染器，把粗糙的画面变得真实。
+- 内容: CSVR 把世界保存在代码里，视频模型只负责把它画出来。一个持久的 3D 仿真保存场景的全部状态，包括镜头之外发生的事，并为每名玩家的相机渲染一幅带明暗的粗糙画面；因果视频模型再把这路画面变成细致的视频，在单张 H800 GPU 上约为每秒 24 帧。由于状态保存在仿真器里，画面外的动作同样会改变玩家之后看到的内容，多名玩家也可以共享同一个世界。由清华大学与南洋理工大学、南京大学、香港理工大学、香港科技大学合作完成，代码和适配器权重已公开。
+- 实现方式: 仿真器把状态投影成每个相机的带明暗粗糙 RGB 视频。秩为 32 的 LoRA 适配器把 LTX-2.5 改造成因果渲染器，用成对的引擎视频训练；去噪早期优先处理新到的引导帧，生成与解码交叠进行。两步去噪时在单张 H800 上达到每秒 24.01 帧，帧龄中位数为 1.62 秒。使用带明暗的 RGB 引导时运动端点误差为 0.70 像素，白模为 0.87，结构代理为 1.03；48 个 WorldDraft 场景中有 40 个事件时序正确。
+- 参数: 24.01 fps on 1× H800 (2 steps), 25.45 fps on 2× H800 with pre-encoded guides · median frame age 1.62 s · endpoint error 0.70 px · correct timing in 40 of 48 WorldDraft scenes · off-screen actions handled in 7 of 8 settings
+- 能力维度: 持久性, 实验控制, 时间响应性
+- 论文: https://arxiv.org/abs/2612.25010 (arXiv 2026)
+- 视频: https://yisuanwang.github.io/CSVR/demo.mp4
+- 图片: https://yisuanwang.github.io/CSVR/film.jpg
+- 项目主页: https://yisuanwang.github.io/CSVR
+- 代码: https://github.com/yisuanwang/CSVR
 
 #### Just-in-Time Worlds：随你所到之处生长的智能体世界模型（Just-in-Time Worlds: An Agentic World Model That Grows Where You Go） — Canyu Zhao, 腾讯 ARC 实验室 (2026-12-14)
 - 类型: 研究演示 · 时序: 实时流式 · 获取方式: 开源权重 / 代码
@@ -6189,6 +6344,19 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 
 由文字或图像生成可漫游的三维世界：Marble、Atlas、HunyuanWorld、WonderWorld、Lyra、Voyager……
 
+#### SceneRoll：用 Diffusion Forcing 稳定生成无边界的 3D 高斯场景（SceneRoll: Stable Unbounded 3D Gaussian Scene Generation with Diffusion Forcing） — Leo Keber (2026-12-17)
+- 类型: 研究演示 · 时序: 预先生成 · 获取方式: 仅限研究
+- 输入:  → 输出: 高斯泼溅 / 辐射场, 三维场景 / 世界
+- 核心想法: 给场景的每一小块各自的噪声水平：去噪的“波前”沿着平面一路推进，波前经过之前，一切都还可以修改。
+- 内容: SceneRoll 以高斯泼溅的形式生成大小不受限制的室内 3D 场景。以往的方法一个窗口接一个窗口地扩展场景，已生成的部分固定不变，早期的错误会一路传下去；SceneRoll 让重叠区域保持部分带噪，这样在添加新房间的同时，已有内容仍可继续修正。同一个模型可以从零生成、补全残缺的场景，也可以向外扩展已有场景。由慕尼黑工业大学完成；代码仓库已建立，但截至 2026 年 12 月尚未放出代码。
+- 实现方式: 把 Diffusion Forcing 用在一张稠密的潜变量画布上：画布由 4 米见方的块组成，用冻结的 TRELLIS 编码器编码，每个 token 有各自的噪声水平。波前采样器以每个窗口恒定的开销遍历整个场景，并配有名为 Wavefront Forcing 的训练方案。
+- 参数: Unbounded indoor scenes as 3D Gaussians · 4 m latent tiles · constant cost per window · unconditional generation, completion and extension with one model
+- 能力维度: 情境多样性, 持久性
+- 论文: https://arxiv.org/abs/2612.29054 (arXiv 2026)
+- 视频: https://www.youtube.com/watch?v=2KsjeGdhrvA
+- 图片: https://leokeber.github.io/projects/SceneRoll/static/images/method.jpg
+- 项目主页: https://leokeber.github.io/projects/SceneRoll/
+
 #### L3G-World — Jinhyeok Choi (2026-10-29)
 - 类型: 研究演示 · 时序: 实时流式 · 获取方式: 仅限研究
 - 输入: 图像, 文字提示, 镜头路径 / 位姿 → 输出: 交互式帧流, 高斯泼溅 / 辐射场
@@ -7065,6 +7233,18 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 
 由提示词或照片生成网格与贴图：Meshy、Tripo、Rodin、Hunyuan3D、TRELLIS、SAM 3D……
 
+#### Seed3D 3.0 — 字节跳动 Seed (2026-12-14)
+- 类型: 模型 · 时序: 预先生成 · 获取方式: 产品 / 应用
+- 输入: 图像 → 输出: 网格 / 三维资产
+- 核心想法: 让创作者决定在一件资产上花多少功夫、花在哪里：可以快速出草稿，也可以慢工出细活，还可以只细化某个部件而不是整个物体。
+- 内容: 字节跳动 Seed 团队图像生成 3D 模型的第三个版本，2026 年 12 月 14 日发布。Seed3D 3.0 可根据 1 至 6 张参考图生成带纹理的网格模型，几何精度最高为 4K，并配有 4K 或 8K 的 PBR 材质。五个精细度档位在时间和细节之间取舍，耗时从约十秒到几分钟不等；模型还能把物体拆成部件，只对选中的部件单独细化。在字节跳动的内部测试中，120 名专业评测者认为它优于另外五个模型。目前可在即梦和 Dreamina 中试用，API 计划在 BytePlus 上线；The Decoder 指出，它在人脸、极小的文字和低多边形风格上仍较弱。
+- 实现方式: 几何体按五个档位（Low、Medium、High、XHigh、Ultra）之一生成，档位决定投入多少计算；随后生成 4K 或 8K 的 PBR 材质。部件拆解把网格分开，选中的部件可以单独细化。上述偏好数据来自字节跳动的内部评测。
+- 参数: 1–6 reference images · geometry up to 4K · PBR textures at 4K or 8K · five effort levels, about 10 s to several minutes · part decomposition
+- 能力维度: 感知真实感, 创作可及性, 实验控制
+- 视频: https://www.youtube.com/watch?v=ntD1yFFtstQ
+- 图片: https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4xfa4mxn19hc9.png
+- 项目主页: https://seed.bytedance.com/en/blog/introducing-seed3d-3-0-finer-detail-more-control
+
 #### Hy3D 3.6 — 腾讯混元 (2026-11-27)
 - 类型: 模型 · 时序: 预先生成 · 获取方式: 公开 API, 产品 / 应用
 - 输入: 图像, 文字提示 → 输出: 网格 / 三维资产
@@ -7804,6 +7984,19 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 ### 人体动作生成
 
 由文字或音频生成身体、手部与交互动作的模型。
+
+#### CrowdDirector：通过稀疏社交协调实现可控的多人动作生成（CrowdDirector: Controllable Multi-Human Motion Generation via Sparse Social Coordination） — Yiming Huang, Meta (2026-12-17)
+- 类型: 研究演示 · 时序: 预先生成 · 获取方式: 仅限研究
+- 输入: 场景规格、代码与规则 → 输出: 动作 / 动画, 智能体行为与动作
+- 核心想法: 社交协调其实只体现在少数几个信号上（每个人在哪里、头朝哪里、手在哪里），所以可以先在这些信号上协调整个人群，再补上身体。
+- 内容: CrowdDirector 生成多人作为一个群体行动时的动作：谁站在谁旁边，谁看着谁，谁朝向谁。使用者可以用距离、注视和朝向三类指令来设定这些关系。模型先为所有人一次性规划出紧凑的社交布局，再补出每个人的全身动作，因此计算量随人数增长较慢：32 人的场景在单张 A100 GPU 上可达每秒 24.4 帧，项目视频展示了 128 人的场景。由宾夕法尼亚大学与 Meta 合作完成，在 Meta 的 Embody 3D 数据集上训练和评测；代码已预告但尚未发布。
+- 实现方式: 两个扩散 Transformer 组成层级结构：SocialDiT 在关系指令的约束下，为所有人联合生成根节点、头部和手腕的轨迹；BodyDiT 再以这些轨迹为条件，合成每个人的全身动作。
+- 参数: 24.4 fps for 32-person scenes on 1× A100 · project demo with 128 people · relational commands: proximity, gaze, orientation · trained on Embody 3D
+- 能力维度: 行为似真性, 实验控制, 情境多样性
+- 论文: https://arxiv.org/abs/2612.29413 (arXiv 2026)
+- 视频: https://yh2371.github.io/crowddirector/assets/video/hero.mp4
+- 图片: https://yh2371.github.io/crowddirector/assets/video/hero.jpg
+- 项目主页: https://yh2371.github.io/crowddirector
 
 #### Sonic-AMG 由空间音频流式生成人体动作（Sonic-AMG） — Jingcheng Ni (2026-10-09)
 - 类型: 研究演示 · 时序: 实时流式 · 获取方式: 仅限研究
@@ -12607,6 +12800,19 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 
 这些模型学习所用的数据，以及比较它们的测试。
 
+#### WorldAtlas：面向世界智能的统一大规模世界生成基准（WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence） — Juanxi Tian (2026-12-17)
+- 类型: 数据集 / 基准 · 获取方式: 开源权重 / 代码
+- 输入: 图像, 键盘与手柄动作, 镜头路径 / 位姿 → 输出: 交互式帧流, 平面视频
+- 核心想法: 把各类世界生成模型放到同一把尺子上，评的是画面背后的那个世界，而不是单帧好不好看。
+- 内容: WorldAtlas 是一个基准和公开排行榜，用同一套任务测试不同类型的世界生成模型：通用视频模型、相机可控视频、3D 与 4D 场景生成，以及交互式世界模型。它考察的是模型的输出是否像同一个持久的世界：物理是否合理、时空是否一致、是否听从相机与动作指令、画质能否保持，以及镜头回来时是否还记得原来的场景。数据包括 5000 个以图像为条件的世界规格、960 个记忆测试输入和 4961 段参考视频，目前已评测 44 个模型及变体，排行榜上有 113 次运行。一项发现是：时长从 30 秒延长到 60 秒时，19 个模型中有 18 个的严格动作准确率下降。由 OpenEnvision 研究社区发起，南洋理工大学的研究者牵头；代码以 MIT 许可开源，数据公开 35%，其余留作排行榜的私有测试。
+- 实现方式: 每个测试用例是一份世界规格，由当前观察、下一状态提示和布局组成。指标分为五组：物理合理性、时空一致性、可控性（包括按键动作准确率）、生成质量和记忆（物体恒存，以及重访某处时的还原度）。赛道包括静态世界、动态世界，以及 30 秒和 60 秒的长序列。
+- 参数: 5,000 core world specifications · 960 memory inputs · 4,961 reference videos · 44 models and variants, 113 leaderboard runs · 35% public / 65% private split · MIT-licensed code
+- 能力维度: 持久性, 实验控制
+- 论文: https://arxiv.org/abs/2612.29238 (Technical report (arXiv))
+- 图片: https://arxiv.org/html/2612.29238v1/teaser.png https://arxiv.org/html/2612.29238v1/WorldAtlas_Overview.png
+- 项目主页: https://openenvision.org/WorldAtlas
+- 代码: https://github.com/OpenEnvision/WorldAtlas
+
 #### DuplexWorld-Omni：在日常任务上实时评测全双工视听智能体（DuplexWorld-Omni: Live Benchmarking of Full-Duplex Audio-Visual Agents on Everyday Tasks） — Aryan Vijay Bhosale (2026-12-09)
 - 类型: 数据集 / 基准 · 获取方式: 开源权重 / 代码
 - 输入: 语音与音频, 视频 → 输出: 语音 / 声音, 智能体行为与动作
@@ -13171,18 +13377,18 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 
 ## 机构与创作者
 
+- **Meta** (47) — Meta AI 研究院 / FAIR / Reality Labs 现实实验室. Meta 的 AI 研究（FAIR）与 Reality Labs 团队；在三维资产方面发布了 Meta 3D Gen、SAM 3D Objects 与 Body、ShapeR 以及 Meta Motivo 人形模型。 https://ai.meta.com
+- **Google DeepMind** (46) — 谷歌旗下的人工智能研究实验室. 谷歌的人工智能实验室（Gemini、Genie、Veo）。其 SIMA 项目训练能在商业三维游戏中听从语言指令的智能体，SIMA 2 还进入了 Genie 3 生成的世界；它也维护用于生成式社会模拟的 Concordia 库。 https://deepmind.google
 - **NVIDIA** (46) — GPU 与人工智能计算公司. GPU 厂商，并推出 ACE：一套面向游戏角色的语音、语言与面部动画模型；其研究团队还开发了 Voyager 与 NitroGen 等游戏智能体。 https://research.nvidia.com
-- **Google DeepMind** (45) — 谷歌旗下的人工智能研究实验室. 谷歌的人工智能实验室（Gemini、Genie、Veo）。其 SIMA 项目训练能在商业三维游戏中听从语言指令的智能体，SIMA 2 还进入了 Genie 3 生成的世界；它也维护用于生成式社会模拟的 Concordia 库。 https://deepmind.google
-- **Meta** (44) — Meta AI 研究院 / FAIR / Reality Labs 现实实验室. Meta 的 AI 研究（FAIR）与 Reality Labs 团队；在三维资产方面发布了 Meta 3D Gen、SAM 3D Objects 与 Body、ShapeR 以及 Meta Motivo 人形模型。 https://ai.meta.com
-- **ByteDance Seed** (41) — 字节跳动的基础模型研究团队. 构建字节跳动基础模型（豆包、Seedance、UI-TARS）的研究团队；2025 年发布游戏智能体 Game-TARS 与 Lumine。 https://seed.bytedance.com
-- **Google** (30) — 谷歌研究院、Google Labs 与 Google AR. 谷歌在 DeepMind 之外的研究与产品团队；谷歌研究院发表了 DreamFusion，这篇 2022 年的论文开启了借助二维扩散模型的文生三维路线。 https://research.google
+- **ByteDance Seed** (43) — 字节跳动的基础模型研究团队. 构建字节跳动基础模型（豆包、Seedance、UI-TARS）的研究团队；2025 年发布游戏智能体 Game-TARS 与 Lumine。 https://seed.bytedance.com
+- **Google** (31) — 谷歌研究院、Google Labs 与 Google AR. 谷歌在 DeepMind 之外的研究与产品团队；谷歌研究院发表了 DreamFusion，这篇 2022 年的论文开启了借助二维扩散模型的文生三维路线。 https://research.google
 - **Tencent Hunyuan** (25) — 腾讯的基础模型团队. 腾讯混元团队发布覆盖文本、图像、视频、三维（混元3D 1.0 至 3.x、HY 3D Studio）和动作（HY-Motion）的开源与闭源模型。 https://hunyuan.tencent.com
 - **Alibaba Tongyi (Qwen)** (24) — 阿里巴巴通义实验室与 Qwen 团队. 阿里巴巴通义实验室开发千问 Qwen 系列、万相 Wan 视频模型以及 Fun-Audio / CosyVoice 语音模型，其中许多以开源权重发布。 https://wan.video
-- **Kuaishou** (19) — 短视频公司（可灵团队）. 快手开发可灵视频模型并开源了 LivePortrait，其可灵团队还发布了实时自回归数字人模型 MIDAS。 https://www.kuaishou.com
+- **Kuaishou** (20) — 短视频公司（可灵团队）. 快手开发可灵视频模型并开源了 LivePortrait，其可灵团队还发布了实时自回归数字人模型 MIDAS。 https://www.kuaishou.com
 - **Microsoft** (18) — 微软研究院. 微软研究院发布了 TRELLIS（2024）和 TRELLIS.2（2025），两者都是基于结构化三维潜变量、采用 MIT 许可的三维生成模型。 https://www.microsoft.com/research
 - **Mel Slater** (16) — 虚拟现实研究者，巴塞罗那大学 EventLab 联合主任. 从计算机科学转向临场感研究，提出“地点错觉”与“似真错觉”，主持了虚拟米尔格拉姆、旁观者与身体拥有感等一系列实验。
 - **Tripo AI (VAST)** (13) — 三维生成公司（VAST）. VAST 开发 Tripo 三维生成模型与 Tripo Studio，并发布 TripoSR（与 Stability AI 合作）、TripoSG、UniRig、TripoSplat 等开源研究。 https://www.tripo3d.ai/
-- **OpenAI** (11) — 人工智能研究与产品公司. GPT、Sora 与实时语音模型的开发者；2019 年的多智能体捉迷藏研究展示了智能体在三维物理世界中自发学会使用工具。 https://openai.com
+- **OpenAI** (12) — 人工智能研究与产品公司. GPT、Sora 与实时语音模型的开发者；2019 年的多智能体捉迷藏研究展示了智能体在三维物理世界中自发学会使用工具。 https://openai.com
 - **Tencent ARC Lab** (11) — 腾讯 PCG 应用研究中心. 腾讯从事视觉生成与编辑研究的实验室，成果包括 StereoCrafter 与 Rolling Forcing。 https://arc.tencent.com
 - **Runway** (10) — AI 视频公司. Gen 与 Aleph 视频模型的开发者，也做世界模型研究（GWM-1）；同时提供应用与开发者 API。 https://runwayml.com
 - **Snap Inc.** (10) — 相机公司；Snapchat、Lens Studio 与 Spectacles / SPECS AR 眼镜. Snapchat 镜头（每天使用数十亿次）的开发者，也推出独立 AR 眼镜：面向开发者的 Spectacles（2024）与消费级 SPECS（2026）。 https://research.snap.com
@@ -13206,6 +13412,7 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **Shanghai AI Laboratory** (6) — 位于上海的公共人工智能研究机构. 大型公共科研机构（又称浦江实验室），研究基础模型、具身智能与三维视觉，π³ 重建模型出自这里。 https://www.shlab.org.cn/
 - **StepFun** (6) — 中国基础模型公司. 阶跃星辰开发 Step 系列语言、多模态与音频模型，并开源了其中多款。 https://www.stepfun.com
 - **USC Institute for Creative Technologies** (6) — 南加州大学下属的大学附属研究中心. 1999 年在美国陆军资助下成立，把人工智能、图形与叙事结合用于训练和健康；虚拟人工具包、SimSensei 与 Bravemind 均出自这里。 https://ict.usc.edu/
+- **Alibaba Token Hub (ATH)** (5) — 阿里巴巴集团旗下推出 HappyHorse 与 HappyOyster 的事业群. 阿里巴巴集团旗下事业群，其 AI 创新事业部（前身为淘天集团未来生活实验室）研发通过阿里云百炼提供的 HappyHorse 音视频模型；2026 年还推出了世界模型产品 HappyOyster。 https://www.happyoyster.cn/
 - **Epic Games** (5) — 游戏开发商与引擎厂商（Fortnite、Unreal Engine）. Fortnite 与 Unreal Engine 的开发商；2025 年在 Fortnite 中上线可语音对话的 AI 达斯·维达，随后以 Persona 装置（后更名 Conversations）向创作者开放这项技术。 https://www.unrealengine.com
 - **Jean-Louis van Gelder** (5) — 马克斯·普朗克犯罪、安全与法律研究所所长；莱顿大学教授. 犯罪学家与心理学家，用 VR 研究犯罪决策（虚拟入室盗窃项目）和“未来自我”干预。 https://csl.mpg.de/en
 - **Kyutai** (5) — 非营利开放科学 AI 实验室. Kyutai 是位于巴黎的非营利研究实验室，由 Iliad、CMA CGM 与 Schmidt Sciences 资助，语音模型均公开发布。 https://kyutai.org
@@ -13213,7 +13420,6 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **PixVerse** (5) — AI 视频公司（爱诗科技）. 总部位于北京的 PixVerse 视频生成器与应用的开发者，由爱诗科技打造；2026 年推出实时世界模型 R1 与 R2。 https://pixverse.ai
 - **Skywork (Kunlun Tech)** (5) — 昆仑万维旗下人工智能业务. 昆仑万维的人工智能业务，开源 SkyReels 视频模型与 Matrix 世界模型。 https://www.skywork.ai
 - **ZJU3DV** (5) — 浙江大学三维视觉组. 浙江大学 CAD&CG 国家重点实验室周晓巍、彭思达团队，长期研究动态人体与场景捕捉。 https://zju3dv.github.io/
-- **Alibaba Token Hub (ATH)** (4) — 阿里巴巴集团旗下推出 HappyHorse 与 HappyOyster 的事业群. 阿里巴巴集团旗下事业群，其 AI 创新事业部（前身为淘天集团未来生活实验室）研发通过阿里云百炼提供的 HappyHorse 音视频模型；2026 年还推出了世界模型产品 HappyOyster。 https://www.happyoyster.cn/
 - **Hong-Xing (Koven) Yu** (4) — 斯坦福大学研究者. 斯坦福大学吴佳俊组的计算机视觉研究者，WonderJourney 与 WonderWorld 的第一作者。 https://kovenyu.com
 - **Pika** (4) — 面向大众的视频生成初创公司. 2023 年由斯坦福博士生创立，以 Pika 1.0 和趣味化编辑特效著称。 https://pika.art
 - **Robbyant** (4) — 蚂蚁集团具身智能公司. 蚂蚁集团旗下的具身智能公司，发布面向机器人与空间感知的开源 LingBot 系列模型。 https://technology.robbyant.com
@@ -13299,6 +13505,7 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **Soul AI Lab** (2) — 社交应用 Soul 的 AI 实验室. Soul AI Lab 是社交平台 Soul 的研究部门，开源了 14B 实时流式虚拟人模型 SoulX-FlashTalk。
 - **Stijn Spanhove** (2) — In The Pocket 公司 XR 开发者；Snap Spectacles 创作者. 持续发布把 AR 眼镜、Vision Pro 与生成模型结合起来的短小概念验证。
 - **Suno** (2) — AI 音乐公司. Suno 打造了被广泛使用的歌曲生成器，能根据提示写出并演唱完整歌曲。 https://suno.com
+- **Synthesia** (2) — 企业级 AI 视频与虚拟人平台. Synthesia 为企业培训和内部沟通制作 AI 虚拟人视频，2026 年加入实时交互虚拟人和用于角色扮演与访谈的 Sessions 平台。 https://www.synthesia.io
 - **Tabitha Peck** (2) — 戴维森学院计算机科学家. 研究虚拟具身与化身效应，2013 年与 Mel Slater 团队合作的“黑人化身与内隐偏见”研究的第一作者。
 - **Tesla** (2) — 电动汽车、能源与机器人公司（完全自动驾驶 FSD、Optimus 人形机器人）. 开发端到端的完全自动驾驶网络和 Optimus 人形机器人，训练数据来自其车队视频；2025 年介绍了一个神经世界模拟器，能根据驾驶动作生成整车所有摄像头的画面。 https://www.tesla.com/AI
 - **Unity** (2) — 游戏引擎公司. Unity 引擎的开发者，大量 XR 与移动游戏以及许多 VR 研究实验室都在用它。 https://unity.com
@@ -13502,6 +13709,7 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **Ji Xia** (1) — MBZUAI 基础模型研究院研究者，LOCI 第一作者. LOCI（2026）的第一作者。LOCI 是采用混合空间记忆的流式世界模型，出自 MBZUAI 基础模型研究院的同一团队，该团队还发表了 Memorizon。 https://xiaji2021.github.io/LOCI/
 - **Jiacong Xu** (1) — 约翰斯·霍普金斯大学研究者，与 Adobe Research 合作. Wonder（2026）的共同第一作者。Wonder 是 Adobe Research 的实时、可控镜头、具备长时记忆的视频世界模型。 https://wonder-world-model.github.io/
 - **Jiahao Lu** (1) — 香港科技大学博士研究者. GAE（2026）的共同第一作者；该工作与腾讯 ARC 实验室合作，为世界生成提出了几何原生的潜空间。 https://jiah-cloud.github.io/GAE.github.io/
+- **Jialong Zuo** (1) — 华中科技大学研究者. Film World Model 的第一作者，该工作由华中科技大学与阿里巴巴 Token Hub 的 HappyWan 团队及另外五所高校合作完成。 https://filmworldmodel.github.io
 - **Jianan Jiang** (1) — 宾夕法尼亚州立大学 SNeC 实验室博士研究者. 研究扩展现实中的生成式三维创作，在宾州州立大学与 Bin Li 合作。 https://horizonjohn.github.io/
 - **Jianhong Bai** (1) — 镜头可控视频研究者. 浙江大学研究者，与快手可灵团队合作完成 ReCamMaster。 https://jianhongbai.github.io/
 - **Jianjie Fang** (1) — 清华大学研究者，iWorld-Bench 第一作者. iWorld-Bench（ICML 2026）的第一作者。该基准与排行榜用于评测世界模型的交互能力，在清华大学 EmbodiedCity 项目下发布。 http://iWorld-Bench.com
@@ -13520,7 +13728,10 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **Jonathan Steuer** (1) — 传播学研究者（1992 年时在斯坦福大学）. 1992 年发表论文，以“远程临场”体验及其两个决定因素——生动性与交互性——来定义虚拟现实。
 - **Jonathan Tseng** (1) — 斯坦福大学研究者. 斯坦福大学研究者（与 C. Karen Liu 合作），由音乐生成可编辑舞蹈的 EDGE（CVPR 2023）第一作者。 https://edge-dance.github.io/
 - **Joseph P. McCleery** (1) — 费城的自闭症研究者. 临床科学家，自 2018 年起与费城儿童医院自闭症研究中心合作，在自闭症青少年与成人中测试 Floreo 的 VR 警察安全模块。
+- **Juanxi Tian** (1) — 南洋理工大学与 OpenEnvision 研究者. OpenEnvision（连接高校与产业实验室的研究社区）WorldAtlas 项目的负责人，设计了评测方案并撰写技术报告。 https://openenvision.org/WorldAtlas
 - **Juming Jiang** (1) — 香港都会大学健康教育研究者. 2026 年 JMIR 一篇关于医疗卫生教育中生成式 AI 虚拟病人的系统综述的第一作者。
+- **Jungbin Cho** (1) — 宾夕法尼亚大学研究者. SeeMo 的第一作者，部分工作在 LG AI Research 实习期间完成，合作者来自延世大学、KAIST 和卡内基梅隆大学。 https://lgai-research.github.io/SeeMo
+- **Junhao Chen** (1) — 清华大学研究者. CSVR 的共同第一作者，该工作由清华大学与南洋理工大学、南京大学、香港理工大学、香港科技大学合作完成。 https://yisuanwang.github.io/
 - **Junliang Guo** (1) — 微软研究院研究者，MineWorld 第一作者. MineWorld（2025）的第一作者；MineWorld 是微软研究院开源的 Minecraft 实时交互世界模型。
 - **Junlong Chen** (1) — 剑桥大学工程系博士研究者. 与 Per Ola Kristensson 合作研究大语言模型辅助的沉浸式场景编辑。
 - **Junyi Chen** (1) — 上海交通大学与上海人工智能实验室研究者. 上海交通大学与上海人工智能实验室的研究者，研究 4D 世界模型，所在团队也开发了 Aether。
@@ -13548,8 +13759,10 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **Krea** (1) — 实时创意 AI 工具公司. 以实时图像生成著称的创意工具公司；2025 年 10 月发布开源的 Krea Realtime 14B 视频模型。 https://www.krea.ai
 - **Kunhao Liu** (1) — 流式视频生成研究者. 南洋理工大学研究者，Rolling Forcing（ICLR 2026）第一作者，该工作与腾讯 ARC 实验室合作完成。 https://kunhao-liu.github.io/
 - **Kyle Johnsen** (1) — 计算机科学家（佛罗里达大学，后任职于佐治亚大学）. 与 Benjamin Lok 团队合作构建并验证了用于医学问诊训练的真人大小虚拟病人。
+- **Laith Tahboub** (1) — 马里兰大学帕克分校研究者. WorldTour（Tour the World Using Internet Photos）的第一作者，来自马里兰大学 Jia-Bin Huang 的研究组。 https://tour-the-world.net/
 - **Leia Inc.** (1) — 3D 显示与空间 AI 公司（Immersity）. 可切换 2D/3D 光场显示屏与 Immersity 平台的开发者，其软件估计普通照片和视频的深度，从而以 3D 方式呈现。 https://www.immersity.ai
 - **LemonSlice** (1) — 交互式虚拟人模型公司. LemonSlice 开发用于交互式虚拟人的实时视频扩散模型（2025 年的 LemonSlice-2、2026 年的 Character World Model-1），可从一张图像驱动任意角色。 https://lemonslice.com
+- **Leo Keber** (1) — 慕尼黑工业大学研究者. SceneRoll 的第一作者，与慕尼黑工业大学的 Matthias Nießner、Yu Chi 合作完成。 https://leokeber.github.io/
 - **Li Hu** (1) — 阿里巴巴通义实验室研究者，WanToFight 第一作者. WanToFight（2026）的第一作者。WanToFight 是阿里巴巴通义实验室用视频模型生成的实时双人格斗游戏引擎。 https://humanaigc.github.io/wantofight/
 - **Liangyang Ouyang** (1) — 东京大学博士研究者，HelloWorld 第一作者. HelloWorld（2026）的第一作者；该视频世界模型让画面中的角色能对用户做出社交回应，由 Alaya Lab 与东京大学佐藤洋一实验室合作完成。
 - **Light in the Head** (1) — Marc Da Costa 与 Matthew Niederhauser 的工作室. 使用机器学习、VR 与装置创作的艺术家二人组，也是 Sensorium 的联合创始人。
@@ -13701,13 +13914,13 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **Suibi Che-Chuan Weng** (1) — 科罗拉多大学博尔德分校 ATLAS 研究所人机交互研究者. 研究创意混合现实与生成式 AI，Editing Reality（DIS 2026）第一作者。
 - **Sungnyun Kim** (1) — 韩国科学技术院（KAIST）金在哲人工智能研究生院博士研究者. 在 KAIST AI 与 Se-Young Yun 合作研究语音与对话模型，DyaFDB（2026）第一作者。
 - **Sylvia Xueni Pan** (1) — 伦敦大学金史密斯学院虚拟社会互动研究者. 研究人与虚拟角色的社会互动，与 Antonia Hamilton 合写了用 VR 研究社会互动的经典综述。
-- **Synthesia** (1) — 企业级 AI 视频与虚拟人平台. Synthesia 为企业培训和内部沟通制作 AI 虚拟人视频，2026 年加入实时交互虚拟人和用于角色扮演与访谈的 Sessions 平台。 https://www.synthesia.io
 - **Taekyung Ki** (1) — 韩国科学技术院（KAIST）博士研究者. Taekyung Ki 是 Avatar Forcing（CVPR 2026）的第一作者，该模型是能对用户声音与动作作出反应的实时交互头部虚拟人。 https://taekyungki.github.io
 - **Talespin** (1) — 沉浸式软技能培训公司，现已并入 Cornerstone. 开发带虚拟人的 VR 软技能模拟和无代码创作工具 CoPilot Designer；talespin.com 现已跳转至 Cornerstone 的沉浸式学习平台。 https://www.cornerstoneondemand.com/platform/immersive-learning/
 - **Tareq Alsaleh** (1) — 多伦多都会大学交通创新实验室（LiTrans）研究者. Bilal Farooq 领导的 LiTrans 实验室的交通研究者，该实验室用 VR 与 XR 做出行行为实验。
 - **Tencent Music Lyra Lab** (1) — 腾讯音乐娱乐集团的 AI 实验室. 天琴实验室是腾讯音乐娱乐集团的音频与多媒体 AI 实验室，2024 年开源了视频模型 MuseV 和实时口型同步模型 MuseTalk。
 - **Teng Hu** (1) — 上海交通大学博士研究者. CoWorld 的第一作者，该工作为多智能体视频世界模型提供数据集与模型，涵盖真实第一人称录像与多人游戏。 https://sjtuplayer.github.io/projects/CoWorld/
 - **The Khronos Group** (1) — 图形与空间计算标准联盟. 制定 glTF、OpenXR、Vulkan 与 WebGL 的开放行业联盟。 https://www.khronos.org
+- **Thinking Machines Lab** (1) — 人工智能研究与产品公司. 2025 年由 OpenAI 前首席技术官 Mira Murati 创立，开发 Inkling 系列多模态模型，并于 2026 年 12 月发布 Inkling Interaction。 https://thinkingmachines.ai/
 - **Thomas Müller** (1) — NVIDIA 研究者. NVIDIA 研究者，Instant Neural Graphics Primitives（instant-ngp）第一作者。
 - **Tianqi Liu** (1) — 华中科技大学与南洋理工大学 S-Lab 博士研究者. Free4D（ICCV 2025）与 Light-X 的第一作者，研究借助视频模型的 4D 场景生成与渲染。
 - **Tianwei Yin** (1) — 快速生成模型研究者. MIT 博士研究者，DMD 蒸馏与 CausVid 的第一作者。
@@ -13773,6 +13986,7 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **Yifan Wang** (1) — 香港科技大学研究者（与蚂蚁集团合作）. Yifan Wang 是香港科技大学与蚂蚁集团的研究者，与陈启峰、沈宇军合作完成的 Découpage（2026）的第一作者。 https://wyf0824.github.io/decoupage/
 - **Yijie Jin** (1) — 上海交通大学 DENG Lab 研究者. Yijie Jin 是 Wave Forcing（2026）的第一作者，来自上海交通大学邓志杰的实验室，该实验室研究高效生成模型。 https://sjtu-deng-lab.github.io/WaveForcing/
 - **Yiliu Tang** (1) — 伊利诺伊大学厄巴纳-香槟分校信息科学学院研究者. 与 Yun Huang 合作研究 XR 中的生成式 AI，《Empowered XR through Generative AI》（CHI 2026）第一作者。
+- **Yiming Huang** (1) — 宾夕法尼亚大学研究者. CrowdDirector 的第一作者，合作者来自 Meta，导师为宾夕法尼亚大学的 Lingjie Liu；同时是 SeeMo 的合作者。 https://yh2371.github.io/
 - **Yixuan Zhu** (1) — 清华大学博士研究者. 清华大学鲁继文、周杰团队的研究者，与快手可灵团队合作研究视频世界模型。 https://eternalevan.github.io/
 - **Yiyi Cai** (1) — ShandaAI 东京研究院研究者. FloodDiffusion（CVPR 2026）与 FloodDiffusion 2（2026）的第一作者，两者都是 ShandaAI 东京研究院与东京大学的流式文本生成动作模型；第二版通过 Alaya Lab 的 GitHub 与 Hugging Face 账号发布。
 - **Yongzhen Hu** (1) — 浙江大学三维视觉组研究者. InfiniSplat v2（2026）共同第一作者，这是一个可接受任意数量输入视角的前馈式高斯重建模型。

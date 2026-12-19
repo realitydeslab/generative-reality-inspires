@@ -1,0 +1,30 @@
+{
+ "junhao-chen--csvr": {
+  "zh": "CSVR：代码作世界模拟器，视频模型作实时渲染器",
+  "src": "translated"
+ },
+ "laith-tahboub--worldtour": {
+  "zh": "用网络照片环游世界",
+  "src": "translated"
+ },
+ "jialong-zuo--film-world-model": {
+  "zh": "Film World Model：把电影看作对可执行世界的观察",
+  "src": "translated"
+ },
+ "leo-keber--sceneroll": {
+  "zh": "SceneRoll：用 Diffusion Forcing 稳定生成无边界的 3D 高斯场景",
+  "src": "translated"
+ },
+ "juanxi-tian--worldatlas": {
+  "zh": "WorldAtlas：面向世界智能的统一大规模世界生成基准",
+  "src": "translated"
+ },
+ "jungbin-cho--seemo": {
+  "zh": "动则所见，见则所动：结合人体动作的世界建模",
+  "src": "translated"
+ },
+ "yiming-huang--crowddirector": {
+  "zh": "CrowdDirector：通过稀疏社交协调实现可控的多人动作生成",
+  "src": "translated"
+ }
+}
