@@ -1935,8 +1935,8 @@
         "behavioral-plausibility"
       ],
       "kind": "product",
-      "description": "An interactive science-fiction story in which the player keeps Stella, an astronaut stranded on an alien planet, alive by talking to her through a communicator; there are no dialogue options, and what she does next depends on what the player says.",
-      "description_zh": "一款互动科幻故事：玩家通过通讯器与困在外星球的宇航员 Stella 交谈，帮助她活下去；没有对话选项，她接下来做什么取决于玩家说了什么。",
+      "description": "An interactive science-fiction story in which the player keeps Stella, an astronaut stranded on an alien planet, alive by talking to her through a communicator; there are no dialogue options, and what she does next depends on what the player says. Anuttacon has announced that the game will shut down permanently on 24 December 2026, sixteen months after release, citing a change in company policy; refunds can be requested until 23 February 2027.",
+      "description_zh": "一款互动科幻故事：玩家通过通讯器与困在外星球的宇航员 Stella 交谈，帮助她活下去；没有对话选项，她接下来做什么取决于玩家说了什么。Anuttacon 已宣布，游戏将于 2026 年 12 月 24 日永久停止运营，距发售 16 个月，理由是公司政策调整；玩家可在 2027 年 2 月 23 日前申请退款。",
       "idea_en": "A whole commercial game built on one LLM character and open voice conversation, which tests whether a single relationship can carry an experience.",
       "idea_zh": "一整款商业游戏建立在单个 LLM 角色与开放语音对话之上，检验一段关系能否撑起完整体验。",
       "method": "Likely a proprietary LLM pipeline with speech recognition, a persona and story-state model for Stella, synthesized voice and rendered character animation; Anuttacon has not published technical details.",

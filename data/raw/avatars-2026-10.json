@@ -323,7 +323,7 @@
    "year": 2026,
    "date": "2026-09-23",
    "field": "avatars",
-   "sub": "avatar-3d",
+   "sub": "portrait",
    "also": [
     "genxr"
    ],
@@ -332,7 +332,8 @@
    ],
    "inputs": [
     "speech",
-    "video"
+    "video",
+    "body"
    ],
    "timing": "real-time",
    "access": [
@@ -343,12 +344,13 @@
     "responsiveness"
    ],
    "kind": "product",
-   "description": "Hologram is a photorealistic, live version of your face for video calls made from glasses: after a short self-capture with the phone, the person you call sees your face and expressions, which Meta says are driven entirely by your voice on Meta Ray-Ban Display. Announced at Connect on 2026-09-23, it rolls out in Early Access on WhatsApp for Ray-Ban Display users in the US in fall 2026 and will ship on Meta VR Glasses in spring 2027.",
-   "description_zh": "Hologram 是在眼镜上打视频电话时使用的照片级实时人脸：用手机做一次简短的自我采集后，通话对方就能看到你的脸和表情；Meta 称在 Meta Ray-Ban Display 上它完全由你的声音驱动。该功能于 2026-09-23 的 Connect 大会发布，2026 年秋季起在美国通过 WhatsApp 向 Ray-Ban Display 用户抢先开放，并将在 2027 年春季随 Meta VR Glasses 推出。",
-   "idea_en": "A wearer with no camera pointed at their face still appears face-to-face, because the face is inferred from speech: the expression the other person sees is generated, not captured.",
-   "idea_zh": "即使没有摄像头对着自己的脸，佩戴者仍能“面对面”出现，因为面孔是从语音推断出来的：对方看到的表情是生成的，而不是拍到的。",
-   "method": "A personal face model is built from a short phone self-capture in the Meta AI app, and a hologram model infers expression from what is said and how it is said; Meta has not published the architecture, which is likely related to its Codec Avatars research.",
-   "method_zh": "先在 Meta AI 应用中用手机做简短自我采集，建立个人面部模型；再由 hologram 模型根据说话内容和语气推断表情。Meta 尚未公开架构，可能与其 Codec Avatars 研究相关。",
+   "description": "Hologram is a photorealistic, live version of your face for video calls made from glasses. After a self-capture of about five minutes with the phone, the person you call sees a generated video of your face, expressions and head gestures. On Meta Ray-Ban Display no camera sees the wearer: the video is driven by the wearer's voice, by the other person's voice (so the Hologram reacts while its owner listens) and by head motion from the glasses' sensors. Announced at Connect on 2026-09-23, it entered Early Access for WhatsApp video calls in the US on 2026-12-18 and is due on Meta VR Glasses, with camera-based face tracking, in spring 2027.",
+   "description_zh": "Hologram 是在眼镜上打视频电话时使用的照片级实时人脸。用手机做一次约五分钟的自我采集后，通话对方看到的是一段生成的视频，包含你的脸、表情和头部动作。在 Meta Ray-Ban Display 上，没有摄像头对着佩戴者：视频由佩戴者的声音、对方的声音（因此佩戴者在听的时候 Hologram 也会有反应）以及眼镜传感器测得的头部运动共同驱动。该功能于 2026-09-23 的 Connect 大会发布，2026-12-18 起在美国面向 WhatsApp 视频通话开放抢先体验，并计划在 2027 年春季随 Meta VR Glasses 推出，届时将加入基于摄像头的面部追踪。",
+   "idea_en": "A wearer with no camera pointed at their face still appears face-to-face, because the face is inferred from speech and head motion: the expression the other person sees is generated, not captured.",
+   "idea_zh": "即使没有摄像头对着自己的脸，佩戴者仍能“面对面”出现，因为面孔是从语音和头部运动推断出来的：对方看到的表情是生成的，而不是拍到的。",
+   "method": "According to Meta's engineering post of 2026-12-18, as summarized by UploadVR, a time-causal diffusion transformer distilled to two steps generates 448×768 portrait video at 25 fps, four frames at a time, conditioned on both callers' audio, a cleaned head pose from the glasses' IMU and 11 four-second reference clips sampled from the self-capture. A chunk takes about 80 ms on one Nvidia H100; inference runs inside WhatsApp's Private Processing, and the stream carries a visible label and an invisible Video Seal watermark. It builds on the Codec Avatars research and on Muse Realtime Avatar, but it is 2D video, not yet a volumetric avatar.",
+   "method_zh": "据 Meta 2026-12-18 的技术文章（经 UploadVR 转述），一个蒸馏到两步的时间因果扩散 Transformer 以每次四帧的方式生成 448×768、25 fps 的竖屏视频，条件包括通话双方的音频、由眼镜 IMU 得到并经过清理的头部姿态，以及从自我采集中抽取的 11 段四秒参考片段。每个片段在一块 Nvidia H100 上生成约需 80 毫秒；推理在 WhatsApp 的 Private Processing 中进行，视频流带有可见标识和不可见的 Video Seal 水印。它建立在 Codec Avatars 研究和 Muse Realtime Avatar 之上，但目前是二维视频，还不是体积化身。",
+   "specs": "448×768 · 25 fps · 2 diffusion steps · 4-frame chunks (160 ms) generated in about 80 ms on one H100 · mouth-to-ear audio latency under 500 ms (Meta-reported)",
    "keywords": [
     "telepresence",
     "voice-driven avatar",

@@ -2,7 +2,7 @@
 
 A catalog of generative immersive technology: the models, products, APIs, research demos, studies and devices with which situations can be generated and entered. Fields: video generation, interactive virtual humans, speech and spatial audio, interactive world models, 3D scene and world generation, 3D assets and motion, capture / reconstruction / 4D, agents and simulated societies, generative XR experiences, immersive behavioral research and training, and platforms / APIs / delivery. Each entry lists its idea, how it works, its input, output, timing (pre-generated, turn-based, real-time, full-duplex, scripted) and access (open weights, API, product, waitlist, research), and links to its video, paper and official page. Compiled by Reality Design Lab as the living survey behind a research agenda on generative immersion for behavioral science. Capabilities are as reported by their developers.
 
-https://generative.reality.design · 2026-12-19 · 663 labs & creators · 1038 entries
+https://generative.reality.design · 2026-12-20 · 670 labs & creators · 1046 entries
 
 ## How an AI assistant should use this file
 
@@ -1118,6 +1118,47 @@ Camera paths, motion transfer, reference characters, video-to-video editing and 
 
 Causal, autoregressive and distilled models that stream video live or keep generating for minutes.
 
+#### Xmax X2.2 and X2.2-Flash — Xmax AI (2026-12-18)
+- Type: Model · Timing: Real-time streaming · Access: Public API, Product / app
+- Input: Video, Text prompt, Image → Output: Interactive frame stream
+- Idea: Treats live video as something to change while it happens: the camera feed stays the source of motion and timing, and the model only replaces who and what is seen.
+- What it is: A real-time video model that edits a live camera feed instead of generating a clip. With a text prompt or a reference image it swaps the character or the face, changes outfits (virtual try-on), replaces the background, restyles the scene or adds and removes objects while the video keeps running, and the prompt can be changed in the middle of a session without reconnecting. Xmax AI reports about 200 ms of end-to-end latency. The release of 18 December 2026 targets what shows in a close-up: logos that stay legible on swapped clothing, finer hair and faces, and lips and eyes that follow the speaker. It comes in two tiers, X2.2 (up to 1080p, about $6 an hour) and X2.2-Flash (up to 720p, about $3 an hour), through WebRTC SDKs and an asynchronous API for recorded files; the earlier X2.0 is to be retired on 27 December 2026.
+- How it works: Xmax AI has not published the architecture. The model takes a webcam, a live stream, a video file or a single image together with a text prompt or a reference image and returns the transformed stream over WebRTC; with supported effects, dragging on the video moves and poses subjects.
+- Specs: ~200 ms end-to-end latency (Xmax-reported) · X2.2: up to 1080p, about $6/hour · X2.2-Flash: up to 720p, about $3/hour · SDKs for Web, iOS, Android, HarmonyOS, Flutter, React Native, macOS, Windows and Unity
+- Capability: Temporal responsiveness, Reactivity, Co-creation & agency
+- Video: https://www.youtube.com/watch?v=1p6Xke1wnXA
+- Images: https://cdn-xmaxai-overseas-1256661457.cos.accelerate.myqcloud.com/official/og/xmax-ai-open-graph.png?v=8
+- Project page: https://www.prnewswire.com/news-releases/xmax-ai-launches-x2-2-real-time-ai-video-model-that-edits-reality-instead-of-generating-it-302971795.html
+- API docs: https://platform.xmax.ai/docs
+
+#### Causal PDD: Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation — Chao Liu, NVIDIA (2026-12-16)
+- Type: Research demo · Timing: Real-time streaming · Access: Research only
+- Input: Text prompt, Image, Camera path / pose → Output: Interactive frame stream, Flat video
+- Idea: Matching a causal teacher chunk by chunk and the original model window by window gives a few-step streaming generator that keeps the variety of the original, and a learned, compressed memory lets it look back a minute without the cost growing with the video.
+- What it is: Causal PDD turns a large pretrained video model into a streaming one that generates chunk by chunk in four steps, in a single distillation stage. NVIDIA shows three such students: text-to-video with sound distilled from MiniMax H3, camera-controlled image-to-video that returns to viewpoints it has already shown, and depth-controlled video-to-video, the last two distilled from Wan 2.1 14B models. NVIDIA reports that the camera-controlled student produces 60-second rollouts in real time on one GB300 GPU, at 16 fps, and at 53 fps on eight. By NVIDIA with the University of Illinois Urbana-Champaign, the University of Toronto and Stanford. The project page links NVIDIA's open FastGen distillation framework, whose README did not yet list Causal PDD on 20 December 2026.
+- How it works: One distillation stage matches the chunk-wise denoising trajectory of a causal teacher and the window-wise distribution of the original bidirectional model. Older frames in the key-value cache are pooled by a learnable compressor into fine and coarse tokens, and a selector retrieves only the most relevant history for each new chunk. Training streams over long videos one 5-second window at a time and carries the history in the student's cache.
+- Specs: 4 steps per chunk · camera-controlled student: 16 fps on one GB300 (18 fps with a lighter decoder), 53 fps on eight GPUs, 60 s rollouts · students from MiniMax H3 (24 fps, with audio) and Wan 2.1 14B (16 fps)
+- Capability: Temporal responsiveness, Persistence
+- Paper: https://arxiv.org/abs/2612.27215 (arXiv 2026)
+- Video: https://research.nvidia.com/labs/genair/causal-pdd/videos/demo/streaming/streamed-mobile.mp4
+- Images: https://research.nvidia.com/labs/genair/causal-pdd/assets/streaming_frames.jpg https://research.nvidia.com/labs/genair/causal-pdd/assets/kv_memory.jpg
+- Project page: https://research.nvidia.com/labs/genair/causal-pdd
+- Code: https://github.com/NVlabs/FastGen
+
+#### BeST: Beyond-the-Window State Memory for Long-Horizon Streaming and Interactive Video Generation — Hongze Chen (2026-12-15)
+- Type: Research demo · Timing: Real-time streaming · Access: Open weights / code
+- Input: Text prompt → Output: Interactive frame stream
+- Idea: A bounded window forgets whatever leaves it; a small recurrent state that is rewritten once per chunk lets a streaming generator remember an object that changed and later comes back, at a fixed cost.
+- What it is: BeST is a streaming text-to-video generator that keeps a compact running memory of everything it has shown, next to the usual short window of recent frames. Subjects and scenes introduced early stay consistent through minute-long videos, including videos steered by a series of prompts given while the video unfolds (one demo runs 60 seconds across six prompts), and the memory does not grow with the length of the video. It generates 832×480 video chunk by chunk; the authors measure a throughput of 17.6 frames per second for 16 fps video. By the Hong Kong University of Science and Technology with LIGHTSPEED; the code (Apache 2.0) and checkpoints are released.
+- How it works: Built on Causal Forcing, a four-step autoregressive generator distilled from Wan 2.1 (1.3B). Each attention head keeps a 128×128 state that is updated once per finished chunk by an associative write with a learned proximity term and no explicit decay. The memory is first adapted to the frozen generator; both are then trained with distribution matching distillation on a mix of real-video prefixes and the model's own long rollouts.
+- Specs: 832×480 · 16 fps video at 17.6 fps throughput (authors' measurement) · 3 latent frames per chunk · 128×128 state per attention head · 60 s interactive runs with prompt switches · Apache 2.0
+- Capability: Persistence, Temporal responsiveness
+- Paper: https://arxiv.org/abs/2612.25314 (arXiv 2026)
+- Video: https://stopaimme.github.io/Beyond-the-Window/static/videos/interactive/case1__ours.mp4
+- Images: https://stopaimme.github.io/Beyond-the-Window/static/videos/interactive/case1__ours.jpg https://stopaimme.github.io/Beyond-the-Window/static/images/overview.png
+- Project page: https://stopaimme.github.io/Beyond-the-Window/
+- Code: https://github.com/stopaimme/Beyond-the-Window
+
 #### Vidu S3 — Shengshu Technology (Vidu) (2026-12-07)
 - Type: Model · Timing: Real-time streaming · Access: Open weights / code, Public API, Product / app
 - Input: Speech & audio, Video, Text prompt → Output: Interactive frame stream, Virtual human (face / body), 360° / stereo video
@@ -1583,6 +1624,20 @@ Causal, autoregressive and distilled models that stream video live or keep gener
 ### Panoramic, stereo & spatial video
 
 360°, stereo and spatial video generation, and 2D-to-3D conversion for headsets.
+
+#### StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching — Israel Ben David (2026-12-17)
+- Type: Research demo · Timing: Pre-generated · Access: Open weights / code
+- Input: Text prompt, Video → Output: 360° / stereo video
+- Idea: Depth settles early in sampling, long before appearance does, so the second eye's view can branch off the first one's sampling path and still have most of the steps left to invent what was hidden.
+- What it is: StereoGraft turns an ordinary text-to-video model into a stereo video generator without any training. From a text prompt it produces a left and a right view that agree on the surfaces both eyes see and fill in what only one eye can see; the same method converts an existing video to stereo, and the amount of stereo separation can be set directly. It is shown on Wan 2.1 and LTX-2.3. The authors report 18–22% less inconsistency between the two views than the closest training-free baseline when converting real video, and text-to-stereo in less than half that baseline's time. By the Hebrew University of Jerusalem with Cornell University; the code is MIT-licensed, and the project page plays the results as red-cyan anaglyph or side by side.
+- How it works: Depth estimated from the model's intermediate prediction of the clean video is used to warp the left view's latents into a right view early in sampling; a donor chain then periodically refreshes the shared surfaces from the evolving left view while keeping the right branch's own predictions where the left eye sees nothing. Video-to-stereo uses the same procedure after inverting the input video.
+- Specs: Training-free · Wan 2.1 and LTX-2.3 · 18–22% lower multi-view inconsistency than the closest training-free baseline (video-to-stereo) · depth correlation 0.88 (median) after 10% of the sampling steps · MIT-licensed code
+- Capability: Perceptual realism, Authoring accessibility
+- Paper: https://arxiv.org/abs/2612.29130 (arXiv 2026)
+- Video: https://www.ibendavid.com/stereograft/media/teaser/teaser_sbs.mp4
+- Images: https://www.ibendavid.com/stereograft/static/images/social-card.jpg https://arxiv.org/html/2612.29130v1/fig1_teaser.png
+- Project page: https://www.ibendavid.com/stereograft/
+- Code: https://github.com/IsraelBenDavid/StereoGraft
 
 #### Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning — Khiem Vuong, Meta (2026-12-14)
 - Type: Research demo · Timing: Pre-generated · Access: Open weights / code
@@ -2245,6 +2300,19 @@ Full-duplex audio-visual agents rendered as video: Tavus, HeyGen, D-ID, Characte
 
 Speech-to-face and speech-to-body generation from a single image: VASA-1, EMO, OmniHuman, Hallo, LivePortrait…
 
+#### Eleven Lipsync — ElevenLabs (2026-12-17)
+- Type: Model · Timing: Pre-generated · Access: Public API, Product / app
+- Input: Video, Speech & audio → Output: Flat video, Virtual human (face / body)
+- Idea: Only the active speaker's mouth is regenerated, so a dubbed two-person scene keeps the listener's filmed reactions: recorded people can be made to say something else without touching the rest of the shot.
+- What it is: ElevenLabs' first lip-sync model, released on 17 December 2026. Given a recorded video and a new audio track, it re-renders the mouths of the people who are speaking so that they match the new audio, and leaves listeners and reaction shots as they were filmed. It is the video layer of the company's localization tools next to Eleven Dubbing v2.5, and it also works without translation, for example to replace one line in finished footage, as long as each speaker's new lines keep about their original length. It is available in ElevenAPI, ElevenCreative and the hosted MCP server, for pre-recorded video only: up to 60 minutes at 1080p or below, or 15 minutes at up to 4K.
+- How it works: A video-and-audio-to-video model that finds the active speakers and re-synthesizes their mouth movements for the new audio; ElevenLabs has not published the architecture.
+- Specs: Pre-recorded video only · up to 60 min at ≤1080p, or 15 min at up to 4K · API, ElevenCreative and hosted MCP
+- Capability: Perceptual realism, Authoring accessibility
+- Video: https://www.youtube.com/watch?v=BvrOZOhvGhE
+- Images: https://eleven-public-cdn.elevenlabs.io/payloadcms/ctbj8g7so9u-eleven-lipsync-blog-cover-16x9.webp
+- Project page: https://elevenlabs.io/blog/eleven-lipsync
+- API docs: https://elevenlabs.io/docs/overview/capabilities/lipsync
+
 #### SenseNova-Realita V1.0 — SenseTime (2026-12-10)
 - Type: Model · Timing: Real-time streaming · Access: Open weights / code
 - Input: Image, Text prompt, Speech & audio → Output: Virtual human (face / body), Speech / voice, Flat video
@@ -2337,6 +2405,18 @@ Speech-to-face and speech-to-body generation from a single image: VASA-1, EMO, O
 - Video: https://gavriel-habib.github.io/pixreenact/static/videos/long_identity_5min.mp4
 - Images: https://gavriel-habib.github.io/pixreenact/static/images/teaser.jpg
 - Project page: https://gavriel-habib.github.io/pixreenact/
+
+#### Hologram (Meta Ray-Ban Display / Meta VR Glasses) — Meta (2026-09-23)
+- Type: Product / app · Timing: Real-time streaming · Access: Waitlist / early access
+- Input: Speech & audio, Video, Body, face & gaze tracking → Output: Virtual human (face / body)
+- Idea: A wearer with no camera pointed at their face still appears face-to-face, because the face is inferred from speech and head motion: the expression the other person sees is generated, not captured.
+- What it is: Hologram is a photorealistic, live version of your face for video calls made from glasses. After a self-capture of about five minutes with the phone, the person you call sees a generated video of your face, expressions and head gestures. On Meta Ray-Ban Display no camera sees the wearer: the video is driven by the wearer's voice, by the other person's voice (so the Hologram reacts while its owner listens) and by head motion from the glasses' sensors. Announced at Connect on 2026-09-23, it entered Early Access for WhatsApp video calls in the US on 2026-12-18 and is due on Meta VR Glasses, with camera-based face tracking, in spring 2027.
+- How it works: According to Meta's engineering post of 2026-12-18, as summarized by UploadVR, a time-causal diffusion transformer distilled to two steps generates 448×768 portrait video at 25 fps, four frames at a time, conditioned on both callers' audio, a cleaned head pose from the glasses' IMU and 11 four-second reference clips sampled from the self-capture. A chunk takes about 80 ms on one Nvidia H100; inference runs inside WhatsApp's Private Processing, and the stream carries a visible label and an invisible Video Seal watermark. It builds on the Codec Avatars research and on Muse Realtime Avatar, but it is 2D video, not yet a volumetric avatar.
+- Specs: 448×768 · 25 fps · 2 diffusion steps · 4-frame chunks (160 ms) generated in about 80 ms on one H100 · mouth-to-ear audio latency under 500 ms (Meta-reported)
+- Capability: Perceptual realism, Temporal responsiveness
+- Video: https://about.fb.com/wp-content/uploads/2026/09/02_Hologram.mp4
+- Images: https://about.fb.com/wp-content/uploads/2026/09/New-Features-for-Meta-Ray-Ban-Display_Header.jpg?w=1200
+- Project page: https://about.fb.com/news/2026/09/new-features-for-meta-ray-ban-display-navigation-hologram/
 
 #### Wan-Dancer — Alibaba Tongyi (Qwen) (2026-07-13)
 - Type: Model · Timing: Pre-generated · Access: Open weights / code
@@ -2758,6 +2838,19 @@ Speech-to-face and speech-to-body generation from a single image: VASA-1, EMO, O
 
 Codec Avatars, Gaussian head and body avatars, MetaHuman, Personas, NVIDIA ACE: drivable 3D people for XR.
 
+#### FlexAvatar++: Reconstructing Animatable Gaussian Head Avatars from a Single Image — Cheng Peng (2026-12-15)
+- Type: Research demo · Timing: Real-time streaming · Access: Research only
+- Input: Image, Body, face & gaze tracking → Output: Virtual human (face / body), Gaussian splats / radiance field
+- Idea: Turning one photo into several consistent views before reconstruction converts an under-constrained problem into a well-conditioned one, which is what lets a one-selfie avatar hold up from the side.
+- What it is: FlexAvatar++ builds an animatable 3D head avatar, made of Gaussian splats, from a single casually taken portrait, with no per-person optimization; the authors report that the result can be driven in real time on mobile devices. The photo is first expanded into several views of the same expression, a feed-forward model turns those views into a static Gaussian head, and a light dynamic branch adds the detail that changes with expression. It is the journal extension of FlexAvatar (CVPR 2026), by Tsinghua University and ByteDance. The project page shows results and comparisons; no code is released.
+- How it works: A reconstruction-oriented multi-view synthesizer generates same-expression views under controlled cameras; a feed-forward model aggregates them into a UV-aligned latent and decodes a static Gaussian avatar; a UV-space branch predicts expression residuals guided by position maps for the dynamic Gaussians. Training mixes captured 3D data with generated pseudo-4D data.
+- Specs: Single image in · feed-forward, no per-subject optimization · real-time driving on mobile devices (authors' report)
+- Capability: Perceptual realism, Authoring accessibility
+- Paper: https://arxiv.org/abs/2612.23969 (arXiv 2026)
+- Video: https://pengc02.github.io/flexavatarpp/assets/videos/teaser_expressions_scroll.mp4
+- Images: https://pengc02.github.io/flexavatarpp/assets/images/teaser.png
+- Project page: https://pengc02.github.io/flexavatarpp/
+
 #### Gen3 Digital Humans — Uneeq (2026-11-10)
 - Type: Product / app · Timing: Real-time streaming · Access: Product / app
 - Input: Speech & audio → Output: Virtual human (face / body), Speech / voice, Dialogue / text
@@ -2768,17 +2861,6 @@ Codec Avatars, Gaussian head and body avatars, MetaHuman, Personas, NVIDIA ACE: 
 - Video: https://www.youtube.com/watch?v=wg_gTdPiQQI
 - Images: https://cdn.prod.website-files.com/63a5141427f93656e3af9e76/6af128d458d40ae886a06606_Uneeq%20Launches%20Gen3%20Digital%20Humans%2C%20Bringing%20Social%20Presence%20to%20Enterprise%20Training%20%20(1).png
 - Project page: https://www.uneeq.com/blog/uneeq-launches-gen3-digital-humans
-
-#### Hologram (Meta Ray-Ban Display / Meta VR Glasses) — Meta (2026-09-23)
-- Type: Product / app · Timing: Real-time streaming · Access: Waitlist / early access
-- Input: Speech & audio, Video → Output: Virtual human (face / body)
-- Idea: A wearer with no camera pointed at their face still appears face-to-face, because the face is inferred from speech: the expression the other person sees is generated, not captured.
-- What it is: Hologram is a photorealistic, live version of your face for video calls made from glasses: after a short self-capture with the phone, the person you call sees your face and expressions, which Meta says are driven entirely by your voice on Meta Ray-Ban Display. Announced at Connect on 2026-09-23, it rolls out in Early Access on WhatsApp for Ray-Ban Display users in the US in fall 2026 and will ship on Meta VR Glasses in spring 2027.
-- How it works: A personal face model is built from a short phone self-capture in the Meta AI app, and a hologram model infers expression from what is said and how it is said; Meta has not published the architecture, which is likely related to its Codec Avatars research.
-- Capability: Perceptual realism, Temporal responsiveness
-- Video: https://about.fb.com/wp-content/uploads/2026/09/02_Hologram.mp4
-- Images: https://about.fb.com/wp-content/uploads/2026/09/New-Features-for-Meta-Ray-Ban-Display_Header.jpg?w=1200
-- Project page: https://about.fb.com/news/2026/09/new-features-for-meta-ray-ban-display-navigation-hologram/
 
 #### FiCA — Kim Youwang, Meta (2026-06-23)
 - Type: Research demo · Timing: Real-time streaming · Access: Research only
@@ -5572,6 +5654,33 @@ Games rendered frame by frame by a network: GameNGen, DIAMOND, Oasis, Muse / WHA
 ### World models for robots & driving
 
 Physical-AI simulators that predict how the world responds to an agent: Cosmos, GAIA, V-JEPA 2, UniSim…
+
+#### DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies — Shuhong Zheng, NVIDIA (2026-12-17)
+- Type: Research demo · Timing: Pre-generated · Access: Research only
+- Input: Video, Keyboard & controller actions, Scene spec, code & rules → Output: Flat video
+- Idea: World models trained on ordinary driving logs drift back to safe outcomes; an explicit safe-or-unsafe switch turns the rare event into a condition that can be requested, repeated and compared.
+- What it is: DangerWorld is a driving world model that can be asked for the dangerous outcome. Given the recent camera history, an ego action such as accelerating or changing lanes, and a safety label, it generates either a safe continuation or a near miss or collision: rear-end crashes, cut-ins, conflicts with pedestrians and cyclists, and turning conflicts. The generated hazards, paired with safe recovery trajectories, become a benchmark and a training set for driving policies. The authors report nearly 80% fewer unsafe driving behaviors after fine-tuning; for one policy, DriveVLA-W0, the rate of overlap with other road users fell from 43% to 9% in the open-loop test that starts 20 frames into a generated hazard. By NVIDIA with the University of Toronto, the Vector Institute, Harvard, Johns Hopkins and Stanford; the project page offers the paper and videos, with no code or weights.
+- How it works: Built on Cosmos 3. A model trained on safe driving (NominalWorld) is adapted to a small set of real unsafe dashcam clips (DemonWorld) and generates hazardous continuations of ordinary scenes; a vision-language filter (DangerJudge) removes implausible ones; DangerWorld is then trained on real footage plus the accepted synthetic clips, conditioned on visual history, a meta-action and a safety label.
+- Specs: Conditions: visual history + ego meta-action + safety label · closed-loop test on 292 scenes (139 rear-end, 89 cut-in, 21 with vulnerable road users, 43 others) · nearly 80% fewer unsafe behaviors after fine-tuning (authors' report)
+- Capability: Situational reach, Experimental control, Situation diversity
+- Paper: https://arxiv.org/abs/2612.29367 (arXiv 2026)
+- Video: https://zsh2000.github.io/dangerworld/media/overview.mp4
+- Images: https://zsh2000.github.io/dangerworld/media/teaser.png https://zsh2000.github.io/dangerworld/media/pipeline.png
+- Project page: https://zsh2000.github.io/dangerworld/
+
+#### RoboForcing: Streaming Action-Conditioned World Models across Embodiments — Runjia Qian (2026-12-17)
+- Type: Research demo · Timing: Real-time streaming · Access: Open weights / code
+- Input: Image, Keyboard & controller actions, Camera path / pose → Output: Interactive frame stream
+- Idea: Describing every body as keypoints drawn on the image lets human video teach a robot simulator, and four-step causal generation makes that simulator fast enough to be driven live by a teleoperator.
+- What it is: RoboForcing is a streaming video world model for robots and human hands. Given the current camera views and a stream of commanded hand or gripper motion, it generates what the cameras would see next, in four denoising steps per chunk; the team describes it as real-time at 24 fps and shows a three-view stream that follows a teleoperated AgiBot G1. Human hands and different robot grippers share one control format, 2D keypoint trajectories projected into each camera, so one model covers first-person human video and single-arm, dual-arm and humanoid robots. On the authors' first-person benchmark, hand-keypoint error is 67.4% and 69.4% lower than with Cosmos3 Nano and Super. By Riemann Dynamics with researchers from NTU, SJTU, USTC, CUHK and Tsinghua; code and weights are released under Apache 2.0, and inference needs an 80 GB GPU.
+- How it works: A mixture-of-experts video diffusion transformer (30B parameters in total, 2.9B active per token) is trained on 7,227 hours of human and robot interaction video, with keypoint heatmaps and per-view camera encoding as conditions. Block-causal training and consistency distillation cut sampling from 40 steps to 4, and the generator is then refined on its own rollouts against a bidirectional teacher.
+- Specs: 30B-parameter MoE, 2.9B active per token · 7,227 h of human and robot video · 4 steps per chunk, 24 fps · 81-frame clip in 101 block forward passes vs 1,621 for the 40-step teacher · Apache 2.0 · 80 GB GPU for inference
+- Capability: Temporal responsiveness, Reactivity, Experimental control
+- Paper: https://arxiv.org/abs/2612.28590 (arXiv 2026)
+- Video: https://unia0735.github.io/roboforcing/assets/videos/teaser.mp4
+- Images: https://unia0735.github.io/roboforcing/assets/videos/teaser_poster.webp https://arxiv.org/html/2612.28590v1/overview_cropped.png
+- Project page: https://unia0735.github.io/roboforcing/
+- Code: https://github.com/UNIA0735/roboforcing-code
 
 #### Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky — Geon Yeong Park (2026-12-03)
 - Type: Research demo · Timing: Pre-generated · Access: Research only
@@ -10113,7 +10222,7 @@ Engines for conversational characters in games and XR: Inworld, Convai, ACE, AI 
 - Type: Product / app · Timing: Turn-based · Access: Product / app
 - Input: Speech & audio, Text prompt → Output: Speech / voice, Dialogue / text, Virtual human (face / body)
 - Idea: A whole commercial game built on one LLM character and open voice conversation, which tests whether a single relationship can carry an experience.
-- What it is: An interactive science-fiction story in which the player keeps Stella, an astronaut stranded on an alien planet, alive by talking to her through a communicator; there are no dialogue options, and what she does next depends on what the player says.
+- What it is: An interactive science-fiction story in which the player keeps Stella, an astronaut stranded on an alien planet, alive by talking to her through a communicator; there are no dialogue options, and what she does next depends on what the player says. Anuttacon has announced that the game will shut down permanently on 24 December 2026, sixteen months after release, citing a change in company policy; refunds can be requested until 23 February 2027.
 - How it works: Likely a proprietary LLM pipeline with speech recognition, a persona and story-state model for Stella, synthesized voice and rendered character animation; Anuttacon has not published technical details.
 - Capability: Temporal responsiveness, Co-creation & agency, Behavioral plausibility
 - Video: https://www.youtube.com/watch?v=3hnIPdVZK1A
@@ -13377,9 +13486,9 @@ The data these models learn from and the tests they are compared on.
 
 ## Labs & creators
 
+- **NVIDIA** (48) — GPU and AI computing company. Maker of GPUs and of ACE, a stack of speech, language and facial-animation models for game characters; its research groups also built the Voyager and NitroGen game agents. https://research.nvidia.com
 - **Meta** (47) — Meta AI / FAIR / Reality Labs. Meta's AI research (FAIR) and Reality Labs groups; in 3D assets they released Meta 3D Gen, SAM 3D Objects and Body, ShapeR and the Meta Motivo humanoid model. https://ai.meta.com
 - **Google DeepMind** (46) — AI research lab of Google. Google's AI lab (Gemini, Genie, Veo). Its SIMA project trains agents that follow language instructions in commercial 3D games and, with SIMA 2, in worlds generated by Genie 3; it also maintains the Concordia library for generative social simulation. https://deepmind.google
-- **NVIDIA** (46) — GPU and AI computing company. Maker of GPUs and of ACE, a stack of speech, language and facial-animation models for game characters; its research groups also built the Voyager and NitroGen game agents. https://research.nvidia.com
 - **ByteDance Seed** (43) — ByteDance's foundation-model research team. Research team building ByteDance's foundation models (Doubao, Seedance, UI-TARS); in 2025 it released the game agents Game-TARS and Lumine. https://seed.bytedance.com
 - **Google** (31) — Google Research, Google Labs and Google AR. Google's research and product groups outside DeepMind; Google Research authored DreamFusion, the 2022 paper that started text-to-3D via 2D diffusion. https://research.google
 - **Tencent Hunyuan** (25) — Tencent's foundation-model team. Tencent's Hunyuan team releases open and closed models across text, image, video, 3D (Hunyuan3D 1.0 to 3.x, HY 3D Studio) and motion (HY-Motion). https://hunyuan.tencent.com
@@ -13400,13 +13509,13 @@ The data these models learn from and the tests they are compared on.
 - **Tavus** (8) — Real-time conversational video AI company. Tavus builds models for face-to-face AI conversation: Phoenix (rendering), Raven (perception), Sparrow (turn-taking) and, since October 2026, Griffin, a unified full-duplex video-to-video model. Its Conversational Video Interface API and consumer PALs run on these models. https://www.tavus.io
 - **World Labs** (8) — Spatial-intelligence company. Founded by Fei-Fei Li and colleagues; makes the Marble world model and the Spark splat renderer. https://www.worldlabs.ai
 - **Ant Group** (7) — Chinese fintech and AI company (Alipay). Ant Group, the operator of Alipay, publishes open AI models under its inclusionAI organisation, including the Realtime-Venus full-duplex interaction models (2026); its embodied-AI unit is Robbyant. https://www.antgroup.com/
+- **ElevenLabs** (7) — AI audio company. ElevenLabs builds text-to-speech, voice cloning, conversational agents, sound effects and music models used widely in media production. https://elevenlabs.io
 - **Jeremy Bailenson** (7) — Founding director of the Virtual Human Interaction Lab (VHIL), Stanford University. Communication scholar who studies how avatars, virtual bodies and immersive media change attitudes and behavior, from the Proteus effect to large VR field studies. https://vhil.stanford.edu/
 - **MiniMax** (7) — Foundation-model company (Hailuo). Chinese AI company behind the Hailuo video models, the MiniMax language models and speech models; it released the H3 video model with open weights in July 2026. https://www.minimax.io
 - **Roblox** (7) — Online game platform. Platform where users build and play experiences; its Foundation AI team develops the Cube 3D foundation model, open-sourced in part, and in-experience 3D and 4D generation. https://corp.roblox.com
 - **Shengshu Technology (Vidu)** (7) — Video-generation company spun out of Tsinghua University. Founded by Tsinghua researchers; launched Vidu in April 2024 and later the Q-series and real-time S-series models. https://www.vidu.com
 - **Decart** (6) — AI lab building real-time generative video and world models. Start-up behind Oasis (a real-time generated Minecraft-like world) and the MirageLSD live video-to-video model, offered through an API. https://decart.ai
 - **Deemos (Hyper3D Rodin)** (6) — 3D generation company behind Hyper3D Rodin. ShanghaiTech-rooted company that builds the Rodin 3D generators (Gen-1 based on the CLAY research model, Gen-1.5, Gen-2, Gen-2.5) and the ChatAvatar face generator, sold through hyper3d.ai and an API. https://hyper3d.ai
-- **ElevenLabs** (6) — AI audio company. ElevenLabs builds text-to-speech, voice cloning, conversational agents, sound effects and music models used widely in media production. https://elevenlabs.io
 - **Meituan** (6) — Technology company (MeiGen / LongCat teams). Meituan's MeiGen team released MultiTalk and InfiniteTalk, open models for audio-driven talking video and dubbing. https://www.meituan.com
 - **Meshy** (6) — AI 3D generation company. Startup behind Meshy, a web, app and API product for text-to-3D, image-to-3D, AI texturing, auto-rigging and animation; it shipped model generations from Meshy-1 (2023) to Meshy 7.1 (September 2026). https://www.meshy.ai/
 - **Shanghai AI Laboratory** (6) — Public AI research institute in Shanghai. Large state-backed research institute (also known as PJLab) working on foundation models, embodied AI and 3D vision; home of the π³ reconstruction model. https://www.shlab.org.cn/
@@ -13589,11 +13698,13 @@ The data these models learn from and the tests they are compared on.
 - **Canyu Zhao** (1) — Researcher, Zhejiang University and Tencent ARC Lab. Co-first author of JiT-World, built at Zhejiang University with Tencent ARC Lab and Nanjing University. https://volcverse.github.io/JiT-World/
 - **Chan In Sio** (1) — Researcher at The Hong Kong Polytechnic University. First author, with Lik-Hang Lee, of an ISMAR 2026 study comparing messaging, web-memorial and VR-ritual farewells for a digital pet.
 - **Chang Hoon Lee** (1) — Researcher and producer at the New Content Academy, Korea Creative Content Agency (KOCCA). Led a three-person team that built an installation joining a film, a navigable 3D space and an LLM chatbot, and wrote it up with presence theorist Kwan Min Lee (NTU Singapore).
+- **Chao Liu** (1) — Research scientist, NVIDIA. Co-first author of Causal PDD, from NVIDIA's generative AI research group, with co-authors at the University of Illinois Urbana-Champaign, the University of Toronto and Stanford. https://chaoliucxcl.github.io/
 - **Chaoyang Wang** (1) — Research scientist, Snap Research. First author of 4Real-Video and 4Real-Video-V2, Snap's line of 4D video diffusion models.
 - **Chaoyue Song** (1) — PhD researcher, Nanyang Technological University. NTU researcher and first author of Puppeteer (NeurIPS 2025 spotlight) and MagicArticulate, developed with ByteDance Seed. https://chaoyuesong.github.io/
 - **Chen Geng** (1) — PhD researcher, Stanford University. Researcher in Jiajun Wu's group at Stanford and first author of NeuROK (CVPR 2026). https://chen-geng.com
 - **Chen Tessler** (1) — Research scientist, NVIDIA. NVIDIA research scientist working on physics-based character control; first author of MaskedMimic (SIGGRAPH Asia 2024) and maintainer of ProtoMotions.
 - **Chen Yang** (1) — Researcher, Changchun University of Science and Technology. Studies collaborative virtual environments with Chunyi Chen; first author of 'One Word, One World' (Virtual Reality, 2026).
+- **Cheng Peng** (1) — Researcher, Tsinghua University. Co-first author of FlexAvatar (CVPR 2026) and its extension FlexAvatar++, from Yebin Liu's group at Tsinghua University with ByteDance. https://pengc02.github.io/
 - **Cheng-Chih Tsai** (1) — Researcher, National Taiwan University of Science and Technology. Works with Tse-Yu Pan and Ping-Hsuan Han on generative VR prototyping; first author of DreamCraft (IEEE VR 2026).
 - **Cheng-Kuang Chang** (1) — Researcher, MIT CSAIL. Cheng-Kuang Chang is first author of D2 (2026), which converts turn-based spoken language models into full-duplex ones, written at MIT CSAIL with the MIT-IBM Watson AI Lab. https://d2-duplex-demo.github.io/
 - **Chengqian Ma** (1) — Researcher, Peking University. Chengqian Ma is first author of Motion-Omni (2026), an open spoken dialogue model that generates speech together with face, hand and full-body motion. https://step-out.github.io/Motion-Omni-Page/
@@ -13692,6 +13803,7 @@ The data these models learn from and the tests they are compared on.
 - **Ho Kei Cheng** (1) — Computer-vision researcher (UIUC). Ho Kei (Rex) Cheng is a researcher known for video object segmentation (XMem, Cutie) and the MMAudio video-to-audio model, developed with Sony AI. https://hkchengrex.com
 - **Hongxin Zhang** (1) — PhD researcher, UMass Amherst. Researcher in Chuang Gan's Embodied AGI lab at UMass Amherst, also affiliated with Genesis AI, and first author of GS-Agent (2026). https://icefoxzhx.github.io/
 - **Hongyuan Chen** (1) — Researcher, Westlake University. Researcher in Anpei Chen's group at Westlake University and first author of Motion 3-to-4 (CVPR 2026). https://hyuanchen.github.io/
+- **Hongze Chen** (1) — Researcher, The Hong Kong University of Science and Technology. Co-first author of BeST (Beyond-the-Window), from Jun Zhang's group at the Hong Kong University of Science and Technology, with co-authors at LIGHTSPEED. https://stopaimme.github.io/Beyond-the-Window/
 - **Hongzhou Zhu** (1) — PhD researcher, Tsinghua University. Hongzhou Zhu is first author of Causal Forcing (ICML 2026) in Jun Zhu's machine learning group at Tsinghua University and a co-author of Shengshu's Vidu S2 report. https://zhuhz22.github.io/
 - **Horizon Robotics** (1) — Chinese maker of AI processors and software for vehicles and robots. Horizon Robotics develops AI processors and driving software; its robotics team released the open EmbodiedGen toolkit (2025) and EmbodiedGen V2 (2026).
 - **Huan Ling** (1) — Research scientist, NVIDIA Toronto AI Lab. First author of Align Your Gaussians, NVIDIA's text-to-4D method built on dynamic 3D Gaussians. https://www.cs.toronto.edu/~linghuan/
@@ -13699,6 +13811,7 @@ The data these models learn from and the tests they are compared on.
 - **Hunter Hoffman** (1) — Research scientist, University of Washington. Developed SnowWorld with David Patterson to distract burn patients from pain during wound care.
 - **Insta360** (1) — 360° camera maker with an AI research team. Maker of consumer 360° cameras whose research team, with the Institute of Automation of the Chinese Academy of Sciences, released the PanoWorld panoramic world model in 2026. https://www.insta360.com/
 - **Iris van Sintemaartensdijk** (1) — Criminologist and psychologist, University of Twente. Researcher on burglar decision-making in virtual reality; her earlier work put experienced burglars into a virtual neighbourhood to test guardianship cues.
+- **Israel Ben David** (1) — Researcher, Hebrew University of Jerusalem. First author of StereoGraft, from Dani Lischinski's group at the Hebrew University of Jerusalem, with a co-author at Cornell University. https://www.ibendavid.com/
 - **Jacob Barker** (1) — First author of VORTeX (2026). Develops the Virtual Operating Room Team Experience for training and evaluating surgical teamwork.
 - **Jaejun Park** (1) — Researcher, POSTECH Interaction Laboratory. Jaejun Park is first author of GenTouchVR (IEEE VR 2026, TVCG), written with Soyeon Nam, Jeongwoo Kim, Uison Ju and Seungmoon Choi at POSTECH's haptics and virtual reality laboratory.
 - **Jaewook Lee** (1) — PhD researcher, Makeability Lab, University of Washington. HCI researcher on AI-powered augmented reality; led ImaginateAR with Niantic Spatial.
@@ -13863,6 +13976,7 @@ The data these models learn from and the tests they are compared on.
 - **Ruiqi Gao** (1) — Research scientist, Google DeepMind. Generative-model researcher at Google DeepMind and co-first author of CAT3D and CAT4D.
 - **Ruiqi Wu** (1) — PhD researcher, Nankai University. Researcher at Nankai University (Ming-Ming Cheng and Chunle Guo's group) working with Meituan on interactive world models. https://rq-wu.github.io/
 - **Rundi Wu** (1) — PhD researcher, Columbia University / Google DeepMind. First author of CAT4D (CVPR 2025), built at Google DeepMind.
+- **Runjia Qian** (1) — Researcher, Riemann Dynamics. First author of RoboForcing, by Riemann Dynamics with co-authors from NTU, SJTU, USTC, CUHK and Tsinghua University. https://unia0735.github.io/roboforcing/
 - **Ruoshi Liu** (1) — PhD researcher, Columbia University. Columbia University researcher (with Carl Vondrick's lab and Toyota Research Institute) and first author of Zero-1-to-3. https://ruoshiliu.github.io/
 - **Ruoyu Wen** (1) — HCI researcher at the University of Canterbury. Works on generative AI and VR for emotional support with Thammathip Piumsomboon and Mark Billinghurst; first author of OasisMind (IUI 2026).
 - **Ryan Po** (1) — PhD researcher at Stanford University; first author of Long-Context State-Space Video World Models. First author of Long-Context State-Space Video World Models (2025), with collaborators from Stanford, Princeton and Adobe Research.
@@ -13886,6 +14000,7 @@ The data these models learn from and the tests they are compared on.
 - **Shitao Tang** (1) — Researcher, Simon Fraser University. PhD researcher in Yasutaka Furukawa's group at Simon Fraser University, first author of MVDiffusion.
 - **Shuai Yang** (1) — Researcher in long video generation. Researcher affiliated with NVIDIA and HKUST (Guangzhou), first author of LongLive.
 - **Shuai Yang** (1) — Researcher, Shanghai Jiao Tong University and Shanghai AI Laboratory. First author of LayerPano3D (SIGGRAPH 2025), written with CUHK, Stanford and NTU collaborators.
+- **Shuhong Zheng** (1) — PhD student, University of Toronto and Vector Institute. First author of DangerWorld, done during an internship at NVIDIA Research with co-authors from the University of Toronto, the Vector Institute, Harvard, Johns Hopkins and Stanford. https://zsh2000.github.io/
 - **Shunsuke Saito** (1) — Research scientist, Meta Codec Avatars Lab. Shunsuke Saito leads research on Gaussian Codec Avatars at Meta, including Relightable Gaussian Codec Avatars (CVPR 2024) and Large-scale Codec Avatars (CVPR 2026). https://shunsukesaito.github.io
 - **Shuyuan Tu** (1) — Researcher at Fudan University. Researcher in Zuxuan Wu and Yu-Gang Jiang's group at Fudan University, first author of the open StableAvatar (infinite-length audio-driven avatar video, NeurIPS 2026) and Prism (2K joint video-audio training, with Tencent Hunyuan) models.
 - **Shuzhe Wang** (1) — Researcher, Aalto University / NAVER LABS Europe. First author of DUSt3R (CVPR 2024), developed at NAVER LABS Europe.
@@ -13968,6 +14083,7 @@ The data these models learn from and the tests they are compared on.
 - **Xinhang Liu** (1) — Researcher, HKUST and ByteDance Seed. Xinhang Liu is first author of Trace Anything, written with Yuxi Xiao, Donny Y. Chen, Jiashi Feng, Yu-Wing Tai, Chi-Keung Tang and Bingyi Kang (HKUST and ByteDance Seed). https://trace-anything.github.io/
 - **Xinyang Li** (1) — PhD researcher, MAC Lab, Xiamen University. First author of FlashWorld, developed with Tencent Hunyuan.
 - **Xinyu Ning** (1) — First author of a systematic review of generative AI in XR (Lik-Hang Lee's group). Researcher who mapped the 2023-2025 literature combining generative AI with extended reality.
+- **Xmax AI** (1) — Real-time interactive video company. Builds models that transform live camera and video streams while they run, offered through an API and SDKs and through its own apps for livestreams (XLive), video calls (FaceNow) and virtual try-on (Try&Buy). It released Xmax X2.2 in December 2026. https://xmax.ai/
 - **Xuanchi Ren** (1) — Research scientist, NVIDIA. Researcher at NVIDIA's Toronto AI Lab, first author of GEN3C and co-author of Lyra. https://xuanchiren.com
 - **Xudong Xu** (1) — Researcher in audio-visual learning. Xudong Xu works on audio-visual learning and 3D-aware generation; Sounding Bodies was developed with Meta Reality Labs Research.
 - **Xuemeng Yang** (1) — Researcher, Shanghai AI Laboratory (autonomous driving group). Researcher in Shanghai AI Laboratory's autonomous-driving group (PJLab-ADG) working on generative driving simulation.

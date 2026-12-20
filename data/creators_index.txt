@@ -83,6 +83,7 @@ camel-ai | CAMEL-AI | 1 works
 canyu-zhao | Canyu Zhao | 1 works
 chan-in-sio | Chan In Sio | 1 works
 chang-hoon-lee | Chang Hoon Lee | 1 works
+chao-liu | Chao Liu | 1 works
 chaoyang-wang | Chaoyang Wang | 1 works
 chaoyue-song | Chaoyue Song | 1 works
 character-ai | Character.AI | 3 works
@@ -91,6 +92,7 @@ chen-tessler | Chen Tessler | 1 works
 chen-yang | Chen Yang | 1 works
 cheng-chih-tsai | Cheng-Chih Tsai | 1 works
 cheng-kuang-chang | Cheng-Kuang Chang | 1 works
+cheng-peng | Cheng Peng | 1 works
 chengqian-ma | Chengqian Ma | 1 works
 chenxu-zhou | Chenxu Zhou | 1 works
 chong-bao | Chong Bao | 1 works
@@ -133,7 +135,7 @@ dylan-ebert | Dylan Ebert | 1 works
 dynamics-lab | Dynamics Lab | 1 works
 edoardo-cocco | Edoardo Cocco | 1 works
 egon-brunswik | Egon Brunswik | 1 works
-elevenlabs | ElevenLabs | 6 works
+elevenlabs | ElevenLabs | 7 works
 eloi-alonso | Eloi Alonso | 1 works
 emergence-ai | Emergence AI | 1 works
 enigma-labs | Enigma Labs | 1 works
@@ -209,6 +211,7 @@ ho-kei-cheng | Ho Kei Cheng | 1 works
 hong-xing-yu | Hong-Xing (Koven) Yu | 4 works
 hongxin-zhang | Hongxin Zhang | 1 works
 hongyuan-chen | Hongyuan Chen | 1 works
+hongze-chen | Hongze Chen | 1 works
 hongzhou-zhu | Hongzhou Zhu | 1 works
 horizon-robotics | Horizon Robotics | 1 works
 huadai-liu | Huadai Liu | 2 works
@@ -221,6 +224,7 @@ inspatio | InSpatio | 2 works
 insta360 | Insta360 | 1 works
 inworld-ai | Inworld AI | 2 works
 iris-van-sintemaartensdijk | Iris van Sintemaartensdijk | 1 works
+israel-ben-david | Israel Ben David | 1 works
 jacob-barker | Jacob Barker | 1 works
 jaejun-park | Jaejun Park | 1 works
 jaewook-lee | Jaewook Lee | 1 works
@@ -383,7 +387,7 @@ noiz-ai | Noiz AI | 1 works
 nonny-de-la-pena | Nonny de la Peña | 1 works
 nozomu-iwai | Nozomu Iwai | 1 works
 nuance-labs | Nuance Labs | 1 works
-nvidia | NVIDIA | 46 works
+nvidia | NVIDIA | 48 works
 odyssey | Odyssey | 8 works
 openai | OpenAI | 12 works
 openbmb | OpenBMB | 1 works
@@ -438,6 +442,7 @@ ruiqi-gao | Ruiqi Gao | 1 works
 ruiqi-wu | Ruiqi Wu | 1 works
 rundi-wu | Rundi Wu | 1 works
 runjia-li | Runjia Li | 2 works
+runjia-qian | Runjia Qian | 1 works
 runway | Runway | 10 works
 ruofei-du | Ruofei Du | 2 works
 ruoshi-liu | Ruoshi Liu | 1 works
@@ -473,6 +478,7 @@ shitao-tang | Shitao Tang | 1 works
 shotpros | SHOTPROS | 1 works
 shuai-yang | Shuai Yang | 1 works
 shuai-yang-hkustgz | Shuai Yang | 1 works
+shuhong-zheng | Shuhong Zheng | 1 works
 shunsuke-saito | Shunsuke Saito | 1 works
 shuyuan-tu | Shuyuan Tu | 1 works
 shuzhe-wang | Shuzhe Wang | 1 works
@@ -581,6 +587,7 @@ xinhang-liu | Xinhang Liu | 1 works
 xinyang-li | Xinyang Li | 1 works
 xinyu-ning | Xinyu Ning | 1 works
 xinyu-wang-thu | Xinyu Wang | 2 works
+xmax-ai | Xmax AI | 1 works
 xpeng | XPeng | 2 works
 xreal | XREAL | 1 works
 xuanchi-ren | Xuanchi Ren | 1 works

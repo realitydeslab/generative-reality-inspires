@@ -1,0 +1,26 @@
+{
+ "israel-ben-david--stereograft": {
+  "zh": "StereoGraft：通过立体分支实现免训练的文生立体视频",
+  "src": "translated"
+ },
+ "shuhong-zheng--dangerworld": {
+  "zh": "DangerWorld：为更安全的自动驾驶策略学习安全关键世界模型",
+  "src": "translated"
+ },
+ "runjia-qian--roboforcing": {
+  "zh": "RoboForcing：跨具身的流式动作条件世界模型",
+  "src": "translated"
+ },
+ "chao-liu--causal-pdd": {
+  "zh": "Causal PDD：面向少步自回归视频生成的因果并行解码蒸馏",
+  "src": "translated"
+ },
+ "hongze-chen--best": {
+  "zh": "BeST：为长时程流式与交互式视频生成学习“窗口之外”的状态记忆",
+  "src": "translated"
+ },
+ "cheng-peng--flexavatar-pp": {
+  "zh": "FlexAvatar++：从单张图像重建可驱动的高斯头部化身",
+  "src": "translated"
+ }
+}

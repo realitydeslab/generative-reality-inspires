@@ -1,0 +1,736 @@
+{
+ "batch": "latest-2026-12f",
+ "creators": [
+  {
+   "id": "xmax-ai",
+   "name": "Xmax AI",
+   "kind": "company",
+   "role": "Real-time interactive video company",
+   "role_zh": "实时交互视频公司",
+   "based": "Singapore",
+   "based_zh": "新加坡",
+   "bio": "Builds models that transform live camera and video streams while they run, offered through an API and SDKs and through its own apps for livestreams (XLive), video calls (FaceNow) and virtual try-on (Try&Buy). It released Xmax X2.2 in December 2026.",
+   "bio_zh": "开发在视频流进行过程中对摄像头画面和视频流进行实时变换的模型，通过 API 与 SDK 提供，并推出了面向直播（XLive）、视频通话（FaceNow）和虚拟试穿（Try&Buy）的应用。2026 年 12 月发布 Xmax X2.2。",
+   "why": "Sells live video editing by the hour, which makes restyling a camera feed something a small team can build into a product.",
+   "why_zh": "按小时出售实时视频编辑能力，让小团队也能把“改写摄像头画面”做进自己的产品。",
+   "disciplines": [
+    "ml",
+    "media-art"
+   ],
+   "links": {
+    "site": "https://xmax.ai/"
+   },
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "israel-ben-david",
+   "name": "Israel Ben David",
+   "kind": "person",
+   "role": "Researcher, Hebrew University of Jerusalem",
+   "role_zh": "耶路撒冷希伯来大学研究者",
+   "bio": "First author of StereoGraft, from Dani Lischinski's group at the Hebrew University of Jerusalem, with a co-author at Cornell University.",
+   "bio_zh": "StereoGraft 的第一作者，来自耶路撒冷希伯来大学 Dani Lischinski 的研究组，合作者中有康奈尔大学的研究者。",
+   "why": "Works on getting stereo video out of ordinary video generators without retraining them.",
+   "why_zh": "研究如何在不重新训练的情况下，让普通的视频生成模型输出立体视频。",
+   "disciplines": [
+    "graphics",
+    "ml"
+   ],
+   "links": {
+    "site": "https://www.ibendavid.com/"
+   },
+   "connected_to": [],
+   "discovered_via": "seed",
+   "based": "Jerusalem, Israel",
+   "based_zh": "以色列耶路撒冷"
+  },
+  {
+   "id": "shuhong-zheng",
+   "name": "Shuhong Zheng",
+   "kind": "person",
+   "role": "PhD student, University of Toronto and Vector Institute",
+   "role_zh": "多伦多大学与 Vector Institute 博士生",
+   "bio": "First author of DangerWorld, done during an internship at NVIDIA Research with co-authors from the University of Toronto, the Vector Institute, Harvard, Johns Hopkins and Stanford.",
+   "bio_zh": "DangerWorld 的第一作者，该工作在 NVIDIA Research 实习期间完成，合作者来自多伦多大学、Vector Institute、哈佛大学、约翰斯·霍普金斯大学和斯坦福大学。",
+   "why": "Works on driving world models that can generate the rare, unsafe outcome on request.",
+   "why_zh": "研究能按要求生成罕见危险结果的驾驶世界模型。",
+   "disciplines": [
+    "ml",
+    "robotics"
+   ],
+   "links": {
+    "site": "https://zsh2000.github.io/"
+   },
+   "connected_to": [
+    "nvidia"
+   ],
+   "discovered_via": "seed",
+   "based": "Toronto, Canada",
+   "based_zh": "加拿大多伦多"
+  },
+  {
+   "id": "runjia-qian",
+   "name": "Runjia Qian",
+   "kind": "person",
+   "role": "Researcher, Riemann Dynamics",
+   "role_zh": "Riemann Dynamics 研究者",
+   "bio": "First author of RoboForcing, by Riemann Dynamics with co-authors from NTU, SJTU, USTC, CUHK and Tsinghua University.",
+   "bio_zh": "RoboForcing 的第一作者，该工作由 Riemann Dynamics 与来自 NTU、上海交通大学、中国科学技术大学、香港中文大学和清华大学的研究者合作完成。",
+   "why": "Works on streaming video world models that share one action format across human hands and different robots.",
+   "why_zh": "研究让人手和不同机器人共用同一种动作表示的流式视频世界模型。",
+   "disciplines": [
+    "ml",
+    "robotics"
+   ],
+   "links": {
+    "site": "https://unia0735.github.io/roboforcing/"
+   },
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "chao-liu",
+   "name": "Chao Liu",
+   "kind": "person",
+   "role": "Research scientist, NVIDIA",
+   "role_zh": "NVIDIA 研究科学家",
+   "bio": "Co-first author of Causal PDD, from NVIDIA's generative AI research group, with co-authors at the University of Illinois Urbana-Champaign, the University of Toronto and Stanford.",
+   "bio_zh": "Causal PDD 的共同第一作者，来自 NVIDIA 的生成式 AI 研究组，合作者来自伊利诺伊大学厄巴纳-香槟分校、多伦多大学和斯坦福大学。",
+   "why": "Works on distilling large video models into few-step streaming generators.",
+   "why_zh": "研究如何把大型视频模型蒸馏成少步的流式生成器。",
+   "disciplines": [
+    "ml",
+    "graphics"
+   ],
+   "links": {
+    "site": "https://chaoliucxcl.github.io/"
+   },
+   "connected_to": [
+    "nvidia"
+   ],
+   "discovered_via": "seed",
+   "based": "Santa Clara, USA",
+   "based_zh": "美国圣克拉拉"
+  },
+  {
+   "id": "hongze-chen",
+   "name": "Hongze Chen",
+   "kind": "person",
+   "role": "Researcher, The Hong Kong University of Science and Technology",
+   "role_zh": "香港科技大学研究者",
+   "bio": "Co-first author of BeST (Beyond-the-Window), from Jun Zhang's group at the Hong Kong University of Science and Technology, with co-authors at LIGHTSPEED.",
+   "bio_zh": "BeST（Beyond-the-Window）的共同第一作者，来自香港科技大学 Jun Zhang 的研究组，合作者来自 LIGHTSPEED。",
+   "why": "Works on memory for streaming video generators, so that long and interactive videos stay consistent.",
+   "why_zh": "研究流式视频生成器的记忆机制，让长视频和交互式视频保持前后一致。",
+   "disciplines": [
+    "ml",
+    "graphics"
+   ],
+   "links": {
+    "site": "https://stopaimme.github.io/Beyond-the-Window/"
+   },
+   "connected_to": [],
+   "discovered_via": "seed",
+   "based": "Hong Kong, China",
+   "based_zh": "中国香港"
+  },
+  {
+   "id": "cheng-peng",
+   "name": "Cheng Peng",
+   "kind": "person",
+   "role": "Researcher, Tsinghua University",
+   "role_zh": "清华大学研究者",
+   "bio": "Co-first author of FlexAvatar (CVPR 2026) and its extension FlexAvatar++, from Yebin Liu's group at Tsinghua University with ByteDance.",
+   "bio_zh": "FlexAvatar（CVPR 2026）及其扩展版 FlexAvatar++ 的共同第一作者，来自清华大学 Yebin Liu 的研究组，并与字节跳动合作。",
+   "why": "Works on animatable 3D head avatars that can be made from a single casual photo.",
+   "why_zh": "研究用一张随手拍的照片就能生成的可驱动三维头部化身。",
+   "disciplines": [
+    "graphics",
+    "ml"
+   ],
+   "links": {
+    "site": "https://pengc02.github.io/"
+   },
+   "connected_to": [],
+   "discovered_via": "seed",
+   "based": "Beijing, China",
+   "based_zh": "中国北京"
+  }
+ ],
+ "works": [
+  {
+   "id": "xmax-ai--x2-2",
+   "creator_ids": [
+    "xmax-ai"
+   ],
+   "title": "Xmax X2.2 and X2.2-Flash",
+   "year": 2026,
+   "date": "2026-12-18",
+   "field": "video",
+   "sub": "realtime",
+   "also": [
+    "genxr"
+   ],
+   "modalities": [
+    "frame-stream"
+   ],
+   "inputs": [
+    "video",
+    "text",
+    "image"
+   ],
+   "timing": "real-time",
+   "access": [
+    "api",
+    "product"
+   ],
+   "lenses": [
+    "responsiveness",
+    "reactivity",
+    "co-creation"
+   ],
+   "kind": "model",
+   "description": "A real-time video model that edits a live camera feed instead of generating a clip. With a text prompt or a reference image it swaps the character or the face, changes outfits (virtual try-on), replaces the background, restyles the scene or adds and removes objects while the video keeps running, and the prompt can be changed in the middle of a session without reconnecting. Xmax AI reports about 200 ms of end-to-end latency. The release of 18 December 2026 targets what shows in a close-up: logos that stay legible on swapped clothing, finer hair and faces, and lips and eyes that follow the speaker. It comes in two tiers, X2.2 (up to 1080p, about $6 an hour) and X2.2-Flash (up to 720p, about $3 an hour), through WebRTC SDKs and an asynchronous API for recorded files; the earlier X2.0 is to be retired on 27 December 2026.",
+   "description_zh": "一个实时视频模型，它不是生成一段新视频，而是对正在进行的摄像头画面做编辑。通过一句文字提示或一张参考图，就能在视频不中断的情况下更换人物或人脸、换装（虚拟试穿）、替换背景、改变画面风格，或者添加、移除物体；会话进行中也可以直接更换提示词，无需重新连接。Xmax AI 称端到端延迟约为 200 毫秒。2026 年 12 月 18 日发布的这一版着重改进特写镜头里最容易被注意到的细节：换装后衣服上的标志保持清晰，头发和面部更精细，口型和眼神跟随说话者。模型分两档：X2.2（最高 1080p，每小时约 6 美元）和 X2.2-Flash（最高 720p，每小时约 3 美元），通过基于 WebRTC 的 SDK 提供，另有处理已录制视频的异步 API；此前的 X2.0 将于 2026 年 12 月 27 日停用。",
+   "idea_en": "Treats live video as something to change while it happens: the camera feed stays the source of motion and timing, and the model only replaces who and what is seen.",
+   "idea_zh": "把直播画面当作可以边发生边修改的东西：动作和时间仍然来自摄像头，模型只替换画面里的人和物。",
+   "method": "Xmax AI has not published the architecture. The model takes a webcam, a live stream, a video file or a single image together with a text prompt or a reference image and returns the transformed stream over WebRTC; with supported effects, dragging on the video moves and poses subjects.",
+   "method_zh": "Xmax AI 没有公开模型架构。模型以摄像头画面、直播流、视频文件或单张图像作为输入，配合文字提示或参考图，通过 WebRTC 返回变换后的视频流；在支持的特效中，还可以在画面上拖拽来移动人物或调整姿态。",
+   "specs": "~200 ms end-to-end latency (Xmax-reported) · X2.2: up to 1080p, about $6/hour · X2.2-Flash: up to 720p, about $3/hour · SDKs for Web, iOS, Android, HarmonyOS, Flutter, React Native, macOS, Windows and Unity",
+   "keywords": [
+    "real-time video editing",
+    "live character swap",
+    "face swap",
+    "virtual try-on",
+    "lip sync",
+    "style transfer",
+    "WebRTC",
+    "livestreaming"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=1p6Xke1wnXA"
+   },
+   "images": [
+    "https://cdn-xmaxai-overseas-1256661457.cos.accelerate.myqcloud.com/official/og/xmax-ai-open-graph.png?v=8"
+   ],
+   "source_url": "https://www.prnewswire.com/news-releases/xmax-ai-launches-x2-2-real-time-ai-video-model-that-edits-reality-instead-of-generating-it-302971795.html",
+   "api_url": "https://platform.xmax.ai/docs",
+   "collections": [
+    "trend-realtime",
+    "trend-in-situ-xr",
+    "trend-cost"
+   ]
+  },
+  {
+   "id": "elevenlabs--eleven-lipsync",
+   "creator_ids": [
+    "elevenlabs"
+   ],
+   "title": "Eleven Lipsync",
+   "year": 2026,
+   "date": "2026-12-17",
+   "field": "avatars",
+   "sub": "portrait",
+   "also": [
+    "audio"
+   ],
+   "modalities": [
+    "flat-video",
+    "avatar"
+   ],
+   "inputs": [
+    "video",
+    "speech"
+   ],
+   "timing": "offline",
+   "access": [
+    "api",
+    "product"
+   ],
+   "lenses": [
+    "perceptual-realism",
+    "authoring"
+   ],
+   "kind": "model",
+   "description": "ElevenLabs' first lip-sync model, released on 17 December 2026. Given a recorded video and a new audio track, it re-renders the mouths of the people who are speaking so that they match the new audio, and leaves listeners and reaction shots as they were filmed. It is the video layer of the company's localization tools next to Eleven Dubbing v2.5, and it also works without translation, for example to replace one line in finished footage, as long as each speaker's new lines keep about their original length. It is available in ElevenAPI, ElevenCreative and the hosted MCP server, for pre-recorded video only: up to 60 minutes at 1080p or below, or 15 minutes at up to 4K.",
+   "description_zh": "ElevenLabs 的第一个口型同步模型，2026 年 12 月 17 日发布。输入一段已录制的视频和一条新的音轨，它会重新生成正在说话的人的嘴部，使口型与新音频一致，而听者和反应镜头保持拍摄时的样子。它与 Eleven Dubbing v2.5 一起构成该公司本地化工具中的视频层；不做翻译时同样可用，比如替换成片里的某一句台词，只要每位说话者的新台词与原来的长度大致相同。目前可在 ElevenAPI、ElevenCreative 和官方托管的 MCP 服务中使用，仅支持已录制的视频：1080p 及以下最长 60 分钟，最高 4K 时最长 15 分钟。",
+   "idea_en": "Only the active speaker's mouth is regenerated, so a dubbed two-person scene keeps the listener's filmed reactions: recorded people can be made to say something else without touching the rest of the shot.",
+   "idea_zh": "只重新生成正在说话者的嘴部，所以双人场景配音后，听者的真实反应原样保留：可以让画面里的人改口，而不动镜头的其余部分。",
+   "method": "A video-and-audio-to-video model that finds the active speakers and re-synthesizes their mouth movements for the new audio; ElevenLabs has not published the architecture.",
+   "method_zh": "一个“视频加音频到视频”的模型：先找出正在说话的人，再按新音频重新合成其嘴部动作；ElevenLabs 没有公开模型架构。",
+   "specs": "Pre-recorded video only · up to 60 min at ≤1080p, or 15 min at up to 4K · API, ElevenCreative and hosted MCP",
+   "keywords": [
+    "lip sync",
+    "dubbing",
+    "video localization",
+    "active speaker",
+    "video-to-video",
+    "ElevenAPI"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=BvrOZOhvGhE"
+   },
+   "images": [
+    "https://eleven-public-cdn.elevenlabs.io/payloadcms/ctbj8g7so9u-eleven-lipsync-blog-cover-16x9.webp"
+   ],
+   "source_url": "https://elevenlabs.io/blog/eleven-lipsync",
+   "api_url": "https://elevenlabs.io/docs/overview/capabilities/lipsync",
+   "collections": []
+  },
+  {
+   "id": "israel-ben-david--stereograft",
+   "creator_ids": [
+    "israel-ben-david"
+   ],
+   "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
+   "year": 2026,
+   "date": "2026-12-17",
+   "field": "video",
+   "sub": "immersive",
+   "modalities": [
+    "immersive-video"
+   ],
+   "inputs": [
+    "text",
+    "video"
+   ],
+   "timing": "offline",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "perceptual-realism",
+    "authoring"
+   ],
+   "kind": "research",
+   "description": "StereoGraft turns an ordinary text-to-video model into a stereo video generator without any training. From a text prompt it produces a left and a right view that agree on the surfaces both eyes see and fill in what only one eye can see; the same method converts an existing video to stereo, and the amount of stereo separation can be set directly. It is shown on Wan 2.1 and LTX-2.3. The authors report 18–22% less inconsistency between the two views than the closest training-free baseline when converting real video, and text-to-stereo in less than half that baseline's time. By the Hebrew University of Jerusalem with Cornell University; the code is MIT-licensed, and the project page plays the results as red-cyan anaglyph or side by side.",
+   "description_zh": "StereoGraft 不需要任何训练，就能把普通的文生视频模型变成立体视频生成器。输入一句文字提示，它生成左眼和右眼两路画面：双眼都能看到的表面保持一致，只有一只眼睛能看到的区域则被补全；同样的方法也能把已有视频转成立体视频，立体感的强弱可以直接设定。论文在 Wan 2.1 和 LTX-2.3 上做了演示。作者报告，在转换真实视频时，两路画面之间的不一致程度比最接近的免训练基线低 18–22%，文生立体视频所需的时间不到该基线的一半。由耶路撒冷希伯来大学与康奈尔大学合作完成；代码以 MIT 许可开源，项目页可用红青立体或左右并排两种方式播放结果。",
+   "idea_en": "Depth settles early in sampling, long before appearance does, so the second eye's view can branch off the first one's sampling path and still have most of the steps left to invent what was hidden.",
+   "idea_zh": "采样过程中，深度远比外观更早稳定下来，所以另一只眼睛的画面可以从第一路的采样路径上分出去，并且还剩下大部分步数来补出被遮挡的内容。",
+   "method": "Depth estimated from the model's intermediate prediction of the clean video is used to warp the left view's latents into a right view early in sampling; a donor chain then periodically refreshes the shared surfaces from the evolving left view while keeping the right branch's own predictions where the left eye sees nothing. Video-to-stereo uses the same procedure after inverting the input video.",
+   "method_zh": "利用模型在采样中途对干净视频的预测估计深度，在采样早期把左眼画面的潜变量按深度变形成右眼画面；之后通过一条“供体链”定期用不断演化的左眼画面刷新双眼共有的表面，而左眼看不到的区域保留右眼分支自己的预测。视频转立体时，先对输入视频做反演，再走同样的流程。",
+   "specs": "Training-free · Wan 2.1 and LTX-2.3 · 18–22% lower multi-view inconsistency than the closest training-free baseline (video-to-stereo) · depth correlation 0.88 (median) after 10% of the sampling steps · MIT-licensed code",
+   "keywords": [
+    "stereo video",
+    "text-to-stereo",
+    "video-to-stereo",
+    "training-free",
+    "depth-guided warping",
+    "anaglyph",
+    "Wan 2.1",
+    "LTX-2.3"
+   ],
+   "video": {
+    "url": "https://www.ibendavid.com/stereograft/media/teaser/teaser_sbs.mp4"
+   },
+   "images": [
+    "https://www.ibendavid.com/stereograft/static/images/social-card.jpg",
+    "https://arxiv.org/html/2612.29130v1/fig1_teaser.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.29130",
+    "arxiv": "2612.29130",
+    "venue": "arXiv 2026",
+    "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching"
+   },
+   "source_url": "https://www.ibendavid.com/stereograft/",
+   "code_url": "https://github.com/IsraelBenDavid/StereoGraft",
+   "collections": []
+  },
+  {
+   "id": "shuhong-zheng--dangerworld",
+   "creator_ids": [
+    "shuhong-zheng",
+    "nvidia"
+   ],
+   "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
+   "year": 2026,
+   "date": "2026-12-17",
+   "field": "world-models",
+   "sub": "simulation",
+   "modalities": [
+    "flat-video"
+   ],
+   "inputs": [
+    "video",
+    "action",
+    "spec"
+   ],
+   "timing": "offline",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "situational-reach",
+    "control",
+    "diversity"
+   ],
+   "kind": "research",
+   "description": "DangerWorld is a driving world model that can be asked for the dangerous outcome. Given the recent camera history, an ego action such as accelerating or changing lanes, and a safety label, it generates either a safe continuation or a near miss or collision: rear-end crashes, cut-ins, conflicts with pedestrians and cyclists, and turning conflicts. The generated hazards, paired with safe recovery trajectories, become a benchmark and a training set for driving policies. The authors report nearly 80% fewer unsafe driving behaviors after fine-tuning; for one policy, DriveVLA-W0, the rate of overlap with other road users fell from 43% to 9% in the open-loop test that starts 20 frames into a generated hazard. By NVIDIA with the University of Toronto, the Vector Institute, Harvard, Johns Hopkins and Stanford; the project page offers the paper and videos, with no code or weights.",
+   "description_zh": "DangerWorld 是一个可以按要求生成“危险结果”的驾驶世界模型。给定最近的摄像头画面、自车动作（如加速或变道）和一个安全标签，它既能生成安全的后续画面，也能生成险情或碰撞：追尾、加塞、与行人和骑行者的冲突，以及转弯冲突。这些生成的险情配上安全的避让轨迹，就成为驾驶策略的评测基准和训练数据。作者报告，微调之后不安全驾驶行为减少了近 80%；以 DriveVLA-W0 为例，在从生成的险情开始后第 20 帧起测的开环测试中，与其他交通参与者发生重叠的比例从 43% 降到 9%。由 NVIDIA 与多伦多大学、Vector Institute、哈佛大学、约翰斯·霍普金斯大学和斯坦福大学合作完成；项目页提供论文和视频，没有代码或权重。",
+   "idea_en": "World models trained on ordinary driving logs drift back to safe outcomes; an explicit safe-or-unsafe switch turns the rare event into a condition that can be requested, repeated and compared.",
+   "idea_zh": "用日常驾驶记录训练出来的世界模型总会滑回安全的结局；加上一个明确的“安全 / 不安全”开关，罕见事件就成了可以点名要、可以重复、可以对比的条件。",
+   "method": "Built on Cosmos 3. A model trained on safe driving (NominalWorld) is adapted to a small set of real unsafe dashcam clips (DemonWorld) and generates hazardous continuations of ordinary scenes; a vision-language filter (DangerJudge) removes implausible ones; DangerWorld is then trained on real footage plus the accepted synthetic clips, conditioned on visual history, a meta-action and a safety label.",
+   "method_zh": "基于 Cosmos 3。先用安全驾驶视频训练出 NominalWorld，再用少量真实的危险行车记录仪片段把它适配为 DemonWorld，让它从普通场景续写出危险的后续；随后由视觉语言模型过滤器 DangerJudge 剔除不合理的片段；最后用真实视频加上通过筛选的合成片段训练 DangerWorld，条件是视觉历史、元动作和安全标签。",
+   "specs": "Conditions: visual history + ego meta-action + safety label · closed-loop test on 292 scenes (139 rear-end, 89 cut-in, 21 with vulnerable road users, 43 others) · nearly 80% fewer unsafe behaviors after fine-tuning (authors' report)",
+   "keywords": [
+    "driving world model",
+    "safety-critical scenarios",
+    "collision",
+    "near miss",
+    "Cosmos 3",
+    "policy fine-tuning",
+    "controllable generation"
+   ],
+   "video": {
+    "url": "https://zsh2000.github.io/dangerworld/media/overview.mp4"
+   },
+   "images": [
+    "https://zsh2000.github.io/dangerworld/media/teaser.png",
+    "https://zsh2000.github.io/dangerworld/media/pipeline.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.29367",
+    "arxiv": "2612.29367",
+    "venue": "arXiv 2026",
+    "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies"
+   },
+   "source_url": "https://zsh2000.github.io/dangerworld/",
+   "collections": [
+    "trend-physical-ai",
+    "trend-world-simulators"
+   ]
+  },
+  {
+   "id": "runjia-qian--roboforcing",
+   "creator_ids": [
+    "runjia-qian"
+   ],
+   "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
+   "year": 2026,
+   "date": "2026-12-17",
+   "field": "world-models",
+   "sub": "simulation",
+   "modalities": [
+    "frame-stream"
+   ],
+   "inputs": [
+    "image",
+    "action",
+    "camera"
+   ],
+   "timing": "real-time",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "responsiveness",
+    "reactivity",
+    "control"
+   ],
+   "kind": "research",
+   "description": "RoboForcing is a streaming video world model for robots and human hands. Given the current camera views and a stream of commanded hand or gripper motion, it generates what the cameras would see next, in four denoising steps per chunk; the team describes it as real-time at 24 fps and shows a three-view stream that follows a teleoperated AgiBot G1. Human hands and different robot grippers share one control format, 2D keypoint trajectories projected into each camera, so one model covers first-person human video and single-arm, dual-arm and humanoid robots. On the authors' first-person benchmark, hand-keypoint error is 67.4% and 69.4% lower than with Cosmos3 Nano and Super. By Riemann Dynamics with researchers from NTU, SJTU, USTC, CUHK and Tsinghua; code and weights are released under Apache 2.0, and inference needs an 80 GB GPU.",
+   "description_zh": "RoboForcing 是一个面向机器人和人手的流式视频世界模型。给定当前的摄像头画面和一串手部或夹爪的动作指令，它生成摄像头接下来会看到的画面，每个片段只需四步去噪；团队称其可以 24 fps 实时生成，并展示了跟随遥操作 AgiBot G1 的三视角视频流。人手和不同机器人的夹爪共用同一种控制格式，即投影到各个相机画面上的 2D 关键点轨迹，因此一个模型就能覆盖第一人称人手视频以及单臂、双臂和人形机器人。在作者的第一人称评测中，手部关键点误差比 Cosmos3 Nano 和 Super 分别低 67.4% 和 69.4%。由 Riemann Dynamics 与来自 NTU、上海交通大学、中国科学技术大学、香港中文大学和清华大学的研究者合作完成；代码和权重以 Apache 2.0 许可发布，推理需要一块 80 GB 显存的 GPU。",
+   "idea_en": "Describing every body as keypoints drawn on the image lets human video teach a robot simulator, and four-step causal generation makes that simulator fast enough to be driven live by a teleoperator.",
+   "idea_zh": "把各种“身体”都表示成画在图像上的关键点，人类视频就能用来教机器人模拟器；四步因果生成又让这个模拟器快到可以由遥操作员实时驱动。",
+   "method": "A mixture-of-experts video diffusion transformer (30B parameters in total, 2.9B active per token) is trained on 7,227 hours of human and robot interaction video, with keypoint heatmaps and per-view camera encoding as conditions. Block-causal training and consistency distillation cut sampling from 40 steps to 4, and the generator is then refined on its own rollouts against a bidirectional teacher.",
+   "method_zh": "一个混合专家（MoE）视频扩散 Transformer（总参数 300 亿，每个 token 激活 29 亿）在 7227 小时的人类与机器人交互视频上训练，以关键点热图和逐视角的相机编码作为条件。通过块因果训练和一致性蒸馏，采样从 40 步减少到 4 步；之后再以一个双向教师模型为目标，在生成器自己的滚动输出上继续优化。",
+   "specs": "30B-parameter MoE, 2.9B active per token · 7,227 h of human and robot video · 4 steps per chunk, 24 fps · 81-frame clip in 101 block forward passes vs 1,621 for the 40-step teacher · Apache 2.0 · 80 GB GPU for inference",
+   "keywords": [
+    "robot world model",
+    "action-conditioned video",
+    "cross-embodiment",
+    "keypoint control",
+    "streaming generation",
+    "distillation",
+    "teleoperation",
+    "open weights"
+   ],
+   "video": {
+    "url": "https://unia0735.github.io/roboforcing/assets/videos/teaser.mp4"
+   },
+   "images": [
+    "https://unia0735.github.io/roboforcing/assets/videos/teaser_poster.webp",
+    "https://arxiv.org/html/2612.28590v1/overview_cropped.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.28590",
+    "arxiv": "2612.28590",
+    "venue": "arXiv 2026",
+    "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments"
+   },
+   "source_url": "https://unia0735.github.io/roboforcing/",
+   "code_url": "https://github.com/UNIA0735/roboforcing-code",
+   "collections": [
+    "trend-physical-ai",
+    "trend-open-weights",
+    "trend-realtime"
+   ]
+  },
+  {
+   "id": "chao-liu--causal-pdd",
+   "creator_ids": [
+    "chao-liu",
+    "nvidia"
+   ],
+   "title": "Causal PDD: Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+   "year": 2026,
+   "date": "2026-12-16",
+   "field": "video",
+   "sub": "realtime",
+   "also": [
+    "world-models"
+   ],
+   "modalities": [
+    "frame-stream",
+    "flat-video"
+   ],
+   "inputs": [
+    "text",
+    "image",
+    "camera"
+   ],
+   "timing": "real-time",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "responsiveness",
+    "persistence"
+   ],
+   "kind": "research",
+   "description": "Causal PDD turns a large pretrained video model into a streaming one that generates chunk by chunk in four steps, in a single distillation stage. NVIDIA shows three such students: text-to-video with sound distilled from MiniMax H3, camera-controlled image-to-video that returns to viewpoints it has already shown, and depth-controlled video-to-video, the last two distilled from Wan 2.1 14B models. NVIDIA reports that the camera-controlled student produces 60-second rollouts in real time on one GB300 GPU, at 16 fps, and at 53 fps on eight. By NVIDIA with the University of Illinois Urbana-Champaign, the University of Toronto and Stanford. The project page links NVIDIA's open FastGen distillation framework, whose README did not yet list Causal PDD on 20 December 2026.",
+   "description_zh": "Causal PDD 只用一个蒸馏阶段，就能把大型预训练视频模型变成逐片段生成、每个片段四步的流式模型。NVIDIA 展示了三个这样的学生模型：由 MiniMax H3 蒸馏而来的带声音文生视频，能回到此前看过的视角的相机可控图生视频，以及深度可控的视频到视频，后两者由 Wan 2.1 14B 模型蒸馏而来。据 NVIDIA 报告，相机可控的学生模型在一块 GB300 GPU 上能以 16 fps 实时生成 60 秒的连续画面，用八块时可达 53 fps。由 NVIDIA 与伊利诺伊大学厄巴纳-香槟分校、多伦多大学和斯坦福大学合作完成。项目页的代码链接指向 NVIDIA 开源的 FastGen 蒸馏框架，截至 2026 年 12 月 20 日，其 README 中尚未列出 Causal PDD。",
+   "idea_en": "Matching a causal teacher chunk by chunk and the original model window by window gives a few-step streaming generator that keeps the variety of the original, and a learned, compressed memory lets it look back a minute without the cost growing with the video.",
+   "idea_zh": "逐片段对齐因果教师、逐窗口对齐原始模型，得到的少步流式生成器保留了原模型的多样性；再加上一个学出来的压缩记忆，它可以回看一分钟前的内容，而开销不随视频变长而增加。",
+   "method": "One distillation stage matches the chunk-wise denoising trajectory of a causal teacher and the window-wise distribution of the original bidirectional model. Older frames in the key-value cache are pooled by a learnable compressor into fine and coarse tokens, and a selector retrieves only the most relevant history for each new chunk. Training streams over long videos one 5-second window at a time and carries the history in the student's cache.",
+   "method_zh": "单阶段蒸馏同时匹配两个目标：因果教师逐片段的去噪轨迹，以及原始双向模型逐窗口的分布。键值缓存中较早的帧由可学习的压缩器汇聚成细、粗两级 token，选择器只为每个新片段取回最相关的历史。训练时在长视频上流式推进，每次只处理一个 5 秒窗口，历史保存在学生模型的缓存里。",
+   "specs": "4 steps per chunk · camera-controlled student: 16 fps on one GB300 (18 fps with a lighter decoder), 53 fps on eight GPUs, 60 s rollouts · students from MiniMax H3 (24 fps, with audio) and Wan 2.1 14B (16 fps)",
+   "keywords": [
+    "distillation",
+    "autoregressive video",
+    "streaming generation",
+    "KV cache compression",
+    "camera control",
+    "MiniMax H3",
+    "Wan 2.1",
+    "FastGen"
+   ],
+   "video": {
+    "url": "https://research.nvidia.com/labs/genair/causal-pdd/videos/demo/streaming/streamed-mobile.mp4"
+   },
+   "images": [
+    "https://research.nvidia.com/labs/genair/causal-pdd/assets/streaming_frames.jpg",
+    "https://research.nvidia.com/labs/genair/causal-pdd/assets/kv_memory.jpg"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.27215",
+    "arxiv": "2612.27215",
+    "venue": "arXiv 2026",
+    "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation"
+   },
+   "source_url": "https://research.nvidia.com/labs/genair/causal-pdd",
+   "code_url": "https://github.com/NVlabs/FastGen",
+   "collections": [
+    "trend-realtime"
+   ]
+  },
+  {
+   "id": "hongze-chen--best",
+   "creator_ids": [
+    "hongze-chen"
+   ],
+   "title": "BeST: Beyond-the-Window State Memory for Long-Horizon Streaming and Interactive Video Generation",
+   "year": 2026,
+   "date": "2026-12-15",
+   "field": "video",
+   "sub": "realtime",
+   "also": [
+    "world-models"
+   ],
+   "modalities": [
+    "frame-stream"
+   ],
+   "inputs": [
+    "text"
+   ],
+   "timing": "real-time",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "persistence",
+    "responsiveness"
+   ],
+   "kind": "research",
+   "description": "BeST is a streaming text-to-video generator that keeps a compact running memory of everything it has shown, next to the usual short window of recent frames. Subjects and scenes introduced early stay consistent through minute-long videos, including videos steered by a series of prompts given while the video unfolds (one demo runs 60 seconds across six prompts), and the memory does not grow with the length of the video. It generates 832×480 video chunk by chunk; the authors measure a throughput of 17.6 frames per second for 16 fps video. By the Hong Kong University of Science and Technology with LIGHTSPEED; the code (Apache 2.0) and checkpoints are released.",
+   "description_zh": "BeST 是一个流式文生视频生成器：除了通常保留的一小段最近帧之外，它还维护一份紧凑的、不断更新的记忆，记录此前出现过的全部内容。早期出现的人物和场景能在长达一分钟的视频里保持一致，包括在视频生成过程中用一连串提示词引导的情况（其中一个演示用六条提示词生成了 60 秒），而记忆的大小不随视频变长而增加。它逐片段生成 832×480 的视频；作者测得生成 16 fps 视频时的吞吐为每秒 17.6 帧。由香港科技大学与 LIGHTSPEED 合作完成；代码（Apache 2.0）和模型权重均已发布。",
+   "idea_en": "A bounded window forgets whatever leaves it; a small recurrent state that is rewritten once per chunk lets a streaming generator remember an object that changed and later comes back, at a fixed cost.",
+   "idea_zh": "有限的窗口会忘掉移出窗口的一切；一个每生成一个片段就改写一次的小型循环状态，让流式生成器能以固定的开销记住发生过变化、之后又重新出现的物体。",
+   "method": "Built on Causal Forcing, a four-step autoregressive generator distilled from Wan 2.1 (1.3B). Each attention head keeps a 128×128 state that is updated once per finished chunk by an associative write with a learned proximity term and no explicit decay. The memory is first adapted to the frozen generator; both are then trained with distribution matching distillation on a mix of real-video prefixes and the model's own long rollouts.",
+   "method_zh": "基于 Causal Forcing（由 Wan 2.1 1.3B 蒸馏得到的四步自回归生成器）。每个注意力头维护一个 128×128 的状态，每完成一个片段就通过一次联想式写入更新，写入带有可学习的邻近项，不做显式衰减。先让记忆适配冻结的生成器，再用分布匹配蒸馏联合训练两者，训练数据混合了以真实视频开头的续写和模型自己生成的长序列。",
+   "specs": "832×480 · 16 fps video at 17.6 fps throughput (authors' measurement) · 3 latent frames per chunk · 128×128 state per attention head · 60 s interactive runs with prompt switches · Apache 2.0",
+   "keywords": [
+    "long video",
+    "streaming generation",
+    "state memory",
+    "interactive prompts",
+    "autoregressive video",
+    "KV cache",
+    "Wan 2.1"
+   ],
+   "video": {
+    "url": "https://stopaimme.github.io/Beyond-the-Window/static/videos/interactive/case1__ours.mp4"
+   },
+   "images": [
+    "https://stopaimme.github.io/Beyond-the-Window/static/videos/interactive/case1__ours.jpg",
+    "https://stopaimme.github.io/Beyond-the-Window/static/images/overview.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.25314",
+    "arxiv": "2612.25314",
+    "venue": "arXiv 2026",
+    "title": "Beyond-the-Window: Learning State Memory for Long-Horizon Streaming and Interactive Video Generation"
+   },
+   "source_url": "https://stopaimme.github.io/Beyond-the-Window/",
+   "code_url": "https://github.com/stopaimme/Beyond-the-Window",
+   "collections": [
+    "trend-realtime",
+    "trend-open-weights"
+   ]
+  },
+  {
+   "id": "cheng-peng--flexavatar-pp",
+   "creator_ids": [
+    "cheng-peng"
+   ],
+   "title": "FlexAvatar++: Reconstructing Animatable Gaussian Head Avatars from a Single Image",
+   "year": 2026,
+   "date": "2026-12-15",
+   "field": "avatars",
+   "sub": "avatar-3d",
+   "modalities": [
+    "avatar",
+    "splats"
+   ],
+   "inputs": [
+    "image",
+    "body"
+   ],
+   "timing": "real-time",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "perceptual-realism",
+    "authoring"
+   ],
+   "kind": "research",
+   "description": "FlexAvatar++ builds an animatable 3D head avatar, made of Gaussian splats, from a single casually taken portrait, with no per-person optimization; the authors report that the result can be driven in real time on mobile devices. The photo is first expanded into several views of the same expression, a feed-forward model turns those views into a static Gaussian head, and a light dynamic branch adds the detail that changes with expression. It is the journal extension of FlexAvatar (CVPR 2026), by Tsinghua University and ByteDance. The project page shows results and comparisons; no code is released.",
+   "description_zh": "FlexAvatar++ 用一张随手拍的人像，就能生成由高斯泼溅构成的可驱动三维头部化身，不需要针对每个人做优化；作者称生成的化身可以在移动设备上实时驱动。它先把这张照片扩展成同一表情的多个视角，再由前馈模型把这些视角重建成静态的高斯头部，最后由一个轻量的动态分支补上随表情变化的细节。该工作是 FlexAvatar（CVPR 2026）的期刊扩展版，由清华大学与字节跳动合作完成。项目页展示了结果与对比，代码没有发布。",
+   "idea_en": "Turning one photo into several consistent views before reconstruction converts an under-constrained problem into a well-conditioned one, which is what lets a one-selfie avatar hold up from the side.",
+   "idea_zh": "先把一张照片变成多个彼此一致的视角再做重建，就把一个欠约束的问题变成了条件良好的问题，这正是“一张自拍生成的化身”从侧面看也站得住的原因。",
+   "method": "A reconstruction-oriented multi-view synthesizer generates same-expression views under controlled cameras; a feed-forward model aggregates them into a UV-aligned latent and decodes a static Gaussian avatar; a UV-space branch predicts expression residuals guided by position maps for the dynamic Gaussians. Training mixes captured 3D data with generated pseudo-4D data.",
+   "method_zh": "一个面向重建的多视角合成器在受控相机下生成同一表情的多个视角；前馈模型把它们聚合成与 UV 对齐的潜表示，并解码出静态高斯化身；UV 空间的分支在位置图的引导下预测表情残差，用于动态高斯。训练数据混合了实拍的三维数据和生成的伪 4D 数据。",
+   "specs": "Single image in · feed-forward, no per-subject optimization · real-time driving on mobile devices (authors' report)",
+   "keywords": [
+    "Gaussian head avatar",
+    "single image",
+    "feed-forward reconstruction",
+    "multi-view synthesis",
+    "mobile real-time",
+    "FlexAvatar"
+   ],
+   "video": {
+    "url": "https://pengc02.github.io/flexavatarpp/assets/videos/teaser_expressions_scroll.mp4"
+   },
+   "images": [
+    "https://pengc02.github.io/flexavatarpp/assets/images/teaser.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.23969",
+    "arxiv": "2612.23969",
+    "venue": "arXiv 2026",
+    "title": "FlexAvatar++: Reconstructing Animatable Gaussian Head Avatars from a Single Image"
+   },
+   "source_url": "https://pengc02.github.io/flexavatarpp/",
+   "collections": [
+    "trend-explicit-3d",
+    "trend-feed-forward"
+   ]
+  }
+ ],
+ "leads": [
+  {
+   "name": "Eleven Lipsync (ElevenLabs, 2026-12-17)",
+   "why": "Added in latest-2026-12f as elevenlabs--eleven-lipsync: an offline lip-sync model for pre-recorded video, with ElevenLabs' launch video.",
+   "link": "https://elevenlabs.io/blog/eleven-lipsync",
+   "found_via": "elevenlabs",
+   "status": "duplicate"
+  },
+  {
+   "name": "Causal PDD (NVIDIA, arXiv 2612.27215)",
+   "why": "Added in latest-2026-12f as chao-liu--causal-pdd with the streaming demo video from the project page; no Causal PDD entry in the FastGen README as of 2026-12-20.",
+   "link": "https://research.nvidia.com/labs/genair/causal-pdd",
+   "found_via": "nvidia",
+   "status": "duplicate"
+  },
+  {
+   "name": "BeST: Beyond the Window (arXiv 2612.25314)",
+   "why": "Added in latest-2026-12f as hongze-chen--best: a streaming long-video generator with a recurrent state memory (code and checkpoints released), not video outside the frame of a display.",
+   "link": "https://stopaimme.github.io/Beyond-the-Window/",
+   "found_via": "seed",
+   "status": "duplicate"
+  },
+  {
+   "name": "FlexAvatar++ (arXiv 2612.23969)",
+   "why": "Added in latest-2026-12f as cheng-peng--flexavatar-pp with the project-page video; no code release.",
+   "link": "https://pengc02.github.io/flexavatarpp/",
+   "found_via": "seed",
+   "status": "duplicate"
+  },
+  {
+   "name": "DeepSeek voice assistant (2026-12-18)",
+   "why": "DeepSeek added spoken conversation to its app with four voices, a web-search toggle and lock-screen controls (TechNode, citing IT Home). No technical description or official video; check whether it is an end-to-end or full-duplex speech model before adding.",
+   "link": "https://technode.com/2026/12/18/deepseek-rolls-out-voice-chat-with-four-voices-and-web-search/",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "PhyState: From RGB to Physics-Grounded 4D Latent World Models (arXiv 2612.28870)",
+   "why": "Predicts future 3D point tracks, velocities and collisions from a single RGB frame instead of pixels (Stability AI and UIUC authors); project page and code exist. A candidate for world-models / simulation if the demo videos show the forecasts clearly.",
+   "link": "https://phystate.github.io/",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "OctoPhys and OctoPhysBench (arXiv 2612.29445)",
+   "why": "Keeps several simultaneous physical events from interfering in generated video, with a benchmark for concurrent events; project page only, no code link on 2026-12-20.",
+   "link": "https://octophys.github.io/",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "COMET: Compositional Memory for Temporally Consistent World Models (arXiv 2612.28018) and DARC (ICLR 2027, arXiv 2612.29444)",
+   "why": "A compositional spatial memory for revisits in video world models, and a training-free cache controller reported to speed up video world models 2.4–3.0× on a Jetson AGX Thor; neither had a project page or video on 2026-12-20.",
+   "link": "https://arxiv.org/abs/2612.28018",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "DuplexKV (ICLR 2027, arXiv 2612.29415)",
+   "why": "Studies which cached context a full-duplex speech model can drop during long conversations; code at github.com/jungwon-choi/DuplexKV, no audio demos found.",
+   "link": "https://arxiv.org/abs/2612.29415",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Xmax AI earlier models and StreamArena",
+   "why": "Xmax AI runs a public arena for real-time video models (arena.xmax.ai) and retires X2.0 on 2026-12-27; check whether the arena publishes rankings that could serve as a benchmark entry.",
+   "link": "https://arena.xmax.ai/",
+   "found_via": "xmax-ai",
+   "status": "open"
+  }
+ ]
+}

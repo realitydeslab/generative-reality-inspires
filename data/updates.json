@@ -1,5 +1,34 @@
 [
  {
+  "date": "2026-12-20",
+  "title_en": "Latest research, December 2026: live video edited as it streams, a driving world model that generates the accident on request, and stereo video without training",
+  "title_zh": "最新研究（2026 年 12 月）：边直播边改写的实时视频，可按要求生成事故的驾驶世界模型，以及免训练的立体视频",
+  "summary_en": "Sweep of 18–20 December 2026: eight new entries. Xmax AI released X2.2, a real-time model that edits a live camera feed (character, outfit, background and style) with about 200 ms of latency, and ElevenLabs added Eleven Lipsync, its first lip-sync model for dubbed video (17 December). From research posted on 15–17 December: NVIDIA's DangerWorld generates near misses and collisions on request, to test and train driving policies; RoboForcing is an open-weight streaming world model that gives human hands and robots one action format; Causal PDD (NVIDIA) and BeST (HKUST with LIGHTSPEED) let streaming video generators keep a minute of history; StereoGraft gets stereo video out of unmodified text-to-video models; and FlexAvatar++ builds a drivable Gaussian head avatar from a single photo. Meta's Hologram reached Early Access, and Whispers from the Star is closing.",
+  "summary_zh": "覆盖 2026 年 12 月 18 日至 20 日：新增八个条目。Xmax AI 发布 X2.2，这个实时模型直接编辑正在进行的摄像头画面（人物、服装、背景和风格），延迟约 200 毫秒；ElevenLabs 推出了它的第一个口型同步模型 Eleven Lipsync，用于配音后的视频（12 月 17 日）。研究方面（12 月 15 日至 17 日公开）：NVIDIA 的 DangerWorld 可按要求生成险情和碰撞，用来测试和训练驾驶策略；RoboForcing 是开放权重的流式世界模型，让人手和机器人共用一种动作表示；Causal PDD（NVIDIA）和 BeST（香港科技大学与 LIGHTSPEED）让流式视频生成器记住长达一分钟的历史；StereoGraft 让未经修改的文生视频模型输出立体视频；FlexAvatar++ 用一张照片生成可驱动的高斯头部化身。此外，Meta 的 Hologram 进入抢先体验，Whispers from the Star 即将停止运营。",
+  "changes": [
+   {
+    "en": "Meta opened Early Access to Hologram for WhatsApp video calls on Meta Ray-Ban Display in the US on 2026-12-18 and described how it works: a two-step, time-causal diffusion transformer generates 448×768 video at 25 fps from both callers' audio, head motion from the glasses and reference clips from a five-minute self-capture. The entry is now filed under audio-driven talking heads rather than photoreal 3D avatars.",
+    "zh": "Meta 于 2026-12-18 在美国面向 Meta Ray-Ban Display 上的 WhatsApp 视频通话开放 Hologram 抢先体验，并介绍了其工作方式：一个两步的时间因果扩散 Transformer，根据通话双方的音频、眼镜测得的头部运动，以及约五分钟自我采集得到的参考片段，生成 448×768、25 fps 的视频。该条目现归入“音频驱动的说话人像与全身”，不再归入“照片级三维化身”。",
+    "url": "https://www.meta.com/blog/introducing-hologram-most-powerful-way-connect-using-meta-ray-ban-display/"
+   },
+   {
+    "en": "Anuttacon will shut down Whispers from the Star permanently on 2026-12-24, sixteen months after release, citing a change in company policy; refunds can be requested until 2027-02-23.",
+    "zh": "Anuttacon 将于 2026-12-24 永久停止运营 Whispers from the Star，距发售 16 个月，理由是公司政策调整；玩家可在 2027-02-23 前申请退款。",
+    "url": "https://technode.com/2026/12/17/mihoyo-co-founders-ai-game-whispers-from-the-star-to-shut-down-after-16-months/"
+   }
+  ],
+  "works": [
+   "xmax-ai--x2-2",
+   "elevenlabs--eleven-lipsync",
+   "shuhong-zheng--dangerworld",
+   "runjia-qian--roboforcing",
+   "chao-liu--causal-pdd",
+   "hongze-chen--best",
+   "israel-ben-david--stereograft",
+   "cheng-peng--flexavatar-pp"
+  ]
+ },
+ {
   "date": "2026-12-19",
   "title_en": "Latest research, December 2026: full-duplex voice learns to see, ByteDance's first real-time world model, and worlds kept in code",
   "title_zh": "最新研究（2026 年 12 月）：全双工语音学会了“看”，字节跳动的首个实时世界模型，以及把状态存在代码里的世界",

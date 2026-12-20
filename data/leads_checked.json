@@ -3376,6 +3376,38 @@
   "batch": "latest-2026-12e"
  },
  {
+  "name": "Eleven Lipsync (ElevenLabs, 2026-12-17)",
+  "why": "Added in latest-2026-12f as elevenlabs--eleven-lipsync: an offline lip-sync model for pre-recorded video, with ElevenLabs' launch video.",
+  "link": "https://elevenlabs.io/blog/eleven-lipsync",
+  "found_via": "elevenlabs",
+  "status": "duplicate",
+  "batch": "latest-2026-12f"
+ },
+ {
+  "name": "Causal PDD (NVIDIA, arXiv 2612.27215)",
+  "why": "Added in latest-2026-12f as chao-liu--causal-pdd with the streaming demo video from the project page; no Causal PDD entry in the FastGen README as of 2026-12-20.",
+  "link": "https://research.nvidia.com/labs/genair/causal-pdd",
+  "found_via": "nvidia",
+  "status": "duplicate",
+  "batch": "latest-2026-12f"
+ },
+ {
+  "name": "BeST: Beyond the Window (arXiv 2612.25314)",
+  "why": "Added in latest-2026-12f as hongze-chen--best: a streaming long-video generator with a recurrent state memory (code and checkpoints released), not video outside the frame of a display.",
+  "link": "https://stopaimme.github.io/Beyond-the-Window/",
+  "found_via": "seed",
+  "status": "duplicate",
+  "batch": "latest-2026-12f"
+ },
+ {
+  "name": "FlexAvatar++ (arXiv 2612.23969)",
+  "why": "Added in latest-2026-12f as cheng-peng--flexavatar-pp with the project-page video; no code release.",
+  "link": "https://pengc02.github.io/flexavatarpp/",
+  "found_via": "seed",
+  "status": "duplicate",
+  "batch": "latest-2026-12f"
+ },
+ {
   "name": "Niantic Spatial Gaussian splat relighting (beta, 2026-09-19)",
   "why": "Covered in round 5 by niantic-spatial--scene-variation (relighting plus object interaction, 2026-11-10).",
   "link": "https://radiancefields.com/niantic-spatial-launches-gaussian-splat-relighting",

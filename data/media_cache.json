@@ -22073,5 +22073,203 @@
   "ok": true,
   "type": "image",
   "content_type": "image/jpeg"
+ },
+ "video:youtube:1p6Xke1wnXA": {
+  "url": "https://www.youtube.com/watch?v=1p6Xke1wnXA",
+  "ok": true,
+  "platform": "youtube",
+  "id": "1p6Xke1wnXA",
+  "title": "Meet Xmax X2.2",
+  "author": "Xmax AI",
+  "thumbnail": "https://i.ytimg.com/vi/1p6Xke1wnXA/hqdefault.jpg"
+ },
+ "img:https://cdn-xmaxai-overseas-1256661457.cos.accelerate.myqcloud.com/official/og/xmax-ai-open-graph.png?v=8": {
+  "url": "https://cdn-xmaxai-overseas-1256661457.cos.accelerate.myqcloud.com/official/og/xmax-ai-open-graph.png?v=8",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "video:youtube:BvrOZOhvGhE": {
+  "url": "https://www.youtube.com/watch?v=BvrOZOhvGhE",
+  "ok": true,
+  "platform": "youtube",
+  "id": "BvrOZOhvGhE",
+  "title": "Introducing Eleven Lipsync",
+  "author": "ElevenLabs",
+  "thumbnail": "https://i.ytimg.com/vi/BvrOZOhvGhE/hqdefault.jpg"
+ },
+ "img:https://eleven-public-cdn.elevenlabs.io/payloadcms/ctbj8g7so9u-eleven-lipsync-blog-cover-16x9.webp": {
+  "url": "https://eleven-public-cdn.elevenlabs.io/payloadcms/ctbj8g7so9u-eleven-lipsync-blog-cover-16x9.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "video:mp4:https://www.ibendavid.com/stereograft/media/teaser/teaser_sbs.mp4": {
+  "url": "https://www.ibendavid.com/stereograft/media/teaser/teaser_sbs.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://www.ibendavid.com/stereograft/media/teaser/teaser_sbs.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://www.ibendavid.com/stereograft/static/images/social-card.jpg": {
+  "url": "https://www.ibendavid.com/stereograft/static/images/social-card.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://arxiv.org/html/2612.29130v1/fig1_teaser.png": {
+  "url": "https://arxiv.org/html/2612.29130v1/fig1_teaser.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2612.29130": {
+  "arxiv": "2612.29130",
+  "ok": true,
+  "type": "arxiv",
+  "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.29130"
+ },
+ "video:mp4:https://zsh2000.github.io/dangerworld/media/overview.mp4": {
+  "url": "https://zsh2000.github.io/dangerworld/media/overview.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://zsh2000.github.io/dangerworld/media/overview.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://zsh2000.github.io/dangerworld/media/teaser.png": {
+  "url": "https://zsh2000.github.io/dangerworld/media/teaser.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "img:https://zsh2000.github.io/dangerworld/media/pipeline.png": {
+  "url": "https://zsh2000.github.io/dangerworld/media/pipeline.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2612.29367": {
+  "arxiv": "2612.29367",
+  "ok": true,
+  "type": "arxiv",
+  "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.29367"
+ },
+ "video:mp4:https://unia0735.github.io/roboforcing/assets/videos/teaser.mp4": {
+  "url": "https://unia0735.github.io/roboforcing/assets/videos/teaser.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://unia0735.github.io/roboforcing/assets/videos/teaser.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://unia0735.github.io/roboforcing/assets/videos/teaser_poster.webp": {
+  "url": "https://unia0735.github.io/roboforcing/assets/videos/teaser_poster.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "img:https://arxiv.org/html/2612.28590v1/overview_cropped.png": {
+  "url": "https://arxiv.org/html/2612.28590v1/overview_cropped.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2612.28590": {
+  "arxiv": "2612.28590",
+  "ok": true,
+  "type": "arxiv",
+  "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.28590"
+ },
+ "video:mp4:https://research.nvidia.com/labs/genair/causal-pdd/videos/demo/streaming/streamed-mobile.mp4": {
+  "url": "https://research.nvidia.com/labs/genair/causal-pdd/videos/demo/streaming/streamed-mobile.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://research.nvidia.com/labs/genair/causal-pdd/videos/demo/streaming/streamed-mobile.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://research.nvidia.com/labs/genair/causal-pdd/assets/streaming_frames.jpg": {
+  "url": "https://research.nvidia.com/labs/genair/causal-pdd/assets/streaming_frames.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://research.nvidia.com/labs/genair/causal-pdd/assets/kv_memory.jpg": {
+  "url": "https://research.nvidia.com/labs/genair/causal-pdd/assets/kv_memory.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2612.27215": {
+  "arxiv": "2612.27215",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.27215"
+ },
+ "video:mp4:https://stopaimme.github.io/Beyond-the-Window/static/videos/interactive/case1__ours.mp4": {
+  "url": "https://stopaimme.github.io/Beyond-the-Window/static/videos/interactive/case1__ours.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://stopaimme.github.io/Beyond-the-Window/static/videos/interactive/case1__ours.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://stopaimme.github.io/Beyond-the-Window/static/videos/interactive/case1__ours.jpg": {
+  "url": "https://stopaimme.github.io/Beyond-the-Window/static/videos/interactive/case1__ours.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://stopaimme.github.io/Beyond-the-Window/static/images/overview.png": {
+  "url": "https://stopaimme.github.io/Beyond-the-Window/static/images/overview.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2612.25314": {
+  "arxiv": "2612.25314",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Beyond-the-Window: Learning State Memory for Long-Horizo Streaming and Interactive Video Generation",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.25314"
+ },
+ "video:mp4:https://pengc02.github.io/flexavatarpp/assets/videos/teaser_expressions_scroll.mp4": {
+  "url": "https://pengc02.github.io/flexavatarpp/assets/videos/teaser_expressions_scroll.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://pengc02.github.io/flexavatarpp/assets/videos/teaser_expressions_scroll.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://pengc02.github.io/flexavatarpp/assets/images/teaser.png": {
+  "url": "https://pengc02.github.io/flexavatarpp/assets/images/teaser.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2612.23969": {
+  "arxiv": "2612.23969",
+  "ok": true,
+  "type": "arxiv",
+  "title": "FlexAvatar++: Reconstructing Animatable Gaussian Head Avatars from a Single Image",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.23969"
+ },
+ "ytmax:1p6Xke1wnXA": {
+  "url": "https://i.ytimg.com/vi/1p6Xke1wnXA/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:BvrOZOhvGhE": {
+  "url": "https://i.ytimg.com/vi/BvrOZOhvGhE/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
  }
 }
