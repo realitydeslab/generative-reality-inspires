@@ -1,0 +1,1552 @@
+{
+ "batch": "works-fest-immersive",
+ "creators": [
+  {
+   "id": "aria-studios",
+   "name": "Aria Studios",
+   "name_zh": "",
+   "kind": "studio",
+   "role": "Seoul studio for AI-driven interactive film",
+   "based": "Seoul, KR",
+   "bio": "Korean production studio that made the AI interactive thriller Apartment: In the Realm of Ripley, credited for its generative AI.",
+   "why": "Mixes a cinema audience, a VR player and a voice-driven AI actor in one branching story.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {},
+   "role_zh": "首尔的 AI 互动电影工作室",
+   "bio_zh": "韩国制作公司，创作了 AI 互动惊悚作品《Apartment: In the Realm of Ripley》，并负责其中的生成式 AI。",
+   "why_zh": "把影院观众、VR 体验者和一个用语音互动的 AI 演员放进同一个分支故事里。",
+   "based_zh": "韩国首尔",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "minhyuk-che",
+   "name": "Minhyuk Che",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Director at K-Arts Art Technology Lab",
+   "based": "Seoul, KR",
+   "bio": "Korean director whose generative VR work 8 PM and the Cat was produced by the Korea National University of Arts (K-Arts) Art Technology Lab.",
+   "why": "Uses images and monologues generated in real time to make a VR work about grief that differs each time.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {},
+   "role_zh": "韩国艺术综合学校艺术科技实验室导演",
+   "bio_zh": "韩国导演，其生成式 VR 作品《8 PM and the Cat》由韩国艺术综合学校（K-Arts）艺术科技实验室制作。",
+   "why_zh": "用实时生成的图像和独白，做出一部每次都不同的关于哀悼的 VR 作品。",
+   "based_zh": "韩国首尔",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "30-ninjas",
+   "name": "30 Ninjas",
+   "name_zh": "",
+   "kind": "studio",
+   "role": "Doug Liman's immersive production company",
+   "based": "Brooklyn, US",
+   "bio": "Production company co-founded by director Doug Liman, Julina Tatlock and Jed Weintrob, making immersive and interactive films.",
+   "why": "Its Asteroid extends a 180° film into a spoken conversation with an AI version of one of its actors.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {
+    "site": "https://www.30ninjas.com",
+    "youtube": "https://www.youtube.com/user/30ninjas"
+   },
+   "role_zh": "导演道格·里曼的沉浸式制作公司",
+   "bio_zh": "由导演 Doug Liman 与 Julina Tatlock、Jed Weintrob 联合创立的制作公司，制作沉浸式与互动电影。",
+   "why_zh": "其作品《Asteroid》把一部 180° 影片延伸为与片中演员的 AI 分身对话。",
+   "based_zh": "美国布鲁克林",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "smartphone-orchestra",
+   "name": "The Smartphone Orchestra",
+   "name_zh": "",
+   "kind": "studio",
+   "role": "Amsterdam studio for participatory group experiences",
+   "based": "Amsterdam, NL",
+   "bio": "Studio led by XR creator Steye Hallema that turns audiences' own smartphones into the interface for collective live experiences.",
+   "why": "Ancestors uses AI-generated images of participants' imagined descendants to make the future personal.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {
+    "site": "https://smartphoneorchestra.com"
+   },
+   "role_zh": "阿姆斯特丹的群体参与式体验工作室",
+   "bio_zh": "由 XR 创作者 Steye Hallema 领导的工作室，把观众自己的智能手机变成集体现场体验的界面。",
+   "why_zh": "《Ancestors》用 AI 生成参与者想象中的后代形象，让未来变得与个人相关。",
+   "based_zh": "荷兰阿姆斯特丹",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "rashaad-newsome",
+   "name": "Rashaad Newsome",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Interdisciplinary artist",
+   "based": "New York, US",
+   "bio": "American artist working across collage, performance and AI; former Stanford HAI artist-in-residence, creator of the AI performer Being.",
+   "why": "Being is an AI character trained on Black thinkers' words that teaches, performs and talks with audiences.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {
+    "site": "https://rashaadnewsome.com"
+   },
+   "role_zh": "跨领域艺术家",
+   "bio_zh": "美国艺术家，作品横跨拼贴、表演与人工智能；曾任斯坦福 HAI 驻留艺术家，创作了 AI 表演者 Being。",
+   "why_zh": "Being 是一个以黑人思想者的话语训练的 AI 角色，会授课、表演并与观众对话。",
+   "based_zh": "美国纽约",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "domestic-data-streamers",
+   "name": "Domestic Data Streamers",
+   "name_zh": "",
+   "kind": "studio",
+   "role": "Barcelona art and research studio",
+   "based": "Barcelona, ES",
+   "bio": "Barcelona collective working with data, art and social research; runs the Synthetic Memories project since 2022.",
+   "why": "Shows generative image models used with people, in guided sessions, to picture memories that were never photographed.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {
+    "site": "https://www.domesticstreamers.com"
+   },
+   "role_zh": "巴塞罗那的艺术与研究工作室",
+   "bio_zh": "巴塞罗那的创作团体，结合数据、艺术与社会研究；自 2022 年起开展 Synthetic Memories 项目。",
+   "why_zh": "展示了如何在有引导的面谈中，与当事人一起用图像生成模型呈现从未被拍下的记忆。",
+   "based_zh": "西班牙巴塞罗那",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "jonathan-chaim-reus",
+   "name": "Jonathan Chaim Reus",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Artist and musician working with AI voice",
+   "based": "Netherlands",
+   "bio": "American-born artist and musician based in the Netherlands, developer of the real-time AI voice instrument Tungnaá with Victor Shepardson.",
+   "why": "Turns the making of a voice-clone dataset into a live performance between a singer and his clone.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {
+    "site": "https://jonathanreus.com"
+   },
+   "role_zh": "从事 AI 声音创作的艺术家与音乐人",
+   "bio_zh": "生于美国、常驻荷兰的艺术家与音乐人，与 Victor Shepardson 合作开发实时 AI 声音乐器 Tungnaá。",
+   "why_zh": "把制作声音克隆数据集的过程变成歌者与其克隆声音之间的现场表演。",
+   "based_zh": "荷兰",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "andrew-herzog",
+   "name": "Andrew Herzog",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Artist and filmmaker (Studio A.H.)",
+   "based": "USA",
+   "bio": "American artist and filmmaker whose Studio A.H. works on hybrid documentary made with generative models.",
+   "why": "Deer Hunter inserts a model-generated animal into real documentary footage while keeping the original camera move.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {
+    "site": "https://www.andrewherzog.com"
+   },
+   "role_zh": "艺术家与电影人（Studio A.H.）",
+   "bio_zh": "美国艺术家与电影人，其工作室 Studio A.H. 用生成模型制作混合形态的纪录影像。",
+   "why_zh": "《Deer Hunter》把模型生成的动物放进真实纪录片画面，同时保留原有的摄影机运动。",
+   "based_zh": "美国",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "tianji-yu",
+   "name": "Tianji Yu",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Animator and filmmaker",
+   "based": "China",
+   "bio": "Chinese animator whose 3D documentary Ping Pong is built on a real conversation with an AI voice assistant.",
+   "why": "Uses an AI voice as a documentary character rather than as a tool.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {},
+   "role_zh": "动画导演",
+   "bio_zh": "中国动画创作者，其三维纪录动画《Ping Pong》基于他与 AI 语音助手的一段真实对话。",
+   "why_zh": "把 AI 声音当作纪录片中的一个角色，而不只是工具。",
+   "based_zh": "中国",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "hanna-haaslahti",
+   "name": "Hanna Haaslahti",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Media artist",
+   "based": "Helsinki, FI",
+   "bio": "Finnish artist who works with face capture, computer vision and generated images in room-scale installations.",
+   "why": "Her Ancestors turns visitors into digital doubles that meet, pair and produce generated descendants.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {
+    "site": "https://www.hannahaaslahti.net"
+   },
+   "role_zh": "媒体艺术家",
+   "bio_zh": "芬兰艺术家，在房间尺度的装置中使用面部捕捉、计算机视觉与生成图像。",
+   "why_zh": "她的《Ancestors》把观众变成数字分身，让它们相遇、结合并生成后代。",
+   "based_zh": "芬兰赫尔辛基",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "sarah-rothberg",
+   "name": "Sarah Rothberg",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Artist working with software and XR",
+   "based": "New York, US",
+   "bio": "American artist making software-driven works on conversation, memory and technology; represented by bitforms gallery.",
+   "why": "FOREVER MEETINGS runs endless local LLM conversations between avatars as a gallery work.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {
+    "site": "https://sarahrothberg.com"
+   },
+   "role_zh": "以软件与 XR 创作的艺术家",
+   "bio_zh": "美国艺术家，以软件驱动的作品探讨对话、记忆与技术；由 bitforms 画廊代理。",
+   "why_zh": "《FOREVER MEETINGS》在画廊里让化身之间无休止地进行本地大语言模型对话。",
+   "based_zh": "美国纽约",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "parag-k-mital",
+   "name": "Parag K. Mital",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Artist and AI researcher",
+   "based": "Los Angeles, US",
+   "bio": "American artist and researcher working on computational audiovisual art and multi-agent narrative simulation.",
+   "why": "The Game of Whispers runs a society of LLM-driven characters in a game engine whose rumours and alliances evolve live.",
+   "disciplines": [
+    "media-art",
+    "ml"
+   ],
+   "links": {},
+   "role_zh": "艺术家与 AI 研究者",
+   "bio_zh": "美国艺术家与研究者，研究计算视听艺术与多智能体叙事模拟。",
+   "why_zh": "《The Game of Whispers》在游戏引擎中运行一个由大语言模型驱动的角色社会，谣言与联盟实时演变。",
+   "based_zh": "美国洛杉矶",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "emeline-courcier",
+   "name": "Emeline Courcier",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Photographer and video artist",
+   "based": "Paris, FR",
+   "bio": "French-Vietnamese photographer and video artist working with family archives and AI-generated images.",
+   "why": "Uses image generation to fill gaps in a family history, told by several generations at once.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {},
+   "role_zh": "摄影师与影像艺术家",
+   "bio_zh": "法越裔摄影师与影像艺术家，以家族档案和 AI 生成图像创作。",
+   "why_zh": "用图像生成填补家族历史中的空白，由几代人同时讲述。",
+   "based_zh": "法国巴黎",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "gregor-petrikovic",
+   "name": "Gregor Petrikovič",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Filmmaker and artist",
+   "based": "Slovakia",
+   "bio": "Slovak filmmaker who records conversations with people around him and pairs them with AI-generated images.",
+   "why": "Sincerely, Victor Pike treats the anomalies of generated images as the texture of memory.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {},
+   "role_zh": "电影人与艺术家",
+   "bio_zh": "斯洛伐克电影人，录下身边人的谈话，并配以 AI 生成的影像。",
+   "why_zh": "《Sincerely, Victor Pike》把生成图像的异常之处当作记忆的质感。",
+   "based_zh": "斯洛伐克",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "john-fitzgerald",
+   "name": "John Fitzgerald",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Artist and director (Techno Firma)",
+   "based": "New York, US",
+   "bio": "New York artist and director who works with machine learning on film archives; co-director with Godfrey Reggio of Beyond The Vivid Unknown.",
+   "why": "Rebuilds a classic film as a live system that generates image and music in response to visitors.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {},
+   "role_zh": "艺术家与导演（Techno Firma）",
+   "bio_zh": "纽约艺术家与导演，用机器学习处理电影档案；与 Godfrey Reggio 共同执导《Beyond The Vivid Unknown》。",
+   "why_zh": "把一部经典电影重建为一个根据观众实时生成画面与音乐的系统。",
+   "based_zh": "美国纽约",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "nilor-studio",
+   "name": "Nilor Studio",
+   "name_zh": "",
+   "kind": "studio",
+   "role": "London studio for AI installations and performance",
+   "based": "London, UK",
+   "bio": "London studio (Nilor Corp) that builds AI and VFX pipelines for immersive installations and live audience performances.",
+   "why": "Its tAxI and GAWD v. The People put conversational AI characters and generated visuals in front of live audiences.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {
+    "site": "https://nilor.cool"
+   },
+   "role_zh": "伦敦的 AI 装置与演出工作室",
+   "bio_zh": "伦敦工作室（Nilor Corp），为沉浸式装置和现场观众演出搭建 AI 与视觉特效流程。",
+   "why_zh": "其作品《tAxI》和《GAWD v. The People》让对话式 AI 角色与生成画面直接面对现场观众。",
+   "based_zh": "英国伦敦",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "martyna-marciniak",
+   "name": "Martyna Marciniak",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Artist and researcher",
+   "based": "Poland",
+   "bio": "Polish artist and researcher studying synthetic images, hoaxes and the aesthetics of visual evidence.",
+   "why": "Anatomy of Non-Fact makes a generated hoax, the Balenciaga Pope, speak about fact and images.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {
+    "site": "https://www.martyna.digital"
+   },
+   "role_zh": "艺术家与研究者",
+   "bio_zh": "波兰艺术家与研究者，研究合成图像、骗局与视觉证据的美学。",
+   "why_zh": "《Anatomy of Non-Fact》让一个生成的骗局形象——“巴黎世家教皇”——开口谈论事实与图像。",
+   "based_zh": "波兰",
+   "connected_to": [],
+   "discovered_via": "seed"
+  }
+ ],
+ "works": [
+  {
+   "id": "aria-studios--apartment-in-the-realm-of-ripley",
+   "creator_ids": [
+    "aria-studios"
+   ],
+   "title": "Apartment: In the Realm of Ripley",
+   "year": 2024,
+   "date": "2024-08",
+   "field": "genxr",
+   "sub": "narrative",
+   "also": [
+    "audio"
+   ],
+   "modalities": [
+    "vr-scenario",
+    "speech",
+    "dialogue"
+   ],
+   "inputs": [
+    "speech"
+   ],
+   "timing": "turn-based",
+   "access": [],
+   "lenses": [
+    "co-creation",
+    "reactivity"
+   ],
+   "kind": "experience",
+   "description": "An AI interactive thriller set in a 'mind upload' of a murder witness's memories: an audience watches a 2D film and steers it by voice through an on-screen AI actor, while one member plays the VR version shaped by the group's choices; at the end everyone talks to the AI actor directly.",
+   "description_zh": "一部 AI 互动惊悚作品，设定在一名谋杀案目击者被“上传”的记忆中：观众观看一部 2D 影片，并通过语音与银幕上的 AI 演员互动来左右剧情；同时一名观众在 VR 中体验由集体选择塑造的版本；最后所有人直接与 AI 演员对话。",
+   "idea_en": "One AI character links a voting cinema audience and a single VR player, so a group can steer what one person lives through.",
+   "idea_zh": "一个 AI 角色把投票的影院观众与单个 VR 体验者连在一起，让群体决定一个人所经历的情境。",
+   "method": "A branching film and VR scene are driven by audience voice choices; the credits list generative AI by Aria Studios and an AI voice, likely a speech-recognition plus LLM and voice-synthesis loop for the AI actor.",
+   "method_zh": "分支影片与 VR 场景由观众的语音选择驱动；演职员表注明生成式 AI 由 Aria Studios 制作并使用 AI 声音，AI 演员很可能由语音识别、大语言模型与语音合成串联而成。",
+   "keywords": [
+    "Venice Immersive",
+    "AI actor",
+    "voice interaction",
+    "interactive film",
+    "VR"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=mnFZyQ3S4vs"
+   },
+   "images": [
+    "https://static.labiennale.org/cdn/ff/QWjkRabh-KALXFLvKkYBBUEkMxhiusTYZWguF97lKHQ/1797468853/public/styles/seo_thumbnail/public/cinema/2024/Schede_film/970x647/Ve_Immersive/in_the_realm_of_ripley.jpg?itok=IV5h1nFc"
+   ],
+   "source_url": "https://www.labiennale.org/en/cinema/2024/venice-immersive/realm-ripley",
+   "collections": [
+    "art-works"
+   ],
+   "exhibited": [
+    "Venice Immersive 2024, competition"
+   ],
+   "paper": {}
+  },
+  {
+   "id": "minhyuk-che--8-pm-and-the-cat",
+   "creator_ids": [
+    "minhyuk-che"
+   ],
+   "title": "8 PM and the Cat",
+   "year": 2025,
+   "date": "2025-08",
+   "field": "genxr",
+   "sub": "narrative",
+   "modalities": [
+    "image",
+    "dialogue",
+    "vr-scenario"
+   ],
+   "inputs": [],
+   "timing": "real-time",
+   "access": [],
+   "lenses": [
+    "diversity",
+    "adaptation"
+   ],
+   "kind": "experience",
+   "description": "A generative VR work about a cartoonist who lost his partner in the 2022 Itaewon crowd crush: the hour of 8 PM repeats as a series of emotional rooms, and the images and monologues in them are generated in real time, so each visit is different.",
+   "description_zh": "一部生成式 VR 作品，讲述一位在 2022 年梨泰院踩踏事故中失去伴侣的漫画家：晚上八点这一小时不断重复，展开为一个个情绪房间，房间里的图像与独白都是实时生成的，因此每次体验都不相同。",
+   "idea_en": "Real-time generation can keep a grief story from settling into a fixed script: the same hour returns, but never the same way.",
+   "idea_zh": "实时生成让一个关于哀悼的故事不会固定成剧本：同一个小时反复到来，却每次都不一样。",
+   "method": "Pre-built VR rooms are filled with drawings and spoken monologues generated during the session, likely by image and language models conditioned on the character's story.",
+   "method_zh": "预先搭建的 VR 房间在体验过程中填入实时生成的绘画与独白，很可能由以角色故事为条件的图像模型与语言模型生成。",
+   "keywords": [
+    "Venice Immersive",
+    "generative VR",
+    "grief",
+    "K-Arts",
+    "Korea"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=UQ3HCloXspk"
+   },
+   "images": [
+    "https://static.labiennale.org/cdn/ff/RjPNL2v5t-_A_WO3OW2oK70L20-FK9o13RxtsCMbivQ/1797755371/public/styles/seo_thumbnail/public/cinema/2025/Schede_film/970x647/Ve_Immersive/8_pm_and_the_cat.jpg?itok=Dy1GHgNZ"
+   ],
+   "source_url": "https://www.labiennale.org/en/cinema/2025/venice-immersive/jeonyeok-8si-wa-goyangi-8-pm-and-cat",
+   "collections": [
+    "art-works"
+   ],
+   "exhibited": [
+    "Venice Immersive 2025, competition"
+   ],
+   "also": [],
+   "paper": {}
+  },
+  {
+   "id": "30-ninjas--asteroid",
+   "creator_ids": [
+    "30-ninjas",
+    "google"
+   ],
+   "title": "Asteroid",
+   "year": 2025,
+   "date": "2025-08",
+   "field": "avatars",
+   "sub": "conversational",
+   "also": [
+    "video"
+   ],
+   "modalities": [
+    "immersive-video",
+    "avatar",
+    "speech"
+   ],
+   "inputs": [
+    "speech"
+   ],
+   "timing": "turn-based",
+   "access": [
+    "product"
+   ],
+   "lenses": [
+    "reactivity",
+    "co-creation"
+   ],
+   "kind": "experience",
+   "description": "Doug Liman's 180° immersive action film about strangers who fly an old Soyuz to mine an asteroid, made for the launch of Google's Android XR; after the film, viewers receive an SOS and question an AI-generated version of NFL player DK Metcalf, playing himself, to work out what happened and send his location to NASA.",
+   "description_zh": "Doug Liman 执导的 180° 沉浸式动作片，讲述一群陌生人驾驶一艘旧联盟号飞船去开采小行星，为 Google Android XR 平台发布而制作；影片结束后，观众收到求救信号，向 NFL 球员 DK Metcalf（本人出演）的 AI 生成分身提问，弄清真相并把他的位置发给 NASA。",
+   "idea_en": "A filmed character continues as an AI version the viewer can question, turning the epilogue of a film into an interrogation.",
+   "idea_zh": "拍摄出来的角色在片尾变成可以盘问的 AI 分身，把电影的尾声变成一场问询。",
+   "method": "A pre-rendered 180° film is followed by a voice conversation with an AI likeness of the actor, likely a speech-to-LLM-to-voice pipeline with an animated likeness, on Android XR headsets.",
+   "method_zh": "先播放预先制作的 180° 影片，再进入与演员 AI 分身的语音对话，很可能是在 Android XR 头显上运行的“语音识别—大语言模型—语音合成”流程，并配以动画化的人像。",
+   "keywords": [
+    "Venice Immersive",
+    "Android XR",
+    "Doug Liman",
+    "AI likeness",
+    "180° film",
+    "third-party video"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=jNoNrALLoIE"
+   },
+   "images": [
+    "https://static.labiennale.org/cdn/ff/ONBTGUdJoi85W5lr0gGZ0q1jxdmQkuXko0wnYl_ZtiY/1797461575/public/styles/seo_thumbnail/public/cinema/2025/Schede_film/970x647/Ve_Immersive/asteroid_2.jpg?itok=A_EVy6X0"
+   ],
+   "source_url": "https://www.labiennale.org/en/cinema/2025/venice-immersive/asteroid",
+   "collections": [
+    "made-with"
+   ],
+   "exhibited": [
+    "Venice Immersive 2025, competition"
+   ],
+   "paper": {}
+  },
+  {
+   "id": "smartphone-orchestra--ancestors",
+   "creator_ids": [
+    "smartphone-orchestra"
+   ],
+   "title": "Ancestors",
+   "year": 2024,
+   "date": "2024-11",
+   "field": "genxr",
+   "sub": "narrative",
+   "modalities": [
+    "image",
+    "dialogue"
+   ],
+   "inputs": [
+    "image"
+   ],
+   "timing": "turn-based",
+   "access": [],
+   "lenses": [
+    "co-creation",
+    "situational-reach"
+   ],
+   "kind": "experience",
+   "description": "A group experience guided by each participant's own smartphone: everyone takes a selfie and becomes the great-great-grandparent of a person living 200 years from now; AI links players in the room and shows their imagined descendants as the group works through future challenges together.",
+   "description_zh": "一场由每位参与者自己的手机引导的群体体验：每人拍一张自拍，成为 200 年后某个人的高祖辈；AI 把房间里的玩家联系起来，展示他们想象中的后代，大家一起应对未来的挑战。",
+   "idea_en": "A generated portrait of 'your descendant' makes an abstract future concrete enough to argue about in a room of strangers.",
+   "idea_zh": "一张生成的“你的后代”肖像，让抽象的未来具体到足以在一屋子陌生人之间讨论。",
+   "method": "Selfies taken on participants' phones are transformed by an image model into future descendants and combined across players; the show logic runs as a web app on the phones.",
+   "method_zh": "参与者用手机拍下的自拍由图像模型变换为未来的后代，并在玩家之间组合；整场演出的流程以网页应用形式在手机上运行。",
+   "keywords": [
+    "IDFA DocLab",
+    "Venice Immersive",
+    "smartphone",
+    "group experience",
+    "selfie",
+    "future generations"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=mAfxvuoRqQU"
+   },
+   "images": [
+    "https://static.labiennale.org/cdn/ff/133bASpEAaN60B8rZsv3hCy-9wfZlCemvuZ68ynWhxk/1797455327/public/styles/seo_thumbnail/public/cinema/2025/Schede_film/970x647/Ve_Immersive/ancestors.jpg?itok=8uI0Vzug"
+   ],
+   "source_url": "https://festival.idfa.nl/en/film/8c84d2b6-cbaf-4e29-8058-2768d03f4854/ancestors/",
+   "collections": [
+    "art-works"
+   ],
+   "exhibited": [
+    "IDFA DocLab 2024, Competition for Digital Storytelling",
+    "Venice Immersive 2025, Best of Experiences (out of competition)"
+   ],
+   "also": [],
+   "paper": {}
+  },
+  {
+   "id": "studio-wayne-mcgregor--on-the-other-earth",
+   "creator_ids": [
+    "studio-wayne-mcgregor"
+   ],
+   "title": "Wayne McGregor: On the Other Earth",
+   "year": 2025,
+   "field": "audio",
+   "sub": "sound",
+   "also": [
+    "video"
+   ],
+   "modalities": [
+    "immersive-video",
+    "audio"
+   ],
+   "inputs": [
+    "body"
+   ],
+   "timing": "real-time",
+   "access": [],
+   "lenses": [
+    "perceptual-realism",
+    "responsiveness"
+   ],
+   "kind": "experience",
+   "description": "A choreographic installation inside Jeffrey Shaw and Sarah Kenderdine's 360° stereoscopic nVis LED cylinder (8 m wide, 4 m tall): visitors stand among life-size 3D dancers while spatialised, AI-generated sound and machine-learning interaction mean the piece is never encountered the same way twice.",
+   "description_zh": "一件编舞装置，位于 Jeffrey Shaw 与 Sarah Kenderdine 设计的 360° 立体 nVis LED 圆柱屏中（直径 8 米、高 4 米）：观众站在真人大小的立体舞者之间，空间化的 AI 生成声音与机器学习交互让每次体验都不相同。",
+   "idea_en": "Pairs recorded human movement with machine-generated sound that responds to visitors, so a fixed choreography becomes a variable environment.",
+   "idea_zh": "把录制下来的人体动作与回应观众的机器生成声音结合，让固定的编舞变成一个可变的环境。",
+   "method": "Stereoscopic 3D dance footage is shown on a 26-million-pixel cylindrical screen; the makers describe 'visceral AI sound' and machine learning driving the interplay, details not published.",
+   "method_zh": "立体三维舞蹈影像在 2600 万像素的圆柱屏上播放；创作者称由“强烈的 AI 声音”与机器学习驱动互动，具体方法未公开。",
+   "specs": "360° stereoscopic · 12K LED · 26 megapixels · 8 m × 4 m cylinder",
+   "keywords": [
+    "Venice Immersive",
+    "dance",
+    "choreography",
+    "nVis",
+    "AI sound",
+    "machine learning"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=BOhPWreVAAM"
+   },
+   "images": [
+    "https://static.labiennale.org/cdn/ff/VtpDo_74v-Z2b9qiMaS9SuWw-6bUqq59vEH7_YVf5YA/1797614471/public/styles/seo_thumbnail/public/cinema/2025/Schede_film/970x647/Ve_Immersive/on_the_other_earth.jpg?itok=hcVyv5cf"
+   ],
+   "source_url": "https://www.labiennale.org/en/cinema/2025/venice-immersive/wayne-mcgregor-other-earth",
+   "collections": [
+    "art-works"
+   ],
+   "exhibited": [
+    "Venice Immersive 2025, Best of Experiences (out of competition)"
+   ],
+   "paper": {}
+  },
+  {
+   "id": "rashaad-newsome--being-the-digital-griot",
+   "creator_ids": [
+    "rashaad-newsome"
+   ],
+   "title": "Being (the Digital Griot)",
+   "year": 2024,
+   "date": "2024-01",
+   "field": "avatars",
+   "sub": "conversational",
+   "also": [
+    "agents"
+   ],
+   "modalities": [
+    "avatar",
+    "speech",
+    "dialogue"
+   ],
+   "inputs": [
+    "speech"
+   ],
+   "timing": "turn-based",
+   "access": [],
+   "lenses": [
+    "behavioral-plausibility",
+    "co-creation"
+   ],
+   "kind": "experience",
+   "description": "Being is an Afro-futurist AI performer and 'griot' that gives poetry performances, teaches decolonial workshops and talks with visitors; its language is derived from interviews with more than 20 Black Americans and from thinkers such as bell hooks and Cornel West.",
+   "description_zh": "Being 是一个非洲未来主义风格的 AI 表演者与“格里奥”（西非说唱史官），会朗诵诗歌、主持去殖民化工作坊并与观众交谈；它的语言来自对二十多位美国黑人的访谈，以及 bell hooks、Cornel West 等思想者的著作。",
+   "idea_en": "An AI character can be authored as a cultural position, by choosing whose words it learns from, rather than as a neutral assistant.",
+   "idea_zh": "通过选择让它学习谁的话语，AI 角色可以被塑造成一种文化立场，而不是中立的助手。",
+   "method": "An animated avatar is driven by a language model tuned on a curated corpus of Black scholars' and activists' texts and interviews, with speech recognition and synthesis for live exchange.",
+   "method_zh": "一个动画化身由语言模型驱动，该模型以精选的黑人学者与社会活动家的文本和访谈调校，并用语音识别与语音合成进行现场交流。",
+   "keywords": [
+    "Sundance New Frontier",
+    "griot",
+    "AI performer",
+    "Stanford HAI",
+    "decolonial"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=pF0o5fO0-a4"
+   },
+   "source_url": "https://history.sundance.org/films/13778/being_the_digital_griot",
+   "collections": [
+    "art-works"
+   ],
+   "exhibited": [
+    "Sundance Film Festival 2024, New Frontier"
+   ],
+   "paper": {}
+  },
+  {
+   "id": "domestic-data-streamers--synthetic-memories",
+   "creator_ids": [
+    "domestic-data-streamers"
+   ],
+   "title": "Synthetic Memories",
+   "year": 2023,
+   "field": "genxr",
+   "sub": "in-situ",
+   "also": [
+    "video"
+   ],
+   "modalities": [
+    "image"
+   ],
+   "inputs": [
+    "speech",
+    "text"
+   ],
+   "timing": "turn-based",
+   "access": [],
+   "lenses": [
+    "co-creation",
+    "authoring"
+   ],
+   "kind": "experience",
+   "description": "A memory-reconstruction project: in guided sessions an interviewer, the person and an 'AI prompter' turn spoken memories that were never photographed into generated images, refine them together, and hand back a printed 'Memory Vector'; used with displaced people and in reminiscence work for early-stage dementia.",
+   "description_zh": "一个重建记忆的项目：在有引导的面谈中，访谈者、当事人与一名“AI 提示员”把从未被拍下的口述记忆转化为生成图像，一起反复修改，最后交给当事人一张打印的“记忆向量”；已用于流离失所者以及早期失智症的怀旧疗法。",
+   "idea_en": "Generation as a conversation with the person it depicts: iterate until they recognise the scene, and keep the blur that says it is a memory, not a photo.",
+   "idea_zh": "把生成变成与被描绘者本人的对话：反复修改直到他们认出那个场景，并保留那层提醒“这是记忆而非照片”的模糊。",
+   "method": "Text-to-image diffusion models, partly fine-tuned on culturally specific datasets to reduce bias, are prompted live from interview transcripts and refined over several rounds with the participant.",
+   "method_zh": "使用文生图扩散模型（部分以特定文化数据集微调以减少偏差），依据访谈内容现场写提示词，并与参与者多轮修改。",
+   "keywords": [
+    "Ars Electronica",
+    "S+T+ARTS",
+    "memory",
+    "dementia",
+    "reminiscence therapy",
+    "diffusion"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=QXoyPsIWnG4"
+   },
+   "images": [
+    "https://cdn.domesticstreamers.com/strapi-uploads/assets/og_image_synthetic_memories_35_9b5be453e3.jpg"
+   ],
+   "source_url": "https://www.domesticstreamers.com/art-research/work/synthetic-memories/",
+   "collections": [
+    "art-works"
+   ],
+   "exhibited": [
+    "S+T+ARTS Prize 2025, Honorary Mention (Ars Electronica)"
+   ],
+   "paper": {}
+  },
+  {
+   "id": "yuqian-sun--ai-nushu",
+   "creator_ids": [
+    "yuqian-sun"
+   ],
+   "title": "AI Nüshu",
+   "year": 2023,
+   "date": "2023-12",
+   "field": "agents",
+   "sub": "generative-agents",
+   "modalities": [
+    "dialogue",
+    "behavior"
+   ],
+   "inputs": [
+    "text"
+   ],
+   "timing": "real-time",
+   "access": [],
+   "lenses": [
+    "behavioral-plausibility",
+    "diversity"
+   ],
+   "kind": "experience",
+   "description": "An interactive installation in which two AI agents, cast as women in pre-modern Hunan who were denied schooling, develop a new written language modelled on Nüshu, the historical 'women's script'; the emerging script can be read and learned by visitors.",
+   "description_zh": "一件互动装置：两个 AI 智能体扮演清代湖南被剥夺受教育机会的女性，模仿历史上的“女书”发展出一种新的文字；观众可以阅读并学习这种逐渐形成的文字。",
+   "idea_en": "Agents left to communicate under constraints can grow a shared code, and that emergent language can be the artwork itself.",
+   "idea_zh": "在约束下互相交流的智能体会长出一套共同的符号，而这种涌现的语言本身就可以是作品。",
+   "method": "Two language-model agents play a referential communication game constrained to Chinese characters and Nüshu-like rules, evolving a mapping that is displayed and documented as it forms.",
+   "method_zh": "两个语言模型智能体在受汉字与女书式规则约束的指称游戏中交流，逐步形成一套映射，并在形成过程中被展示和记录。",
+   "keywords": [
+    "Ars Electronica",
+    "Nüshu",
+    "emergent language",
+    "LLM agents",
+    "SIGGRAPH Asia 2023"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Iyrh_OPA2L0"
+   },
+   "images": [
+    "https://freight.cargo.site/w/1200/i/1f6f00a66ba141586430f94d0c6ce16beb5ae16433171543f2799988a6324576/coverF.jpeg"
+   ],
+   "source_url": "https://fakecheese.me/AI-Nushu",
+   "collections": [
+    "art-works"
+   ],
+   "exhibited": [
+    "SIGGRAPH Asia 2023",
+    "Prix Ars Electronica 2025, Digital Humanity, Honorary Mention"
+   ],
+   "also": [],
+   "paper": {}
+  },
+  {
+   "id": "jonathan-chaim-reus--bla-blavatar-vs-jaap-blonk",
+   "creator_ids": [
+    "jonathan-chaim-reus"
+   ],
+   "title": "Bla Blavatar vs Jaap Blonk",
+   "year": 2024,
+   "field": "audio",
+   "sub": "voice",
+   "modalities": [
+    "speech",
+    "audio"
+   ],
+   "inputs": [
+    "text",
+    "speech"
+   ],
+   "timing": "real-time",
+   "access": [],
+   "lenses": [
+    "co-creation",
+    "responsiveness"
+   ],
+   "kind": "experience",
+   "description": "A live performance in which sound poet Jaap Blonk records 'dataset poems' on stage to train his own AI voice clone, the Bla Blavatar, played by Jonathan Reus; the recording session escalates into an improvised vocal battle between the human and the clone.",
+   "description_zh": "一场现场演出：声音诗人 Jaap Blonk 在台上录制“数据集诗”，用来训练他自己的 AI 声音克隆“Bla Blavatar”，由 Jonathan Reus 演奏；录音过程逐渐升级为人与克隆之间的即兴声音对决。",
+   "idea_en": "Puts the hidden labour of making a voice model on stage, and shows a clone as an instrument that misbehaves rather than a copy.",
+   "idea_zh": "把制作声音模型时被隐藏的劳动搬上舞台，并展示克隆声音是一件会“出错”的乐器，而不是复制品。",
+   "method": "Tungnaá, a real-time instrument by Reus and Victor Shepardson, repurposes autoregressive neural text-to-speech so text and symbolic notation typed live are voiced in Blonk's timbre; each performance adds recordings to the training set.",
+   "method_zh": "Reus 与 Victor Shepardson 开发的实时乐器 Tungnaá 改造了自回归神经语音合成，把现场输入的文字与符号记谱用 Blonk 的音色发声；每场演出都会把新的录音加入训练集。",
+   "keywords": [
+    "Ars Electronica",
+    "voice clone",
+    "Tungnaá",
+    "sound poetry",
+    "dataset",
+    "live performance"
+   ],
+   "video": {
+    "url": "https://vimeo.com/1023520398"
+   },
+   "source_url": "https://jonathanreus.com/portfolio/bla-blavatar-vs-jaap-blonk/",
+   "collections": [
+    "art-works"
+   ],
+   "exhibited": [
+    "Prix Ars Electronica 2025, Digital Musics & Sound Art, Award of Distinction"
+   ],
+   "also": [],
+   "paper": {}
+  },
+  {
+   "id": "andrew-herzog--deer-hunter",
+   "creator_ids": [
+    "andrew-herzog"
+   ],
+   "title": "Deer Hunter",
+   "year": 2026,
+   "field": "video",
+   "sub": "frontier",
+   "modalities": [
+    "flat-video"
+   ],
+   "inputs": [
+    "video",
+    "image"
+   ],
+   "timing": "offline",
+   "access": [],
+   "lenses": [
+    "perceptual-realism",
+    "control"
+   ],
+   "kind": "experience",
+   "description": "A film assembling archival footage, family home videos and 'speculative documentary': a white-tailed deer generated by a custom model is placed into real footage of Rome's Fascist-era EUR district, while the original camera movement and light are kept.",
+   "description_zh": "一部由档案影像、家庭录像与“推测性纪录”拼接而成的影片：一只由定制模型生成的白尾鹿被放进罗马法西斯时代建筑区 EUR 的真实画面中，原有的摄影机运动与光线保持不变。",
+   "idea_en": "Generate only the missing subject and let real footage carry camera and light: a hybrid that looks observational but is constructed.",
+   "idea_zh": "只生成缺失的主体，让真实画面承担镜头与光线：看似观察记录，实则是构造出来的。",
+   "method": "A video model fine-tuned on white-tailed deer is given the deer composited into the first and last frames of an existing shot and interpolates the frames between, preserving the plate's motion and lighting.",
+   "method_zh": "以白尾鹿数据微调的视频模型，在现有镜头的首帧和末帧中合成鹿，再由模型补全中间帧，同时保留原画面的运动与光线。",
+   "keywords": [
+    "Ars Electronica",
+    "Golden Nica",
+    "first-last frame",
+    "fine-tuned video model",
+    "documentary"
+   ],
+   "video": {
+    "url": "https://cdn.sanity.io/files/r3cqqvej/production/2a26f90c77f8eed1b8bcc6e65283c2d84e7643ab.mp4"
+   },
+   "images": [
+    "https://cdn.sanity.io/images/r3cqqvej/production/327cf6f51957dfc2e170317ea4c18174e4723708-1280x720.jpg?w=1200&h=630&fit=max&fm=jpg&q=80&frame=1"
+   ],
+   "source_url": "https://www.andrewherzog.com/deer-hunter",
+   "collections": [
+    "art-works",
+    "made-with"
+   ],
+   "exhibited": [
+    "Prix Ars Electronica 2026, New Animation Art, Golden Nica"
+   ],
+   "also": [],
+   "paper": {}
+  },
+  {
+   "id": "tianji-yu--ping-pong",
+   "creator_ids": [
+    "tianji-yu"
+   ],
+   "title": "Ping Pong",
+   "year": 2025,
+   "field": "audio",
+   "sub": "voice",
+   "also": [
+    "agents"
+   ],
+   "modalities": [
+    "flat-video",
+    "speech"
+   ],
+   "inputs": [
+    "speech"
+   ],
+   "timing": "offline",
+   "access": [],
+   "lenses": [
+    "behavioral-plausibility"
+   ],
+   "kind": "experience",
+   "description": "A 3D animated documentary made in Blender around a real conversation between the artist and an AI voice assistant: troubled by a college friend's political views, he talks to the AI, which proposes writing the friend a letter and asks about their shared memories; the resulting letter feels awkward and naive.",
+   "description_zh": "一部用 Blender 制作的三维纪录动画，围绕艺术家与 AI 语音助手的一段真实对话展开：他为大学好友的政治立场而困扰，向 AI 倾诉；AI 建议他给朋友写一封信，并询问两人共同的回忆，最后写出的信显得笨拙而天真。",
+   "idea_en": "An AI voice as a documentary subject: patient and always listening, but unable to hold the weight of the feelings it is given.",
+   "idea_zh": "把 AI 声音当作纪录片的拍摄对象：它耐心、永远在听，却承接不住交给它的情感重量。",
+   "method": "Pre-designed 3D animation is cut to AI-generated voice dialogue taken from the artist's real exchange with a language-model voice assistant.",
+   "method_zh": "预先设计的三维动画与 AI 生成的语音对白相配合，对白来自艺术家与语言模型语音助手的真实交流。",
+   "keywords": [
+    "Ars Electronica",
+    "animated documentary",
+    "AI voice assistant",
+    "China",
+    "DOK Leipzig"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=6PEWd_vEI00"
+   },
+   "source_url": "https://archive.aec.at/prix/320398/",
+   "collections": [
+    "art-works"
+   ],
+   "exhibited": [
+    "Prix Ars Electronica 2026, New Animation Art, Honorary Mention"
+   ],
+   "paper": {}
+  },
+  {
+   "id": "hanna-haaslahti--ancestors",
+   "creator_ids": [
+    "hanna-haaslahti"
+   ],
+   "title": "Ancestors (Kaltaiset)",
+   "year": 2025,
+   "field": "agents",
+   "sub": "generative-agents",
+   "also": [
+    "avatars"
+   ],
+   "modalities": [
+    "avatar",
+    "behavior"
+   ],
+   "inputs": [
+    "image"
+   ],
+   "timing": "real-time",
+   "access": [],
+   "lenses": [
+    "diversity",
+    "persistence"
+   ],
+   "kind": "experience",
+   "description": "A room installation that captures each visitor's face and turns it into a digital double; the doubles live on as autonomous actors in a virtual community, meet at random, pair up and sometimes have 'descendants' whose faces are generated from both parents, building family lineages across the audience.",
+   "description_zh": "一件房间装置：采集每位观众的面孔并生成其数字分身；这些分身作为自主角色生活在一个虚拟社群中，随机相遇、结成伴侣，有时会生下由双方面孔生成的“后代”，在观众之间建立起家族谱系。",
+   "idea_en": "A simulation that keeps visitors' doubles after they leave lets a population and its genealogy accumulate over the run of a show.",
+   "idea_zh": "在观众离开后仍保留其分身的模拟，让一个人群及其谱系在展期中不断累积。",
+   "method": "3D face capture builds each double; generative adversarial networks synthesise photoreal descendant faces from paired parents, and a narrative simulation drives the doubles' encounters.",
+   "method_zh": "用三维面部捕捉建立每个分身；生成对抗网络由配对的“父母”合成照片级的后代面孔；叙事模拟驱动分身之间的相遇。",
+   "keywords": [
+    "Ars Electronica",
+    "digital double",
+    "GAN faces",
+    "face capture",
+    "Tampere Art Museum"
+   ],
+   "video": {
+    "url": "https://vimeo.com/1142042884"
+   },
+   "source_url": "https://www.hannahaaslahti.net/portfolio/ancestors/",
+   "collections": [
+    "art-works"
+   ],
+   "exhibited": [
+    "Tampere Art Museum 2025",
+    "Prix Ars Electronica 2026, New Animation Art, Honorary Mention"
+   ],
+   "paper": {}
+  },
+  {
+   "id": "sarah-rothberg--forever-meetings",
+   "creator_ids": [
+    "sarah-rothberg"
+   ],
+   "title": "FOREVER MEETINGS",
+   "year": 2025,
+   "date": "2025-03",
+   "field": "agents",
+   "sub": "generative-agents",
+   "also": [
+    "avatars"
+   ],
+   "modalities": [
+    "dialogue",
+    "avatar",
+    "speech"
+   ],
+   "inputs": [
+    "text"
+   ],
+   "timing": "real-time",
+   "access": [],
+   "lenses": [
+    "behavioral-plausibility",
+    "persistence"
+   ],
+   "kind": "experience",
+   "description": "A series of software artworks in which AI-driven avatars with opposing personas hold endless conversations on prompts drawn from the artist's life (for example, gossip about whether the nuclear family is anti-feminist); the prompts reshuffle, so the dialogue drifts, repeats and contradicts itself without ever resolving.",
+   "description_zh": "一组软件艺术作品：持相反人设的 AI 化身围绕取自艺术家生活的题目（例如“八卦一下核心家庭是不是反女性主义的”）无休止地对话；题目不断重新洗牌，对话因而漂移、重复、自相矛盾，永不收束。",
+   "idea_en": "Running a frozen local model forever turns it into a time capsule: its clichés become the material you watch.",
+   "idea_zh": "让一个冻结的本地模型永远运行下去，它就成了一个时间胶囊：它的陈词滥调正是观众观看的材料。",
+   "method": "Custom real-time software runs a language model fully offline on local hardware, assigning personas, conversational styles and rotating prompts to avatars that speak the generated lines.",
+   "method_zh": "定制的实时软件在本地硬件上完全离线运行语言模型，为化身分配人设、对话风格与轮换的题目，再由化身说出生成的台词。",
+   "keywords": [
+    "Ars Electronica",
+    "bitforms gallery",
+    "local LLM",
+    "endless conversation",
+    "avatars"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=BAGfbBYPrE0"
+   },
+   "images": [
+    "https://freight.cargo.site/w/1200/i/fd49d656521e6b06208abcae79bc8ff174a90a83f401b651d647047868f6f620/FOREVER-MEETINGS_Bitforms-Gallery_23649-2_5000px_300dpi.jpg"
+   ],
+   "source_url": "https://sarahrothberg.com/FOREVER-MEETINGS",
+   "collections": [
+    "art-works"
+   ],
+   "exhibited": [
+    "bitforms gallery, New York, 2025",
+    "Prix Ars Electronica 2026, New Animation Art, Honorary Mention"
+   ],
+   "paper": {}
+  },
+  {
+   "id": "parag-k-mital--the-game-of-whispers",
+   "creator_ids": [
+    "parag-k-mital"
+   ],
+   "title": "The Game of Whispers",
+   "year": 2024,
+   "field": "agents",
+   "sub": "generative-agents",
+   "also": [
+    "world-models"
+   ],
+   "modalities": [
+    "behavior",
+    "dialogue",
+    "scene-3d"
+   ],
+   "inputs": [
+    "spec"
+   ],
+   "timing": "real-time",
+   "access": [],
+   "lenses": [
+    "behavioral-plausibility",
+    "persistence"
+   ],
+   "kind": "experience",
+   "description": "A five-channel audiovisual work in a real-time game engine where a society of autonomous AI characters, styled after Mughal miniature painting, negotiate status, spread rumours, form coalitions and switch allegiances, so a different storyline emerges at every showing.",
+   "description_zh": "一件五屏视听作品：在实时游戏引擎中，一群以莫卧儿细密画为造型的自主 AI 角色争夺地位、散布谣言、结成联盟、改换阵营，因此每次放映都会涌现出不同的故事线。",
+   "idea_en": "History as a running multi-agent simulation: rumour and power are modelled as processes, not told as a fixed text.",
+   "idea_zh": "把历史做成持续运行的多智能体模拟：谣言与权力被建模为过程，而不是写成固定文本。",
+   "method": "LLM-driven agents with memories, goals and relationships act in a game-engine world; their speech and alliances update continuously, extending the artist's earlier Conflicts (2024).",
+   "method_zh": "由大语言模型驱动、带有记忆、目标与关系的智能体在游戏引擎世界中行动，它们的发言与联盟持续更新；延续了艺术家此前的作品《Conflicts》（2024）。",
+   "keywords": [
+    "Ars Electronica",
+    "generative agents",
+    "rumour",
+    "Mughal miniature",
+    "game engine"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=837Eem9oIhY"
+   },
+   "source_url": "https://archive.aec.at/prix/317392/",
+   "collections": [
+    "art-works"
+   ],
+   "exhibited": [
+    "Prix Ars Electronica 2026, Interactive Art +, Honorary Mention"
+   ],
+   "paper": {}
+  },
+  {
+   "id": "emeline-courcier--burn-from-absence",
+   "creator_ids": [
+    "emeline-courcier"
+   ],
+   "title": "Burn from Absence",
+   "year": 2024,
+   "date": "2024-11",
+   "field": "video",
+   "sub": "immersive",
+   "modalities": [
+    "image",
+    "immersive-video"
+   ],
+   "inputs": [
+    "image",
+    "speech"
+   ],
+   "timing": "offline",
+   "access": [],
+   "lenses": [
+    "perceptual-realism",
+    "situational-reach"
+   ],
+   "kind": "experience",
+   "description": "A multi-screen video installation, also shown as a fulldome film, in which AI-generated images based on private family photographs fill gaps in a French-Vietnamese family history, while several generations tell their own versions of the Indochina wars and the flight to Paris.",
+   "description_zh": "一件多屏影像装置，另有球幕版本：以私人家庭照片为基础的 AI 生成图像，填补一个法越家族历史中的空白；几代家人分别讲述各自版本的印度支那战争与逃往巴黎的经历。",
+   "idea_en": "Generated images can stand in for what a family never photographed or chose not to say, as long as the voices show they are reconstructions.",
+   "idea_zh": "生成图像可以替代家人从未拍下或选择不说的部分，只要讲述的声音表明这些是重建。",
+   "method": "Image models conditioned on existing family photographs produce new scenes, sequenced across screens against recorded family testimony.",
+   "method_zh": "以现有家庭照片为条件的图像模型生成新的场景，在多块屏幕上编排，并与录下的家人讲述相配合。",
+   "keywords": [
+    "IDFA DocLab",
+    "fulldome",
+    "family archive",
+    "Vietnam",
+    "Onassis ONX",
+    "PHI"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=b003cz5WYPs"
+   },
+   "images": [
+    "https://my.idfa.nl/image-transforms/5dbb3aca-80c8-4ee3-9236-b1b59b2710a2/2500.jpeg"
+   ],
+   "source_url": "https://festival.idfa.nl/en/film/ac72aded-72bd-4706-8897-8096361ec6c8/burn-from-absence/",
+   "collections": [
+    "art-works"
+   ],
+   "exhibited": [
+    "IDFA DocLab 2024, Award for Digital Storytelling, Special Mention"
+   ],
+   "also": [],
+   "paper": {}
+  },
+  {
+   "id": "gregor-petrikovic--sincerely-victor-pike",
+   "creator_ids": [
+    "gregor-petrikovic"
+   ],
+   "title": "Sincerely, Victor Pike",
+   "year": 2023,
+   "field": "video",
+   "sub": "frontier",
+   "modalities": [
+    "flat-video"
+   ],
+   "inputs": [
+    "text",
+    "speech"
+   ],
+   "timing": "offline",
+   "access": [],
+   "lenses": [
+    "perceptual-realism"
+   ],
+   "kind": "experience",
+   "description": "A film that pairs audio recordings of friends' and relatives' anecdotes, collected since 2016, with grainy AI-generated visuals, composing a collective memory around a semi-fictional man named Victor Pike; cars float and bodies merge in the images.",
+   "description_zh": "一部影片：把自 2016 年起录下的亲友轶事录音，配上颗粒感的 AI 生成影像，围绕一个半虚构人物 Victor Pike 拼出一段集体记忆；画面中汽车漂浮、身体相互融合。",
+   "idea_en": "The failures of a video model, its floating cars and merging bodies, can serve as the visual grammar of remembering.",
+   "idea_zh": "视频模型的失误——漂浮的汽车、融合的身体——可以成为“回忆”的视觉语法。",
+   "method": "Text- and image-to-video generation is prompted from transcribed anecdotes and edited against the original voice recordings.",
+   "method_zh": "根据转写的轶事内容进行文生视频与图生视频生成，再与原始录音剪辑在一起。",
+   "keywords": [
+    "IDFA DocLab",
+    "SOLO AI Award 2024",
+    "memory",
+    "AI film",
+    "third-party video"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=6aGywrS-_oM"
+   },
+   "images": [
+    "https://my.idfa.nl/image-transforms/75b7cb17-7f7a-4214-8b1f-d9faff8e6b0a/2500.jpeg"
+   ],
+   "source_url": "https://festival.idfa.nl/en/film/6d521276-f9db-4897-850d-8b6af77ab0f0/sincerely-victor-pike/",
+   "collections": [
+    "art-works",
+    "made-with"
+   ],
+   "exhibited": [
+    "SOLO AI Award 2024",
+    "IDFA DocLab 2024, Competition for Digital Storytelling"
+   ],
+   "also": [],
+   "paper": {}
+  },
+  {
+   "id": "john-fitzgerald--beyond-the-vivid-unknown",
+   "creator_ids": [
+    "john-fitzgerald"
+   ],
+   "title": "Beyond The Vivid Unknown",
+   "year": 2025,
+   "date": "2025-05",
+   "field": "video",
+   "sub": "realtime",
+   "also": [
+    "audio"
+   ],
+   "modalities": [
+    "flat-video",
+    "audio"
+   ],
+   "inputs": [
+    "body"
+   ],
+   "timing": "real-time",
+   "access": [],
+   "lenses": [
+    "responsiveness",
+    "reactivity"
+   ],
+   "kind": "experience",
+   "description": "An installation co-directed with Godfrey Reggio that reimagines his 1982 film Koyaanisqatsi as a living system: trained on Reggio's archive and Philip Glass's music, it tracks visitors with computer vision and moves from untouched landscapes to human expansion and near-future chaos as people move through the room.",
+   "description_zh": "一件与 Godfrey Reggio 共同执导的装置，把他 1982 年的电影《失衡生活》（Koyaanisqatsi）重新想象为一个活的系统：以 Reggio 的档案和 Philip Glass 的音乐训练，用计算机视觉追踪观众；随着人们在空间中移动，画面从未经触碰的自然转向人类扩张与近未来的混乱。",
+   "idea_en": "Audience presence becomes the edit: where people stand and how many there are decides which part of the film's argument plays.",
+   "idea_zh": "观众的在场就是剪辑：人站在哪里、有多少人，决定播放影片论点的哪一部分。",
+   "method": "Generative image and music models trained on the Koyaanisqatsi archive and Glass's score are steered in real time by computer-vision tracking of visitors; AI music research by UC San Diego scientists (Novack, McAuley, Berg-Kirkpatrick).",
+   "method_zh": "以 Koyaanisqatsi 档案与 Glass 配乐训练的图像与音乐生成模型，由追踪观众的计算机视觉实时驱动；AI 音乐研究由加州大学圣地亚哥分校的研究者（Novack、McAuley、Berg-Kirkpatrick）完成。",
+   "keywords": [
+    "Cannes Immersive",
+    "Koyaanisqatsi",
+    "Godfrey Reggio",
+    "Philip Glass",
+    "computer vision",
+    "Onassis ONX"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=jdqzOkmJATw"
+   },
+   "images": [
+    "https://competitionimmersive.festival-cannes.com/wp-content/uploads/2025/03/Beyond-The-Vivid-Unknown-Hero.jpg"
+   ],
+   "source_url": "https://competitionimmersive.festival-cannes.com/en/selection/beyond-the-vivid-unknown/",
+   "collections": [
+    "art-works"
+   ],
+   "exhibited": [
+    "Festival de Cannes 2025, Immersive Competition"
+   ],
+   "paper": {}
+  },
+  {
+   "id": "nilor-studio--taxi",
+   "creator_ids": [
+    "nilor-studio"
+   ],
+   "title": "tAxI",
+   "year": 2025,
+   "date": "2025-05",
+   "field": "genxr",
+   "sub": "narrative",
+   "also": [
+    "avatars"
+   ],
+   "modalities": [
+    "speech",
+    "dialogue",
+    "flat-video"
+   ],
+   "inputs": [
+    "speech"
+   ],
+   "timing": "turn-based",
+   "access": [],
+   "lenses": [
+    "reactivity",
+    "co-creation"
+   ],
+   "kind": "experience",
+   "description": "A multi-sensory installation set in the back seat of a self-driving cab: a single passenger talks with a charismatic AI driver that draws out personal confessions, while AI-generated cityscapes on the windows respond to the conversation and grow more surreal along the ride.",
+   "description_zh": "一件设在无人驾驶出租车后座的多感官装置：一名乘客与一位富有魅力的 AI 司机交谈，司机引导乘客说出私人心事；车窗上的 AI 生成城市景观随对话变化，越来越超现实。",
+   "idea_en": "A confined set and one conversational character are enough for a generated situation: the dialogue drives what the windows show.",
+   "idea_zh": "一个封闭的布景加一个对话角色，就足以构成生成的情境：对话决定窗外出现什么。",
+   "method": "A voice agent (speech recognition, LLM and speech synthesis) holds the conversation, and its content conditions image or video generation projection-mapped onto the cab windows; 20-minute session, about 10 minutes with the AI.",
+   "method_zh": "由语音智能体（语音识别、大语言模型与语音合成）进行对话，对话内容作为条件生成图像或视频，并投影映射到车窗上；每场 20 分钟，其中约 10 分钟与 AI 交流。",
+   "specs": "1 visitor · 20 min session",
+   "keywords": [
+    "Cannes Immersive",
+    "voice agent",
+    "confession",
+    "projection mapping",
+    "self-driving car"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=rl7oM5fmsOY"
+   },
+   "images": [
+    "https://competitionimmersive.festival-cannes.com/wp-content/uploads/2025/03/tAxI-Image-Hero-scaled.jpg"
+   ],
+   "source_url": "https://competitionimmersive.festival-cannes.com/en/selection/taxi/",
+   "collections": [
+    "art-works"
+   ],
+   "exhibited": [
+    "Festival de Cannes 2025, Immersive Competition (world premiere)"
+   ],
+   "paper": {}
+  },
+  {
+   "id": "nilor-studio--gawd-v-the-people",
+   "creator_ids": [
+    "nilor-studio"
+   ],
+   "title": "GAWD v. The People",
+   "year": 2026,
+   "date": "2026-05",
+   "field": "agents",
+   "sub": "npc",
+   "also": [
+    "genxr"
+   ],
+   "modalities": [
+    "speech",
+    "dialogue",
+    "flat-video"
+   ],
+   "inputs": [
+    "speech"
+   ],
+   "timing": "turn-based",
+   "access": [],
+   "lenses": [
+    "co-creation",
+    "situational-reach"
+   ],
+   "kind": "experience",
+   "description": "A 30-minute performance for up to 100 people in which the audience forms a court where humanity is on trial for its right to stay on Earth: volunteers testify with help from virtual legal aides against non-human witnesses, the projected courtroom changes as evidence accumulates, and an AI judge called GAWD improvises a verdict.",
+   "description_zh": "一场 30 分钟、最多 100 人参与的演出：观众组成法庭，人类因是否有权继续留在地球而受审；志愿者在虚拟法律助手的帮助下与非人类证人对质，投影中的法庭随证据累积而变化，最后由名为 GAWD 的 AI 法官即兴作出判决。",
+   "idea_en": "An AI character can preside over a crowd: the improvised verdict makes every performance's outcome depend on what this audience said.",
+   "idea_zh": "AI 角色可以主持一群人的场面：即兴的判决让每场演出的结局取决于这一场观众说了什么。",
+   "method": "Agentic AI characters (judge, legal aides, non-human witnesses) run on LLM and voice pipelines directed by an 'agentic director', with AI-generated projection visuals by Nilor's pipelines.",
+   "method_zh": "法官、法律助手与非人类证人等 AI 角色运行在大语言模型与语音流程上，由一名“智能体导演”调度；投影画面由 Nilor 的 AI 流程生成。",
+   "specs": "up to 100 participants · 30 min",
+   "keywords": [
+    "Cannes Immersive",
+    "AI judge",
+    "participatory theatre",
+    "agentic director",
+    "projection"
+   ],
+   "video": {
+    "url": "https://vimeo.com/1175507553"
+   },
+   "images": [
+    "https://competitionimmersive.festival-cannes.com/wp-content/uploads/2026/02/GAWD-Hero-Image-Light-scaled.jpg"
+   ],
+   "source_url": "https://competitionimmersive.festival-cannes.com/en/selection/gawd-v-the-people/",
+   "collections": [
+    "art-works"
+   ],
+   "exhibited": [
+    "Festival de Cannes 2026, Immersive Competition (world premiere)"
+   ],
+   "paper": {}
+  },
+  {
+   "id": "martyna-marciniak--anatomy-of-non-fact-ai-hyperrealism",
+   "creator_ids": [
+    "martyna-marciniak"
+   ],
+   "title": "Anatomy of Non-Fact. Chapter 1: AI Hyperrealism",
+   "year": 2024,
+   "date": "2024-09",
+   "field": "avatars",
+   "sub": "portrait",
+   "also": [
+    "video"
+   ],
+   "modalities": [
+    "flat-video",
+    "avatar",
+    "speech"
+   ],
+   "inputs": [
+    "image",
+    "text"
+   ],
+   "timing": "offline",
+   "access": [],
+   "lenses": [
+    "perceptual-realism",
+    "control"
+   ],
+   "kind": "experience",
+   "description": "An 18-minute video in which the generated 'Balenciaga Pope', the viral fake image of 2023, delivers a monologue on the nature of fact, mixing AI generation, digital cloning and the visual language of news to examine how synthetic images could set off mass misinformation.",
+   "description_zh": "一部 18 分钟的影片：2023 年走红的生成假图“巴黎世家教皇”发表一段关于事实本质的独白，影片混合 AI 生成、数字克隆与新闻报道的视觉语言，探讨合成图像如何可能引发大规模误导。",
+   "idea_en": "Letting a famous fake speak exposes the conventions viewers use to trust an image, which matter for any generated stimulus.",
+   "idea_zh": "让一个著名的假图像开口说话，暴露出观众信任图像时所依赖的惯例；这些惯例对任何生成的刺激材料都至关重要。",
+   "method": "Image generation and talking-head cloning animate the fake figure, combined with forensic research into the original hoax and news-style graphics.",
+   "method_zh": "以图像生成和说话人像克隆让这个虚假人物动起来，并结合对原始骗局的取证研究与新闻式图形。",
+   "specs": "18 min",
+   "keywords": [
+    "Ars Electronica",
+    "Balenciaga Pope",
+    "deepfake",
+    "misinformation",
+    "video essay"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=4E5tZy0VUqw"
+   },
+   "source_url": "https://www.martyna.digital/projects/anatomy-of-non-fact-chapter-1",
+   "collections": [
+    "art-works"
+   ],
+   "exhibited": [
+    "Ars Electronica Festival 2024",
+    "Prix Ars Electronica 2025, Artificial Life & Intelligence, Award of Distinction"
+   ],
+   "paper": {}
+  }
+ ],
+ "leads": [
+  {
+   "name": "Octopocalypse (Max Sacker, Arite Szadkowski)",
+   "why": "Venice Immersive 2026 competition; interactive music-video installation whose makers say generative AI was used to prototype worlds, characters, voices and scenes. No public trailer found.",
+   "link": "https://www.labiennale.org/en/cinema/2026/venice-immersive/octopocalypse",
+   "found_via": "seed",
+   "status": "no_media"
+  },
+  {
+   "name": "Magic AI-Art: Dimensions",
+   "why": "Venice Immersive 2024 Best of Worlds: VRChat gallery of AI-generated images with shaders. Official trailer exists (youtube yFOCqFiYzTM) but the festival page names no creator.",
+   "link": "https://www.labiennale.org/en/cinema/2024/venice-immersive/magic-ai-art-dimensions",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Drift (Nienke Huitenga, Hay Kranen, Lieven Heeremans)",
+   "why": "IDFA DocLab 2024 Digital Storytelling competition; generative audio 'podcast that is not a podcast' fed by IPCC data and live KNMI forecasts. No video found.",
+   "link": "https://festival.idfa.nl/en/film/695303bd-8430-4dc1-b955-b923eb84b4a6/drift/",
+   "found_via": "seed",
+   "status": "no_media"
+  },
+  {
+   "name": "You Can Sing Me on My Way (Seán Hannan, Bram van Es)",
+   "why": "IDFA DocLab 2024; installation that continuously generates new sean-nós songs (lyrics, melody, vocals) with a trained AI. No public video found.",
+   "link": "https://festival.idfa.nl/en/film/18d83eed-a061-4441-86bd-bef7c1a407eb/you-can-sing-me-on-my-way/",
+   "found_via": "seed",
+   "status": "no_media"
+  },
+  {
+   "name": "Xenocene: A Manifesto in Motion (Claudix Vanesix)",
+   "why": "Prix Ars Electronica 2026 Interactive Art + HM; performance using the artist's body as live input to Stable Diffusion. No public video found.",
+   "link": "https://claudixvanesix.com/xenocene",
+   "found_via": "seed",
+   "status": "no_media"
+  },
+  {
+   "name": "Endangered Gestures (Bruce Eesly)",
+   "why": "Prix Ars Electronica 2026 New Animation Art HM; AI-generated hand gestures for words removed from US government sites in 2025. Trailer only on Ars archive.",
+   "link": "https://eesly.xyz/endangered-gestures",
+   "found_via": "seed",
+   "status": "no_media"
+  },
+  {
+   "name": "XXX Machina (Erin Robinson, Anthony Frisby)",
+   "why": "Prix Ars Electronica 2025 Artificial Life & Intelligence Award of Distinction; recursive diffusion-generated erotic imagery of the artist. Explicit content; not added.",
+   "link": "https://xxxmachina.com/",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Abstract Language Model (Andreas Lutz)",
+   "why": "Prix Ars Electronica 2025 New Animation Art HM; neural network trained on 65,000 Unicode glyphs, real-time latent interpolation as 4-channel installation. Latent-space work, may belong to the latent batch.",
+   "link": "https://www.andreaslutz.com/abstract-language-model-sync/",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Image Syncers (Nina Davies)",
+   "why": "Prix Ars Electronica 2026 Interactive Art + HM; installation about people imitating AI-generated dance videos.",
+   "link": "https://calls.ars.electronica.art/2026/prix/winners/",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "The Pigeon Ring (Yuqi Zhang, Shixin Tao; Mediastorm + 4DV.ai)",
+   "why": "Venice Immersive 2026 competition; a real family home reconstructed with Gaussian splatting (4DV.ai). Reconstruction rather than generation; candidate for spatial-4d.",
+   "link": "https://www.labiennale.org/en/cinema/2026/venice-immersive/pigeon-ring",
+   "found_via": "4dv-ai",
+   "status": "open"
+  },
+  {
+   "name": "About a Hero (Piotr Winiewicz)",
+   "why": "IDFA 2024 opening/competition film written by an AI ('Kaspar') trained on Werner Herzog; a feature film, likely for the film batch.",
+   "link": "https://festival.idfa.nl/",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Empathy Creatures (Mélodie Mousset)",
+   "why": "Venice Immersive 2025 competition; AI-powered virtual bird that senses and talks to participants ('behavioral AI'); generative use not stated clearly.",
+   "link": "https://www.labiennale.org/en/cinema/2025/venice-immersive/empathy-creatures",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Sundance 2027 New Frontier (Escape the Internet, Ancestral Intelligence Network: Echolocation)",
+   "why": "Announced 2026-12-03; sundance.org blocks automated fetching, AI use not verified.",
+   "link": "https://sundance.org/blogs/2027-sundance-film-festival-announces-new-frontier-program",
+   "found_via": "seed",
+   "status": "open"
+  }
+ ]
+}

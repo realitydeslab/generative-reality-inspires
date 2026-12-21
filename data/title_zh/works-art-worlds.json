@@ -1,0 +1,70 @@
+{
+ "ian-cheng--emissaries": {
+  "zh": "使者三部曲",
+  "src": "translated"
+ },
+ "ian-cheng--bob": {
+  "zh": "BOB（信念之袋）",
+  "src": "translated"
+ },
+ "ian-cheng--life-after-bob": {
+  "zh": "BOB 之后的生活：圣杯研究",
+  "src": "translated"
+ },
+ "ian-cheng--thousand-lives": {
+  "zh": "千生",
+  "src": "translated"
+ },
+ "pierre-huyghe--after-alife-ahead": {
+  "zh": "人工生命之后",
+  "src": "translated"
+ },
+ "pierre-huyghe--liminal": {
+  "zh": "阈限",
+  "src": "translated"
+ },
+ "pierre-huyghe--idiom": {
+  "zh": "Idiom（语言）",
+  "src": "translated"
+ },
+ "lawrence-lek--black-cloud": {
+  "zh": "黑云",
+  "src": "established"
+ },
+ "lawrence-lek--nox": {
+  "zh": "NOX",
+  "src": "keep"
+ },
+ "christopher-kulendran-thomas--the-finesse": {
+  "zh": "The Finesse",
+  "src": "keep"
+ },
+ "christopher-kulendran-thomas--being-human": {
+  "zh": "身为人类",
+  "src": "translated"
+ },
+ "harold-cohen--aaron": {
+  "zh": "AARON",
+  "src": "keep"
+ },
+ "karl-sims--evolved-virtual-creatures": {
+  "zh": "进化的虚拟生物",
+  "src": "translated"
+ },
+ "karl-sims--galapagos": {
+  "zh": "加拉帕戈斯",
+  "src": "translated"
+ },
+ "tega-brain--deep-swamp": {
+  "zh": "深沼",
+  "src": "translated"
+ },
+ "theo-triantafyllidis--radicalization-pipeline": {
+  "zh": "激进化管道",
+  "src": "translated"
+ },
+ "gottfried-haider--llmscape": {
+  "zh": "LLMscape",
+  "src": "keep"
+ }
+}

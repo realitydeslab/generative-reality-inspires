@@ -752,6 +752,486 @@
   "batch": "video-2026-11b"
  },
  {
+  "name": "Julianna Barwick — Circumstance Synthesis (Sister City × Microsoft, 2019)",
+  "why": "Earlier AI-driven lobby score for the same hotel as Kórsafn; needs an official page and video.",
+  "link": "https://www.designboom.com/technology/bjork-microsoft-ai-music-01-20-2020/",
+  "found_via": "bjork",
+  "status": "open",
+  "batch": "works-art-bodies"
+ },
+ {
+  "name": "Daito Manabe + Rhizomatiks + Kyle McDonald — Generative MV (2023)",
+  "why": "Real-time AI backgrounds from audience text over Ryuichi Sakamoto's 'Perspective' green-screen footage, ICC Tokyo (16 Dec 2023 – 10 Mar 2024); better fits the productions lecture.",
+  "link": "https://projects.daito.ws/generative-mv/en/",
+  "found_via": "daito-manabe",
+  "status": "open",
+  "batch": "works-art-bodies"
+ },
+ {
+  "name": "Daito Manabe — morphecore (2018)",
+  "why": "Lecture-performance reconstructing bodies with fMRI and brain decoding; check video.",
+  "link": "https://daito.ws/archive/morphecore/",
+  "found_via": "daito-manabe",
+  "status": "open",
+  "batch": "works-art-bodies"
+ },
+ {
+  "name": "Project December (Jason Rohrer, 2020)",
+  "why": "GPT-3 text characters, used to simulate the dead; site is a bare product terminal, needs a reputable source and video.",
+  "link": "https://projectdecember.net/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "works-art-bodies"
+ },
+ {
+  "name": "Lauren Lee McCarthy — Unlearning Language (with Kyle McDonald, 2022) and Seeing Voices",
+  "why": "Interactive AI performance works listed on the artist's site; check pages and videos.",
+  "link": "https://lauren-mccarthy.com/",
+  "found_via": "lauren-lee-mccarthy",
+  "status": "open",
+  "batch": "works-art-bodies"
+ },
+ {
+  "name": "Lynn Hershman Leeson — DiNA (2004)",
+  "why": "Follow-up AI character to Agent Ruby, listed on the artist's site.",
+  "link": "https://www.lynnhershman.com/",
+  "found_via": "lynn-hershman-leeson",
+  "status": "open",
+  "batch": "works-art-bodies"
+ },
+ {
+  "name": "THEaiTRE — Permeation (second play)",
+  "why": "Second AI-generated play by the same project; not added separately.",
+  "link": "https://www.theaitre.com/",
+  "found_via": "theaitre",
+  "status": "open",
+  "batch": "works-art-bodies"
+ },
+ {
+  "name": "Hito Steyerl — Mechanical Kurds (2025)",
+  "why": "Could not verify on an official page in this round.",
+  "link": "",
+  "found_via": "hito-steyerl",
+  "status": "open",
+  "batch": "works-art-latent"
+ },
+ {
+  "name": "Memo Akten — Distributed Consciousness (2021)",
+  "why": "AI-generated cephalopod NFT collection later shown at ACMI 2023–24; static images rather than a live system.",
+  "link": "https://www.memo.tv/works/distributed-consciousness/",
+  "found_via": "memo-akten",
+  "status": "open",
+  "batch": "works-art-latent"
+ },
+ {
+  "name": "Memo Akten — Learning To See Too (2025)",
+  "why": "Official video exists (YouTube Oh0uVT9SqGs) but no project page found to verify details.",
+  "link": "https://www.youtube.com/watch?v=Oh0uVT9SqGs",
+  "found_via": "memo-akten",
+  "status": "open",
+  "batch": "works-art-latent"
+ },
+ {
+  "name": "Refik Anadol — Winds of Hong Kong (M+ Facade, 1 Dec 2026 – 7 Jan 2027)",
+  "why": "Data painting on the M+ façade from wind data; listed on refikanadol.com events as tentative launch 1 Dec 2026; check status and video.",
+  "link": "https://refikanadol.com/works/large-nature-model/",
+  "found_via": "refik-anadol",
+  "status": "open",
+  "batch": "works-art-latent"
+ },
+ {
+  "name": "Refik Anadol — Smithsonian installation (2026)",
+  "why": "Mentioned by NPR (29 Jul 2026); details not verified.",
+  "link": "https://www.npr.org/2026/07/29/nx-s1-5894941/ai-art-dataland-refik-anadol",
+  "found_via": "refik-anadol",
+  "status": "open",
+  "batch": "works-art-latent"
+ },
+ {
+  "name": "Entangled Others — Liquid Chimeras (MEET Milan) / Liquid Strata (2024)",
+  "why": "Immersive a-life and generative installations; official MEET video enc6y-4d_qU; not yet verified in detail.",
+  "link": "https://entangledothers.studio/liquid-strata/",
+  "found_via": "sofia-crespo",
+  "status": "open",
+  "batch": "works-art-latent"
+ },
+ {
+  "name": "Holly Herndon & Mat Dryhurst — The Call (Serpentine 2024) / xhairymutantx (Whitney 2024)",
+  "why": "Dataset-as-material works with voice and image models; likely belongs to the voice/avatar batch.",
+  "link": "https://www.serpentinegalleries.org/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "works-art-latent"
+ },
+ {
+  "name": "Ian Cheng — Entropy Wrangler / Entropy Wrangler Cloud (2013)",
+  "why": "Early live simulation; 'Cloud' version for Oculus Rift at Frieze London 2013 (Wikipedia only, no official page found).",
+  "link": "https://en.wikipedia.org/wiki/Ian_Cheng",
+  "found_via": "ian-cheng",
+  "status": "open",
+  "batch": "works-art-worlds"
+ },
+ {
+  "name": "Ian Cheng — Thousand Islands Thousand Laws",
+  "why": "Live simulation shown at the Biennale de Lyon (video exists: V4hNw61wYSc); date and details not verified.",
+  "link": "https://www.youtube.com/watch?v=V4hNw61wYSc",
+  "found_via": "ian-cheng",
+  "status": "open",
+  "batch": "works-art-worlds"
+ },
+ {
+  "name": "Ian Cheng — 3FACE (2022–23)",
+  "why": "Generative portrait from blockchain-wallet data; MoMA acquisition reported on Wikipedia, MoMA page not reachable. A portrait, not a world.",
+  "link": "https://en.wikipedia.org/wiki/Ian_Cheng",
+  "found_via": "ian-cheng",
+  "status": "open",
+  "batch": "works-art-worlds"
+ },
+ {
+  "name": "Pierre Huyghe — Offspring (2018)",
+  "why": "Sensor-based self-generative sound and light machine, shown in Liminal.",
+  "link": "https://www.pinaultcollection.com/palazzograssi/media/dl/pierre-huyghe.-liminal-en.pdf",
+  "found_via": "pierre-huyghe",
+  "status": "open",
+  "batch": "works-art-worlds"
+ },
+ {
+  "name": "Pierre Huyghe — Fondation Beyeler exhibition (24 May – 13 Sep 2026)",
+  "why": "Recent works; check for new AI / simulation pieces.",
+  "link": "https://www.fondationbeyeler.ch/",
+  "found_via": "pierre-huyghe",
+  "status": "open",
+  "batch": "works-art-worlds"
+ },
+ {
+  "name": "Lawrence Lek — Guanyin (Confessions of a Former Carebot) (2024)",
+  "why": "Frieze London Artist Award 2024; walking-simulator game; no generative model at runtime described. Official Frieze video OzV83GZz514.",
+  "link": "https://lawrencelek.com/works/guanyin-confessions-of-a-former-carebot",
+  "found_via": "lawrence-lek",
+  "status": "open",
+  "batch": "works-art-worlds"
+ },
+ {
+  "name": "Lawrence Lek — LG Guggenheim Award",
+  "why": "Could not verify any LG Guggenheim Award for Lek (2024 or otherwise); his site lists the Frieze London Artist Award and TIME100 AI instead. Not claimed.",
+  "link": "https://lawrencelek.com/about",
+  "found_via": "lawrence-lek",
+  "status": "open",
+  "batch": "works-art-worlds"
+ },
+ {
+  "name": "Christopher Kulendran Thomas — Being Human at Whitney Biennial 2019",
+  "why": "Whitney showing commonly cited but not verified on whitney.org (page not reachable).",
+  "link": "https://whitney.org/",
+  "found_via": "christopher-kulendran-thomas",
+  "status": "open",
+  "batch": "works-art-worlds"
+ },
+ {
+  "name": "Anicka Yi — In Love With the World (Hyundai Commission, Tate Modern, 2021–22)",
+  "why": "Floating 'aerobes' machines that 're-imagine AI'; Tate text does not state a learning / generative system.",
+  "link": "https://www.tate.org.uk/whats-on/tate-modern/hyundai-commission-anicka-yi",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "works-art-worlds"
+ },
+ {
+  "name": "Baoyang Chen — Symbiosis of Agents (2025)",
+  "why": "Robotic installation whose behaviour scripts are updated by an LLM from an artist-written 'faith system' (arXiv 2506.02606). Physical robots rather than a simulated world.",
+  "link": "https://arxiv.org/abs/2506.02606",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "works-art-worlds"
+ },
+ {
+  "name": "Holly Herndon & Mat Dryhurst — The Call (Serpentine 2024) / xhairymutantx (Whitney Biennial 2024)",
+  "why": "Voice / image models as artwork; probably belongs to a voice or latent-space batch.",
+  "link": "https://www.serpentinegalleries.org/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "works-art-worlds"
+ },
+ {
+  "name": "Theo Triantafyllidis — Seamless, Ritual (2020) live simulations",
+  "why": "Other live simulations described in the Fabbula essay.",
+  "link": "https://fabbula.com/bubble/theo-triantafyllidislive-simulationan-essay-by-domenico-quaranta",
+  "found_via": "theo-triantafyllidis",
+  "status": "open",
+  "batch": "works-art-worlds"
+ },
+ {
+  "name": "MACHINE LOVE: Video Game, AI and Contemporary Art (Mori Art Museum, 2025)",
+  "why": "Survey of game-engine and generative-AI artworks (12 artists); mine for more works.",
+  "link": "https://www.mori.art.museum/en/news/2025/05/7952/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "works-art-worlds"
+ },
+ {
+  "name": "SIFF 2026 'AI片场' unit with Hailuo AI",
+  "why": "Shanghai International Film Festival 2026 process-focused AI co-creation unit (4 teams); outputs not yet located",
+  "link": "https://www.news.cn/ent/20260616/f26b1522e0fd4cfc9ac2759834aa9b8e/c.html",
+  "found_via": "minimax",
+  "status": "open",
+  "batch": "works-fest-china"
+ },
+ {
+  "name": "百花奖 AIGC 推优单元 2026 (with Jimeng AI)",
+  "why": "Hundred Flowers Awards AIGC unit winners announced August 2026; check winners and videos",
+  "link": "https://www.news.cn/tech/20260810/d5a3f63be5c2431b873b54462e7d9199/c.html",
+  "found_via": "bytedance-seed",
+  "status": "open",
+  "batch": "works-fest-china"
+ },
+ {
+  "name": "Kling Originals at Cannes 2026 (Born of the Tide, RAPHAEL) and Kling 2025 annual film 'One More Time'",
+  "why": "Kling-produced films with official videos on the Kling AI YouTube channel; may overlap with the film batch",
+  "link": "https://www.youtube.com/watch?v=bTAX6hGX4HI",
+  "found_via": "kuaishou",
+  "status": "open",
+  "batch": "works-fest-china"
+ },
+ {
+  "name": "Air Head (shy kids, Sora, 2024)",
+  "why": "First widely seen Sora short; likely covered by the film batch",
+  "link": "https://www.youtube.com/watch?v=G4wJ4WeJrz4",
+  "found_via": "openai",
+  "status": "open",
+  "batch": "works-fest-china"
+ },
+ {
+  "name": "Pluck 'Em (Adam Prusinowski / Hidden Spark Games)",
+  "why": "Best of Gaming, Runway AI Festival 2026: a game whose code, assets and music were generated in 12 hours; only third-party gameplay videos",
+  "link": "https://aif.runwayml.com/2026",
+  "found_via": "runway",
+  "status": "open",
+  "batch": "works-fest-china"
+ },
+ {
+  "name": "In Another Breath (Frame Workers)",
+  "why": "First prize, Curious Refuge Feel-Good AI Film Competition 2026",
+  "link": "https://www.youtube.com/watch?v=kj-I8MPlTFw",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "works-fest-china"
+ },
+ {
+  "name": "《美猴王》 AI microdrama (CMG, 2025-01-01)",
+  "why": "Sequel series to 中国神话",
+  "link": "https://www.chinanews.com.cn/cul/2024/12-31/10345650.shtml",
+  "found_via": "china-media-group",
+  "status": "open",
+  "batch": "works-fest-china"
+ },
+ {
+  "name": "Silicon Valley AI Film Festival, Beijing edition (2026-12-12)",
+  "why": "New AI festival edition in Beijing",
+  "link": "https://www.youtube.com/watch?v=2oFeaB9WrxA",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "works-fest-china"
+ },
+ {
+  "name": "Junie Lau — LOVE FROM VOID (OpenAI Sora Selects 2025), Goldfish Mayhem (2026)",
+  "why": "Further works by Junie Lau",
+  "link": "https://junielau.com/about.html",
+  "found_via": "junie-lau",
+  "status": "open",
+  "batch": "works-fest-china"
+ },
+ {
+  "name": "Magic AI-Art: Dimensions",
+  "why": "Venice Immersive 2024 Best of Worlds: VRChat gallery of AI-generated images with shaders. Official trailer exists (youtube yFOCqFiYzTM) but the festival page names no creator.",
+  "link": "https://www.labiennale.org/en/cinema/2024/venice-immersive/magic-ai-art-dimensions",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "works-fest-immersive"
+ },
+ {
+  "name": "XXX Machina (Erin Robinson, Anthony Frisby)",
+  "why": "Prix Ars Electronica 2025 Artificial Life & Intelligence Award of Distinction; recursive diffusion-generated erotic imagery of the artist. Explicit content; not added.",
+  "link": "https://xxxmachina.com/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "works-fest-immersive"
+ },
+ {
+  "name": "Abstract Language Model (Andreas Lutz)",
+  "why": "Prix Ars Electronica 2025 New Animation Art HM; neural network trained on 65,000 Unicode glyphs, real-time latent interpolation as 4-channel installation. Latent-space work, may belong to the latent batch.",
+  "link": "https://www.andreaslutz.com/abstract-language-model-sync/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "works-fest-immersive"
+ },
+ {
+  "name": "Image Syncers (Nina Davies)",
+  "why": "Prix Ars Electronica 2026 Interactive Art + HM; installation about people imitating AI-generated dance videos.",
+  "link": "https://calls.ars.electronica.art/2026/prix/winners/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "works-fest-immersive"
+ },
+ {
+  "name": "The Pigeon Ring (Yuqi Zhang, Shixin Tao; Mediastorm + 4DV.ai)",
+  "why": "Venice Immersive 2026 competition; a real family home reconstructed with Gaussian splatting (4DV.ai). Reconstruction rather than generation; candidate for spatial-4d.",
+  "link": "https://www.labiennale.org/en/cinema/2026/venice-immersive/pigeon-ring",
+  "found_via": "4dv-ai",
+  "status": "open",
+  "batch": "works-fest-immersive"
+ },
+ {
+  "name": "About a Hero (Piotr Winiewicz)",
+  "why": "IDFA 2024 opening/competition film written by an AI ('Kaspar') trained on Werner Herzog; a feature film, likely for the film batch.",
+  "link": "https://festival.idfa.nl/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "works-fest-immersive"
+ },
+ {
+  "name": "Empathy Creatures (Mélodie Mousset)",
+  "why": "Venice Immersive 2025 competition; AI-powered virtual bird that senses and talks to participants ('behavioral AI'); generative use not stated clearly.",
+  "link": "https://www.labiennale.org/en/cinema/2025/venice-immersive/empathy-creatures",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "works-fest-immersive"
+ },
+ {
+  "name": "Sundance 2027 New Frontier (Escape the Internet, Ancestral Intelligence Network: Echolocation)",
+  "why": "Announced 2026-12-03; sundance.org blocks automated fetching, AI use not verified.",
+  "link": "https://sundance.org/blogs/2027-sundance-film-festival-announces-new-frontier-program",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "works-fest-immersive"
+ },
+ {
+  "name": "Uncanny Valley (Natasha Lyonne, Asteria × Moonvalley Marey)",
+  "why": "Hybrid live-action / Marey-generated feature announced 2025; no release found as of Dec 2026.",
+  "link": "https://www.hollywoodreporter.com/movies/movie-news/natasha-lyonne-jaron-lanier-ai-movie-uncanny-valley-1236202957",
+  "found_via": "moonvalley",
+  "status": "open",
+  "batch": "works-made-film"
+ },
+ {
+  "name": "As Deep as the Grave (Val Kilmer AI performance)",
+  "why": "Posthumous generative performance of Val Kilmer approved by his estate; trailer at CinemaCon 2026, release not confirmed.",
+  "link": "https://abc7.com/post/ai-rendered-val-kilmer-will-posthumously-appear-new-film/18740924/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "works-made-film"
+ },
+ {
+  "name": "Sonantic × Val Kilmer voice model (2021)",
+  "why": "Assigned item; could not verify Sonantic's role on an official or reputable page within the search budget.",
+  "link": "https://en.wikipedia.org/wiki/Val_(film)",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "works-made-film"
+ },
+ {
+  "name": "Showrunner (Fable Studio) / SHOW-1 South Park episodes (2023)",
+  "why": "Agent-generated TV episodes and a user-generated streaming platform (alpha July 2025, Amazon Alexa Fund); belongs with agents/infinite-stream productions.",
+  "link": "https://en.wikipedia.org/wiki/Fable_Studio",
+  "found_via": "zack-london",
+  "status": "open",
+  "batch": "works-made-film"
+ },
+ {
+  "name": "Monkey King 美猴王 (CMG AI micro-drama, Jan 2025)",
+  "why": "Sequel to Zhongguo Shenhua on CCTV Video and Douyin.",
+  "link": "https://www.chinanews.com.cn/cul/2024/12-31/10345650.shtml",
+  "found_via": "china-media-group",
+  "status": "open",
+  "batch": "works-made-film"
+ },
+ {
+  "name": "The Sweet Idleness (Andrea Iervolino, 'AI-directed' film)",
+  "why": "Announced for Feb 2026; no confirmation of release found.",
+  "link": "https://en.wikipedia.org/wiki/The_Sweet_Idleness",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "works-made-film"
+ },
+ {
+  "name": "Lionsgate × Runway custom model; AMC Networks × Runway",
+  "why": "Studio-scale deals (2024, 2025) rather than single productions; candidates for a trend note.",
+  "link": "https://en.wikipedia.org/wiki/Runway_(company)",
+  "found_via": "runway",
+  "status": "open",
+  "batch": "works-made-film"
+ },
+ {
+  "name": "Disney × OpenAI Sora licensing deal (Dec 2025) and its end with the Sora shutdown (2026)",
+  "why": "Status change relevant to existing Sora / Sora 2 entries: OpenAI announced on 2026-03-24 that the Sora app (closed 2026-04-26) and API (closed 2026-09-24) are discontinued.",
+  "link": "https://en.wikipedia.org/wiki/Sora_(text-to-video_model)",
+  "found_via": "openai",
+  "status": "open",
+  "batch": "works-made-film"
+ },
+ {
+  "name": "Mecha BREAK × NVIDIA ACE (mechanic NPC demo)",
+  "why": "NVIDIA showcased ACE digital-human tech in Mecha BREAK (2024); could not verify it shipped in the released game.",
+  "link": "https://www.youtube.com/watch?v=d5z7oIXhVqg",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "works-made-play"
+ },
+ {
+  "name": "Death by AI (Playroom, Discord activity, 2023)",
+  "why": "Popular LLM party game judging survival plans; no official page or verifiable facts found in this round.",
+  "link": "https://www.youtube.com/watch?v=xllykT5mhKE",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "works-made-play"
+ },
+ {
+  "name": "AI Sponge / AI Sponge Rehydrated (2023–)",
+  "why": "AI-generated 24/7 SpongeBob parody stream; facts and creator not verified on a reputable source.",
+  "link": "https://www.youtube.com/watch?v=NfG4vSHqtKc",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "works-made-play"
+ },
+ {
+  "name": "Yoroll.ai LinearGame 'engine-less' game platform (2026-02)",
+  "why": "Press release for a game platform rendering via generative video; no shipped game verified.",
+  "link": "https://www.businesswire.com/news/home/20260203939367/en/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "works-made-play"
+ },
+ {
+  "name": "Moonlake AI generative game engine",
+  "why": "Announced player-created game worlds model with beta planned Q1 2026; launch not verified.",
+  "link": "https://gamesbeat.com/moonlake-ai-unveils-ai-model-for-building-player-created-game-worlds-100x-faster/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "works-made-play"
+ },
+ {
+  "name": "Hidden Door narrative world model for studios (2026)",
+  "why": "GamesBeat reports a narrative world model product for IP holders; date not verified (site blocks fetch).",
+  "link": "https://gamesbeat.com/hidden-door-launches-narrative-world-model-for-studios-to-run-fan-driven-stories-within-ip-canon/",
+  "found_via": "hidden-door",
+  "status": "open",
+  "batch": "works-made-play"
+ },
+ {
+  "name": "Interstate Cowboys (Bumblebee Studios)",
+  "why": "Announced AI-driven RPG from the Vaudeville team.",
+  "link": "https://www.youtube.com/watch?v=RzSwsAyXzWA",
+  "found_via": "bumblebee-studios",
+  "status": "open",
+  "batch": "works-made-play"
+ },
+ {
+  "name": "MIR5 AI boss 'Asterion' (Wemade × NVIDIA ACE)",
+  "why": "NVIDIA ACE AI boss that learns from player tactics; check release status.",
+  "link": "https://www.youtube.com/watch?v=-8XeiZ4djKw",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "works-made-play"
+ },
+ {
   "name": "XGEN Dual Exam: Controlled Evaluation of Multimodal Agents and World Models (XGEN Labs blog, by 2026-09-24)",
   "why": "Rechecked 2026-11-24: blog page unchanged; it links no paper, dataset or code. Add if the benchmark is released.",
   "link": "https://xgenlabs.ai/research/dual-exam/",

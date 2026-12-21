@@ -1,0 +1,170 @@
+{
+ "batch": "works-made-play",
+ "orgs": [
+  {
+   "id": "person--neal-agarwal",
+   "name": "Neal Agarwal",
+   "name_zh": "",
+   "type": "builder",
+   "themes": [
+    "agents"
+   ],
+   "fields": [
+    "agents"
+   ],
+   "description": "Web developer who makes interactive toys and games on neal.fun; his Infinite Craft uses an LLM as the rulebook of an endless crafting world.",
+   "description_zh": "网页开发者，在 neal.fun 制作互动玩具与游戏；他的 Infinite Craft 把大语言模型当作无限合成世界的规则手册。",
+   "known_for": [
+    "Infinite Craft (2024)",
+    "The Password Game (2023)"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Neal_Agarwal",
+   "links": [],
+   "based": "US",
+   "based_zh": "美国",
+   "creator_id": "neal-agarwal",
+   "found_via": "https://en.wikipedia.org/wiki/Neal_Agarwal"
+  },
+  {
+   "id": "person--yuqian-sun",
+   "name": "Yuqian Sun",
+   "name_zh": "",
+   "type": "artist",
+   "themes": [
+    "agents"
+   ],
+   "fields": [
+    "agents"
+   ],
+   "description": "Game designer and researcher leading 1001 Nights, an AI-native storytelling game published as research at ICIDS, AIIDE and CHI.",
+   "description_zh": "游戏设计师与研究者，主导 AI 原生讲故事游戏《1001 Nights》，相关研究发表于 ICIDS、AIIDE 与 CHI。",
+   "known_for": [
+    "1001 Nights (2022–)"
+   ],
+   "url": "https://www.1001nights.ai/",
+   "links": [],
+   "based": "",
+   "based_zh": "",
+   "creator_id": "yuqian-sun",
+   "found_via": "https://www.1001nights.ai/"
+  },
+  {
+   "id": "person--giacomo-miceli",
+   "name": "Giacomo Miceli",
+   "name_zh": "",
+   "type": "artist",
+   "themes": [
+    "speech-audio",
+    "ethics"
+   ],
+   "fields": [
+    "audio"
+   ],
+   "description": "Engineer and artist whose The Infinite Conversation streams an endless generated dialogue between synthetic voices of Werner Herzog and Slavoj Žižek.",
+   "description_zh": "工程师与艺术家，其作品《The Infinite Conversation》持续播放 Werner Herzog 与 Slavoj Žižek 合成声音之间永不结束的生成对话。",
+   "known_for": [
+    "The Infinite Conversation (2022)"
+   ],
+   "url": "https://giacomomiceli.com/",
+   "links": [],
+   "based": "",
+   "based_zh": "",
+   "creator_id": "giacomo-miceli",
+   "found_via": "https://giacomomiceli.com/"
+  },
+  {
+   "id": "dadabots",
+   "name": "Dadabots",
+   "name_zh": "",
+   "type": "artist",
+   "themes": [
+    "speech-audio"
+   ],
+   "fields": [
+    "audio"
+   ],
+   "description": "Music duo of CJ Carr and Zack Zukowski who train neural networks on raw audio and run generated music as 24/7 livestreams.",
+   "description_zh": "由 CJ Carr 与 Zack Zukowski 组成的音乐二人组，在原始音频上训练神经网络，并把生成的音乐做成 24 小时直播。",
+   "known_for": [
+    "Relentless Doppelganger (2019)",
+    "Generating Albums with SampleRNN (2018)"
+   ],
+   "url": "https://dadabots.com/",
+   "links": [],
+   "based": "",
+   "based_zh": "",
+   "creator_id": "dadabots",
+   "found_via": "https://dadabots.com/"
+  },
+  {
+   "id": "person--vedal",
+   "name": "Vedal",
+   "name_zh": "",
+   "type": "builder",
+   "themes": [
+    "virtual-humans",
+    "agents"
+   ],
+   "fields": [
+    "avatars"
+   ],
+   "description": "Pseudonymous British programmer who created Neuro-sama, an LLM-driven VTuber streaming since December 2022.",
+   "description_zh": "化名的英国程序员，创作了自 2022 年 12 月起直播、由大语言模型驱动的虚拟主播 Neuro-sama。",
+   "known_for": [
+    "Neuro-sama (2022–)"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Neuro-sama",
+   "links": [],
+   "based": "UK",
+   "based_zh": "英国",
+   "creator_id": "vedal",
+   "found_via": "https://en.wikipedia.org/wiki/Neuro-sama"
+  },
+  {
+   "id": "person--hilary-mason",
+   "name": "Hilary Mason",
+   "name_zh": "",
+   "type": "builder",
+   "themes": [
+    "agents"
+   ],
+   "fields": [
+    "agents"
+   ],
+   "description": "Data scientist and co-founder and CEO of Hidden Door, a platform where an AI narrator runs role-play stories inside licensed fictional worlds.",
+   "description_zh": "数据科学家，Hidden Door 联合创始人兼首席执行官；该平台由 AI 叙述者在授权的虚构世界中主持角色扮演故事。",
+   "known_for": [
+    "Hidden Door (2025)"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Hilary_Mason",
+   "links": [],
+   "based": "",
+   "based_zh": "",
+   "creator_id": "hidden-door",
+   "found_via": "https://en.wikipedia.org/wiki/Hilary_Mason"
+  },
+  {
+   "id": "person--brendan-greene",
+   "name": "Brendan Greene",
+   "name_zh": "",
+   "type": "builder",
+   "themes": [
+    "world-models"
+   ],
+   "fields": [
+    "worlds-3d"
+   ],
+   "description": "Game designer behind the battle-royale format who leads PLAYERUNKNOWN Productions, building open worlds from machine-learned terrain.",
+   "description_zh": "大逃杀玩法的设计者，领导 PLAYERUNKNOWN Productions，用机器学习生成的地形构建开放世界。",
+   "known_for": [
+    "Prologue: Go Wayback! (2025)"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Brendan_Greene",
+   "links": [],
+   "based": "",
+   "based_zh": "",
+   "creator_id": "playerunknown-productions",
+   "found_via": "https://en.wikipedia.org/wiki/Brendan_Greene"
+  }
+ ]
+}

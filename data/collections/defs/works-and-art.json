@@ -1,0 +1,12 @@
+[
+  {"id": "made-with", "type": "survey",
+   "en": "Made with it: productions", "zh": "用它做出来的：制作作品",
+   "desc_en": "Films, series, music videos, live shows, games and streams whose production relies heavily on generative models: where these technologies leave the lab and reach audiences.",
+   "desc_zh": "大量依靠生成模型制作的电影、剧集、MV、现场演出、游戏与直播：这些技术离开实验室、来到观众面前的地方。",
+   "url": ""},
+  {"id": "art-works", "type": "survey",
+   "en": "Artworks: generative worlds and machines", "zh": "艺术作品：生成的世界与机器",
+   "desc_en": "Artworks that use generative systems as their medium (live simulations, AI agents, latent spaces, voice and avatar models, generative XR), from the precursors to 2026.",
+   "desc_zh": "以生成系统为媒介的艺术作品：持续运行的模拟、AI 智能体、潜空间、声音与化身模型、生成式 XR，从先驱作品到 2026 年。",
+   "url": ""}
+]

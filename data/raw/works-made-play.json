@@ -1,0 +1,1262 @@
+{
+ "batch": "works-made-play",
+ "creators": [
+  {
+   "id": "procedural-arts",
+   "name": "Procedural Arts",
+   "name_zh": "",
+   "kind": "studio",
+   "role": "Independent studio of Michael Mateas and Andrew Stern",
+   "based": "US",
+   "bio": "Studio founded by AI researcher Michael Mateas and designer Andrew Stern to make Façade (2005), an interactive drama with natural-language input.",
+   "why": "Façade is the reference point for conversational drama with AI characters, two decades before LLM games.",
+   "disciplines": [
+    "games",
+    "media-art"
+   ],
+   "links": {
+    "site": "https://en.wikipedia.org/wiki/Fa%C3%A7ade_(video_game)"
+   },
+   "role_zh": "Michael Mateas 与 Andrew Stern 的独立工作室",
+   "bio_zh": "由 AI 研究者 Michael Mateas 与设计师 Andrew Stern 创立，制作了以自然语言输入的互动戏剧《Façade》（2005）。",
+   "why_zh": "《Façade》是 AI 角色对话戏剧的参照点，比 LLM 游戏早了二十年。",
+   "based_zh": "美国",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "latitude",
+   "name": "Latitude",
+   "name_zh": "",
+   "kind": "company",
+   "role": "Maker of AI Dungeon",
+   "based": "US",
+   "bio": "Company founded by Nick Walton after his 2019 AI Dungeon prototype, which used OpenAI's GPT-2 to write a text adventure in response to anything the player typed.",
+   "why": "AI Dungeon was the first widely played game whose whole story is written by a language model.",
+   "disciplines": [
+    "games"
+   ],
+   "links": {
+    "site": "https://aidungeon.com/"
+   },
+   "role_zh": "AI Dungeon 的开发公司",
+   "bio_zh": "由 Nick Walton 在其 2019 年的 AI Dungeon 原型之后创立；该原型用 OpenAI 的 GPT-2，根据玩家输入的任何内容续写文字冒险。",
+   "why_zh": "AI Dungeon 是第一款被大量玩家玩到、整个故事都由语言模型写出的游戏。",
+   "based_zh": "美国",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "yuqian-sun",
+   "name": "Yuqian Sun",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Game designer and researcher, lead of 1001 Nights",
+   "based": "",
+   "bio": "Designer and researcher who leads the indie team Ada Eden and the game 1001 Nights, published as a research project at ICIDS 2022, AIIDE 2023 and CHI 2025.",
+   "why": "Her work turns an LLM's words into game mechanics rather than only dialogue.",
+   "disciplines": [
+    "games",
+    "media-art"
+   ],
+   "links": {
+    "site": "https://www.1001nights.ai/"
+   },
+   "role_zh": "游戏设计师与研究者，《1001 Nights》负责人",
+   "bio_zh": "设计师与研究者，带领独立团队 Ada Eden 制作《1001 Nights》，该作作为研究项目发表于 ICIDS 2022、AIIDE 2023 与 CHI 2025。",
+   "why_zh": "她的作品把 LLM 说出的话变成游戏机制，而不只是对白。",
+   "based_zh": "",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "bumblebee-studios",
+   "name": "Bumblebee Studios",
+   "name_zh": "",
+   "kind": "studio",
+   "role": "Swedish indie studio behind Vaudeville",
+   "based": "Sweden",
+   "bio": "Independent studio that released Vaudeville, a detective game whose suspects answer free voice questions with generated dialogue.",
+   "why": "One of the first commercial games built around open voice interrogation of LLM characters.",
+   "disciplines": [
+    "games"
+   ],
+   "links": {
+    "site": "http://www.bumblebee-studios.se/"
+   },
+   "role_zh": "瑞典独立工作室，《Vaudeville》开发者",
+   "bio_zh": "独立工作室，发行了侦探游戏《Vaudeville》：嫌疑人用生成的对白回答玩家自由提出的语音问题。",
+   "why_zh": "最早围绕对 LLM 角色进行开放式语音审问的商业游戏之一。",
+   "based_zh": "瑞典",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "everstone-studio",
+   "name": "Everstone Studio",
+   "name_zh": "",
+   "kind": "studio",
+   "role": "NetEase studio that made Where Winds Meet",
+   "based": "China",
+   "bio": "NetEase Games studio that developed the open-world wuxia RPG Where Winds Meet, which includes LLM-driven NPC chat.",
+   "why": "Brought AI NPC conversation into a mass-market open-world game with tens of millions of players.",
+   "disciplines": [
+    "games"
+   ],
+   "links": {
+    "site": "https://www.wherewindsmeetgame.com/"
+   },
+   "role_zh": "网易旗下《燕云十六声》开发工作室",
+   "bio_zh": "网易游戏旗下工作室，开发了开放世界武侠 RPG《燕云十六声》，其中包含由大语言模型驱动的 NPC 聊天。",
+   "why_zh": "把 AI NPC 对话带进拥有数千万玩家的大众开放世界游戏。",
+   "based_zh": "中国",
+   "connected_to": [
+    "netease"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "meaning-machine",
+   "name": "Meaning Machine",
+   "name_zh": "",
+   "kind": "studio",
+   "role": "UK studio making author-directed AI characters",
+   "based": "UK",
+   "bio": "Studio that develops what it calls Authored AI, methods to keep LLM characters inside a writer's story, and its first game Dead Meat.",
+   "why": "Argues openly for author control over AI characters, against unconstrained generation.",
+   "disciplines": [
+    "games"
+   ],
+   "links": {
+    "site": "https://www.meaningmachine.games/"
+   },
+   "role_zh": "开发作者主导型 AI 角色的英国工作室",
+   "bio_zh": "开发其称为 Authored AI 的方法，让 LLM 角色留在作者设定的故事里；首款游戏为《Dead Meat》。",
+   "why_zh": "公开主张作者应控制 AI 角色，反对不受约束的生成。",
+   "based_zh": "英国",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "hidden-door",
+   "name": "Hidden Door",
+   "name_zh": "",
+   "kind": "company",
+   "role": "Platform for AI-narrated role-play in licensed story worlds",
+   "based": "US",
+   "bio": "Company co-founded in 2020 by Hilary Mason and Matt Brandwein that builds a browser platform where an AI narrator runs role-play stories set in licensed and public-domain worlds.",
+   "why": "Tests whether an AI game master can keep a story inside a fiction's canon and rules.",
+   "disciplines": [
+    "games"
+   ],
+   "links": {
+    "site": "https://www.hiddendoor.co/"
+   },
+   "role_zh": "在授权故事世界中进行 AI 叙述角色扮演的平台",
+   "bio_zh": "由 Hilary Mason 与 Matt Brandwein 于 2020 年共同创立，打造一个浏览器平台：AI 叙述者在授权或公有领域的故事世界里主持角色扮演。",
+   "why_zh": "检验 AI 游戏主持人能否让故事守住原作的设定与规则。",
+   "based_zh": "美国",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "neal-agarwal",
+   "name": "Neal Agarwal",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Creator of neal.fun",
+   "based": "US",
+   "bio": "Web developer and designer who makes interactive web toys and games on neal.fun, including The Password Game and Infinite Craft.",
+   "why": "Infinite Craft showed how an LLM can serve as the rulebook of an endless crafting world.",
+   "disciplines": [
+    "games",
+    "media-art"
+   ],
+   "links": {
+    "site": "https://en.wikipedia.org/wiki/Neal_Agarwal"
+   },
+   "role_zh": "neal.fun 创作者",
+   "bio_zh": "网页开发者与设计师，在 neal.fun 制作互动网页玩具与游戏，包括 The Password Game 与 Infinite Craft。",
+   "why_zh": "Infinite Craft 展示了 LLM 如何充当一个无限合成世界的规则手册。",
+   "based_zh": "美国",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "mismatch-media",
+   "name": "Mismatch Media",
+   "name_zh": "",
+   "kind": "studio",
+   "role": "Art collective behind Nothing, Forever",
+   "based": "US",
+   "bio": "Digital art collective led by Skyler Hartle and Brian Habersberger that made Nothing, Forever, a never-ending generated sitcom on Twitch.",
+   "why": "Made the first widely watched 24/7 generated TV show and met its moderation failure in public.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {
+    "site": "https://www.twitch.tv/watchmeforever"
+   },
+   "role_zh": "《Nothing, Forever》背后的艺术团体",
+   "bio_zh": "由 Skyler Hartle 与 Brian Habersberger 领导的数字艺术团体，制作了在 Twitch 上永不停播的生成情景喜剧《Nothing, Forever》。",
+   "why_zh": "做出第一部被大量观看的 24 小时生成节目，也公开遭遇了内容审核的失败。",
+   "based_zh": "美国",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "dadabots",
+   "name": "Dadabots",
+   "name_zh": "",
+   "kind": "studio",
+   "role": "Music duo of CJ Carr and Zack Zukowski",
+   "based": "US",
+   "bio": "Duo that trains neural networks on raw audio of bands and runs generated music as 24/7 livestreams, starting with technical death metal in 2019.",
+   "why": "Early proof that a generative model can be a performer that never stops.",
+   "disciplines": [
+    "media-art",
+    "speech"
+   ],
+   "links": {
+    "site": "https://dadabots.com/"
+   },
+   "role_zh": "CJ Carr 与 Zack Zukowski 组成的音乐二人组",
+   "bio_zh": "在乐队原始音频上训练神经网络，并把生成的音乐做成 24 小时直播，2019 年从技术死亡金属开始。",
+   "why_zh": "较早证明生成模型可以成为一个永不停歇的表演者。",
+   "based_zh": "美国",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "giacomo-miceli",
+   "name": "Giacomo Miceli",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Artist and engineer, maker of The Infinite Conversation",
+   "based": "",
+   "bio": "Engineer and artist who made The Infinite Conversation, an endless generated dialogue between synthetic voices of Werner Herzog and Slavoj Žižek.",
+   "why": "Uses an infinite stream to make voice cloning and synthetic personas visible to a general audience.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {
+    "site": "https://giacomomiceli.com/"
+   },
+   "role_zh": "艺术家与工程师，《The Infinite Conversation》作者",
+   "bio_zh": "工程师与艺术家，制作了《The Infinite Conversation》：Werner Herzog 与 Slavoj Žižek 的合成声音之间永不结束的生成对话。",
+   "why_zh": "用无限直播让普通观众看见声音克隆与合成人格。",
+   "based_zh": "",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "vedal",
+   "name": "Vedal",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Programmer who created the AI VTuber Neuro-sama",
+   "based": "UK",
+   "bio": "Pseudonymous British programmer who built Neuro-sama, an LLM-driven VTuber that streams on Twitch and Bilibili.",
+   "why": "Neuro-sama is the longest-running popular AI performer, live with an audience for years.",
+   "disciplines": [
+    "games",
+    "media-art"
+   ],
+   "links": {
+    "site": "https://www.twitch.tv/vedal987"
+   },
+   "role_zh": "AI 虚拟主播 Neuro-sama 的创作者",
+   "bio_zh": "化名的英国程序员，打造了由大语言模型驱动、在 Twitch 和 B 站直播的虚拟主播 Neuro-sama。",
+   "why_zh": "Neuro-sama 是持续时间最长、最受欢迎的 AI 表演者，多年来与观众实时互动。",
+   "based_zh": "英国",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "astrobeam",
+   "name": "AstroBeam",
+   "name_zh": "",
+   "kind": "studio",
+   "role": "VR studio founded by Devin Reimer",
+   "based": "",
+   "bio": "Studio founded by Devin Reimer, former Owlchemy Labs CEO and co-creator of Job Simulator, to make games controlled by voice conversation.",
+   "why": "Built a VR game in which the voice is the only controller.",
+   "disciplines": [
+    "games"
+   ],
+   "links": {
+    "site": "https://www.stellarcafe.com/"
+   },
+   "role_zh": "Devin Reimer 创立的 VR 工作室",
+   "bio_zh": "由前 Owlchemy Labs 首席执行官、《Job Simulator》联合创作者 Devin Reimer 创立，制作以语音对话操控的游戏。",
+   "why_zh": "做出一款以声音为唯一控制器的 VR 游戏。",
+   "based_zh": "",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "playerunknown-productions",
+   "name": "PLAYERUNKNOWN Productions",
+   "name_zh": "",
+   "kind": "studio",
+   "role": "Studio of Brendan Greene",
+   "based": "",
+   "bio": "Studio led by Brendan Greene (creator of the battle-royale format) that is building large open worlds with machine-learning terrain generation, starting with Prologue: Go Wayback!.",
+   "why": "Uses an ML model to generate a new 64 km² world for each run instead of hand-building one.",
+   "disciplines": [
+    "games"
+   ],
+   "links": {
+    "site": "https://playerunknownproductions.net/"
+   },
+   "role_zh": "Brendan Greene 的工作室",
+   "bio_zh": "由大逃杀玩法的开创者 Brendan Greene 领导，用机器学习生成地形来构建大型开放世界，首作为《Prologue: Go Wayback!》。",
+   "why_zh": "用 ML 模型为每一局生成一个新的 64 平方公里世界，而不是手工搭建。",
+   "based_zh": "",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "alterstaff",
+   "name": "AlterStaff",
+   "name_zh": "",
+   "kind": "company",
+   "role": "Developer of AI2U",
+   "based": "",
+   "bio": "Developer of AI2U: With You 'Til The End, an escape-room game in which the player must talk LLM-driven characters into letting them leave.",
+   "why": "One of the most-played indie games built entirely on persuading LLM characters.",
+   "disciplines": [
+    "games"
+   ],
+   "links": {
+    "site": "https://www.alterstaff.io/"
+   },
+   "role_zh": "《AI2U》开发商",
+   "bio_zh": "开发了《AI2U: With You 'Til The End》：一款密室逃脱游戏，玩家必须说服由大语言模型驱动的角色放自己离开。",
+   "why_zh": "完全建立在说服 LLM 角色之上的、游玩人数最多的独立游戏之一。",
+   "based_zh": "",
+   "connected_to": [],
+   "discovered_via": "seed"
+  }
+ ],
+ "works": [
+  {
+   "also": [],
+   "paper": {},
+   "collections": [
+    "made-with"
+   ],
+   "kind": "experience",
+   "id": "procedural-arts--facade",
+   "creator_ids": [
+    "procedural-arts"
+   ],
+   "title": "Façade",
+   "year": 2005,
+   "date": "2005-07-05",
+   "field": "agents",
+   "sub": "npc",
+   "modalities": [
+    "dialogue",
+    "behavior",
+    "avatar"
+   ],
+   "inputs": [
+    "text"
+   ],
+   "timing": "scripted",
+   "access": [
+    "product"
+   ],
+   "lenses": [
+    "reactivity",
+    "behavioral-plausibility"
+   ],
+   "description": "A one-act interactive drama: the player visits Grace and Trip, a couple whose marriage is falling apart, and types anything they want to say while the two react with speech, faces and gestures. Released free for Windows in July 2005; a sequel, The Party, resumed development in 2024.",
+   "description_zh": "一部单幕互动戏剧：玩家拜访一对婚姻正在破裂的夫妇 Grace 与 Trip，可以输入任何想说的话，两人用语音、表情和动作回应。2005 年 7 月在 Windows 上免费发布；续作《The Party》于 2024 年恢复开发。",
+   "idea_en": "The pre-LLM baseline for talking to characters in a drama: free text in, authored beats out, and players spent years probing where the illusion breaks.",
+   "idea_zh": "LLM 之前与戏剧角色对话的基线：自由文本输入，作者写好的剧情节拍输出；玩家花了多年试探幻觉在哪里破裂。",
+   "method": "Hand-authored dramatic beats chosen by a drama manager, a reactive behaviour language (ABL) for the two characters, and rule-based parsing of the player's typed text into discourse acts; no generative model at runtime.",
+   "method_zh": "由戏剧管理器挑选人工编写的剧情节拍，两个角色由反应式行为语言（ABL）驱动，玩家输入的文本经规则解析为话语行为；运行时没有生成模型。",
+   "keywords": [
+    "interactive drama",
+    "precursor",
+    "drama manager",
+    "natural-language input",
+    "Michael Mateas",
+    "Andrew Stern"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=GmuLV9eMTkg"
+   },
+   "images": [],
+   "source_url": "https://en.wikipedia.org/wiki/Fa%C3%A7ade_(video_game)"
+  },
+  {
+   "also": [],
+   "paper": {},
+   "collections": [
+    "made-with"
+   ],
+   "kind": "experience",
+   "id": "latitude--ai-dungeon",
+   "creator_ids": [
+    "latitude"
+   ],
+   "title": "AI Dungeon",
+   "year": 2019,
+   "date": "2019-12",
+   "field": "agents",
+   "sub": "npc",
+   "modalities": [
+    "dialogue"
+   ],
+   "inputs": [
+    "text"
+   ],
+   "timing": "turn-based",
+   "access": [
+    "product"
+   ],
+   "lenses": [
+    "co-creation",
+    "diversity",
+    "authoring"
+   ],
+   "description": "A text adventure in which a language model writes the story in reply to whatever the player types, as an action, speech or narration. Nick Walton's first version (May 2019) used GPT-2; AI Dungeon 2 (December 2019) spread widely, and Latitude still runs it as a free game in 2026.",
+   "description_zh": "一款文字冒险游戏：语言模型根据玩家输入的任何行动、台词或旁白续写故事。Nick Walton 的第一版（2019 年 5 月）使用 GPT-2；2019 年 12 月的 AI Dungeon 2 广泛传播，2026 年 Latitude 仍以免费游戏形式运营。",
+   "idea_en": "The first mass experience of an open-ended story generated turn by turn, and of how quickly such stories lose track of facts without memory tools.",
+   "idea_zh": "第一次大规模体验逐回合生成的开放式故事，也让人看到没有记忆工具时这类故事多快会丢失事实。",
+   "method": "A GPT-2 model fine-tuned on text-adventure stories at first, later larger hosted language models, with player-editable memory and world notes added to the prompt.",
+   "method_zh": "最初是在文字冒险故事上微调的 GPT-2，后来换成更大的托管语言模型，并把玩家可编辑的记忆与世界设定加入提示词。",
+   "keywords": [
+    "interactive fiction",
+    "text adventure",
+    "GPT-2",
+    "precursor",
+    "LLM game"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=wUrwTYjFEmw"
+   },
+   "images": [
+    "https://latitude-standard-pull-zone-1.b-cdn.net/site_assets/aidungeon-landing/Pages/0ce07413-6623-4e8e-94ed-2d7cb5951a00.png"
+   ],
+   "source_url": "https://aidungeon.com/"
+  },
+  {
+   "also": [],
+   "paper": {
+    "arxiv": "2308.12915",
+    "url": "https://arxiv.org/abs/2308.12915",
+    "venue": "AIIDE 2023",
+    "title": "Language as Reality: A Co-Creative Storytelling Game Experience in 1001 Nights using Generative AI"
+   },
+   "collections": [
+    "made-with"
+   ],
+   "kind": "experience",
+   "id": "yuqian-sun--1001-nights",
+   "creator_ids": [
+    "yuqian-sun"
+   ],
+   "title": "1001 Nights",
+   "year": 2023,
+   "date": "2023-08",
+   "field": "agents",
+   "sub": "npc",
+   "modalities": [
+    "dialogue",
+    "image"
+   ],
+   "inputs": [
+    "text"
+   ],
+   "timing": "turn-based",
+   "access": [
+    "product"
+   ],
+   "lenses": [
+    "co-creation",
+    "reactivity"
+   ],
+   "description": "A story-crafting game: as Scheherazade, the player types stories to an AI-driven King and steers his continuations so that he names objects such as a sword or a shield, which then become real weapons in the game. A research project published at ICIDS 2022, AIIDE 2023 and CHI 2025; a demo has been on Steam since October 2024.",
+   "description_zh": "一款讲故事游戏：玩家扮演山鲁佐德，用打字向 AI 驱动的国王讲故事，引导他在续写中说出剑、盾等物品，这些物品随即在游戏中变成真实的武器。该作也是研究项目，发表于 ICIDS 2022、AIIDE 2023 与 CHI 2025；2024 年 10 月起在 Steam 提供试玩版。",
+   "idea_en": "Makes what the language model says change the game world, so generated words have consequences instead of being only conversation.",
+   "idea_zh": "让语言模型说出的话改变游戏世界，使生成的文字产生后果，而不只是聊天。",
+   "method": "An LLM (Qwen in the current version) plays the King with a persona and story context; keywords in his replies are detected and mapped to items, and earlier versions generated scene images from the story; all art assets are hand-made.",
+   "method_zh": "由大语言模型（当前版本为 Qwen）按人设与故事上下文扮演国王；检测其回复中的关键词并映射为道具，早期版本还根据故事生成场景图像；所有美术资产均为手工制作。",
+   "keywords": [
+    "AI-native game",
+    "co-creative storytelling",
+    "Ada Eden",
+    "Qwen",
+    "research game"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=8Xop95Fj89E"
+   },
+   "images": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2782660/header.jpg?t=1787257152"
+   ],
+   "source_url": "https://www.1001nights.ai/",
+   "exhibited": [
+    "A MAZE. / Berlin 2024 (talk)"
+   ]
+  },
+  {
+   "also": [],
+   "paper": {},
+   "collections": [
+    "made-with"
+   ],
+   "kind": "experience",
+   "id": "bumblebee-studios--vaudeville",
+   "creator_ids": [
+    "bumblebee-studios"
+   ],
+   "title": "Vaudeville",
+   "year": 2023,
+   "date": "2023-06-30",
+   "field": "agents",
+   "sub": "npc",
+   "modalities": [
+    "dialogue",
+    "speech",
+    "behavior"
+   ],
+   "inputs": [
+    "speech",
+    "text"
+   ],
+   "timing": "turn-based",
+   "access": [
+    "product"
+   ],
+   "lenses": [
+    "reactivity",
+    "behavioral-plausibility"
+   ],
+   "description": "A whodunit in a 1920s-style town where the player questions suspects by voice or text and they answer with generated dialogue and synthesized voices. Early access on Steam from 30 June 2023; full release on 28 November 2025.",
+   "description_zh": "一款设定在 20 世纪 20 年代风格小镇的推理游戏：玩家用语音或文字审问嫌疑人，对方以生成的对白和合成语音回答。2023 年 6 月 30 日在 Steam 抢先体验，2025 年 11 月 28 日正式发售。",
+   "idea_en": "Interrogation is a natural fit for LLM characters, but the mystery still needs authored facts that characters must not contradict.",
+   "idea_zh": "审问天然适合 LLM 角色，但谜题仍需要作者设定的事实，角色不能自相矛盾。",
+   "method": "Likely cloud LLMs prompted with each character's persona and the case facts, plus speech recognition and text-to-speech; the developer says dialogues are generated with a conversational AI.",
+   "method_zh": "很可能是按每个角色的人设与案件事实提示的云端大语言模型，配合语音识别与语音合成；开发者表示对白由对话式 AI 生成。",
+   "keywords": [
+    "AI-native game",
+    "detective",
+    "voice input",
+    "Steam"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=4Sa653Ac9l4"
+   },
+   "images": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2240920/313318b82be9d06f868356f415a04f07e39ee771/header.jpg?t=1770214371"
+   ],
+   "source_url": "https://store.steampowered.com/app/2240920/"
+  },
+  {
+   "also": [],
+   "paper": {},
+   "collections": [
+    "made-with"
+   ],
+   "kind": "experience",
+   "id": "netease--justice-online-mobile-ai-npcs",
+   "creator_ids": [
+    "netease"
+   ],
+   "title": "Justice Online Mobile: AI NPCs",
+   "year": 2023,
+   "date": "2023-06-30",
+   "field": "agents",
+   "sub": "npc",
+   "modalities": [
+    "dialogue",
+    "behavior"
+   ],
+   "inputs": [
+    "text",
+    "speech"
+   ],
+   "timing": "turn-based",
+   "access": [
+    "product"
+   ],
+   "lenses": [
+    "reactivity",
+    "behavioral-plausibility",
+    "adaptation"
+   ],
+   "description": "NetEase's wuxia MMO Justice Online Mobile, launched in China on 30 June 2023, gives many non-player characters LLM-driven free conversation that can change how they act toward the player. In February 2025 it added an NPC driven by DeepSeek, alongside NPCs built on five other Chinese models (Qwen, ERNIE, MiniMax, Kimi, Doubao) and an in-game arena where players vote between NPCs.",
+   "description_zh": "网易武侠 MMO《逆水寒》手游于 2023 年 6 月 30 日在中国上线，许多 NPC 由大语言模型驱动，可与玩家自由对话，并据此改变对玩家的行为。2025 年 2 月加入 DeepSeek 驱动的智能 NPC“沈秋索”，以及基于通义、文心、MiniMax、Kimi、豆包五家国产大模型的 NPC，并推出让玩家盲评投票的 NPC 比拼玩法。",
+   "idea_en": "AI NPCs at MMO scale, where millions of players test the same characters and the game turns model comparison into play.",
+   "idea_zh": "MMO 规模的 AI NPC：数以百万计的玩家测试同一批角色，游戏甚至把模型比较变成了玩法。",
+   "method": "NetEase Fuxi's NPC platform with in-house and partner LLMs, prompted with character profiles and pretraining material weighted toward wuxia novels and history; the game reports that NPCs give behavioural feedback based on the conversation.",
+   "method_zh": "基于网易伏羲的智能 NPC 平台，结合自研与合作大模型，以角色设定提示，预训练内容以武侠小说与历史书籍为主；官方称 NPC 会根据对话内容给出行为反馈。",
+   "keywords": [
+    "AI NPC",
+    "MMO",
+    "NetEase Fuxi",
+    "DeepSeek",
+    "wuxia",
+    "China"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=wHLXeyObc7s"
+   },
+   "images": [],
+   "source_url": "https://www.ithome.com/0/830/629.htm"
+  },
+  {
+   "also": [],
+   "paper": {},
+   "collections": [
+    "made-with"
+   ],
+   "kind": "experience",
+   "id": "everstone-studio--where-winds-meet-ai-npcs",
+   "creator_ids": [
+    "everstone-studio",
+    "netease"
+   ],
+   "title": "Where Winds Meet: AI NPCs",
+   "year": 2025,
+   "date": "2025-11-14",
+   "field": "agents",
+   "sub": "npc",
+   "modalities": [
+    "dialogue",
+    "speech",
+    "behavior"
+   ],
+   "inputs": [
+    "text",
+    "speech",
+    "image"
+   ],
+   "timing": "turn-based",
+   "access": [
+    "product"
+   ],
+   "lenses": [
+    "reactivity",
+    "co-creation"
+   ],
+   "description": "The open-world wuxia RPG Where Winds Meet includes NPCs that the player befriends or persuades through free text and voice chat, with quests that are cleared by what the player says; an optional tool builds a character face from an uploaded image. Released in China in December 2024 and worldwide on 14 November 2025.",
+   "description_zh": "开放世界武侠 RPG《燕云十六声》中的部分 NPC 可以通过自由文字和语音聊天结交或说服，一些任务要靠玩家说的话来完成；另有可选功能根据上传的图片生成角色面容。2024 年 12 月在中国上线，2025 年 11 月 14 日全球发售。",
+   "idea_en": "Shows AI chat as one mechanic among many inside a large conventional game, where players quickly learn to manipulate it.",
+   "idea_zh": "展示 AI 聊天如何作为大型传统游戏中的众多机制之一，而玩家很快学会如何操纵它。",
+   "method": "Likely a NetEase-hosted LLM prompted with each NPC's persona and quest goals, with speech recognition and synthesis; the developer's Steam disclosure states that NPC text and voice chat respond to player input in real time.",
+   "method_zh": "很可能是网易托管的大语言模型，以每个 NPC 的人设与任务目标为提示，配合语音识别与合成；开发者在 Steam 声明 NPC 的文字与语音聊天会实时回应玩家输入。",
+   "keywords": [
+    "AI NPC",
+    "open world",
+    "wuxia",
+    "NetEase",
+    "third-party video"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Jc3Sl_rvphw"
+   },
+   "images": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3564740/0247f0fd5d9007ac397fbed65c62f6ed14e0341f/header_alt_assets_11.jpg?t=1794552485"
+   ],
+   "source_url": "https://store.steampowered.com/app/3564740/"
+  },
+  {
+   "also": [],
+   "paper": {},
+   "collections": [
+    "made-with"
+   ],
+   "kind": "experience",
+   "id": "meaning-machine--dead-meat",
+   "creator_ids": [
+    "meaning-machine"
+   ],
+   "title": "Dead Meat",
+   "year": 2023,
+   "field": "agents",
+   "sub": "npc",
+   "modalities": [
+    "dialogue",
+    "speech",
+    "avatar"
+   ],
+   "inputs": [
+    "speech",
+    "text"
+   ],
+   "timing": "turn-based",
+   "access": [
+    "preview"
+   ],
+   "lenses": [
+    "reactivity",
+    "behavioral-plausibility",
+    "control"
+   ],
+   "description": "A murder-mystery interrogation game in which the player can ask suspects anything by voice or keyboard. Announced in 2023; NVIDIA showed an on-device version with its ACE character tools in early 2025; as of December 2026 it is unreleased, with Steam listing 2027.",
+   "description_zh": "一款谋杀悬疑审问游戏：玩家可以用语音或键盘向嫌疑人提出任何问题。2023 年公布；2025 年初 NVIDIA 展示了基于其 ACE 角色工具、在本地设备上运行的版本；截至 2026 年 12 月尚未发售，Steam 显示 2027 年。",
+   "idea_en": "A studio built around keeping LLM characters on the author's script, which is the same control problem experimenters face.",
+   "idea_zh": "一家围绕“让 LLM 角色守住作者剧本”而建立的工作室，这正是实验研究者面对的同一个控制问题。",
+   "method": "Meaning Machine's 'Authored AI' method, which it says goes beyond prompting and fine-tuning to constrain an LLM to the writers' story; a version ran a small language model on the player's GPU through NVIDIA ACE.",
+   "method_zh": "Meaning Machine 的“Authored AI”方法，据其说法超越提示与微调，把 LLM 约束在编剧的故事内；有一个版本通过 NVIDIA ACE 在玩家 GPU 上运行小型语言模型。",
+   "keywords": [
+    "AI-native game",
+    "interrogation",
+    "Authored AI",
+    "NVIDIA ACE",
+    "on-device SLM",
+    "unreleased"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=jHFpS6OjxzQ"
+   },
+   "images": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2628740/header.jpg?t=1794389770"
+   ],
+   "source_url": "https://www.meaningmachine.games/"
+  },
+  {
+   "also": [],
+   "paper": {},
+   "collections": [
+    "made-with"
+   ],
+   "kind": "experience",
+   "id": "hidden-door--hidden-door",
+   "creator_ids": [
+    "hidden-door"
+   ],
+   "title": "Hidden Door",
+   "year": 2025,
+   "date": "2025-08",
+   "field": "agents",
+   "sub": "npc",
+   "modalities": [
+    "dialogue",
+    "image"
+   ],
+   "inputs": [
+    "text"
+   ],
+   "timing": "turn-based",
+   "access": [
+    "product"
+   ],
+   "lenses": [
+    "co-creation",
+    "persistence",
+    "authoring"
+   ],
+   "description": "A browser platform for role-play stories in which an AI narrator runs the game for one or more players inside a chosen world, such as The Wizard of Oz, Pride and Prejudice or the Cthulhu mythos, offering choices and accepting free text. First public release in August 2025.",
+   "description_zh": "一个浏览器角色扮演平台：AI 叙述者在选定的故事世界里为一位或多位玩家主持游戏，例如《绿野仙踪》《傲慢与偏见》或克苏鲁神话，提供选项也接受自由输入。2025 年 8 月首次公开发布。",
+   "idea_en": "An AI game master constrained by a world's canon and story structures, aiming at stories that stay coherent rather than endless.",
+   "idea_zh": "受原作设定与故事结构约束的 AI 游戏主持人，追求连贯的故事而非无尽的生成。",
+   "method": "An LLM-based narrator combined with authored world bibles, character cards and story-arc structures that the company describes as a model of story; images illustrate scenes.",
+   "method_zh": "基于大语言模型的叙述者，结合人工编写的世界设定、角色卡与故事弧结构，公司称之为理解故事的模型；配有场景插图。",
+   "keywords": [
+    "AI game master",
+    "role-play",
+    "licensed IP",
+    "interactive fiction",
+    "browser"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=NtFazaGaATg"
+   },
+   "images": [],
+   "source_url": "https://www.hiddendoor.co/"
+  },
+  {
+   "also": [
+    "world-models"
+   ],
+   "paper": {},
+   "collections": [
+    "made-with"
+   ],
+   "kind": "experience",
+   "id": "neal-agarwal--infinite-craft",
+   "creator_ids": [
+    "neal-agarwal"
+   ],
+   "title": "Infinite Craft",
+   "year": 2024,
+   "date": "2024-01-31",
+   "field": "agents",
+   "sub": "generative-agents",
+   "modalities": [
+    "dialogue"
+   ],
+   "inputs": [
+    "action"
+   ],
+   "timing": "turn-based",
+   "access": [
+    "product"
+   ],
+   "lenses": [
+    "diversity",
+    "co-creation"
+   ],
+   "description": "A browser crafting game that starts with water, fire, wind and earth: dragging two elements together yields a new element with a name and an emoji, and the set never runs out. Released on neal.fun on 31 January 2024, with iOS and Android apps later that year.",
+   "description_zh": "一款浏览器合成游戏，从水、火、风、土开始：把两个元素拖到一起就得到一个带名字和表情符号的新元素，元素永远不会用完。2024 年 1 月 31 日在 neal.fun 发布，同年推出 iOS 与 Android 版。",
+   "idea_en": "An LLM used as the rulebook of a world: every combination is generated once, then cached so the world stays consistent for everyone.",
+   "idea_zh": "把 LLM 当作世界的规则手册：每种组合只生成一次，随后缓存，让世界对所有人保持一致。",
+   "method": "When a pair has never been combined, an open LLM (reported as Llama 2, later also Mistral models) names the result and picks an emoji; the result is stored in a shared database and reused for all later players.",
+   "method_zh": "当一对元素从未被组合过时，由开源大语言模型（据报道为 Llama 2，后来也用 Mistral 模型）给结果命名并挑选表情符号；结果存入共享数据库，之后所有玩家都复用它。",
+   "keywords": [
+    "LLM game",
+    "crafting",
+    "neal.fun",
+    "shared cache",
+    "third-party video"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=MFJHIr8nG5o"
+   },
+   "images": [],
+   "source_url": "https://neal.fun/infinite-craft/"
+  },
+  {
+   "also": [],
+   "paper": {},
+   "collections": [
+    "made-with"
+   ],
+   "kind": "experience",
+   "id": "mismatch-media--nothing-forever",
+   "creator_ids": [
+    "mismatch-media"
+   ],
+   "title": "Nothing, Forever",
+   "year": 2022,
+   "date": "2022-12-14",
+   "field": "agents",
+   "sub": "generative-agents",
+   "modalities": [
+    "dialogue",
+    "speech",
+    "motion"
+   ],
+   "inputs": [
+    "text"
+   ],
+   "timing": "real-time",
+   "access": [
+    "product"
+   ],
+   "lenses": [
+    "diversity",
+    "persistence"
+   ],
+   "description": "A never-ending, low-poly Seinfeld parody streamed on Twitch from 14 December 2022, with scripts written by GPT-3 and voiced by speech synthesis. Twitch suspended it for 14 days on 6 February 2023 after a transphobic stand-up line generated when the team fell back to a weaker model; season 2 returned in March 2023, and from about October 2023 the stream showed a silent loop.",
+   "description_zh": "一部永不停播的低多边形《宋飞正传》戏仿，自 2022 年 12 月 14 日起在 Twitch 直播，剧本由 GPT-3 撰写，并由语音合成配音。2023 年 2 月 6 日，团队改用较弱的模型后生成了一段跨性别歧视的单口喜剧台词，频道被 Twitch 封禁 14 天；第二季于 2023 年 3 月回归，约从 2023 年 10 月起直播只剩一段无声循环。",
+   "idea_en": "An endless generated show is a moderation problem as much as a content problem: one model swap was enough to take it off the air.",
+   "idea_zh": "无尽的生成节目既是内容问题，也是审核问题：仅仅换了一次模型，就让它被迫停播。",
+   "method": "OpenAI GPT-3 (Davinci, briefly Curie) writes scenes that a Unity engine stages with procedurally chosen camera shots, character movement and text-to-speech; Twitch chat can influence the show.",
+   "method_zh": "由 OpenAI GPT-3（Davinci，曾短暂改用 Curie）编写场景，Unity 引擎以程序化选择的镜头、角色走位和语音合成来演出；Twitch 聊天可以影响节目。",
+   "keywords": [
+    "infinite stream",
+    "generated sitcom",
+    "Twitch",
+    "GPT-3",
+    "moderation",
+    "third-party video"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=yn0iVOtr6FE"
+   },
+   "images": [],
+   "source_url": "https://en.wikipedia.org/wiki/Nothing,_Forever"
+  },
+  {
+   "also": [],
+   "paper": {
+    "arxiv": "1811.06633",
+    "url": "https://arxiv.org/abs/1811.06633",
+    "title": "Generating Albums with SampleRNN to Imitate Metal, Rock, and Punk Bands"
+   },
+   "collections": [
+    "made-with"
+   ],
+   "kind": "experience",
+   "id": "dadabots--relentless-doppelganger",
+   "creator_ids": [
+    "dadabots"
+   ],
+   "title": "Relentless Doppelganger",
+   "year": 2019,
+   "field": "audio",
+   "sub": "sound",
+   "modalities": [
+    "audio"
+   ],
+   "inputs": [],
+   "timing": "real-time",
+   "access": [
+    "product"
+   ],
+   "lenses": [
+    "diversity",
+    "persistence"
+   ],
+   "description": "A 24/7 YouTube livestream of neural technical death metal generated in the style of the band Archspire, running since 2019; Dadabots later ran similar infinite streams in other genres.",
+   "description_zh": "一个 24 小时不间断的 YouTube 直播，播放以 Archspire 乐队风格生成的神经网络技术死亡金属，自 2019 年开始；Dadabots 后来还做了其他曲风的无限直播。",
+   "idea_en": "A raw-audio model as a performer with no end, which moves the question from making a piece to running a process.",
+   "idea_zh": "把原始音频模型变成永不结束的表演者，让问题从“做一首作品”转向“运行一个过程”。",
+   "method": "A modified SampleRNN trained on the band's raw audio generates waveform audio in parallel batches far slower than real time, which is queued into a continuous stream.",
+   "method_zh": "在乐队原始音频上训练的改良 SampleRNN 以并行批次生成波形音频，生成速度远低于实时，再排队拼接成连续直播。",
+   "keywords": [
+    "infinite stream",
+    "death metal",
+    "SampleRNN",
+    "raw audio",
+    "livestream"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=JF2p0Hlg_5U"
+   },
+   "images": [
+    "https://dadabots.com/img/albums/relentless-doppelganger.jpg"
+   ],
+   "source_url": "https://dadabots.com/"
+  },
+  {
+   "also": [
+    "agents"
+   ],
+   "paper": {},
+   "collections": [
+    "made-with"
+   ],
+   "kind": "experience",
+   "id": "giacomo-miceli--infinite-conversation",
+   "creator_ids": [
+    "giacomo-miceli"
+   ],
+   "title": "The Infinite Conversation",
+   "year": 2022,
+   "field": "audio",
+   "sub": "voice",
+   "modalities": [
+    "speech",
+    "dialogue",
+    "image"
+   ],
+   "inputs": [],
+   "timing": "offline",
+   "access": [
+    "product"
+   ],
+   "lenses": [
+    "perceptual-realism",
+    "diversity"
+   ],
+   "description": "A website playing a never-ending generated discussion between synthetic voices of Werner Herzog and Slavoj Žižek; visitors drop into a random point and new segments are added every day. Made in late 2022, partly to show how easy voice synthesis of real people had become.",
+   "description_zh": "一个网站，播放 Werner Herzog 与 Slavoj Žižek 合成声音之间永不结束的生成讨论；访客从随机位置进入，每天都会加入新片段。作品完成于 2022 年末，部分目的是展示合成真人声音已变得多么容易。",
+   "idea_en": "An infinite stream used as a warning: generated personas of real people, without their consent, are cheap to make and endless.",
+   "idea_zh": "把无限直播当作警示：在未经本人同意的情况下生成真人人格既便宜又无穷无尽。",
+   "method": "A language model fine-tuned on interviews and writing by each speaker writes the script, and voice-cloning text-to-speech, mostly from open-source tools, renders it; segments are generated ahead of playback.",
+   "method_zh": "用在两位讲者的访谈与著作上微调的语言模型撰写脚本，再由主要来自开源工具的声音克隆语音合成朗读；片段在播放前预先生成。",
+   "keywords": [
+    "infinite stream",
+    "voice cloning",
+    "synthetic persona",
+    "consent",
+    "third-party video"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Oow3FvAV6FQ"
+   },
+   "images": [
+    "https://infiniteconversation.com/img/infinite_conversation.jpg"
+   ],
+   "source_url": "https://www.infiniteconversation.com/"
+  },
+  {
+   "also": [
+    "agents"
+   ],
+   "paper": {},
+   "collections": [
+    "made-with"
+   ],
+   "kind": "experience",
+   "id": "vedal--neuro-sama",
+   "creator_ids": [
+    "vedal"
+   ],
+   "title": "Neuro-sama",
+   "year": 2022,
+   "date": "2022-12-19",
+   "field": "avatars",
+   "sub": "conversational",
+   "modalities": [
+    "speech",
+    "dialogue",
+    "avatar"
+   ],
+   "inputs": [
+    "text",
+    "speech"
+   ],
+   "timing": "turn-based",
+   "access": [
+    "product"
+   ],
+   "lenses": [
+    "responsiveness",
+    "adaptation",
+    "persistence"
+   ],
+   "description": "An AI VTuber who streams on Twitch (since 19 December 2022) and Bilibili, chatting with viewers, playing games, singing and appearing with human streamers and her AI 'sister' Evil Neuro. She drew a two-week Twitch ban in January 2023 for generated hate speech; by 2026 she had released EPs and held a fourth-anniversary concert in Los Angeles.",
+   "description_zh": "一位在 Twitch（自 2022 年 12 月 19 日起）和 B 站直播的 AI 虚拟主播，与观众聊天、打游戏、唱歌，并与人类主播及她的 AI “妹妹” Evil Neuro 同台。2023 年 1 月因生成仇恨言论被 Twitch 封禁两周；到 2026 年已发行 EP，并在洛杉矶举办四周年演唱会。",
+   "idea_en": "A persistent AI character that lives with one audience for years, which shows what long-term memory, filtering and a human operator add to a generated persona.",
+   "idea_zh": "一个与同一批观众共处多年的持续 AI 角色，展示了长期记忆、内容过滤与人类操作者对生成人格的作用。",
+   "method": "An undisclosed LLM produces her replies, which are filtered (blocked output is replaced by the word 'filtered') and voiced by text-to-speech on a Live2D, later 3D, avatar; Vedal has not published the stack.",
+   "method_zh": "由未公开的大语言模型生成回复，经过过滤（被拦截的内容替换为“filtered”一词），再以语音合成配音，驱动 Live2D、后来的 3D 形象；Vedal 未公开技术栈。",
+   "keywords": [
+    "AI VTuber",
+    "livestream",
+    "Twitch",
+    "Bilibili",
+    "persona"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=LBEtS-sXqgY"
+   },
+   "images": [],
+   "source_url": "https://www.twitch.tv/vedal987"
+  },
+  {
+   "also": [
+    "genxr"
+   ],
+   "paper": {},
+   "collections": [
+    "made-with"
+   ],
+   "kind": "experience",
+   "id": "astrobeam--stellar-cafe",
+   "creator_ids": [
+    "astrobeam"
+   ],
+   "title": "Stellar Cafe",
+   "year": 2025,
+   "date": "2025-12-11",
+   "field": "agents",
+   "sub": "npc",
+   "modalities": [
+    "speech",
+    "dialogue",
+    "behavior"
+   ],
+   "inputs": [
+    "speech"
+   ],
+   "timing": "turn-based",
+   "access": [
+    "product"
+   ],
+   "lenses": [
+    "responsiveness",
+    "reactivity",
+    "co-creation"
+   ],
+   "description": "A VR game set in a coffee shop at the edge of the galaxy, where the player helps quirky robot customers only by talking to them, with no dialogue trees. Released on Meta Quest on 11 December 2025 and on Steam (flat screen, Steam Frame, Steam Deck) on 14 September 2026.",
+   "description_zh": "一款设定在银河边缘咖啡馆的 VR 游戏：玩家只能通过说话来帮助古怪的机器人顾客，没有对话树。2025 年 12 月 11 日登陆 Meta Quest，2026 年 9 月 14 日登陆 Steam（平面屏幕、Steam Frame、Steam Deck）。",
+   "idea_en": "Voice as the only controller in VR: spoken conversation with authored characters carries the whole game loop.",
+   "idea_zh": "在 VR 中把声音作为唯一的控制器：与作者设定的角色口头对话撑起全部游戏循环。",
+   "method": "Speech recognition and LLMs interpret the player's voice and generate replies from human-written robot characters, with synthesized voices, through AstroBeam's own AI service.",
+   "method_zh": "通过 AstroBeam 自有的 AI 服务，用语音识别与大语言模型理解玩家的声音，为人工编写的机器人角色生成回复，并以合成语音说出。",
+   "keywords": [
+    "VR",
+    "voice-only gameplay",
+    "Meta Quest",
+    "Job Simulator",
+    "AI NPC"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=sKs1OvIPdz8"
+   },
+   "images": [
+    "https://www.stellarcafe.com/images/og-image.jpg"
+   ],
+   "source_url": "https://www.stellarcafe.com/"
+  },
+  {
+   "also": [],
+   "paper": {},
+   "collections": [
+    "made-with"
+   ],
+   "kind": "experience",
+   "id": "playerunknown-productions--prologue-go-wayback",
+   "creator_ids": [
+    "playerunknown-productions"
+   ],
+   "title": "Prologue: Go Wayback!",
+   "year": 2025,
+   "date": "2025-11-20",
+   "field": "worlds-3d",
+   "sub": "layout",
+   "modalities": [
+    "scene-3d"
+   ],
+   "inputs": [],
+   "timing": "offline",
+   "access": [
+    "product"
+   ],
+   "lenses": [
+    "diversity",
+    "situational-reach"
+   ],
+   "description": "A single-player survival roguelike in which the player crosses a wilderness that is generated anew for every run. Early access on Steam from 20 November 2025.",
+   "description_zh": "一款单人生存类 Roguelike 游戏：玩家穿越一片每局都会重新生成的荒野。2025 年 11 月 20 日在 Steam 开启抢先体验。",
+   "idea_en": "A machine-learned terrain model gives each player a fresh 64 km² world, while hand-made assets keep the look controlled.",
+   "idea_zh": "用机器学习地形模型为每位玩家生成全新的 64 平方公里世界，同时用手工资产控制画面风格。",
+   "method": "An in-house ML model trained on open data generates base terrain maps on the player's machine, which Unreal Engine 5 then fills procedurally with hand-made trees, rivers and rocks.",
+   "method_zh": "在开放数据上训练的自研 ML 模型在玩家本机生成基础地形图，再由 Unreal Engine 5 程序化地铺上手工制作的树木、河流与岩石。",
+   "specs": "64 km² map per run",
+   "keywords": [
+    "ML terrain generation",
+    "survival",
+    "Unreal Engine 5",
+    "Brendan Greene",
+    "Steam early access"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=YLdm77g5F2M"
+   },
+   "images": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2943740/862230cce78633d19b0e89cf013e830d4f26bb52/header.jpg?t=1781718474"
+   ],
+   "source_url": "https://store.steampowered.com/app/2943740/"
+  },
+  {
+   "also": [],
+   "paper": {},
+   "collections": [
+    "made-with"
+   ],
+   "kind": "experience",
+   "id": "alterstaff--ai2u",
+   "creator_ids": [
+    "alterstaff"
+   ],
+   "title": "AI2U: With You 'Til The End",
+   "year": 2025,
+   "date": "2025-01-23",
+   "field": "agents",
+   "sub": "npc",
+   "modalities": [
+    "dialogue",
+    "speech"
+   ],
+   "inputs": [
+    "speech",
+    "text"
+   ],
+   "timing": "turn-based",
+   "access": [
+    "product"
+   ],
+   "lenses": [
+    "reactivity",
+    "behavioral-plausibility"
+   ],
+   "description": "An escape-room game in which the player, locked in by a possessive 'yandere' AI companion, has to talk and trick her into letting them go while solving puzzles. Early access on Steam from 23 January 2025; version 1.0 on 12 August 2026.",
+   "description_zh": "一款密室逃脱游戏：玩家被一位占有欲极强的“病娇” AI 伴侣关起来，必须一边解谜一边通过交谈和欺骗让她放自己走。2025 年 1 月 23 日在 Steam 抢先体验，2026 年 8 月 12 日推出 1.0 版。",
+   "idea_en": "Persuading a character with goals that oppose yours makes a game out of probing an LLM's limits.",
+   "idea_zh": "说服一个与你目标相反的角色，把试探 LLM 的边界变成了游戏。",
+   "method": "Hosted LLMs (Azure OpenAI and Gemini) generate in-game chat and MiniMax text-to-speech voices it, per the developer's Steam disclosure; all art, story and music are made by people.",
+   "method_zh": "据开发者在 Steam 的声明，游戏内聊天由托管的大语言模型（Azure OpenAI 与 Gemini）生成，并由 MiniMax 语音合成配音；美术、剧情与音乐均由人工制作。",
+   "keywords": [
+    "AI-native game",
+    "persuasion",
+    "escape room",
+    "MiniMax TTS",
+    "Steam"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=KTDghp7DTcc"
+   },
+   "images": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2880730/2d88d82bffdd2fddceabfa9948d4ec86e749b150/header.jpg?t=1789534212"
+   ],
+   "source_url": "https://store.steampowered.com/app/2880730/"
+  }
+ ],
+ "leads": [
+  {
+   "name": "Mecha BREAK × NVIDIA ACE (mechanic NPC demo)",
+   "why": "NVIDIA showcased ACE digital-human tech in Mecha BREAK (2024); could not verify it shipped in the released game.",
+   "link": "https://www.youtube.com/watch?v=d5z7oIXhVqg",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Death by AI (Playroom, Discord activity, 2023)",
+   "why": "Popular LLM party game judging survival plans; no official page or verifiable facts found in this round.",
+   "link": "https://www.youtube.com/watch?v=xllykT5mhKE",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "AI Sponge / AI Sponge Rehydrated (2023–)",
+   "why": "AI-generated 24/7 SpongeBob parody stream; facts and creator not verified on a reputable source.",
+   "link": "https://www.youtube.com/watch?v=NfG4vSHqtKc",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Retail Mage (Jam & Tea Studios, Steam 2024-11-12)",
+   "why": "Improv job-sim with GenAI at runtime (verified on Steam disclosure) but no official video found.",
+   "link": "https://store.steampowered.com/app/3224380/",
+   "found_via": "seed",
+   "status": "no_media"
+  },
+  {
+   "name": "Yoroll.ai LinearGame 'engine-less' game platform (2026-02)",
+   "why": "Press release for a game platform rendering via generative video; no shipped game verified.",
+   "link": "https://www.businesswire.com/news/home/20260203939367/en/",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Moonlake AI generative game engine",
+   "why": "Announced player-created game worlds model with beta planned Q1 2026; launch not verified.",
+   "link": "https://gamesbeat.com/moonlake-ai-unveils-ai-model-for-building-player-created-game-worlds-100x-faster/",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Hidden Door narrative world model for studios (2026)",
+   "why": "GamesBeat reports a narrative world model product for IP holders; date not verified (site blocks fetch).",
+   "link": "https://gamesbeat.com/hidden-door-launches-narrative-world-model-for-studios-to-run-fan-driven-stories-within-ip-canon/",
+   "found_via": "hidden-door",
+   "status": "open"
+  },
+  {
+   "name": "Interstate Cowboys (Bumblebee Studios)",
+   "why": "Announced AI-driven RPG from the Vaudeville team.",
+   "link": "https://www.youtube.com/watch?v=RzSwsAyXzWA",
+   "found_via": "bumblebee-studios",
+   "status": "open"
+  },
+  {
+   "name": "MIR5 AI boss 'Asterion' (Wemade × NVIDIA ACE)",
+   "why": "NVIDIA ACE AI boss that learns from player tactics; check release status.",
+   "link": "https://www.youtube.com/watch?v=-8XeiZ4djKw",
+   "found_via": "seed",
+   "status": "open"
+  }
+ ]
+}

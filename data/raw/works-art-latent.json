@@ -1,0 +1,1258 @@
+{
+ "batch": "works-art-latent",
+ "creators": [
+  {
+   "id": "memo-akten",
+   "name": "Memo Akten",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Artist and researcher working with AI, perception and consciousness",
+   "based": "Los Angeles, USA",
+   "bio": "Turkish-born artist and computer scientist whose PhD at Goldsmiths built real-time controls for deep neural networks.",
+   "why": "His works treat a neural network's training data as a worldview and its latent space as a medium that can be steered in real time.",
+   "disciplines": [
+    "media-art",
+    "ml"
+   ],
+   "links": {
+    "site": "https://www.memo.tv",
+    "youtube": "https://www.youtube.com/@memoakten"
+   },
+   "role_zh": "研究人工智能、感知与意识的艺术家和研究者",
+   "bio_zh": "出生于土耳其的艺术家与计算机科学家，在伦敦大学金史密斯学院攻读博士期间开发了实时操控深度神经网络的方法。",
+   "why_zh": "他的作品把神经网络的训练数据当作一种世界观，把潜空间当作可以实时操控的媒介。",
+   "based_zh": "美国洛杉矶",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "mario-klingemann",
+   "name": "Mario Klingemann",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Artist working with neural networks and generative systems",
+   "based": "Munich, Germany",
+   "bio": "German artist, known online as Quasimondo, who has worked with code, GANs and autonomous art systems since the 2000s; creator of the autonomous artist Botto.",
+   "why": "His machines generate without a human in the loop at display time, which makes the running system itself the artwork.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {
+    "site": "https://quasimondo.com",
+    "x": "https://x.com/quasimondo"
+   },
+   "role_zh": "使用神经网络与生成系统创作的艺术家",
+   "bio_zh": "德国艺术家，网名 Quasimondo，自 2000 年代起以代码、GAN 和自主艺术系统创作，也是自主艺术家 Botto 的创造者。",
+   "why_zh": "他的机器在展出时无需人工介入就持续生成，运行中的系统本身就是作品。",
+   "based_zh": "德国慕尼黑",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "refik-anadol",
+   "name": "Refik Anadol",
+   "name_zh": "雷菲克·阿纳多尔",
+   "kind": "person",
+   "role": "Media artist; founder of Refik Anadol Studio and co-founder of DATALAND",
+   "based": "Los Angeles, USA",
+   "bio": "Turkish-American media artist whose studio trains generative models on large archives (museum collections, nature data, architecture) and shows the output as 'data paintings' and 'data sculptures' on building façades, LED walls and immersive rooms.",
+   "why": "His studio is the most visible case of generative models used as architecture-scale, continuously running public media.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {
+    "site": "https://refikanadol.com",
+    "youtube": "https://www.youtube.com/@RefikAnadolStudio"
+   },
+   "role_zh": "媒体艺术家，Refik Anadol Studio 创始人，DATALAND 联合创始人",
+   "bio_zh": "土耳其裔美国媒体艺术家，其工作室用大型档案（博物馆藏品、自然数据、建筑资料）训练生成模型，并把结果以“数据绘画”和“数据雕塑”呈现在建筑立面、LED 墙和沉浸式空间中。",
+   "why_zh": "他的工作室是把生成模型做成建筑尺度、持续运行的公共媒介最为人所知的例子。",
+   "based_zh": "美国洛杉矶",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "anna-ridler",
+   "name": "Anna Ridler",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Artist working with self-made datasets and machine learning",
+   "based": "London, UK",
+   "bio": "British artist who photographs, draws and labels her own training data, and makes the dataset part of the work.",
+   "why": "Her practice shows that who builds the dataset, and how, decides what a generative model can show.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {
+    "site": "https://annaridler.com"
+   },
+   "role_zh": "以自建数据集与机器学习创作的艺术家",
+   "bio_zh": "英国艺术家，亲自拍摄、绘制并标注训练数据，把数据集本身作为作品的一部分。",
+   "why_zh": "她的创作表明：数据集由谁、以何种方式建立，决定了生成模型能呈现什么。",
+   "based_zh": "英国伦敦",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "alan-warburton",
+   "name": "Alan Warburton",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Artist and researcher working on CGI and AI image culture",
+   "based": "London, UK",
+   "bio": "British artist, animator and researcher whose video essays (Goodbye Uncanny Valley, RGBFAQ, The Wizard of AI) examine the software behind contemporary images.",
+   "why": "He uses generative tools to make critical essays about those same tools.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {
+    "site": "https://alanwarburton.co.uk"
+   },
+   "role_zh": "研究 CGI 与 AI 图像文化的艺术家和研究者",
+   "bio_zh": "英国艺术家、动画师与研究者，其视频随笔（Goodbye Uncanny Valley、RGBFAQ、The Wizard of AI）审视当代图像背后的软件。",
+   "why_zh": "他用生成工具制作批评这些工具本身的视频随笔。",
+   "based_zh": "英国伦敦",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "hito-steyerl",
+   "name": "Hito Steyerl",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Artist, filmmaker and writer",
+   "based": "Berlin, Germany",
+   "bio": "German artist and writer whose video installations and essays examine digital images, computation, capital and power.",
+   "why": "Her AI works treat prediction and training as political acts, not neutral techniques.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {
+    "site": "https://www.serpentinegalleries.org/whats-on/hito-steyerl-power-plants/"
+   },
+   "role_zh": "艺术家、电影人与作家",
+   "bio_zh": "德国艺术家与作家，以影像装置和文章审视数字图像、计算、资本与权力。",
+   "why_zh": "她的 AI 作品把预测与训练看作政治行为，而非中性的技术。",
+   "based_zh": "德国柏林",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "trevor-paglen",
+   "name": "Trevor Paglen",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Artist working on surveillance, machine vision and datasets",
+   "based": "Berlin, Germany",
+   "bio": "American artist and geographer whose work on surveillance moved, from 2016, to how computer-vision systems and training sets see people.",
+   "why": "He makes machine perception visible to the people being perceived.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {
+    "site": "https://paglen.studio"
+   },
+   "role_zh": "关注监控、机器视觉与数据集的艺术家",
+   "bio_zh": "美国艺术家与地理学者，2016 年起从监控题材转向计算机视觉系统与训练集如何“看”人。",
+   "why_zh": "他让被感知的人看到机器的感知本身。",
+   "based_zh": "德国柏林",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "sasha-stiles",
+   "name": "Sasha Stiles",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Poet and artist working with language models",
+   "based": "New York, USA",
+   "bio": "Kalmyk-American poet, artist and AI researcher; author of Technelegy (2021), written with Technelegy, an AI model trained on her own writing.",
+   "why": "Her work makes a personalised language model a co-author in public, continuously running poetry.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {
+    "site": "https://www.sashastiles.com"
+   },
+   "role_zh": "以语言模型创作的诗人与艺术家",
+   "bio_zh": "卡尔梅克裔美国诗人、艺术家与 AI 研究者，著有与依据其写作训练的 AI 模型 Technelegy 共同完成的诗集《Technelegy》（2021）。",
+   "why_zh": "她把个人化的语言模型变成公开、持续运行的诗歌的合著者。",
+   "based_zh": "美国纽约",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "sougwen-chung",
+   "name": "Sougwen Chung",
+   "name_zh": "愫君",
+   "kind": "person",
+   "role": "Artist drawing alongside robotic systems",
+   "based": "London, UK",
+   "bio": "Hong Kong-born Canadian artist who since 2015 has performed drawings together with robotic arms (D.O.U.G.) driven by mimicry, models trained on her own drawings and other data; studio SCILICET.",
+   "why": "Her performances are an early, sustained case of real-time human–machine co-creation with a body in the loop.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {
+    "site": "https://sougwen.com"
+   },
+   "role_zh": "与机器人系统共同绘画的艺术家",
+   "bio_zh": "生于香港的加拿大艺术家，自 2015 年起与机械臂（D.O.U.G.）同台绘画，这些机械臂由模仿、基于她本人画作训练的模型及其他数据驱动；工作室名为 SCILICET。",
+   "why_zh": "她的表演是身体参与其中的实时人机共创中较早且持续时间最长的案例之一。",
+   "based_zh": "英国伦敦",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "pierre-huyghe",
+   "name": "Pierre Huyghe",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Artist creating living, self-changing environments",
+   "based": "Paris, France / Santiago, Chile",
+   "bio": "French artist who builds exhibitions as systems of living and non-living agents (animals, microbes, sensors, AI) that change without his control.",
+   "why": "His exhibitions are early examples of generative systems that keep running and change through feedback with their environment and visitors.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {
+    "site": "https://www.serpentinegalleries.org/whats-on/pierre-huyghe-uumwelt/"
+   },
+   "role_zh": "创造有生命、会自行变化的环境的艺术家",
+   "bio_zh": "法国艺术家，把展览构建为由生物与非生物主体（动物、微生物、传感器、AI）组成、不受他控制而演化的系统。",
+   "why_zh": "他的展览较早展示了持续运行、与环境和观众形成反馈而不断变化的生成系统。",
+   "based_zh": "法国巴黎 / 智利圣地亚哥",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "sofia-crespo",
+   "name": "Sofia Crespo",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Artist working with AI and biology; co-founder of Entangled Others",
+   "based": "Lisbon, Portugal",
+   "bio": "Argentinian artist who uses generative models trained on images of nature to make speculative organisms; co-founder, with Feileacan McCormick, of the studio Entangled Others.",
+   "why": "Her work uses the gaps in open nature data as its subject.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {
+    "site": "https://entangledothers.studio"
+   },
+   "role_zh": "以 AI 与生物学创作的艺术家，Entangled Others 联合创始人",
+   "bio_zh": "阿根廷艺术家，用以自然图像训练的生成模型创造想象中的生物；与 Feileacan McCormick 共同创立工作室 Entangled Others。",
+   "why_zh": "她的作品把公开自然数据中的缺口本身当作主题。",
+   "based_zh": "葡萄牙里斯本",
+   "connected_to": [],
+   "discovered_via": "seed"
+  }
+ ],
+ "works": [
+  {
+   "id": "memo-akten--learning-to-see",
+   "creator_ids": [
+    "memo-akten"
+   ],
+   "title": "Learning to See",
+   "year": 2017,
+   "field": "genxr",
+   "sub": "restyle",
+   "also": [
+    "video"
+   ],
+   "modalities": [
+    "flat-video"
+   ],
+   "inputs": [
+    "surroundings",
+    "video"
+   ],
+   "timing": "real-time",
+   "access": [],
+   "lenses": [
+    "reactivity",
+    "co-creation"
+   ],
+   "kind": "experience",
+   "description": "An installation in which neural networks watch a live camera pointed at a table covered in everyday objects and reconstruct it in real time from what each network was trained on (for example ocean, fire or flower images); visitors move the objects and watch the scene re-imagined. The series also includes fixed videos such as Gloomy Sunday.",
+   "description_zh": "一件装置：神经网络注视对准一张桌子的实时摄像头，桌上摆满日常物品，网络按各自的训练数据（例如海洋、火焰或花朵图像）把画面实时重建出来；观众挪动物品，看着场景被重新想象。系列中还包括《Gloomy Sunday》等固定影像。",
+   "idea_en": "The earliest widely shown case of live surroundings re-rendered by a generative model: the same scene looks different through each model's training data, which is what every real-time restyle system still does.",
+   "idea_zh": "最早被广泛展出的、用生成模型实时重绘现场环境的作品之一：同一场景透过不同模型的训练数据呈现不同面貌，今天的实时风格重绘系统依然如此。",
+   "method": "Live camera frames are preprocessed and fed to pix2pix-style conditional networks, each trained on a single image domain, with inference running in real time; Akten released the webcam-pix2pix-tensorflow code.",
+   "method_zh": "实时摄像头画面经过预处理后输入 pix2pix 式条件网络，每个网络只在一个图像领域上训练，并实时推理；Akten 开源了 webcam-pix2pix-tensorflow 代码。",
+   "keywords": [
+    "pix2pix",
+    "conditional GAN",
+    "real-time",
+    "live camera",
+    "training data bias",
+    "precursor"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=DE3402nH1wA"
+   },
+   "images": [
+    "https://media.superradiance.net/cdn-cgi/image/width=1200,fit=scale-down,format=auto,onerror=redirect/memotv/projects/2017/learning-to-see/images/learning-to-see.jpg"
+   ],
+   "paper": {
+    "doi": "10.1145/3306211.3320143",
+    "url": "https://doi.org/10.1145/3306211.3320143",
+    "venue": "ACM SIGGRAPH 2019 Art Gallery",
+    "title": "Learning to see"
+   },
+   "source_url": "https://www.memo.tv/works/learning-to-see/",
+   "collections": [
+    "art-works"
+   ],
+   "exhibited": [
+    "SIGGRAPH 2019 Art Gallery",
+    "AI: More than Human, Barbican, London (2019)"
+   ]
+  },
+  {
+   "id": "memo-akten--deep-meditations",
+   "creator_ids": [
+    "memo-akten"
+   ],
+   "title": "Deep Meditations",
+   "year": 2018,
+   "field": "video",
+   "sub": "frontier",
+   "modalities": [
+    "flat-video",
+    "audio"
+   ],
+   "inputs": [
+    "text"
+   ],
+   "timing": "offline",
+   "access": [],
+   "lenses": [
+    "authoring",
+    "diversity"
+   ],
+   "kind": "experience",
+   "description": "A series of slow, abstract films and multi-screen installations made by travelling through the latent space of a generative image model trained on hundreds of thousands of CC0 Flickr images tagged with words such as love, pain, faith and joy, with generated sound.",
+   "description_zh": "一组缓慢、抽象的影片与多屏装置：在一个生成图像模型的潜空间中穿行而成，模型训练自数十万张标注为爱、痛、信仰、喜悦等词语的 CC0 Flickr 图片，并配有生成的声音。",
+   "idea_en": "Treats latent space as a place to direct a journey through, not a source of random morphs: an early method for giving generated video an intended narrative arc.",
+   "idea_zh": "把潜空间当作可以设计路线的地方，而不是随机形变的来源：较早为生成视频赋予有意图的叙事弧线的方法。",
+   "method": "A GAN trained on CC0 Flickr images; with Rebecca Fiebrink, Akten built a method to discover and design trajectories through latent space, edited in a conventional non-linear video editor with proxy clips, so that images evolve along a planned narrative; sound was generated by a separate model.",
+   "method_zh": "以 CC0 Flickr 图片训练的 GAN；Akten 与 Rebecca Fiebrink 提出一种在潜空间中发现和设计路径的方法，借助常规非线性剪辑软件与代理片段进行编辑，让图像沿预定叙事演变；声音由另一个模型生成。",
+   "keywords": [
+    "latent space",
+    "GAN",
+    "latent navigation",
+    "narrative control",
+    "precursor"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=8H4jQJ-bE40"
+   },
+   "images": [
+    "https://media.superradiance.net/cdn-cgi/image/width=1200,fit=scale-down,format=auto,onerror=redirect/memotv/projects/2018/deep-meditations/images/deep-meditations.jpg"
+   ],
+   "paper": {
+    "arxiv": "2003.00910",
+    "url": "https://arxiv.org/abs/2003.00910",
+    "venue": "NeurIPS 2018 Workshop on Machine Learning for Creativity and Design",
+    "title": "Deep Meditations: Controlled navigation of latent space"
+   },
+   "source_url": "https://www.memo.tv/works/deep-meditations/",
+   "collections": [
+    "art-works"
+   ],
+   "exhibited": [
+    "Kennin-ji Temple, Kyoto (2019)"
+   ]
+  },
+  {
+   "id": "mario-klingemann--memories-of-passersby-i",
+   "creator_ids": [
+    "mario-klingemann"
+   ],
+   "title": "Memories of Passersby I",
+   "year": 2018,
+   "field": "avatars",
+   "sub": "portrait",
+   "modalities": [
+    "image",
+    "flat-video"
+   ],
+   "inputs": [],
+   "timing": "real-time",
+   "access": [],
+   "lenses": [
+    "diversity",
+    "persistence"
+   ],
+   "kind": "experience",
+   "description": "A wooden console containing the computer and its neural networks, wired to two framed screens that show an endless stream of generated portraits, each made in real time as the machine interprets its own previous output; no image repeats. It was sold at Sotheby's in London on 6 March 2019 for £32,000.",
+   "description_zh": "一个装有电脑和神经网络的木制控制台，连接两块装框屏幕，屏幕上源源不断地出现生成的肖像；每幅都在机器解读自己上一帧输出时实时生成，不会重复。2019 年 3 月 6 日它在伦敦苏富比以 3.2 万英镑成交。",
+   "idea_en": "Shows a generator as a self-contained, perpetual object: the artwork is the running system and its endless output, not any single picture.",
+   "idea_zh": "把生成器呈现为一个自足、永续运行的物件：作品是运行中的系统和它无尽的输出，而不是某一幅画。",
+   "method": "GANs trained on thousands of 17th–19th-century portraits, with Klingemann's aesthetic preferences learned through a swipe-style selection app; the system feeds its own output back as input to produce the next face.",
+   "method_zh": "以数千幅 17 至 19 世纪肖像训练的 GAN，并通过一个类似左右滑动的选择应用学习 Klingemann 的审美偏好；系统把自己的输出作为输入，生成下一张面孔。",
+   "specs": "2 framed screens · console with GANs · endless real-time stream",
+   "keywords": [
+    "GAN",
+    "portrait",
+    "autonomous system",
+    "infinite stream",
+    "Sotheby's",
+    "precursor"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Jjv3m5oWICA"
+   },
+   "images": [
+    "https://sothebys-com.brightspotcdn.com/6b/62/1d95cbd4466aa23e2900eebad3c2/klingemann-ai-art-memories-of-passerby-5.jpg"
+   ],
+   "source_url": "https://www.sothebys.com/en/articles/artificial-intelligence-and-the-art-of-mario-klingemann",
+   "collections": [
+    "art-works"
+   ],
+   "exhibited": [
+    "Sotheby's Contemporary Art Day Auction, London, 6 March 2019 (sold for £32,000)"
+   ]
+  },
+  {
+   "id": "mario-klingemann--botto",
+   "creator_ids": [
+    "mario-klingemann"
+   ],
+   "title": "Botto",
+   "year": 2021,
+   "date": "2021-10-08",
+   "field": "agents",
+   "sub": "generative-agents",
+   "modalities": [
+    "image",
+    "behavior"
+   ],
+   "inputs": [
+    "text"
+   ],
+   "timing": "turn-based",
+   "access": [
+    "product"
+   ],
+   "lenses": [
+    "co-creation",
+    "adaptation"
+   ],
+   "kind": "experience",
+   "description": "A 'decentralized autonomous artist' running since 8 October 2021: each week its engine writes its own prompts and generates a set of images ('fragments'), holders of the $BOTTO token vote on them, the votes steer what it makes next, and the top-voted fragment is minted and auctioned with proceeds shared with voters. Botto reports more than 8 million images generated and over 30,000 participants by December 2026; it is still active, working in DAO-chosen 'periods'.",
+   "description_zh": "一位自 2021 年 10 月 8 日运行至今的“去中心化自主艺术家”：每周它的引擎自己写提示词、生成一批图像（“碎片”），$BOTTO 代币持有者投票，投票结果引导它下一步的创作，得票最高的碎片被铸造并拍卖，收益与投票者分享。据 Botto 官方数据，截至 2026 年 12 月已生成逾 800 万张图像、参与者超过 3 万人；它仍在运行，按 DAO 选定的“时期”创作。",
+   "idea_en": "A generative system that keeps learning from a community's judgements over years: a working model of collective, long-running steering of an AI author.",
+   "idea_zh": "一个多年来持续从社群判断中学习的生成系统：一个由集体长期引导 AI 创作者的可运行模型。",
+   "method": "An art engine that writes prompts and generates images with text-to-image models, plus a weekly voting loop on a blockchain DAO whose results feed back into prompt and image selection (likely a preference model trained on votes).",
+   "method_zh": "一个用文生图模型自写提示词并生成图像的艺术引擎，加上基于区块链 DAO 的每周投票循环，投票结果反馈到提示词和图像选择中（很可能训练了一个基于投票的偏好模型）。",
+   "specs": "weekly rounds · 8M+ images · 30,000+ participants (developer-reported, Dec 2026)",
+   "keywords": [
+    "autonomous artist",
+    "DAO",
+    "community feedback",
+    "text-to-image",
+    "long-running"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Mq9mInPLWBw"
+   },
+   "images": [
+    "https://cms.botto.com/assets/0e521682-f139-4a8e-a5db-587558da67c0?format=webp&quality=75&width=1200&height=630&fit=cover"
+   ],
+   "source_url": "https://www.botto.com/",
+   "collections": [
+    "art-works"
+   ]
+  },
+  {
+   "id": "refik-anadol--wdch-dreams",
+   "creator_ids": [
+    "refik-anadol"
+   ],
+   "title": "WDCH Dreams",
+   "year": 2018,
+   "field": "video",
+   "sub": "immersive",
+   "modalities": [
+    "flat-video",
+    "audio"
+   ],
+   "inputs": [
+    "video",
+    "speech"
+   ],
+   "timing": "offline",
+   "access": [],
+   "lenses": [
+    "situational-reach",
+    "perceptual-realism"
+   ],
+   "kind": "experience",
+   "description": "A week-long projection onto the steel exterior of Frank Gehry's Walt Disney Concert Hall in Los Angeles, plus a season-long immersive room inside, in which machine-learning models 'dream' through the Los Angeles Philharmonic's archive of images, video and recordings.",
+   "description_zh": "在洛杉矶弗兰克·盖里设计的迪士尼音乐厅钢制外立面上为期一周的投影，以及厅内为期一个乐季的沉浸式展厅：机器学习模型在洛杉矶爱乐乐团的图像、视频与录音档案中“做梦”。",
+   "idea_en": "An institution's whole archive becomes a generative material wrapped onto architecture: a template for later archive-trained, building-scale works.",
+   "idea_zh": "一个机构的全部档案成为包覆在建筑上的生成材料：后来以档案训练、以建筑为尺度的作品的范本。",
+   "method": "With Google Arts & Culture's Artists and Machine Intelligence program and Parag K. Mital, deep networks parsed about 45 TB of LA Phil data (587,763 images, 1,880 videos, 17,773 audio files) into attributes and generated new image and sound combinations, projection-mapped onto the façade.",
+   "method_zh": "与 Google Arts & Culture 的“艺术家与机器智能”项目及 Parag K. Mital 合作，深度网络把洛杉矶爱乐约 45 TB 数据（587,763 张图片、1,880 段视频、17,773 个音频文件）解析为属性并生成新的图像与声音组合，投影映射到外立面上。",
+   "specs": "45 TB archive · 587,763 images · 17,773 audio files",
+   "keywords": [
+    "projection mapping",
+    "archive",
+    "Walt Disney Concert Hall",
+    "LA Phil",
+    "Google AMI",
+    "precursor"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=FKfCrChDWpY"
+   },
+   "source_url": "https://refikanadol.com/works/wdch-dreams/",
+   "collections": [
+    "art-works"
+   ],
+   "exhibited": [
+    "Walt Disney Concert Hall façade, Los Angeles, 28 Sep – 6 Oct 2018"
+   ]
+  },
+  {
+   "id": "refik-anadol--unsupervised",
+   "creator_ids": [
+    "refik-anadol"
+   ],
+   "title": "Unsupervised — Machine Hallucinations — MoMA",
+   "year": 2022,
+   "date": "2022-11-19",
+   "field": "video",
+   "sub": "realtime",
+   "modalities": [
+    "flat-video"
+   ],
+   "inputs": [
+    "image"
+   ],
+   "timing": "real-time",
+   "access": [],
+   "lenses": [
+    "diversity",
+    "perceptual-realism"
+   ],
+   "kind": "experience",
+   "description": "A large generative installation at the Museum of Modern Art in New York in which a model trained on MoMA's collection continuously produces flowing, never-repeating forms that 'hallucinate' modern art; it ran for almost a year.",
+   "description_zh": "纽约现代艺术博物馆（MoMA）的一件大型生成装置：以 MoMA 馆藏训练的模型持续生成流动、不重复的形态，“幻觉”出现代艺术的样子；展期近一年。",
+   "idea_en": "A museum's own collection, turned into a latent space and shown live in the museum: the archive becomes an endless, explorable continuum rather than a set of objects.",
+   "idea_zh": "博物馆自己的馆藏被转化为潜空间，并在馆内实时呈现：档案不再是一组物件，而是无尽、可探索的连续体。",
+   "method": "StyleGAN2-ADA trained on subsets of 138,151 metadata records and images from MoMA's collection, with 1024-dimensional embeddings clustered by theme; the latent walk is rendered live with GPU fluid simulation.",
+   "method_zh": "以 MoMA 馆藏中 138,151 条元数据与图像的子集训练 StyleGAN2-ADA，按主题对 1024 维嵌入聚类；潜空间漫游通过 GPU 流体模拟实时渲染。",
+   "keywords": [
+    "StyleGAN2-ADA",
+    "museum collection",
+    "latent space",
+    "LED wall",
+    "MoMA"
+   ],
+   "video": {
+    "url": "https://vimeo.com/856306786"
+   },
+   "source_url": "https://refikanadol.com/works/unsupervised/",
+   "collections": [
+    "art-works"
+   ],
+   "exhibited": [
+    "Museum of Modern Art, New York, 19 Nov 2022 – 29 Oct 2023"
+   ]
+  },
+  {
+   "id": "refik-anadol--machine-hallucinations-sphere",
+   "creator_ids": [
+    "refik-anadol"
+   ],
+   "title": "Machine Hallucinations — Sphere",
+   "year": 2023,
+   "field": "video",
+   "sub": "immersive",
+   "modalities": [
+    "flat-video"
+   ],
+   "inputs": [
+    "image"
+   ],
+   "timing": "offline",
+   "access": [],
+   "lenses": [
+    "perceptual-realism",
+    "situational-reach"
+   ],
+   "kind": "experience",
+   "description": "A 16-minute AI 'data sculpture' in three chapters made for the Exosphere, the LED-covered exterior of the Sphere in Las Vegas (about 112 m high and 157 m wide), built from models trained on archives of space and nature imagery.",
+   "description_zh": "为拉斯维加斯 Sphere 的外层 LED 球面（Exosphere，约 112 米高、157 米宽）制作的 16 分钟、分三章的 AI“数据雕塑”，由以太空和自然图像档案训练的模型生成。",
+   "idea_en": "Shows latent-space imagery at the scale of a city landmark: generated video as architecture seen by crowds, not a screen someone chooses to watch.",
+   "idea_zh": "把潜空间影像放大到城市地标的尺度：生成视频成为人群看到的建筑，而不是有人选择去看的屏幕。",
+   "method": "Refik Anadol Studio trained models (the Machine Hallucinations line uses DCGAN, PGAN, StyleGAN and newer generative models) on themed image datasets of space and nature and composed the output for the sphere's curved surface.",
+   "method_zh": "Refik Anadol Studio 用太空与自然主题的图像数据集训练模型（Machine Hallucinations 系列使用 DCGAN、PGAN、StyleGAN 及更新的生成模型），并针对球体曲面编排输出。",
+   "specs": "112 m × 157 m LED exterior · 16 min",
+   "keywords": [
+    "Sphere",
+    "Exosphere",
+    "LED",
+    "public art",
+    "Las Vegas",
+    "third-party video"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=wah0qnxdjG4"
+   },
+   "source_url": "https://refikanadol.com/works/machine-hallucinations-sphere/",
+   "collections": [
+    "art-works",
+    "made-with"
+   ],
+   "exhibited": [
+    "Sphere Exosphere, Las Vegas (2023)"
+   ]
+  },
+  {
+   "id": "refik-anadol--living-archive-large-nature-model",
+   "creator_ids": [
+    "refik-anadol"
+   ],
+   "title": "Echoes of the Earth: Living Archive",
+   "year": 2024,
+   "date": "2024-02-16",
+   "field": "video",
+   "sub": "immersive",
+   "modalities": [
+    "flat-video",
+    "audio"
+   ],
+   "inputs": [
+    "image",
+    "multi-view"
+   ],
+   "timing": "real-time",
+   "access": [],
+   "lenses": [
+    "diversity",
+    "perceptual-realism"
+   ],
+   "kind": "experience",
+   "description": "Anadol's first major UK institutional show, at Serpentine North in London, whose centrepiece Living Archive: Large Nature Model wraps the gallery walls in continuously generated images of flora, fungi and fauna from more than 16 rainforest locations, alongside Artificial Realities: Coral and Rainforest.",
+   "description_zh": "Anadol 在英国的首个大型机构个展，位于伦敦 Serpentine North 美术馆；核心作品《Living Archive: Large Nature Model》用持续生成的动植物与真菌影像包覆展厅墙面，数据来自 16 个以上的雨林地点，同展还有《Artificial Realities: Coral》与《Rainforest》。",
+   "idea_en": "The first showing built on a studio-trained 'nature model': the studio moves from one-off datasets to a reusable foundation model of a domain, fed by its own field captures.",
+   "idea_zh": "首次以工作室自训的“自然模型”为基础的展出：工作室从一次性数据集转向一个领域的可复用基础模型，并以自己的实地采集为数据。",
+   "method": "The Large Nature Model, which the studio describes as an open-source generative model dedicated to nature, trained on rainforest data the studio collected with LiDAR and photogrammetry plus image archives; output is rendered as a continuous visualisation.",
+   "method_zh": "工作室称之为首个专注自然的开源生成模型 Large Nature Model，以工作室用激光雷达和摄影测量采集的雨林数据及图像档案训练；输出以连续可视化方式渲染。",
+   "keywords": [
+    "Large Nature Model",
+    "nature data",
+    "LiDAR",
+    "Serpentine",
+    "foundation model"
+   ],
+   "video": {
+    "url": "https://vimeo.com/952230679"
+   },
+   "source_url": "https://refikanadol.com/works/echoes-of-the-earth-living-archive/",
+   "collections": [
+    "art-works"
+   ],
+   "exhibited": [
+    "Serpentine North, London, 16 Feb – 7 Apr 2024"
+   ]
+  },
+  {
+   "id": "refik-anadol--dataland-machine-dreams-rainforest",
+   "creator_ids": [
+    "refik-anadol"
+   ],
+   "title": "DATALAND: Machine Dreams: Rainforest",
+   "year": 2026,
+   "date": "2026-06-20",
+   "field": "video",
+   "sub": "immersive",
+   "modalities": [
+    "flat-video",
+    "audio"
+   ],
+   "inputs": [
+    "body"
+   ],
+   "timing": "real-time",
+   "access": [
+    "product"
+   ],
+   "lenses": [
+    "reactivity",
+    "perceptual-realism",
+    "adaptation"
+   ],
+   "kind": "experience",
+   "description": "The inaugural exhibition of DATALAND, a museum of AI arts co-founded by Refik Anadol and Efsun Erkılıç in Frank Gehry's The Grand LA, which opened on 20 June 2026: five galleries of continuously generated rainforest imagery, sound and scent; a wristband reads visitors' heartbeat and physical reactions, and this biodata changes the work and triggers scents. Still on view in December 2026.",
+   "description_zh": "DATALAND 的开馆展。DATALAND 是由 Refik Anadol 与 Efsun Erkılıç 共同创办的 AI 艺术博物馆，位于弗兰克·盖里设计的 The Grand LA，于 2026 年 6 月 20 日开放：五个展厅里是持续生成的雨林影像、声音与气味；观众佩戴的腕带读取心跳和身体反应，这些生理数据会改变作品并触发气味。截至 2026 年 12 月仍在展出。",
+   "idea_en": "A permanent venue where generated environments respond to visitors' biodata: a step from showing a model's output to closing the loop with the people inside it.",
+   "idea_zh": "一座常设场馆，生成的环境会回应观众的生理数据：从展示模型输出，迈向与身处其中的人形成闭环。",
+   "method": "Imagery generated by the studio's Large Nature Model, trained on what DATALAND calls one of the most extensive permission-based nature datasets (with Smithsonian, Getty and other partners), played across more than half a billion pixels; wristband biodata drives image, music and a 12-scent neck device developed with L'Oréal Luxe.",
+   "method_zh": "影像由工作室的 Large Nature Model 生成，DATALAND 称其训练数据是规模最大的经授权自然数据集之一（合作方包括史密森学会、盖蒂等），在逾五亿像素上播放；腕带采集的生理数据驱动影像、音乐，以及与欧莱雅奢华部门合作开发的 12 种气味颈环装置。",
+   "specs": "5 galleries · 500M+ pixels · 12 scents",
+   "keywords": [
+    "museum",
+    "Large Nature Model",
+    "biodata",
+    "scent",
+    "Los Angeles",
+    "immersive room"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=I0ZEZlI3J0s"
+   },
+   "images": [
+    "https://cdn.sanity.io/images/cxgd3urn/production/3b644c7902c91b7b52023ef76f10168e7d1343cf-1908x1272.jpg?rect=0,64,1908,1145&w=1200&h=720&q=85&fit=crop&auto=format"
+   ],
+   "source_url": "https://dataland.art/",
+   "collections": [
+    "art-works"
+   ],
+   "exhibited": [
+    "DATALAND, The Grand LA, Los Angeles (opened 20 June 2026)"
+   ]
+  },
+  {
+   "id": "refik-anadol--living-architecture-gehry",
+   "creator_ids": [
+    "refik-anadol"
+   ],
+   "title": "Living Architecture: Gehry",
+   "year": 2025,
+   "date": "2025-07-03",
+   "field": "video",
+   "sub": "immersive",
+   "modalities": [
+    "flat-video",
+    "audio"
+   ],
+   "inputs": [
+    "image"
+   ],
+   "timing": "real-time",
+   "access": [],
+   "lenses": [
+    "diversity",
+    "authoring"
+   ],
+   "kind": "experience",
+   "description": "A site-specific audiovisual installation at the Guggenheim Museum Bilbao, opening the museum's in situ series, in which a model trained on Frank Gehry's open-access images, sketches and blueprints turns his architectural language into continuously changing forms, colours and motion inside the Gehry building.",
+   "description_zh": "古根海姆毕尔巴鄂美术馆的一件特定场域视听装置，也是该馆 in situ 系列的首展：以弗兰克·盖里的开放图像、草图和图纸训练的模型，把他的建筑语言转化为不断变化的形体、色彩与运动，在盖里设计的建筑里展出。",
+   "idea_en": "A domain model of one architect's archive, shown inside that architect's building: the latent space of a style becomes the content of the space it came from.",
+   "idea_zh": "以一位建筑师的档案训练的领域模型，在这位建筑师自己设计的建筑里展出：一种风格的潜空间，成为它所来自的空间的内容。",
+   "method": "Refik Anadol Studio's custom Large Architecture Model (LAM), trained for months on open-access imagery, sketches and blueprints, with an immersive soundscape.",
+   "method_zh": "Refik Anadol Studio 定制的 Large Architecture Model（LAM），以开放图像、草图与图纸训练数月，并配有沉浸式声景。",
+   "keywords": [
+    "Large Architecture Model",
+    "Frank Gehry",
+    "Guggenheim Bilbao",
+    "site-specific"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=ggw22WTLNE8"
+   },
+   "images": [
+    "https://cms.guggenheim-bilbao.eus/uploads/2024/12/05GaleriaRefik-Anadol.jpg"
+   ],
+   "source_url": "https://www.guggenheim-bilbao.eus/en/exhibitions/in-situ-refik-anadol",
+   "collections": [
+    "art-works"
+   ],
+   "exhibited": [
+    "Guggenheim Museum Bilbao, 3 Jul – 10 Dec 2025"
+   ]
+  },
+  {
+   "id": "anna-ridler--mosaic-virus",
+   "creator_ids": [
+    "anna-ridler"
+   ],
+   "title": "Mosaic Virus",
+   "year": 2019,
+   "field": "video",
+   "sub": "frontier",
+   "modalities": [
+    "flat-video"
+   ],
+   "inputs": [
+    "spec"
+   ],
+   "timing": "offline",
+   "access": [],
+   "lenses": [
+    "control",
+    "diversity"
+   ],
+   "kind": "experience",
+   "description": "A three-screen video installation, each screen showing a single GAN-generated tulip whose petals grow more striped as the price of bitcoin rises and turn a single colour as it falls, linking 17th-century tulip mania to cryptocurrency speculation; a first, single-screen version was made in 2018.",
+   "description_zh": "一件三屏影像装置，每屏一朵由 GAN 生成的郁金香：比特币价格上涨时花瓣条纹增多，下跌时变成单色，把 17 世纪的郁金香狂热与加密货币投机联系起来；2018 年曾有单屏的第一版。",
+   "idea_en": "An external data stream drives a semantic attribute of the generated image: an early, legible example of conditioning a generator on live-world data.",
+   "idea_zh": "外部数据流驱动生成图像的一个语义属性：较早、也易于理解的“用现实世界数据调节生成器”的例子。",
+   "method": "A GAN trained on a tulip dataset the artist made herself, with the stripe (the 'mosaic virus' pattern) controlled by bitcoin price data; output rendered as a 30-minute video per screen.",
+   "method_zh": "以艺术家自建的郁金香数据集训练 GAN，花瓣条纹（即“花叶病毒”图案）由比特币价格数据控制；每屏输出为 30 分钟视频。",
+   "specs": "3 screens · 30 min",
+   "keywords": [
+    "GAN",
+    "self-made dataset",
+    "bitcoin",
+    "data-driven",
+    "tulips"
+   ],
+   "video": {
+    "url": "https://vimeo.com/399861718"
+   },
+   "images": [
+    "https://annaridler.com/thumbnails/works/mosaic-2019.webp"
+   ],
+   "source_url": "https://annaridler.com/mosaic-virus",
+   "collections": [
+    "art-works"
+   ],
+   "exhibited": [
+    "AI: More than Human, Barbican, London (2019)",
+    "Flowers Forever, Kunsthal Rotterdam (2026)"
+   ]
+  },
+  {
+   "id": "alan-warburton--the-wizard-of-ai",
+   "creator_ids": [
+    "alan-warburton"
+   ],
+   "title": "The Wizard of AI",
+   "year": 2023,
+   "date": "2023-11-07",
+   "field": "video",
+   "sub": "frontier",
+   "modalities": [
+    "flat-video",
+    "speech"
+   ],
+   "inputs": [
+    "text",
+    "image"
+   ],
+   "timing": "offline",
+   "access": [],
+   "lenses": [
+    "authoring"
+   ],
+   "kind": "experience",
+   "description": "A 19-minute video essay, which the ODI describes as 99% AI-generated, about the cultural impact of generative AI on artists and institutions; a hooded, faceless 'AI Collaborator' voiced by the artist guides viewers through 'wonder-panic'. Commissioned by the ODI's Data as Culture programme for ODI Summit 2023 and free online.",
+   "description_zh": "一部 19 分钟的视频随笔，ODI 称其 99% 由 AI 生成，讨论生成式 AI 对艺术家和文化机构的影响；一位戴兜帽、没有面孔、由艺术家配音的“AI 合作者”带领观众穿过“惊奇—恐慌”。由开放数据研究所（ODI）的 Data as Culture 项目为 ODI Summit 2023 委约，可免费在线观看。",
+   "idea_en": "A critical essay produced with the tools it critiques: shows how far a single artist could get with 2023 image, video and avatar tools in a few weeks, and what that costs.",
+   "idea_zh": "用它所批评的工具制作的批评随笔：展示了一位艺术家在几周内能用 2023 年的图像、视频与数字人工具做到什么程度，以及代价是什么。",
+   "method": "Thousands of images and clips made with Midjourney, DALL·E 3, Stable Diffusion, Runway, Pika and HeyGen over about three weeks in late October 2023, edited into a narrated essay.",
+   "method_zh": "2023 年 10 月下旬约三周内，用 Midjourney、DALL·E 3、Stable Diffusion、Runway、Pika 与 HeyGen 制作数千张图像和片段，剪辑成有旁白的随笔。",
+   "specs": "19 min 19 s",
+   "keywords": [
+    "video essay",
+    "Midjourney",
+    "Runway",
+    "Pika",
+    "HeyGen",
+    "ODI"
+   ],
+   "video": {
+    "url": "https://vimeo.com/884929644"
+   },
+   "images": [
+    "https://culture.theodi.org/wp-content/uploads/2023/11/TWOAI_banner_3-crop.png"
+   ],
+   "source_url": "https://culture.theodi.org/the-wizard-of-ai/",
+   "collections": [
+    "art-works",
+    "made-with"
+   ],
+   "exhibited": [
+    "ODI Summit 2023"
+   ]
+  },
+  {
+   "id": "hito-steyerl--power-plants",
+   "creator_ids": [
+    "hito-steyerl"
+   ],
+   "title": "Power Plants",
+   "year": 2019,
+   "date": "2019-04-11",
+   "field": "video",
+   "sub": "frontier",
+   "modalities": [
+    "flat-video"
+   ],
+   "inputs": [
+    "video"
+   ],
+   "timing": "offline",
+   "access": [],
+   "lenses": [
+    "control"
+   ],
+   "kind": "experience",
+   "description": "An exhibition at the Serpentine in London of video installations of plants generated by artificial intelligence trained to predict the future, accompanied by an augmented-reality app, Actual Reality OS; a related installation, This is the Future, was shown at the 2019 Venice Biennale.",
+   "description_zh": "在伦敦 Serpentine 的一场展览：影像装置里的植物由被训练来预测未来的人工智能生成，另配有增强现实应用 Actual Reality OS；相关作品《This is the Future》于 2019 年威尼斯双年展展出。",
+   "idea_en": "Frames future-frame prediction, the core of today's video world models, as a political act: whoever trains the predictor decides what the future looks like.",
+   "idea_zh": "把未来帧预测（如今视频世界模型的核心）看作一种政治行为：谁训练预测器，谁就决定未来的样子。",
+   "method": "A neural network trained on plant imagery predicts future frames (likely a next-frame video-prediction model); the outputs are shown as LED-screen 'flowers' and through an AR app (Actual Reality OS, developed with Luxloop).",
+   "method_zh": "一个以植物影像训练的神经网络预测未来的画面（很可能是下一帧视频预测模型）；输出以 LED 屏“花朵”的形式展出，并通过 AR 应用（Actual Reality OS，与 Luxloop 合作开发）呈现。",
+   "keywords": [
+    "video prediction",
+    "next-frame prediction",
+    "AR",
+    "Serpentine",
+    "Venice Biennale"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=WY5gnHV5dBE"
+   },
+   "images": [
+    "https://d37zoqglehb9o7.cloudfront.net/uploads/2020/04/dsc2550_1-1-scaled.jpg"
+   ],
+   "source_url": "https://www.serpentinegalleries.org/whats-on/hito-steyerl-power-plants/",
+   "collections": [
+    "art-works"
+   ],
+   "exhibited": [
+    "Serpentine North Gallery, London, 11 Apr – 6 May 2019",
+    "Biennale Arte 2019, Venice (This is the Future)"
+   ]
+  },
+  {
+   "id": "trevor-paglen--sight-machine",
+   "creator_ids": [
+    "trevor-paglen"
+   ],
+   "title": "Sight Machine",
+   "year": 2017,
+   "field": "video",
+   "sub": "realtime",
+   "modalities": [
+    "flat-video"
+   ],
+   "inputs": [
+    "video"
+   ],
+   "timing": "real-time",
+   "access": [],
+   "lenses": [
+    "responsiveness",
+    "reactivity"
+   ],
+   "kind": "experience",
+   "description": "A live performance with the Kronos Quartet in which cameras feed the musicians' images into a suite of computer-vision and AI algorithms, and images of what the machines 'see' are projected behind the players as they perform works by Terry Riley, Laurie Anderson, Steve Reich and others.",
+   "description_zh": "与克罗诺斯四重奏合作的现场演出：摄像头把乐手的画面输入一组计算机视觉与 AI 算法，机器“看到”的画面在乐手演奏 Terry Riley、Laurie Anderson、Steve Reich 等人作品时投影在他们身后。",
+   "idea_en": "Puts machine perception of people on stage in real time, so the audience sees the gap between what is happening and what the model reports.",
+   "idea_zh": "把机器对人的感知实时搬上舞台，让观众看到实际发生的事与模型的报告之间的落差。",
+   "method": "Live camera feeds run through computer-vision models (likely object detection, facial recognition and classifiers, with their internal representations visualised) and are rendered as projected video during the concert; first performed with support from Obscura Digital and the Cantor Arts Center.",
+   "method_zh": "实时摄像头画面经过计算机视觉模型（很可能包括目标检测、人脸识别与分类器，并可视化其内部表征）处理，并在音乐会中渲染为投影影像；首演得到 Obscura Digital 与斯坦福大学康托艺术中心支持。",
+   "keywords": [
+    "computer vision",
+    "live performance",
+    "Kronos Quartet",
+    "machine vision",
+    "real-time"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=5mg3MXETfj4"
+   },
+   "source_url": "https://paglen.studio/2019/07/01/sight-machine/",
+   "collections": [
+    "art-works"
+   ],
+   "exhibited": [
+    "Pier 70, San Francisco (2017)",
+    "Holland Festival, Amsterdam (2018)",
+    "Smithsonian American Art Museum, Washington DC (2018)",
+    "Barbican Centre, London (2019)"
+   ]
+  },
+  {
+   "id": "sasha-stiles--a-living-poem",
+   "creator_ids": [
+    "sasha-stiles"
+   ],
+   "title": "A LIVING POEM",
+   "year": 2025,
+   "date": "2025-09-10",
+   "field": "agents",
+   "sub": "generative-agents",
+   "modalities": [
+    "dialogue",
+    "image",
+    "audio"
+   ],
+   "inputs": [
+    "text"
+   ],
+   "timing": "real-time",
+   "access": [],
+   "lenses": [
+    "co-creation",
+    "diversity"
+   ],
+   "kind": "experience",
+   "description": "A generative poem on the Hyundai Card Digital Wall in MoMA's Agnes Gund Garden Lobby (and simultaneously at Hyundai Card's headquarters in Seoul), written as a dialogue between Stiles and Technelegy, her AI alter ego, that rewrites itself every 60 minutes in her handwriting, several fonts and her Cursive Binary script, with a one-hour spoken-word and music track.",
+   "description_zh": "在 MoMA 阿格尼丝·冈德花园大厅的 Hyundai Card 数字墙上（同时在首尔现代卡总部）展出的一首生成诗：Stiles 与她的 AI 分身 Technelegy 的对话，每 60 分钟自行改写一次，以她的手写、多种字体及她创造的 Cursive Binary 字体呈现，并配有一小时的口语诗与音乐音轨。",
+   "idea_en": "A language model tuned to one author runs as a public, never-finished text: shows how a personal model can hold a voice over months of continuous output.",
+   "idea_zh": "一个为单一作者调校的语言模型，作为公开、永不完结的文本持续运行：展示个人化模型如何在数月的连续输出中保持一种声音。",
+   "method": "Technelegy, an AI poet trained to emulate Stiles's voice, generates new lines from seeds inspired by text-based works in MoMA's collection; IBM's reporting describes layers of custom prompting, p5.js rendering and GPT-4.",
+   "method_zh": "Technelegy 是一个被训练来模仿 Stiles 声音的 AI 诗人，依据受 MoMA 馆藏文字作品启发的种子生成新诗行；据 IBM 报道，系统由多层定制提示、p5.js 渲染与 GPT-4 构成。",
+   "specs": "rewrites every 60 min · 1-hour audio",
+   "keywords": [
+    "language model",
+    "poetry",
+    "MoMA",
+    "Hyundai Card",
+    "third-party video"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=wURnrU6aVwY"
+   },
+   "images": [
+    "https://alivingpoemcodex.com/og-image.png"
+   ],
+   "source_url": "https://press.moma.org/wp-content/uploads/2025/08/PressRelease_SashaStiles_Final.pdf",
+   "collections": [
+    "art-works"
+   ],
+   "exhibited": [
+    "Museum of Modern Art, New York, from 10 Sep 2025",
+    "Hyundai Card headquarters, Seoul, from 18 Sep 2025"
+   ]
+  },
+  {
+   "id": "sougwen-chung--drawing-operations-unit",
+   "creator_ids": [
+    "sougwen-chung"
+   ],
+   "title": "Drawing Operations Unit (D.O.U.G.)",
+   "year": 2015,
+   "field": "agents",
+   "sub": "embodied",
+   "modalities": [
+    "motion",
+    "image"
+   ],
+   "inputs": [
+    "sketch",
+    "body"
+   ],
+   "timing": "real-time",
+   "access": [],
+   "lenses": [
+    "co-creation",
+    "responsiveness"
+   ],
+   "kind": "experience",
+   "description": "An ongoing series of live drawing performances in which Chung draws alongside robotic arms: Generation 1 (2015) mimicked her gestures in real time; Generation 2 (Memory) responded with patterns from a neural network trained on decades of her own drawings; later generations draw on other data streams.",
+   "description_zh": "一个持续进行的现场绘画表演系列，愫君与机械臂一起作画：第一代（2015）实时模仿她的手势；第二代（Memory）用基于她数十年画作训练的神经网络生成的图案回应她；之后的几代引入了其他数据流。",
+   "idea_en": "A model of one person's past work, embodied in a robot and drawing with her live: co-creation where the generated output has a physical body and shares time with the human.",
+   "idea_zh": "一个以某人过往作品训练的模型，被赋予机器人的身体并与她实时共同作画：生成的输出有实体，并与人共享同一段时间的共创。",
+   "method": "Open-source robotic arms controlled by custom software; for Generation 2, visual features extracted from her digital and analog drawings trained a neural net (likely a recurrent sequence model) whose generated strokes are sent to the arms during performance.",
+   "method_zh": "由定制软件控制的开源机械臂；第二代中，从她的数字与手绘作品中提取的视觉特征用于训练神经网络（很可能是循环序列模型），表演时把生成的笔触发送给机械臂。",
+   "keywords": [
+    "robotic drawing",
+    "human-robot co-creation",
+    "performance",
+    "personal dataset"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=q-GXV4Fd1oA"
+   },
+   "source_url": "https://www.ted.com/talks/sougwen_chung_why_i_draw_with_robots",
+   "collections": [
+    "art-works"
+   ],
+   "exhibited": [
+    "First performance, New York (2015)"
+   ]
+  },
+  {
+   "id": "pierre-huyghe--uumwelt",
+   "creator_ids": [
+    "pierre-huyghe"
+   ],
+   "title": "UUmwelt",
+   "year": 2018,
+   "field": "video",
+   "sub": "realtime",
+   "also": [
+    "agents"
+   ],
+   "modalities": [
+    "image",
+    "flat-video"
+   ],
+   "inputs": [
+    "body",
+    "surroundings"
+   ],
+   "timing": "real-time",
+   "access": [],
+   "lenses": [
+    "reactivity",
+    "persistence"
+   ],
+   "kind": "experience",
+   "description": "An exhibition at the Serpentine Gallery in London in which a deep neural network's thousands of attempts to reconstruct images that a person imagined inside an fMRI scanner were shown on large LED screens; the rhythm of the images was changed live by light, temperature, humidity, insects in the gallery and visitors' gaze, so the show changed irreversibly while it ran.",
+   "description_zh": "在伦敦 Serpentine 美术馆的一场展览：一个人在 fMRI 扫描仪里想象一组图像，深度神经网络据其脑活动数千次尝试重建这些图像，结果在大型 LED 屏上播放；画面节奏随光线、温度、湿度、展厅中的昆虫以及观众的注视实时变化，因此展览在展期内不可逆地改变。",
+   "idea_en": "A generative image stream coupled to a live environment and its inhabitants: an early art case of a model's output as one agent in an evolving ecosystem rather than a finished film.",
+   "idea_zh": "一个与现场环境及其中生命相耦合的生成图像流：较早把模型输出当作演化中生态系统的一员、而非成片的艺术案例。",
+   "method": "fMRI recordings of a person imagining given images and descriptions were decoded by a deep neural network that assembled reconstructions from its own image bank; a sensor feedback loop (light, temperature, humidity, insects, visitor gaze) set the pacing and pauses of the display.",
+   "method_zh": "一个人在想象给定图像与描述时的 fMRI 数据，由深度神经网络解码，并从其图像库中拼合出重建图像；一个传感器反馈回路（光线、温度、湿度、昆虫、观众注视）决定画面的节奏与停顿。",
+   "keywords": [
+    "fMRI",
+    "brain decoding",
+    "deep neural network",
+    "LED",
+    "Serpentine",
+    "feedback loop"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=enx-vyWn7UU"
+   },
+   "source_url": "https://www.serpentinegalleries.org/whats-on/pierre-huyghe-uumwelt/",
+   "collections": [
+    "art-works"
+   ],
+   "exhibited": [
+    "Serpentine Gallery, London, 3 Oct 2018 – 10 Feb 2019"
+   ]
+  },
+  {
+   "id": "sofia-crespo--critically-extant",
+   "creator_ids": [
+    "sofia-crespo"
+   ],
+   "title": "Critically Extant",
+   "year": 2022,
+   "date": "2022-05",
+   "field": "video",
+   "sub": "frontier",
+   "modalities": [
+    "flat-video",
+    "image"
+   ],
+   "inputs": [
+    "text"
+   ],
+   "timing": "offline",
+   "access": [],
+   "lenses": [
+    "diversity"
+   ],
+   "kind": "experience",
+   "description": "Animated portraits of critically endangered species generated by models trained only on openly available nature images; species with little online presence come out as creatures that bear little or no resemblance to the real animal. Shown on Times Square's billboards as the May 2022 Midnight Moment, with support from Meta Open Arts.",
+   "description_zh": "以只用公开自然图像训练的模型生成的极危物种动态肖像；网上资料稀少的物种被生成为与真实动物几乎毫不相像的生物。作为 2022 年 5 月的“午夜时刻”在纽约时代广场的广告屏上播放，获 Meta Open Arts 支持。",
+   "idea_en": "Uses the failure of a generator as its message: the gaps in training data become visible as gaps in what the model can show.",
+   "idea_zh": "把生成器的失败当作作品的信息：训练数据的缺口，变成模型能呈现内容的缺口。",
+   "method": "Generative models trained on millions of open-source nature images covering about ten thousand species, prompted to render critically endangered species and animated.",
+   "method_zh": "以数百万张覆盖约一万个物种的开源自然图像训练生成模型，用来生成极危物种并制成动画。",
+   "keywords": [
+    "training data gaps",
+    "endangered species",
+    "Times Square",
+    "Midnight Moment",
+    "Entangled Others"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=gAgbvy0lNQk"
+   },
+   "images": [
+    "https://entangledothers.studio/wp-content/uploads/2022/07/Sofia-Crespo-x-Entangled-Others-Critically-Extant-Times-Square-NYC-2.jpg"
+   ],
+   "source_url": "https://entangledothers.studio/critically-extant/",
+   "collections": [
+    "art-works"
+   ],
+   "exhibited": [
+    "Times Square Midnight Moment, New York (May 2022)"
+   ]
+  }
+ ],
+ "leads": [
+  {
+   "name": "Tom White — Perception Engines (2018)",
+   "why": "Risograph prints drawn by neural networks to be recognised by ImageNet classifiers; verified (drib.net, arXiv 1912.04217) but static prints with no video, so outside the temporal/immersive scope.",
+   "link": "https://drib.net/perception-engines",
+   "found_via": "seed",
+   "status": "no_media"
+  },
+  {
+   "name": "Trevor Paglen — Adversarially Evolved Hallucinations (2017) / Evolved Hallucinations (2024)",
+   "why": "GAN images evolved against classifiers; still images, no temporal angle.",
+   "link": "https://paglen.studio",
+   "found_via": "trevor-paglen",
+   "status": "off_topic"
+  },
+  {
+   "name": "Kate Crawford & Trevor Paglen — ImageNet Roulette / Training Humans (2019)",
+   "why": "Classification, not generation; key dataset critique but not a generative or immersive work.",
+   "link": "https://www.youtube.com/watch?v=P4JpD1PWBDI",
+   "found_via": "trevor-paglen",
+   "status": "off_topic"
+  },
+  {
+   "name": "Hito Steyerl — Mechanical Kurds (2025)",
+   "why": "Could not verify on an official page in this round.",
+   "link": "",
+   "found_via": "hito-steyerl",
+   "status": "open"
+  },
+  {
+   "name": "Memo Akten — Distributed Consciousness (2021)",
+   "why": "AI-generated cephalopod NFT collection later shown at ACMI 2023–24; static images rather than a live system.",
+   "link": "https://www.memo.tv/works/distributed-consciousness/",
+   "found_via": "memo-akten",
+   "status": "open"
+  },
+  {
+   "name": "Memo Akten — Learning To See Too (2025)",
+   "why": "Official video exists (YouTube Oh0uVT9SqGs) but no project page found to verify details.",
+   "link": "https://www.youtube.com/watch?v=Oh0uVT9SqGs",
+   "found_via": "memo-akten",
+   "status": "open"
+  },
+  {
+   "name": "Refik Anadol — Winds of Hong Kong (M+ Facade, 1 Dec 2026 – 7 Jan 2027)",
+   "why": "Data painting on the M+ façade from wind data; listed on refikanadol.com events as tentative launch 1 Dec 2026; check status and video.",
+   "link": "https://refikanadol.com/works/large-nature-model/",
+   "found_via": "refik-anadol",
+   "status": "open"
+  },
+  {
+   "name": "Refik Anadol — Smithsonian installation (2026)",
+   "why": "Mentioned by NPR (29 Jul 2026); details not verified.",
+   "link": "https://www.npr.org/2026/07/29/nx-s1-5894941/ai-art-dataland-refik-anadol",
+   "found_via": "refik-anadol",
+   "status": "open"
+  },
+  {
+   "name": "Entangled Others — Liquid Chimeras (MEET Milan) / Liquid Strata (2024)",
+   "why": "Immersive a-life and generative installations; official MEET video enc6y-4d_qU; not yet verified in detail.",
+   "link": "https://entangledothers.studio/liquid-strata/",
+   "found_via": "sofia-crespo",
+   "status": "open"
+  },
+  {
+   "name": "Holly Herndon & Mat Dryhurst — The Call (Serpentine 2024) / xhairymutantx (Whitney 2024)",
+   "why": "Dataset-as-material works with voice and image models; likely belongs to the voice/avatar batch.",
+   "link": "https://www.serpentinegalleries.org/",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Dries Depoorter — The Follower (2022)",
+   "why": "Machine vision matching Instagram photos to open webcam footage; not generative.",
+   "link": "https://www.youtube.com/watch?v=mkqT32CEIk8",
+   "found_via": "seed",
+   "status": "off_topic"
+  }
+ ]
+}

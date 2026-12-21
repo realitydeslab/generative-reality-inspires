@@ -1,0 +1,1532 @@
+{
+ "batch": "works-fest-china",
+ "creators": [
+  {
+   "id": "riccardo-fusetti",
+   "name": "Riccardo Fusetti",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Filmmaker",
+   "role_zh": "电影创作者",
+   "bio": "Director of Generation, the Grand Prix winner of Runway's first AI Film Festival in 2023.",
+   "bio_zh": "《Generation》的导演，该片获得 2023 年首届 Runway AI 电影节大奖。",
+   "why": "His film marks the starting point of the AI film festival circuit.",
+   "why_zh": "他的作品标志着 AI 电影节体系的起点。",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "aron-filkey",
+   "name": "Áron Filkey",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Filmmaker and designer",
+   "role_zh": "电影创作者与设计师",
+   "bio": "Co-director, with Joss Fong, of Checkpoint, the Gold winner at Runway's AI Film Festival 2023.",
+   "bio_zh": "与 Joss Fong 共同执导《Checkpoint》，该片获得 2023 年 Runway AI 电影节金奖。",
+   "why": "Co-made one of the first essay films about generative AI made with generative AI.",
+   "why_zh": "共同创作了最早一批用生成式 AI 讲述生成式 AI 的影像随笔之一。",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "joss-fong",
+   "name": "Joss Fong",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Video journalist and filmmaker",
+   "role_zh": "视频记者与电影创作者",
+   "bio": "Explanatory video journalist, co-founder of the YouTube channel Howtown, and co-director of Checkpoint (2023).",
+   "bio_zh": "解释性视频记者，YouTube 频道 Howtown 的联合创办人，《Checkpoint》（2023）的联合导演。",
+   "why": "Brought explanatory journalism to the first AI film festival.",
+   "why_zh": "把解释性新闻的方法带进了第一届 AI 电影节。",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {
+    "youtube": "https://www.youtube.com/@howtown"
+   },
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "jake-oleson",
+   "name": "Jake Oleson",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Filmmaker and musician",
+   "role_zh": "电影创作者与音乐人",
+   "bio": "Writer, director, editor and composer of Given Again, a short film built from neural radiance field captures that won Silver at Runway's AI Film Festival 2023.",
+   "bio_zh": "《Given Again》的编剧、导演、剪辑和作曲。这部短片由神经辐射场拍摄素材构成，获得 2023 年 Runway AI 电影节银奖。",
+   "why": "One of the first filmmakers to tell a story inside NeRF captures.",
+   "why_zh": "最早在 NeRF 拍摄素材中讲故事的电影人之一。",
+   "disciplines": [
+    "media-art",
+    "graphics"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "daniel-antebi",
+   "name": "Daniel Antebi",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Filmmaker",
+   "role_zh": "电影创作者",
+   "bio": "Director of Get Me Out, the Grand Prix winner of Runway's AI Film Festival 2024.",
+   "bio_zh": "《Get Me Out / 囚われて》的导演，该片获得 2024 年 Runway AI 电影节大奖。",
+   "why": "His winning film mixes live-action cinematography with AI-generated sequences.",
+   "why_zh": "他的获奖作品把实拍摄影与 AI 生成段落结合在一起。",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "junie-lau",
+   "name": "Junie Lau",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Film director and AI filmmaker",
+   "role_zh": "电影导演与 AI 影像创作者",
+   "bio": "Director based between London and Shanghai who works with generative video; her e^(iπ) + 1 = 0 won Silver at Runway's AI Film Festival 2024, and Dear Stranger premiered on Google Flow TV at Google I/O 2025.",
+   "bio_zh": "常驻伦敦与上海的导演，以生成式视频创作；她的《e^(iπ) + 1 = 0》获得 2024 年 Runway AI 电影节银奖，《浮生若梦》在 Google I/O 2025 的 Flow TV 上首映。",
+   "why": "A Chinese director who works directly with the model makers (Runway, OpenAI, Google, ByteDance) and shows how a personal style survives model changes.",
+   "why_zh": "一位与模型厂商（Runway、OpenAI、Google、字节跳动）直接合作的中国导演，展示个人风格如何跨越模型迭代延续下来。",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {
+    "site": "https://junielau.com/"
+   },
+   "connected_to": [],
+   "discovered_via": "seed",
+   "based": "London, UK / Shanghai, CN",
+   "based_zh": "英国伦敦 / 中国上海"
+  },
+  {
+   "id": "leo-cannone",
+   "name": "Léo Cannone",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Filmmaker",
+   "role_zh": "电影创作者",
+   "bio": "AI filmmaker whose Where Do Grandmas Go When They Get Lost? was a 2024 winner at Runway's AI Film Festival; Costa Verde was among the 2026 film winners.",
+   "bio_zh": "AI 电影创作者，《Where Do Grandmas Go When They Get Lost?》是 2024 年 Runway AI 电影节获奖作品，《Costa Verde》入选 2026 年获奖影片。",
+   "why": "Uses generated imagery for small, personal family stories rather than spectacle.",
+   "why_zh": "用生成影像讲述细小、私人的家庭故事，而不是视觉奇观。",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "robert-gaudette",
+   "name": "Robert Gaudette",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Filmmaker",
+   "role_zh": "电影创作者",
+   "bio": "Canadian filmmaker whose A Face Only A Mother Could Love won the Grand Prix of Runway's AI Festival 2026 and the Reply AI Film Festival 2026.",
+   "bio_zh": "加拿大电影人，《A Face Only A Mother Could Love》获得 2026 年 Runway AI Festival 大奖和 2026 年 Reply AI 电影节冠军。",
+   "why": "His film won the two largest AI film prizes of 2026.",
+   "why_zh": "他的作品拿下了 2026 年两项最大的 AI 电影奖。",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed",
+   "based": "Canada",
+   "based_zh": "加拿大"
+  },
+  {
+   "id": "albert-barque-duran",
+   "name": "Albert Barqué-Duran",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Artist (Albert.DATA)",
+   "role_zh": "艺术家（Albert.DATA）",
+   "bio": "Artist and researcher working as Albert.DATA on performances and installations with AI and neural data; SYNAPTICON won Best of New Media at Runway's AI Festival 2026.",
+   "bio_zh": "以 Albert.DATA 为名创作的艺术家与研究者，作品是结合 AI 与神经数据的表演和装置；《SYNAPTICON》获得 2026 年 Runway AI Festival 新媒体类最佳作品。",
+   "why": "Closes the loop between a live brain and generated sound and image.",
+   "why_zh": "把活体大脑与生成的声音和图像连成一个闭环。",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {
+    "youtube": "https://www.youtube.com/@Albert_DATA"
+   },
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "gisele-tong",
+   "name": "Gisele Tong (Tong Hua)",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Director",
+   "role_zh": "导演",
+   "bio": "Director of To Dear Me, which won Best Film in the AIGC short film unit of the 14th Beijing International Film Festival (2024) and Best Short Film at the first Reply AI Film Festival in Venice (2024).",
+   "bio_zh": "《To Dear Me》的导演，该片获得第十四届北京国际电影节 AIGC 电影短片单元最佳影片（2024），以及首届 Reply AI 电影节（威尼斯，2024）最佳短片。",
+   "why": "Her team showed that shooting live action first and restyling it with diffusion gives steadier characters than text-to-video.",
+   "why_zh": "她的团队证明，先实拍再用扩散模型转绘，比文生视频更能稳住角色。",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "jacopo-reale",
+   "name": "Jacopo Reale",
+   "name_zh": "",
+   "kind": "person",
+   "role": "AI creative director and film editor",
+   "role_zh": "AI 创意总监与剪辑师",
+   "bio": "Italian AI creative director and editor whose Love at First Sight won the Reply AI Film Festival 2025 in Venice.",
+   "bio_zh": "意大利 AI 创意总监与剪辑师，《Love at First Sight》获得 2025 年 Reply AI 电影节（威尼斯）冠军。",
+   "why": "A Kling-made short that won a festival prize judged by established film directors.",
+   "why_zh": "一部用可灵制作、在由资深电影导演评审的电影节上获奖的短片。",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed",
+   "based": "Italy",
+   "based_zh": "意大利"
+  },
+  {
+   "id": "michaela-ternasky-holland",
+   "name": "Michaela Ternasky-Holland",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Director",
+   "role_zh": "导演",
+   "bio": "Emmy-winning director from VR and emerging media, one of five filmmakers commissioned for Tribeca Festival's SORA Shorts in 2024.",
+   "bio_zh": "来自 VR 与新媒体领域、获得艾美奖的导演，2024 年翠贝卡电影节 SORA Shorts 委约的五位电影人之一。",
+   "why": "Moved from VR storytelling to generative video and describes the human crew still needed around the model.",
+   "why_zh": "从 VR 叙事转向生成式视频，并讲清了模型之外仍然需要的人类团队。",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "china-media-group",
+   "name": "China Media Group (CMG)",
+   "name_zh": "中央广播电视总台",
+   "kind": "company",
+   "role": "Chinese state broadcaster",
+   "role_zh": "中国国家广播电视机构",
+   "bio": "China's national broadcaster (CCTV, CGTN, CNR), which set up an AI studio and released a run of AI-generated series from 2024.",
+   "bio_zh": "中国国家级广播电视机构（央视、CGTN、中央广播电台），成立了人工智能工作室，并从 2024 年起推出一系列 AI 生成剧集。",
+   "why": "Its AI microdramas brought fully generated series to national broadcast platforms.",
+   "why_zh": "它的 AI 微短剧把全流程生成的剧集带上了国家级播出平台。",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed",
+   "based": "Beijing, CN",
+   "based_zh": "中国北京"
+  },
+  {
+   "id": "outliers-media",
+   "name": "Outliers",
+   "name_zh": "异类Outliers",
+   "kind": "studio",
+   "role": "AI film studio",
+   "role_zh": "AI 影像工作室",
+   "bio": "Chinese AI film studio led by chief director Chen Xiangyu that made the anthology series Loading with Kuaishou's Xingmang short drama label and Kling AI.",
+   "bio_zh": "由总导演陈翔宇带领的中国 AI 影像团队，与快手星芒短剧和可灵 AI 合作制作 AI 单元剧集《新世界加载中》。",
+   "why": "Made one of the first anthology series produced with a video model end to end.",
+   "why_zh": "制作了最早一批用视频模型完成全流程的单元剧之一。",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {},
+   "connected_to": [
+    "kuaishou"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "jia-zhangke",
+   "name": "Jia Zhangke",
+   "name_zh": "贾樟柯",
+   "kind": "person",
+   "role": "Film director",
+   "role_zh": "电影导演",
+   "bio": "Chinese film director (Still Life, A Touch of Sin) who made his first AIGC short, Wheat Harvest, in Kling AI's director co-creation program in 2024.",
+   "bio_zh": "中国电影导演（《三峡好人》《天注定》），2024 年在可灵 AI 导演共创计划中完成了自己的第一部 AIGC 短片《麦收》。",
+   "why": "An auteur testing what a video model can and cannot hold: character identity and dialect speech.",
+   "why_zh": "一位作者型导演检验视频模型能守住什么、守不住什么：人物身份与方言对白。",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {},
+   "connected_to": [
+    "kuaishou"
+   ],
+   "discovered_via": "seed",
+   "based": "Beijing, CN",
+   "based_zh": "中国北京"
+  },
+  {
+   "id": "tim-yip",
+   "name": "Tim Yip",
+   "name_zh": "叶锦添",
+   "kind": "person",
+   "role": "Art director and designer",
+   "role_zh": "美术指导与设计师",
+   "bio": "Oscar-winning art director (Crouching Tiger, Hidden Dragon) who made the AIGC short Courier in Kling AI's director co-creation program in 2024 and later sat on Kling's NEXTGEN jury.",
+   "bio_zh": "奥斯卡最佳艺术指导得主（《卧虎藏龙》），2024 年在可灵 AI 导演共创计划中创作了 AIGC 短片《快递员》，后来担任可灵 NEXTGEN 大赛评委。",
+   "why": "A production designer using a video model to build a world he designs rather than builds.",
+   "why_zh": "一位美术设计师用视频模型生成他设计、而不必搭建的世界。",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {},
+   "connected_to": [
+    "kuaishou"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "cao-yizhe",
+   "name": "Cao Yizhe",
+   "name_zh": "曹懿喆",
+   "kind": "person",
+   "role": "AI filmmaker",
+   "role_zh": "AI 影像创作者",
+   "bio": "Chinese creator who, with Wei Zheng, made Alzheimer, the best-film winner of Kling AI's NEXTGEN Creative Contest (2025).",
+   "bio_zh": "中国创作者，与魏筝共同创作《Alzheimer》，获得可灵 AI NEXTGEN 全球新影像创作大赛最佳影像奖（2025）。",
+   "why": "Shows a creator-program film built from a family experience rather than genre spectacle.",
+   "why_zh": "展示了创作者计划中一部从家庭经历出发、而非类型奇观的影片。",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {},
+   "connected_to": [
+    "kuaishou"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "cai-guo-qiang",
+   "name": "Cai Guo-Qiang",
+   "name_zh": "蔡国强",
+   "kind": "person",
+   "role": "Artist",
+   "role_zh": "艺术家",
+   "bio": "Chinese artist known for gunpowder drawings and explosion events, who since 2024 works with cAI™, an AI model developed by him and his team.",
+   "bio_zh": "以火药绘画和爆破项目闻名的中国艺术家，2024 年起与他和团队开发的 AI 模型 cAI™ 合作创作。",
+   "why": "Treats a custom-trained model as a named collaborator with its own exhibition.",
+   "why_zh": "把一个定制训练的模型当作有名字、有个展的合作者。",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {
+    "site": "https://caiguoqiang.com/"
+   },
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "josh-williams",
+   "name": "Josh Williams",
+   "name_zh": "",
+   "kind": "person",
+   "role": "VFX student and filmmaker",
+   "role_zh": "视效专业学生与电影创作者",
+   "bio": "Visual-effects student at Bournemouth University whose F1-inspired short Ghost Lap won a Jury Prize at Kling AI's NEXTGEN Creative Contest in 2025.",
+   "bio_zh": "英国伯恩茅斯大学视效专业学生，以 F1 为灵感的短片《Ghost Lap》获得 2025 年可灵 AI NEXTGEN 大赛评审团奖。",
+   "why": "A student film made at a scale his budget could not otherwise reach.",
+   "why_zh": "一部按预算本无法实现的规模完成的学生作品。",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {},
+   "connected_to": [
+    "kuaishou"
+   ],
+   "discovered_via": "seed",
+   "based": "UK",
+   "based_zh": "英国"
+  },
+  {
+   "id": "dorian-and-daniel",
+   "name": "Dorian & Daniel",
+   "name_zh": "",
+   "kind": "studio",
+   "role": "Filmmaking duo",
+   "role_zh": "电影创作二人组",
+   "bio": "Filmmaking duo whose fairy-tale noir THE WELL was among the ten film winners of Runway's AI Festival 2026.",
+   "bio_zh": "电影创作二人组，童话黑色片《THE WELL》入选 2026 年 Runway AI Festival 十部获奖影片。",
+   "why": "Uses generated animal characters for a whodunit.",
+   "why_zh": "用生成的动物角色讲述一个推理故事。",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  }
+ ],
+ "works": [
+  {
+   "id": "riccardo-fusetti--generation",
+   "creator_ids": [
+    "riccardo-fusetti"
+   ],
+   "title": "Generation",
+   "year": 2023,
+   "date": "2023-02-21",
+   "field": "video",
+   "sub": "frontier",
+   "modalities": [
+    "flat-video"
+   ],
+   "inputs": [
+    "text",
+    "image"
+   ],
+   "timing": "offline",
+   "access": [],
+   "lenses": [
+    "authoring",
+    "diversity"
+   ],
+   "kind": "experience",
+   "description": "A two-minute short that runs through the stages of a human life as imagined by an AI, cut from generated images and clips. It won the Grand Prix of Runway's first AI Film Festival in New York in February 2023.",
+   "description_zh": "一部约两分钟的短片，以 AI 的视角走过人的一生，由生成的图像和片段剪辑而成。它获得 2023 年 2 月在纽约举办的首届 Runway AI 电影节大奖。",
+   "idea_en": "The 2023 baseline: before temporally coherent video models, a winning AI film was a montage of generated stills and short clips, so the edit carried the continuity.",
+   "idea_zh": "2023 年的起点：在时间连贯的视频模型出现之前，获奖的 AI 电影是生成静帧与短片段的蒙太奇，连贯性要靠剪辑来承担。",
+   "method": "Assembled from AI-generated images and short clips in a structured edit; the exact tools are not documented on the festival page (likely image diffusion plus early Runway video tools).",
+   "method_zh": "由 AI 生成的图像和短片段按结构剪辑而成；电影节页面没有写明具体工具（很可能是图像扩散模型加早期 Runway 视频工具）。",
+   "specs": "2:14",
+   "keywords": [
+    "AI film festival",
+    "Runway AIFF 2023",
+    "montage",
+    "third-party video"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=zsdvvBlK-Ic"
+   },
+   "source_url": "https://aiff.runwayml.com/2023",
+   "collections": [
+    "made-with"
+   ],
+   "exhibited": [
+    "Runway AI Film Festival 2023 Grand Prix"
+   ]
+  },
+  {
+   "id": "aron-filkey--checkpoint",
+   "creator_ids": [
+    "aron-filkey",
+    "joss-fong"
+   ],
+   "title": "Checkpoint",
+   "year": 2023,
+   "date": "2023-02-21",
+   "field": "video",
+   "sub": "frontier",
+   "modalities": [
+    "flat-video"
+   ],
+   "inputs": [
+    "text",
+    "image"
+   ],
+   "timing": "offline",
+   "access": [],
+   "lenses": [
+    "authoring"
+   ],
+   "kind": "experience",
+   "description": "A six-minute essay film that places generative AI in the longer history of creative technologies, made largely with generative imagery. It won Gold at Runway's AI Film Festival 2023.",
+   "description_zh": "一部六分钟的影像随笔，把生成式 AI 放进创意技术的长历史中讲述，画面大量使用生成影像。它获得 2023 年 Runway AI 电影节金奖。",
+   "idea_en": "An early example of the medium explaining itself: generated imagery used to argue about where generated imagery comes from.",
+   "idea_zh": "媒介自我解释的早期例子：用生成影像来讨论生成影像从何而来。",
+   "method": "Narrated explanatory essay whose visuals were produced with image and video generation tools of early 2023 and composited in a conventional edit.",
+   "method_zh": "由旁白驱动的解释性随笔，画面用 2023 年初的图像和视频生成工具制作，再在常规剪辑中合成。",
+   "specs": "6:00",
+   "keywords": [
+    "essay film",
+    "history of creative technology",
+    "Runway AIFF 2023",
+    "third-party video"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=n3R5wh8ufUY"
+   },
+   "source_url": "https://aiff.runwayml.com/2023",
+   "collections": [
+    "made-with"
+   ],
+   "exhibited": [
+    "Runway AI Film Festival 2023 Gold"
+   ]
+  },
+  {
+   "id": "jake-oleson--given-again",
+   "creator_ids": [
+    "jake-oleson"
+   ],
+   "title": "Given Again",
+   "year": 2023,
+   "date": "2023-02-21",
+   "field": "spatial-4d",
+   "sub": "volumetric",
+   "modalities": [
+    "splats",
+    "flat-video"
+   ],
+   "inputs": [
+    "multi-view",
+    "camera"
+   ],
+   "timing": "offline",
+   "access": [],
+   "lenses": [
+    "perceptual-realism",
+    "authoring"
+   ],
+   "kind": "experience",
+   "description": "A short film shot as neural radiance field (NeRF) captures: a performer and places are scanned, then filmed again by moving a virtual camera through the reconstructions. It won Silver at Runway's AI Film Festival 2023.",
+   "description_zh": "一部以神经辐射场（NeRF）拍摄的短片：先扫描演员和场景，再让虚拟摄影机在重建结果中重新“拍摄”。它获得 2023 年 Runway AI 电影节银奖。",
+   "idea_en": "A reconstructed scene becomes a set you can re-shoot after the fact, with the dreamlike artefacts of the capture as part of the look.",
+   "idea_zh": "重建出的场景变成可以事后重拍的片场，采集中如梦似幻的瑕疵也成了影像风格的一部分。",
+   "method": "Phone or camera captures turned into NeRFs (likely with a consumer NeRF app such as Luma AI) and rendered along authored camera paths; music by the director.",
+   "method_zh": "把手机或相机拍摄的素材重建为 NeRF（很可能使用 Luma AI 等消费级 NeRF 应用），再沿设计好的镜头路径渲染；音乐由导演本人创作。",
+   "specs": "7:23",
+   "keywords": [
+    "NeRF",
+    "radiance field film",
+    "virtual camera",
+    "Runway AIFF 2023"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=6nTbkhnTWtg"
+   },
+   "source_url": "https://aiff.runwayml.com/2023",
+   "collections": [
+    "made-with"
+   ],
+   "exhibited": [
+    "Runway AI Film Festival 2023 Silver"
+   ]
+  },
+  {
+   "id": "daniel-antebi--get-me-out",
+   "creator_ids": [
+    "daniel-antebi"
+   ],
+   "title": "Get Me Out / 囚われて",
+   "year": 2024,
+   "date": "2024-05",
+   "field": "video",
+   "sub": "frontier",
+   "modalities": [
+    "flat-video"
+   ],
+   "inputs": [
+    "video",
+    "text"
+   ],
+   "timing": "offline",
+   "access": [],
+   "lenses": [
+    "perceptual-realism",
+    "authoring"
+   ],
+   "kind": "experience",
+   "description": "Every time Aka tries to escape a bizarre suburban American house, it will not let him leave; the film follows a Japanese man facing the psychological toll of immigrating to the US as a child. It won the Grand Prix of Runway's AI Film Festival 2024.",
+   "description_zh": "Aka 每次想逃离一栋怪异的美国郊区住宅，房子都不让他离开；影片讲述一名日本男子面对幼年移民美国所留下的心理创伤。它获得 2024 年 Runway AI 电影节大奖。",
+   "idea_en": "The 2024 winner used generation for the inner state (panic, the house turning on him) and live-action photography for everything else.",
+   "idea_zh": "2024 年的获奖作品把生成影像用于人物内心（惊恐、房子反过来困住他），其余部分则用实拍摄影。",
+   "method": "Live-action cinematography combined with AI-generated sequences depicting the protagonist's panic attacks, edited into a 6.5-minute short.",
+   "method_zh": "实拍摄影与表现主角惊恐发作的 AI 生成段落相结合，剪辑成 6 分半钟的短片。",
+   "specs": "6:34",
+   "keywords": [
+    "hybrid live action",
+    "Runway AIFF 2024",
+    "mental health",
+    "third-party video"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=0GInmi14IVE"
+   },
+   "source_url": "https://aiff.runwayml.com/2024",
+   "collections": [
+    "made-with"
+   ],
+   "exhibited": [
+    "Runway AI Film Festival 2024 Grand Prix"
+   ]
+  },
+  {
+   "id": "junie-lau--e-i-pi",
+   "creator_ids": [
+    "junie-lau"
+   ],
+   "title": "e^(iπ) + 1 = 0",
+   "year": 2023,
+   "date": "2023-12",
+   "field": "video",
+   "sub": "frontier",
+   "modalities": [
+    "flat-video"
+   ],
+   "inputs": [
+    "text",
+    "image"
+   ],
+   "timing": "offline",
+   "access": [],
+   "lenses": [
+    "authoring",
+    "diversity"
+   ],
+   "kind": "experience",
+   "description": "A retired mathematician makes digital comics that open an infinite universe, where his virtual children try to decode the 'truth' behind existential equations. It won Silver at Runway's AI Film Festival 2024 and was invited to Tribeca 2024.",
+   "description_zh": "一位退休数学家创作数字漫画，开启了一个无限宇宙，他的虚拟孩子们试图在其中破解存在方程背后的“真理”。它获得 2024 年 Runway AI 电影节银奖，并受邀参加 2024 年翠贝卡电影节。",
+   "idea_en": "Uses the model's tendency to drift between styles as the story's premise: worlds that keep generating further worlds.",
+   "idea_zh": "把模型在不同风格之间漂移的倾向变成故事前提：不断生成新世界的世界。",
+   "method": "Images and clips generated with image and video models of late 2023 (likely including Runway Gen-2) and edited with designed sound into a five-minute short.",
+   "method_zh": "用 2023 年底的图像与视频模型（很可能包括 Runway Gen-2）生成画面与片段，配以设计好的声音剪辑成五分钟短片。",
+   "specs": "5:07",
+   "keywords": [
+    "Runway AIFF 2024",
+    "Tribeca 2024",
+    "Chinese director",
+    "third-party video"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=NmxEqrlJmhU"
+   },
+   "source_url": "https://junielau.com/about.html",
+   "collections": [
+    "made-with"
+   ],
+   "exhibited": [
+    "Runway AI Film Festival 2024 Silver",
+    "Tribeca Festival 2024 (invited)"
+   ]
+  },
+  {
+   "id": "junie-lau--dear-stranger",
+   "creator_ids": [
+    "junie-lau"
+   ],
+   "title": "Dear Stranger (浮生若梦)",
+   "year": 2025,
+   "date": "2025-05",
+   "field": "video",
+   "sub": "frontier",
+   "modalities": [
+    "flat-video",
+    "audio"
+   ],
+   "inputs": [
+    "text",
+    "image"
+   ],
+   "timing": "offline",
+   "access": [],
+   "lenses": [
+    "perceptual-realism",
+    "persistence",
+    "authoring"
+   ],
+   "kind": "experience",
+   "description": "A nearly ten-minute short directed by Junie Lau with Google's Flow, which premiered on Flow TV at Google I/O 2025 and was selected for Tribeca Festival 2025 with Google.",
+   "description_zh": "Junie Lau 用 Google Flow 执导的近十分钟短片，在 Google I/O 2025 的 Flow TV 上首映，并作为 Google 合作项目入选 2025 年翠贝卡电影节。",
+   "idea_en": "A director who helped develop the tool makes the launch film: a sign that model makers now commission artists to set what their video models look like on release.",
+   "idea_zh": "参与工具开发的导演拍出了发布影片：说明模型厂商如今会委托艺术家来定义视频模型发布时的面貌。",
+   "method": "Made in Google Flow (built on Veo and Imagen) with the director working as an AI director partner during Flow's development.",
+   "method_zh": "在 Google Flow（基于 Veo 与 Imagen）中制作，导演在 Flow 开发期间以 AI 导演合作伙伴身份参与。",
+   "specs": "9:48",
+   "keywords": [
+    "Google Flow",
+    "Veo",
+    "Google I/O 2025",
+    "Tribeca 2025",
+    "Chinese director"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=UCiSWcHSdYE"
+   },
+   "source_url": "https://junielau.com/about.html",
+   "collections": [
+    "made-with"
+   ],
+   "exhibited": [
+    "Google I/O 2025 (Flow TV premiere)",
+    "Tribeca Festival 2025 selection"
+   ]
+  },
+  {
+   "id": "leo-cannone--where-do-grandmas-go",
+   "creator_ids": [
+    "leo-cannone"
+   ],
+   "title": "Where Do Grandmas Go When They Get Lost?",
+   "year": 2024,
+   "date": "2024-05",
+   "field": "video",
+   "sub": "frontier",
+   "modalities": [
+    "flat-video"
+   ],
+   "inputs": [
+    "text",
+    "image"
+   ],
+   "timing": "offline",
+   "access": [],
+   "lenses": [
+    "authoring",
+    "diversity"
+   ],
+   "kind": "experience",
+   "description": "A child imagines where grandmothers go when they 'get lost', as a way to cope with his grandmother's death. One of the ten winners of Runway's AI Film Festival 2024.",
+   "description_zh": "一个孩子想象奶奶“走丢”后去了哪里，以此面对奶奶的离世。它是 2024 年 Runway AI 电影节十部获奖影片之一。",
+   "idea_en": "A child's voice-over justifies the model's dreamlike inconsistency: the imagery only has to be as coherent as a child's imagination.",
+   "idea_zh": "孩子的旁白让模型梦一般的不连贯变得合理：画面只需要像孩子的想象那样连贯。",
+   "method": "Generated images animated with video models of early 2024 and cut to a child's narration.",
+   "method_zh": "用 2024 年初的视频模型把生成图像动起来，配合孩子的旁白剪辑。",
+   "specs": "2:27",
+   "keywords": [
+    "Runway AIFF 2024",
+    "grief",
+    "children's perspective",
+    "third-party video"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=dRFuTIjkiSg"
+   },
+   "source_url": "https://aiff.runwayml.com/2024",
+   "collections": [
+    "made-with"
+   ],
+   "exhibited": [
+    "Runway AI Film Festival 2024 winner"
+   ]
+  },
+  {
+   "id": "robert-gaudette--a-face-only-a-mother-could-love",
+   "creator_ids": [
+    "robert-gaudette"
+   ],
+   "title": "A Face Only A Mother Could Love",
+   "year": 2026,
+   "date": "2026-06-11",
+   "field": "video",
+   "sub": "frontier",
+   "modalities": [
+    "flat-video",
+    "audio"
+   ],
+   "inputs": [
+    "text",
+    "image"
+   ],
+   "timing": "offline",
+   "access": [],
+   "lenses": [
+    "perceptual-realism",
+    "persistence",
+    "behavioral-plausibility"
+   ],
+   "kind": "experience",
+   "description": "Marcel Dupont, a man whose face only a mother could love, moves through Paris with complete confidence while the world moves away from him; a story of two lonely people and an accordion player. It won the Grand Prix of Runway's AI Festival 2026 and the Reply AI Film Festival 2026 in Venice.",
+   "description_zh": "Marcel Dupont 有一张“只有母亲才会爱”的脸，他满怀自信地穿行巴黎，世界却纷纷避开他；这是关于两个孤独的人和一位手风琴手的故事。它获得 2026 年 Runway AI Festival 大奖和 2026 年威尼斯 Reply AI 电影节冠军。",
+   "idea_en": "By 2026 the winning AI short is a character comedy carried by one consistent face across eight minutes, which is what models now hold.",
+   "idea_zh": "到 2026 年，获奖的 AI 短片已经是一部靠同一张稳定面孔撑起八分钟的人物喜剧，这正是如今的模型能够守住的。",
+   "method": "Generated with 2026 video models with reference-based character consistency (tools not listed on the festival page) and edited with music and dialogue.",
+   "method_zh": "用 2026 年具备参考角色一致性的视频模型生成（电影节页面未列出工具），再配上音乐和对白剪辑完成。",
+   "specs": "7:50",
+   "keywords": [
+    "Runway AIF 2026",
+    "Reply AI Film Festival 2026",
+    "character consistency"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=wytfCS-N8Sk"
+   },
+   "source_url": "https://aif.runwayml.com/2026",
+   "collections": [
+    "made-with"
+   ],
+   "exhibited": [
+    "Runway AI Festival 2026 Grand Prix",
+    "Reply AI Film Festival 2026 winner (Venice)"
+   ]
+  },
+  {
+   "id": "albert-barque-duran--synapticon",
+   "creator_ids": [
+    "albert-barque-duran"
+   ],
+   "title": "SYNAPTICON",
+   "year": 2026,
+   "field": "video",
+   "sub": "realtime",
+   "modalities": [
+    "flat-video",
+    "audio",
+    "dialogue"
+   ],
+   "inputs": [
+    "body"
+   ],
+   "timing": "real-time",
+   "access": [],
+   "lenses": [
+    "reactivity",
+    "responsiveness",
+    "co-creation"
+   ],
+   "kind": "experience",
+   "description": "A performance-installation in which neural signals are captured live, decoded into language, and turned into immersive images, sound and space in real time. It won Best of New Media at Runway's AI Festival 2026.",
+   "description_zh": "一件表演装置：现场采集神经信号，解码成语言，再实时转化为沉浸式的图像、声音与空间。它获得 2026 年 Runway AI Festival 新媒体类最佳作品。",
+   "idea_en": "A generated environment driven by the participant's brain rather than by prompts: the input is a body state, which is the loop behavioral research cares about.",
+   "idea_zh": "由参与者的大脑而不是提示词驱动的生成环境：输入是身体状态，这正是行为研究关心的回路。",
+   "method": "Live neural recording (likely EEG) is decoded to text, which conditions real-time image and audio generation projected around the performer; details are given only in summary by the festival.",
+   "method_zh": "现场采集神经信号（很可能是 EEG），解码为文字，再以文字驱动实时的图像与声音生成，投影在表演者周围；电影节只给出了概要。",
+   "keywords": [
+    "brain-computer interface",
+    "neural decoding",
+    "real-time generation",
+    "Runway AIF 2026"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=dHE7Yj7Mdwo"
+   },
+   "source_url": "https://aif.runwayml.com/2026",
+   "collections": [
+    "art-works"
+   ],
+   "exhibited": [
+    "Runway AI Festival 2026 Best of New Media"
+   ]
+  },
+  {
+   "id": "gisele-tong--to-dear-me",
+   "creator_ids": [
+    "gisele-tong"
+   ],
+   "title": "To Dear Me",
+   "year": 2024,
+   "date": "2024-04",
+   "field": "video",
+   "sub": "frontier",
+   "modalities": [
+    "flat-video"
+   ],
+   "inputs": [
+    "video",
+    "image"
+   ],
+   "timing": "offline",
+   "access": [],
+   "lenses": [
+    "persistence",
+    "perceptual-realism",
+    "authoring"
+   ],
+   "kind": "experience",
+   "description": "A girl hurt by her parents' divorce and her mother's loneliness learns to love herself; an animated short made by restyling live-action footage with AI. It won Best Film in the AIGC short film unit of the 14th Beijing International Film Festival and Best Short Film at the first Reply AI Film Festival in Venice (2024).",
+   "description_zh": "一个因父母离异和母亲的孤独而受伤的女孩，最终学会爱自己；这部动画短片由 AI 转绘实拍素材制成。它获得第十四届北京国际电影节 AIGC 电影短片单元最佳影片，以及首届威尼斯 Reply AI 电影节最佳短片（2024）。",
+   "idea_en": "Shoot actors first, then restyle: live-action performance gives the control over faces and motion that text-to-video lacked in 2024.",
+   "idea_zh": "先拍演员，再转绘：实拍表演提供了 2024 年文生视频所缺少的面部与动作控制。",
+   "method": "Live-action scenes were shot with actors and transformed into painterly animation with ComfyUI and ControlNet over about three months, with a palette drawn from Picasso's blue period and pointillism.",
+   "method_zh": "先由演员实拍，再用 ComfyUI 与 ControlNet 转绘为绘画风格的动画，历时约三个月，色彩取自毕加索蓝色时期与点彩画法。",
+   "specs": "5:30",
+   "keywords": [
+    "video-to-video",
+    "ComfyUI",
+    "ControlNet",
+    "Beijing International Film Festival",
+    "Reply AI Film Festival 2024",
+    "third-party video"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=tvHm6Zghv4s"
+   },
+   "source_url": "https://www.globaltimes.cn/page/202410/1321807.shtml",
+   "collections": [
+    "made-with"
+   ],
+   "exhibited": [
+    "14th Beijing International Film Festival AIGC Short Film Unit Best Film (2024)",
+    "Reply AI Film Festival 2024 Best Short Film (Venice)"
+   ]
+  },
+  {
+   "id": "jacopo-reale--love-at-first-sight",
+   "creator_ids": [
+    "jacopo-reale",
+    "kuaishou"
+   ],
+   "title": "Love at First Sight",
+   "year": 2025,
+   "field": "video",
+   "sub": "frontier",
+   "modalities": [
+    "flat-video"
+   ],
+   "inputs": [
+    "text",
+    "image"
+   ],
+   "timing": "offline",
+   "access": [],
+   "lenses": [
+    "perceptual-realism",
+    "authoring"
+   ],
+   "kind": "experience",
+   "description": "A short about observation and imagined love ('who imagines whom'), made with Kling AI in partnership with Kling. It won the Reply AI Film Festival 2025, announced in Venice on 4 September 2025 by a jury led by Gabriele Muccino.",
+   "description_zh": "一部关于观看与想象之爱（“谁在想象谁”）的短片，与可灵合作、用可灵 AI 制作。它获得 2025 年 Reply AI 电影节冠军，由 Gabriele Muccino 领衔的评审团于 2025 年 9 月 4 日在威尼斯宣布。",
+   "idea_en": "A model maker's commissioned showcase that also won a juried festival: the line between product demo and festival film is thin.",
+   "idea_zh": "一部厂商委约的展示短片同时赢得了评审制电影节：产品演示和电影节作品之间的界线很薄。",
+   "method": "Generated with Kling AI video models of 2025 and edited by the director, who works as a film editor.",
+   "method_zh": "用 2025 年的可灵 AI 视频模型生成，由身为剪辑师的导演完成剪辑。",
+   "specs": "2:23",
+   "keywords": [
+    "Kling",
+    "Reply AI Film Festival 2025",
+    "Venice"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Wyf6bGvxses"
+   },
+   "source_url": "https://www.reply.com/en/newsroom/news/love-at-first-sight-by-jacopo-reale-is-the-winning-short-film-of-the-reply-ai-film-festival-the-international-competition-that-bridges-cinema-and-ai",
+   "collections": [
+    "made-with"
+   ],
+   "exhibited": [
+    "Reply AI Film Festival 2025 winner (Venice)"
+   ]
+  },
+  {
+   "id": "michaela-ternasky-holland--thank-you-mom",
+   "creator_ids": [
+    "michaela-ternasky-holland",
+    "openai"
+   ],
+   "title": "Thank You, Mom",
+   "year": 2024,
+   "date": "2024-06-15",
+   "field": "video",
+   "sub": "frontier",
+   "modalities": [
+    "flat-video",
+    "speech"
+   ],
+   "inputs": [
+    "text"
+   ],
+   "timing": "offline",
+   "access": [],
+   "lenses": [
+    "authoring",
+    "perceptual-realism"
+   ],
+   "kind": "experience",
+   "description": "An autobiographical three-minute short about growing up as the daughter of a widow and her mother's grief, told through journal entries. One of the five SORA Shorts commissioned by Tribeca Festival and OpenAI, premiered at Tribeca on 15 June 2024.",
+   "description_zh": "一部三分钟的自传式短片，借日记讲述作为寡母之女长大、以及母亲的哀伤。它是翠贝卡电影节与 OpenAI 委约的五部 SORA Shorts 之一，2024 年 6 月 15 日在翠贝卡首映。",
+   "idea_en": "The first festival program of Sora films still needed a crew of about eight (animators, voice, composer) around the model.",
+   "idea_zh": "第一个 Sora 电影节单元里，模型周围仍然需要约八人的团队（动画、配音、作曲）。",
+   "method": "Sora (pre-release access) generated the core footage; animators, voice-over and an original score were added and the images refined in Adobe Premiere.",
+   "method_zh": "核心画面由提前开放的 Sora 生成，再加入动画师、配音和原创配乐，并在 Adobe Premiere 中精修画面。",
+   "specs": "3:00",
+   "keywords": [
+    "Sora",
+    "Tribeca 2024",
+    "SORA Shorts",
+    "OpenAI"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=9nTlU8U54WA"
+   },
+   "source_url": "https://www.nbcnewyork.com/tribeca-festival/openai-sora-shorts-debut-tribeca-film-festival/5515224/",
+   "collections": [
+    "made-with"
+   ],
+   "exhibited": [
+    "Tribeca Festival 2024, SORA Shorts"
+   ]
+  },
+  {
+   "id": "china-media-group--chinese-mythology",
+   "creator_ids": [
+    "china-media-group"
+   ],
+   "title": "Chinese Mythology (中国神话)",
+   "year": 2024,
+   "date": "2024-03-22",
+   "field": "video",
+   "sub": "frontier",
+   "also": [
+    "audio"
+   ],
+   "modalities": [
+    "flat-video",
+    "speech",
+    "audio"
+   ],
+   "inputs": [
+    "text",
+    "image"
+   ],
+   "timing": "offline",
+   "access": [],
+   "lenses": [
+    "authoring",
+    "diversity"
+   ],
+   "kind": "experience",
+   "description": "A six-episode microdrama retelling Chinese myths (Nüwa mending the sky, Kuafu chasing the sun, Chang'e flying to the moon, Jingwei filling the sea, Yu taming the flood, Shennong tasting herbs), launched on CCTV's Yangshipin app on 22 March 2024 as China's first microdrama produced with AI across the whole pipeline.",
+   "description_zh": "一部六集微短剧，讲述《补天》《逐日》《奔月》《填海》《治水》《尝百草》等中国神话，2024 年 3 月 22 日在央视频上线，被称为国内首部 AI 全流程微短剧。",
+   "idea_en": "A national broadcaster put a fully generated series on air in 2024, which made the AI microdrama a format rather than an experiment.",
+   "idea_zh": "国家级广播机构在 2024 年播出全流程生成的剧集，让 AI 微短剧成为一种形式，而不只是实验。",
+   "method": "Art design, storyboards, video, voice-over and music were all generated with AI by Yangshipin, CMG's AI studio and Tsinghua University's Metaverse Culture Lab.",
+   "method_zh": "美术、分镜、视频、配音、配乐全部由 AI 完成，由央视频、总台人工智能工作室与清华大学新闻与传播学院元宇宙文化实验室合作制作。",
+   "specs": "6 episodes",
+   "keywords": [
+    "AI microdrama",
+    "CCTV",
+    "Yangshipin",
+    "Chinese myth",
+    "third-party video"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=3V1dmLDRyuo"
+   },
+   "source_url": "https://www.ithome.com/0/757/470.htm",
+   "collections": [
+    "made-with"
+   ]
+  },
+  {
+   "id": "outliers-media--loading",
+   "creator_ids": [
+    "outliers-media",
+    "kuaishou"
+   ],
+   "title": "Loading (新世界加载中)",
+   "year": 2025,
+   "date": "2025-02-07",
+   "field": "video",
+   "sub": "frontier",
+   "modalities": [
+    "flat-video",
+    "speech"
+   ],
+   "inputs": [
+    "text",
+    "image"
+   ],
+   "timing": "offline",
+   "access": [],
+   "lenses": [
+    "diversity",
+    "authoring",
+    "persistence"
+   ],
+   "kind": "experience",
+   "description": "A seven-part anthology series made with Kling AI (Peach Blossom Land, Martin Syndrome, Sweet Dreams, Cosmic Intestines, I'm Hesitating and others), co-produced by Kuaishou's Xingmang short-drama label and Kling AI; a pilot launched in February 2025, and episodes won Best Technology and two Excellence awards at the 15th Beijing International Film Festival AIGC unit.",
+   "description_zh": "一部由可灵 AI 制作的七单元剧集（《桃源》《马丁症》《祝你做个好梦》《宇宙肥肠》《我在犹豫》等），由快手星芒短剧与可灵 AI 联合出品；先导片于 2025 年 2 月上线，其中单元在第十五届北京国际电影节 AIGC 单元获得最佳技术奖和两项优秀奖。",
+   "idea_en": "An anthology format sidesteps the long-range consistency problem: each episode is a new world, so the model only has to hold a world for minutes.",
+   "idea_zh": "单元剧形式绕开了长程一致性难题：每一集都是新世界，模型只需要在几分钟内守住一个世界。",
+   "method": "Each episode was generated with Kling AI video models under chief director Chen Xiangyu; press noted weak character consistency and face distortion in crowd scenes.",
+   "method_zh": "每一集都在总导演陈翔宇带领下用可灵 AI 视频模型生成；媒体指出角色一致性不足、群像场景偶有人脸失真。",
+   "specs": "7 episodes",
+   "keywords": [
+    "Kling",
+    "anthology series",
+    "Kuaishou Xingmang",
+    "Beijing International Film Festival 2025"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=JCikaK9YVEI"
+   },
+   "source_url": "https://tech.huanqiu.com/article/4MQK1qnTKvp",
+   "collections": [
+    "made-with"
+   ],
+   "exhibited": [
+    "15th Beijing International Film Festival AIGC unit: Best Technology (Martin Syndrome) and two Excellence awards (2025)"
+   ]
+  },
+  {
+   "id": "jia-zhangke--wheat-harvest",
+   "creator_ids": [
+    "jia-zhangke",
+    "kuaishou"
+   ],
+   "title": "Wheat Harvest (麦收)",
+   "year": 2024,
+   "date": "2024-12-06",
+   "field": "video",
+   "sub": "frontier",
+   "also": [
+    "avatars"
+   ],
+   "modalities": [
+    "flat-video",
+    "speech"
+   ],
+   "inputs": [
+    "text",
+    "image",
+    "speech"
+   ],
+   "timing": "offline",
+   "access": [],
+   "lenses": [
+    "persistence",
+    "behavioral-plausibility",
+    "authoring"
+   ],
+   "kind": "experience",
+   "description": "A six-minute 'silicon-based road movie' whose protagonist is a bionic robot with a human face, speaking Fenyang (Shanxi) dialect. Jia Zhangke's first AIGC short, released on 6 December 2024 as one of nine films in Kling AI's director co-creation program.",
+   "description_zh": "一部六分钟的“硅基人公路片”，主角是长着人脸、说山西汾阳话的仿生机器人。这是贾樟柯的第一部 AIGC 短片，2024 年 12 月 6 日作为可灵 AI 导演共创计划九部短片之一上线。",
+   "idea_en": "The director wrote the story around what the model could keep stable: a robot with a trained face, which turned a technical limit into the premise.",
+   "idea_zh": "导演围绕模型能稳定保持的东西来写故事：一个用训练过的人脸生成的机器人，把技术限制变成了故事前提。",
+   "method": "Generated entirely with Kling AI; a face model trained on a small amount of video kept the protagonist consistent, and Kling's lip-sync feature matched dialogue recorded in Fenyang dialect.",
+   "method_zh": "全部用可灵 AI 生成；用少量视频训练的人脸模型保持主角一致，可灵的对口型功能让角色说出汾阳方言对白。",
+   "specs": "6:14",
+   "keywords": [
+    "Kling",
+    "director co-creation program",
+    "lip-sync",
+    "dialect",
+    "character consistency"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=7vJfyDgPc7o"
+   },
+   "source_url": "https://tech.huanqiu.com/article/4KVTyd6NaTx",
+   "collections": [
+    "made-with"
+   ]
+  },
+  {
+   "id": "tim-yip--courier",
+   "creator_ids": [
+    "tim-yip",
+    "kuaishou"
+   ],
+   "title": "Courier (快递员)",
+   "year": 2024,
+   "date": "2024-12-06",
+   "field": "video",
+   "sub": "frontier",
+   "modalities": [
+    "flat-video"
+   ],
+   "inputs": [
+    "text",
+    "image"
+   ],
+   "timing": "offline",
+   "access": [],
+   "lenses": [
+    "perceptual-realism",
+    "authoring",
+    "diversity"
+   ],
+   "kind": "experience",
+   "description": "Tim Yip's first AI short: in a fictional space world, the alien courier Lili searches for a silver dragon to wake the Earth. Released on 6 December 2024 in Kling AI's director co-creation program.",
+   "description_zh": "叶锦添的第一部 AI 短片：在一个虚构的太空世界里，外星快递员丽丽寻找银龙、唤醒地球。2024 年 12 月 6 日作为可灵 AI 导演共创计划作品上线。",
+   "idea_en": "A production designer's world rendered without sets: the model becomes the art department, and the designer's taste is the constraint.",
+   "idea_zh": "一位美术设计师的世界不用搭景就呈现出来：模型成了美术部门，设计师的审美就是约束。",
+   "method": "Generated entirely with Kling AI video models of late 2024 (likely Kling 1.5) from the director's designs and prompts.",
+   "method_zh": "根据导演的设计和提示词，全部用 2024 年底的可灵 AI 视频模型（很可能是可灵 1.5）生成。",
+   "specs": "5:49",
+   "keywords": [
+    "Kling",
+    "director co-creation program",
+    "sci-fi"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=YTVRhTgogsY"
+   },
+   "source_url": "https://tech.huanqiu.com/article/4KVTyd6NaTx",
+   "collections": [
+    "made-with"
+   ]
+  },
+  {
+   "id": "cao-yizhe--alzheimer",
+   "creator_ids": [
+    "cao-yizhe",
+    "kuaishou"
+   ],
+   "title": "Alzheimer",
+   "year": 2025,
+   "date": "2025-10-29",
+   "field": "video",
+   "sub": "frontier",
+   "modalities": [
+    "flat-video"
+   ],
+   "inputs": [
+    "text",
+    "image"
+   ],
+   "timing": "offline",
+   "access": [],
+   "lenses": [
+    "authoring",
+    "perceptual-realism"
+   ],
+   "kind": "experience",
+   "description": "A short by Cao Yizhe and Wei Zheng that shows the inner world of an older person with Alzheimer's disease, drawn from a family member's experience. It won the best-film award of Kling AI's NEXTGEN Creative Contest (4,600+ entries from 122 countries and regions), presented at TIFFCOM in Tokyo on 29 October 2025.",
+   "description_zh": "曹懿喆、魏筝创作的短片，从家人的亲身经历出发，呈现阿尔茨海默症老人的内心世界。它获得可灵 AI NEXTGEN 全球新影像创作大赛最佳影像奖（来自 122 个国家和地区的 4600 余部作品），2025 年 10 月 29 日在东京 TIFFCOM 颁奖。",
+   "idea_en": "Memory loss is a natural subject for a generator: shifting rooms and faces read as the character's experience rather than as model errors.",
+   "idea_zh": "记忆衰退是生成模型的天然题材：变动的房间和面孔被理解为人物的体验，而不是模型的错误。",
+   "method": "Generated with Kling AI (2.x models of 2025) in warm palettes, edited with narration; the creators describe the model as also suggesting images beyond the prompt.",
+   "method_zh": "用 2025 年的可灵 AI（2.x 模型）以温暖色调生成，配合旁白剪辑；创作者表示模型还会给出超出提示词的画面。",
+   "specs": "6:54",
+   "keywords": [
+    "Kling NEXTGEN",
+    "TIFFCOM 2025",
+    "creator program",
+    "dementia"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Rt1DaZz0tZQ"
+   },
+   "source_url": "https://tech.huanqiu.com/article/4OwEcLOUZGu",
+   "collections": [
+    "made-with"
+   ],
+   "exhibited": [
+    "Kling AI NEXTGEN Creative Contest 2025 Best Film (Tokyo)"
+   ]
+  },
+  {
+   "id": "josh-williams--ghost-lap",
+   "creator_ids": [
+    "josh-williams",
+    "kuaishou"
+   ],
+   "title": "Ghost Lap",
+   "year": 2025,
+   "date": "2025-10-30",
+   "field": "video",
+   "sub": "frontier",
+   "modalities": [
+    "flat-video"
+   ],
+   "inputs": [
+    "text",
+    "image"
+   ],
+   "timing": "offline",
+   "access": [],
+   "lenses": [
+    "perceptual-realism",
+    "situational-reach"
+   ],
+   "kind": "experience",
+   "description": "An F1-inspired short about a young racing driver haunted by his past, with realistic car-chase scenes, made by a Bournemouth University VFX student. It won a Jury (new talent) Prize at Kling AI's NEXTGEN Creative Contest in October 2025.",
+   "description_zh": "一部以 F1 为灵感的短片，讲述被过去困扰的年轻赛车手，包含写实的赛车追逐场面，由伯恩茅斯大学视效专业学生制作。它获得 2025 年 10 月可灵 AI NEXTGEN 大赛评审团（新锐）奖。",
+   "idea_en": "High-speed, expensive-to-stage action is where a student gains most from a video model.",
+   "idea_zh": "高速、昂贵、难以拍摄的动作场面，正是学生从视频模型中获益最多的地方。",
+   "method": "Generated with Kling AI video models (2.x, 2025) and finished with VFX-school editing and sound.",
+   "method_zh": "用 2025 年的可灵 AI 视频模型（2.x）生成，再以视效专业的剪辑和声音完成。",
+   "keywords": [
+    "Kling NEXTGEN",
+    "motorsport",
+    "student film"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=vNm_XbkiOcY"
+   },
+   "source_url": "https://www.hollywoodreporter.com/movies/movie-news/how-ai-helped-one-student-moviemaking-josh-williams-ghost-lap-1236426006/",
+   "collections": [
+    "made-with"
+   ],
+   "exhibited": [
+    "Kling AI NEXTGEN Creative Contest 2025 Jury Prize"
+   ]
+  },
+  {
+   "id": "dorian-and-daniel--the-well",
+   "creator_ids": [
+    "dorian-and-daniel"
+   ],
+   "title": "THE WELL",
+   "year": 2026,
+   "date": "2026-06-11",
+   "field": "video",
+   "sub": "frontier",
+   "modalities": [
+    "flat-video",
+    "speech"
+   ],
+   "inputs": [
+    "text",
+    "image"
+   ],
+   "timing": "offline",
+   "access": [],
+   "lenses": [
+    "persistence",
+    "behavioral-plausibility"
+   ],
+   "kind": "experience",
+   "description": "In a snow-covered trailer park the wolf is found dead at the bottom of a well, and a sharp-witted hare investigates. One of the ten film winners of Runway's AI Festival 2026.",
+   "description_zh": "在一个积雪覆盖的拖车营地里，狼被发现死在井底，一只机灵的野兔展开调查。它是 2026 年 Runway AI Festival 十部获奖影片之一。",
+   "idea_en": "A whodunit needs the same suspects to stay recognisable across scenes, a test of multi-character consistency.",
+   "idea_zh": "推理故事要求同一批嫌疑人在各场景中保持可辨认，这是对多角色一致性的考验。",
+   "method": "Generated with 2026 video models with reference-based characters (tools not listed by the festival) and voiced dialogue.",
+   "method_zh": "用 2026 年支持参考角色的视频模型生成（电影节未列出工具），并配有对白。",
+   "specs": "5:29",
+   "keywords": [
+    "Runway AIF 2026",
+    "animal characters",
+    "mystery"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=eoZyWHLHHLY"
+   },
+   "source_url": "https://aif.runwayml.com/2026",
+   "collections": [
+    "made-with"
+   ],
+   "exhibited": [
+    "Runway AI Festival 2026 film winner"
+   ]
+  },
+  {
+   "id": "cai-guo-qiang--cai-soul-scan",
+   "creator_ids": [
+    "cai-guo-qiang"
+   ],
+   "title": "cAI™: Soul Scan",
+   "year": 2024,
+   "date": "2024-11-23",
+   "field": "agents",
+   "sub": "generative-agents",
+   "modalities": [
+    "image",
+    "dialogue",
+    "behavior"
+   ],
+   "inputs": [
+    "text",
+    "image"
+   ],
+   "timing": "turn-based",
+   "access": [],
+   "lenses": [
+    "co-creation",
+    "authoring"
+   ],
+   "kind": "experience",
+   "description": "The first solo exhibition of cAI™, the AI model Cai Guo-Qiang and his team developed from his work, at Macau Contemporary Art Center – Navy Yard No. 1 (23 November 2024 – 1 June 2025, organized by MGM). It showed gunpowder paintings co-signed by Cai and cAI™ and interactive installations with LED screens, tablets, robotic arms, a puppet and printed oracle paper.",
+   "description_zh": "蔡国强与团队基于其作品开发的 AI 模型 cAI™ 的首次个展，在澳门当代艺术中心·海事工房 1 号举行（2024 年 11 月 23 日—2025 年 6 月 1 日，美狮美高梅主办）。展出由蔡国强与 cAI™ 联合署名的火药画，以及由 LED 屏、平板、机械臂、木偶和定制打印“神谕纸”组成的互动装置。",
+   "idea_en": "Giving a model a name, a body (robot arm, puppet) and its own show turns the generator into a character visitors meet, not just a tool behind the work.",
+   "idea_zh": "给模型一个名字、一个身体（机械臂、木偶）和自己的展览，把生成器变成观众会面对的角色，而不只是作品背后的工具。",
+   "method": "A model custom-developed by Cai and his team (likely fine-tuned on his archive) proposes images that Cai realises as co-signed gunpowder paintings; the tablet, robotic-arm and puppet installations likely let visitors query cAI™ and receive printed responses.",
+   "method_zh": "由蔡国强及团队定制开发的模型（很可能基于其作品档案微调）提出图像，蔡国强再把它们做成联合署名的火药画；平板、机械臂和木偶装置很可能让观众向 cAI™ 提问并获得打印出来的回应。",
+   "keywords": [
+    "AI artist",
+    "custom model",
+    "gunpowder",
+    "Macau",
+    "third-party video"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=tHGDydjDr_Y"
+   },
+   "source_url": "https://caiguoqiang.com/projects/projects-2024/cai-soul-scan/",
+   "collections": [
+    "art-works"
+   ],
+   "images": [
+    "https://caiguoqiang.com/wp-content/uploads/2024/11/01-1.png"
+   ],
+   "exhibited": [
+    "Macau Contemporary Art Center – Navy Yard No. 1, 2024–2025"
+   ]
+  },
+  {
+   "id": "cai-guo-qiang--we-are",
+   "creator_ids": [
+    "cai-guo-qiang"
+   ],
+   "title": "WE ARE: Explosion Event for PST ART",
+   "year": 2024,
+   "date": "2024-09-15",
+   "field": "agents",
+   "sub": "generative-agents",
+   "modalities": [
+    "image"
+   ],
+   "inputs": [
+    "text"
+   ],
+   "timing": "offline",
+   "access": [],
+   "lenses": [
+    "situational-reach",
+    "co-creation"
+   ],
+   "kind": "experience",
+   "description": "A 30-minute daytime fireworks and drone event at the Los Angeles Memorial Coliseum on 15 September 2024, created by Cai Guo-Qiang with his AI model cAI™: five acts across the 360-degree stands, the Olympic cauldron and the sky, using about 50,000 daytime fireworks and 1,300 drones before some 4,500 spectators.",
+   "description_zh": "2024 年 9 月 15 日在洛杉矶纪念体育场举行的 30 分钟白天烟火与无人机演出，由蔡国强与他的 AI 模型 cAI™ 合作创作：五幕演出覆盖 360 度看台、奥运火炬台和天空，使用约 5 万枚白天烟火和 1300 架无人机，约 4500 名观众到场。",
+   "idea_en": "A one-shot live event co-designed with a model: generation happens in planning, while the event itself cannot be regenerated.",
+   "idea_zh": "与模型共同设计的一次性现场事件：生成发生在策划阶段，而事件本身无法重新生成。",
+   "method": "The artist describes the event as created in collaboration with cAI™ (its exact role in planning is not detailed); it was executed with programmed pyrotechnics and a fleet of 1,300 drones.",
+   "method_zh": "艺术家称这场演出是与 cAI™ 合作创作的（它在策划中的具体作用未详细说明）；演出由编程控制的烟火和 1300 架无人机编队执行。",
+   "keywords": [
+    "AI collaborator",
+    "fireworks",
+    "drones",
+    "PST ART",
+    "Los Angeles",
+    "third-party video"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=0t3sDB8cCZ4"
+   },
+   "source_url": "https://caiguoqiang.com/projects/projects-2024/",
+   "collections": [
+    "made-with"
+   ],
+   "exhibited": [
+    "PST ART 2024, Los Angeles Memorial Coliseum"
+   ]
+  }
+ ],
+ "leads": [
+  {
+   "name": "愤怒把一个男人捣碎成很多男孩 (dir. 徐文君)",
+   "why": "Best Film (social group), 15th Beijing International Film Festival AIGC unit 2025, made with Kling; no public YouTube/Vimeo video found",
+   "link": "https://tech.huanqiu.com/article/4MQK1qnTKvp",
+   "found_via": "kuaishou",
+   "status": "no_media"
+  },
+  {
+   "name": "霉 / Mold (观念僧, dir. 孟柯)",
+   "why": "Best Technical Breakthrough and Best Director, 16th Beijing International Film Festival AIGC unit 2026; Korean-language suspense film made with Hailuo (MiniMax); no video found",
+   "link": "https://news.bjd.com.cn/2026/04/30/11720764.shtml",
+   "found_via": "minimax",
+   "status": "no_media"
+  },
+  {
+   "name": "潜入梦海 (Shanghai University team)",
+   "why": "'Best Creativity' honour in the first SIFF ING AIGC unit (Shanghai International Film Festival 2025, with Jimeng/Dreamina); no video found",
+   "link": "https://www.thepaper.cn/newsDetail_forward_31048505",
+   "found_via": "bytedance-seed",
+   "status": "no_media"
+  },
+  {
+   "name": "SIFF 2026 'AI片场' unit with Hailuo AI",
+   "why": "Shanghai International Film Festival 2026 process-focused AI co-creation unit (4 teams); outputs not yet located",
+   "link": "https://www.news.cn/ent/20260616/f26b1522e0fd4cfc9ac2759834aa9b8e/c.html",
+   "found_via": "minimax",
+   "status": "open"
+  },
+  {
+   "name": "百花奖 AIGC 推优单元 2026 (with Jimeng AI)",
+   "why": "Hundred Flowers Awards AIGC unit winners announced August 2026; check winners and videos",
+   "link": "https://www.news.cn/tech/20260810/d5a3f63be5c2431b873b54462e7d9199/c.html",
+   "found_via": "bytedance-seed",
+   "status": "open"
+  },
+  {
+   "name": "Kling AI director co-creation program: other seven films (李少红《花满渚》, 俞白眉《百鬼勿扰》, 张吃鱼《最后的防线》, 董润年 …)",
+   "why": "Released 2024-12-06; no official YouTube uploads found for these",
+   "link": "https://tech.huanqiu.com/article/4KVTyd6NaTx",
+   "found_via": "kuaishou",
+   "status": "no_media"
+  },
+  {
+   "name": "Kling Originals at Cannes 2026 (Born of the Tide, RAPHAEL) and Kling 2025 annual film 'One More Time'",
+   "why": "Kling-produced films with official videos on the Kling AI YouTube channel; may overlap with the film batch",
+   "link": "https://www.youtube.com/watch?v=bTAX6hGX4HI",
+   "found_via": "kuaishou",
+   "status": "open"
+  },
+  {
+   "name": "Air Head (shy kids, Sora, 2024)",
+   "why": "First widely seen Sora short; likely covered by the film batch",
+   "link": "https://www.youtube.com/watch?v=G4wJ4WeJrz4",
+   "found_via": "openai",
+   "status": "open"
+  },
+  {
+   "name": "Between Before and After (Sifang Chen & Yang Wang)",
+   "why": "Chinese creators among the ten film winners of Runway AI Festival 2026; no video found yet",
+   "link": "https://aif.runwayml.com/2026",
+   "found_via": "runway",
+   "status": "no_media"
+  },
+  {
+   "name": "Pluck 'Em (Adam Prusinowski / Hidden Spark Games)",
+   "why": "Best of Gaming, Runway AI Festival 2026: a game whose code, assets and music were generated in 12 hours; only third-party gameplay videos",
+   "link": "https://aif.runwayml.com/2026",
+   "found_via": "runway",
+   "status": "open"
+  },
+  {
+   "name": "In Another Breath (Frame Workers)",
+   "why": "First prize, Curious Refuge Feel-Good AI Film Competition 2026",
+   "link": "https://www.youtube.com/watch?v=kj-I8MPlTFw",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "《美猴王》 AI microdrama (CMG, 2025-01-01)",
+   "why": "Sequel series to 中国神话",
+   "link": "https://www.chinanews.com.cn/cul/2024/12-31/10345650.shtml",
+   "found_via": "china-media-group",
+   "status": "open"
+  },
+  {
+   "name": "Silicon Valley AI Film Festival, Beijing edition (2026-12-12)",
+   "why": "New AI festival edition in Beijing",
+   "link": "https://www.youtube.com/watch?v=2oFeaB9WrxA",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Junie Lau — LOVE FROM VOID (OpenAI Sora Selects 2025), Goldfish Mayhem (2026)",
+   "why": "Further works by Junie Lau",
+   "link": "https://junielau.com/about.html",
+   "found_via": "junie-lau",
+   "status": "open"
+  }
+ ]
+}

@@ -1,4 +1,5 @@
 1x-technologies | 1X Technologies | 1 works
+30-ninjas | 30 Ninjas | 1 works
 4dv-ai | 4DV.ai | 3 works
 a16z | Andreessen Horowitz (a16z) | 1 works
 aashish-rai | Aashish Rai | 1 works
@@ -9,9 +10,12 @@ agibot | AgiBot (AGIBOT) | 2 works
 agora | Agora | 2 works
 ai2 | Allen Institute for AI (Ai2) | 1 works
 ailing-zeng | Ailing Zeng | 1 works
+aitore-zholdaskali | Aitore Zholdaskali | 1 works
 akilan-amithasagaran | Akilan Amithasagaran | 1 works
 akio-kodaira | Akio Kodaira | 2 works
+alan-warburton | Alan Warburton | 1 works
 alaya-lab | Alaya Lab | 8 works
+albert-barque-duran | Albert Barqué-Duran | 1 works
 albert-rizzo | Albert "Skip" Rizzo | 2 works
 alessio-grancini | Alessio Grancini | 1 works
 alexander-raistrick | Alexander Raistrick | 1 works
@@ -22,16 +26,21 @@ alibaba-taobao | Alibaba Taobao & Tmall Group (TaoLive AIGC) | 1 works
 alibaba-tongyi | Alibaba Tongyi (Qwen) | 24 works
 alon-shoa | Alon Shoa | 1 works
 altera | Altera (Fundamental Research Labs) | 1 works
+alterstaff | AlterStaff | 1 works
 alvaro-collet | Alvaro Collet | 1 works
 amap | Amap (Alibaba) | 3 works
-amazon | Amazon | 1 works
+amazon | Amazon | 2 works
 amina-kobenova | Amina Kobenova | 1 works
 amir-bar | Amir Bar | 1 works
 amir-mann | Amir Mann | 1 works
 anam | Anam | 1 works
+andrew-herzog | Andrew Herzog | 1 works
 andrew-liu | Andrew Liu | 1 works
 andy-serkis | Andy Serkis | 1 works
 angela-jimenez-purdue | Angela L. Jimenez | 1 works
+anna-ridler | Anna Ridler | 1 works
+annie-dorsen | Annie Dorsen | 3 works
+annika-kuhlmann | Annika Kuhlmann | 2 works
 ant-group | Ant Group | 7 works
 anuttacon | Anuttacon | 1 works
 anything-world | Anything World | 1 works
@@ -39,12 +48,17 @@ apple | Apple | 8 works
 applied-intuition | Applied Intuition | 1 works
 appliedvr | AppliedVR | 1 works
 arash-javanbakht | Arash Javanbakht | 1 works
+arca | Arca | 1 works
 arcturus | Arcturus | 1 works
+aria-studios | Aria Studios | 1 works
+aron-filkey | Áron Filkey | 1 works
 ars-electronica-futurelab | Ars Electronica Futurelab | 1 works
 art-from-the-machine | Art from the Machine | 1 works
 artificial-analysis | Artificial Analysis | 3 works
 arvore | ARVORE Immersive Experiences | 1 works
 aryan-vijay-bhosale | Aryan Vijay Bhosale | 1 works
+ash-koosha | Ash Koosha | 1 works
+astrobeam | AstroBeam | 1 works
 astronex | Astronex | 1 works
 asu-nem | ASU Narrative and Emerging Media Program | 2 works
 atlantic-studios | Atlantic Studios | 1 works
@@ -66,21 +80,27 @@ binbin-huang | Binbin Huang | 1 works
 bing-li-sdu | Bing Li | 1 works
 binyang-han | Binyang Han | 1 works
 bithuman | bitHuman | 1 works
+bjork | Björk | 1 works
 black-forest-labs | Black Forest Labs | 2 works
 blender-foundation | Blender Foundation | 1 works
 blockade-labs | Blockade Labs | 1 works
 bodyswaps | Bodyswaps | 1 works
 bohong-chen | Bohong Chen | 1 works
+bona-film | Bona Film Group | 2 works
 boson-ai | Boson AI | 1 works
 botao-amber-hu | Botao 'Amber' Hu | 2 works
 bowen-xue | Bowen Xue | 1 works
 bowen-zhang | Bowen Zhang | 1 works
 boyuan-chen | Boyuan Chen | 1 works
 brian-nlong-zhao | Brian Nlong Zhao | 1 works
+bumblebee-studios | Bumblebee Studios | 1 works
 bytedance-seed | ByteDance Seed | 43 works
 byungjun-kim | Byungjun Kim | 1 works
+cai-guo-qiang | Cai Guo-Qiang | 2 works
 camel-ai | CAMEL-AI | 1 works
 canyu-zhao | Canyu Zhao | 1 works
+cao-yizhe | Cao Yizhe | 1 works
+chad-nelson | Chad Nelson | 1 works
 chan-in-sio | Chan In Sio | 1 works
 chang-hoon-lee | Chang Hoon Lee | 1 works
 chao-liu | Chao Liu | 1 works
@@ -95,19 +115,26 @@ cheng-kuang-chang | Cheng-Kuang Chang | 1 works
 cheng-peng | Cheng Peng | 1 works
 chengqian-ma | Chengqian Ma | 1 works
 chenxu-zhou | Chenxu Zhou | 1 works
+china-media-group | China Media Group (CMG) | 2 works
 chong-bao | Chong Bao | 1 works
+christopher-kulendran-thomas | Christopher Kulendran Thomas | 2 works
 chuan-guo | Chuan Guo | 2 works
 chuanrui-zhang | Chuanrui Zhang | 2 works
 chuhan-zhang | Chuhan Zhang | 1 works
 chuqiao-li | Chuqiao Li | 1 works
 claire-nee | Claire Nee | 1 works
+coca-cola | The Coca-Cola Company | 1 works
 cong-wei | Cong Wei | 1 works
 connor-powelson | Connor Powelson | 1 works
 convai | Convai | 2 works
+crazy-pictures | Crazy Pictures | 1 works
 cyrus-vachha | Cyrus Vachha | 1 works
 d-id | D-ID | 1 works
+dadabots | Dadabots | 1 works
 daily | Daily | 1 works
+daito-manabe | Daito Manabe | 2 works
 dan-pollak | Dan Pollak | 1 works
+daniel-antebi | Daniel Antebi | 1 works
 daniel-duckworth | Daniel Duckworth | 1 works
 daniel-freeman | Daniel Freeman | 2 works
 daniel-holden | Daniel Holden | 1 works
@@ -117,6 +144,7 @@ danlin-huang | Danlin Huang | 1 works
 danqing-shi | Danqing Shi | 1 works
 david-charatan | David Charatan | 1 works
 david-devault | David DeVault | 1 works
+david-france | David France | 1 works
 david-ha | David Ha | 1 works
 david-paul-pertaub | David-Paul Pertaub | 1 works
 decart | Decart | 6 works
@@ -126,7 +154,9 @@ dehui-kong | Dehui Kong | 1 works
 denis-rozumny | Denis Rozumny | 1 works
 dian-zheng | Dian Zheng | 1 works
 dohui-lee | Dohui Lee | 1 works
+domestic-data-streamers | Domestic Data Streamers | 1 works
 domna-banakou | Domna Banakou | 2 works
+dorian-and-daniel | Dorian & Daniel | 1 works
 doron-friedman | Doron Friedman | 3 works
 duo-wang-uiuc | Duo Wang | 2 works
 duotun-wang | Duotun Wang | 1 works
@@ -135,8 +165,10 @@ dylan-ebert | Dylan Ebert | 1 works
 dynamics-lab | Dynamics Lab | 1 works
 edoardo-cocco | Edoardo Cocco | 1 works
 egon-brunswik | Egon Brunswik | 1 works
-elevenlabs | ElevenLabs | 7 works
+elevenlabs | ElevenLabs | 8 works
+eliza-mcnitt | Eliza McNitt | 1 works
 eloi-alonso | Eloi Alonso | 1 works
+emeline-courcier | Emeline Courcier | 1 works
 emergence-ai | Emergence AI | 1 works
 enigma-labs | Enigma Labs | 1 works
 enyao-chang | Enyao Chang | 1 works
@@ -145,6 +177,7 @@ erzhen-hu | Erzhen Hu | 1 works
 esen-tutuncu | Esen K. Tütüncü | 1 works
 etched | Etched | 1 works
 evercoast | Evercoast | 1 works
+everstone-studio | Everstone Studio | 1 works
 evonne-ng | Evonne Ng | 2 works
 eyeline-labs | Eyeline Labs (Netflix) | 1 works
 fal | fal | 1 works
@@ -155,21 +188,28 @@ figmin-xr | Figmin XR | 1 works
 fish-audio | Fish Audio | 3 works
 floreo | Floreo | 1 works
 florian-hahlbohm | Florian Hahlbohm | 1 works
+francesca-panetta | Francesca Panetta | 1 works
 franziska-griessenauer | Franziska Grießenauer | 1 works
 fudan-generative-vision | Fudan Generative Vision Lab | 2 works
 gale-lucas | Gale Lucas | 1 works
+gary-hustwit | Gary Hustwit | 1 works
 gavriel-habib | Gavriel Habib | 1 works
 gene-chou | Gene Chou | 1 works
 general-intuition | General Intuition | 1 works
 genmo | Genmo | 1 works
 geon-yeong-park | Geon Yeong Park | 1 works
 georgy-savva | Georgy Savva | 1 works
+giacomo-miceli | Giacomo Miceli | 1 works
 giacomo-vallasciani | Giacomo Vallasciani | 1 works
+gisele-tong | Gisele Tong (Tong Hua) | 1 works
 goodai | GoodAI | 1 works
-google | Google | 31 works
-google-deepmind | Google DeepMind | 46 works
+goodby-silverstein-partners | Goodby Silverstein & Partners | 2 works
+google | Google | 34 works
+google-deepmind | Google DeepMind | 49 works
+gottfried-haider | Gottfried Haider | 1 works
 gracia-ai | Gracia | 1 works
 gradium | Gradium | 1 works
+gregor-petrikovic | Gregor Petrikovič | 1 works
 guan-ting-lin | Guan-Ting Lin | 1 works
 guanjun-wu | Guanjun Wu | 1 works
 guanzhi-wang | Guanzhi Wang | 1 works
@@ -183,9 +223,11 @@ guying-lin | Guying Lin | 1 works
 habin-lim | Habin Lim | 1 works
 haiyu-zhang | Haiyu Zhang | 1 works
 hal-hershfield | Hal Hershfield | 1 works
+halsey-burgund | Halsey Burgund | 1 works
 hangwei-zhang | Hangwei Zhang | 1 works
 hanlin-wang | Hanlin Wang | 1 works
 hanmo-chen | Hanmo Chen | 1 works
+hanna-haaslahti | Hanna Haaslahti | 1 works
 hansen-lillemark | Hansen Jin Lillemark | 1 works
 hanwen-liang | Hanwen Liang | 1 works
 hanxiao-jiang | Hanxiao Jiang | 1 works
@@ -201,13 +243,17 @@ haoyi-zhu | Haoyi Zhu | 1 works
 haoyu-wang | Haoyu Wang | 1 works
 haoyuan-li | Haoyuan Li | 1 works
 haozhe-xie | Haozhe Xie | 2 works
+harold-cohen | Harold Cohen | 1 works
 heartmula | HeartMuLa team | 1 works
 hedra | Hedra | 1 works
 heng-yu | Heng Yu | 1 works
 heygen | HeyGen | 3 works
 hezhen-hu | Hezhen Hu | 1 works
+hidden-door | Hidden Door | 1 works
 higurashi | higurashi | 1 works
+hito-steyerl | Hito Steyerl | 1 works
 ho-kei-cheng | Ho Kei Cheng | 1 works
+holly-herndon | Holly Herndon | 4 works
 hong-xing-yu | Hong-Xing (Koven) Yu | 4 works
 hongxin-zhang | Hongxin Zhang | 1 works
 hongyuan-chen | Hongyuan Chen | 1 works
@@ -219,17 +265,23 @@ huan-ling | Huan Ling | 1 works
 hugues-bruyere | Hugues Bruyère | 1 works
 hume-ai | Hume AI | 3 works
 hunter-hoffman | Hunter Hoffman | 1 works
+ian-cheng | Ian Cheng | 4 works
+improbotics | Improbotics | 1 works
 inria-graphdeco | Inria GraphDeco | 2 works
 inspatio | InSpatio | 2 works
 insta360 | Insta360 | 1 works
 inworld-ai | Inworld AI | 2 works
 iris-van-sintemaartensdijk | Iris van Sintemaartensdijk | 1 works
 israel-ben-david | Israel Ben David | 1 works
+jacob-adler | Jacob Adler | 1 works
 jacob-barker | Jacob Barker | 1 works
+jacopo-reale | Jacopo Reale | 1 works
 jaejun-park | Jaejun Park | 1 works
 jaewook-lee | Jaewook Lee | 1 works
 jaeyeon-kim | Jaeyeon Kim | 1 works
 jaeyoung-chung | Jaeyoung Chung | 1 works
+jake-elwes | Jake Elwes | 2 works
+jake-oleson | Jake Oleson | 1 works
 jawset | Jawset | 1 works
 jd-com | JD.com | 2 works
 jean-louis-van-gelder | Jean-Louis van Gelder | 5 works
@@ -237,6 +289,7 @@ jeff-tan | Jeff Tan | 1 works
 jeremy-bailenson | Jeremy Bailenson | 7 works
 ji-xia | Ji Xia | 1 works
 jia-peng-zhang | Jia-Peng Zhang | 2 works
+jia-zhangke | Jia Zhangke | 1 works
 jiacong-xu | Jiacong Xu | 1 works
 jiahao-lu | Jiahao Lu | 1 works
 jialong-zuo | Jialong Zuo | 1 works
@@ -248,6 +301,7 @@ jiawei-ren | Jiawei Ren | 2 works
 jiaxiang-tang | Jiaxiang Tang | 1 works
 jiaxin-huang | Jiaxin Huang | 1 works
 jiayuan-wen | Jiayuan Wen | 1 works
+jie-zhang-diis | Jie Zhang | 1 works
 jim-blascovich | Jim Blascovich | 2 works
 jin-zhou-gmu | Jin Zhou | 1 works
 jing-tan | Jing Tan | 1 works
@@ -260,18 +314,23 @@ jinpeng-lu | Jinpeng Lu | 1 works
 jintao-zhang | Jintao Zhang | 1 works
 jiraphon-yenphraphai | Jiraphon Yenphraphai | 2 works
 jiwen-yu | Jiwen Yu | 3 works
+john-fitzgerald | John Fitzgerald | 1 works
 jonathan-barron | Jonathan T. Barron | 2 works
+jonathan-chaim-reus | Jonathan Chaim Reus | 1 works
 jonathan-steuer | Jonathan Steuer | 1 works
 jonathan-tseng | Jonathan Tseng | 1 works
 jonathon-luiten | Jonathon Luiten | 2 works
 joon-sung-park | Joon Sung Park | 3 works
 joonghyuk-shin | Joonghyuk Shin | 2 works
 joseph-p-mccleery | Joseph P. McCleery | 1 works
+josh-williams | Josh Williams | 1 works
+joss-fong | Joss Fong | 1 works
 juanxi-tian | Juanxi Tian | 1 works
 juming-jiang | Juming Jiang | 1 works
 junchao-huang | Junchao Huang | 2 works
 jungbin-cho | Jungbin Cho | 1 works
 junhao-chen | Junhao Chen | 1 works
+junie-lau | Junie Lau | 2 works
 junliang-guo | Junliang Guo | 1 works
 junlong-chen | Junlong Chen | 1 works
 junxuan-li | Junxuan Li | 2 works
@@ -288,6 +347,7 @@ kaixin-yao | Kaixin Yao | 1 works
 kaiyi-huang | Kaiyi Huang | 1 works
 kamilla-bergsnev | Kamilla Bergsnev | 1 works
 kandinsky-lab | Kandinsky Lab | 2 works
+karl-sims | Karl Sims | 2 works
 kartik-teotia | Kartik Teotia | 1 works
 ke-xing | Ke Xing | 1 works
 keiichi-ihara | Keiichi Ihara | 2 works
@@ -303,14 +363,19 @@ koki-nagano | Koki Nagano | 1 works
 kolby-nottingham | Kolby Nottingham | 1 works
 krafton | KRAFTON | 2 works
 krea | Krea | 1 works
-kuaishou | Kuaishou | 20 works
+kuaishou | Kuaishou | 27 works
 kunhao-liu | Kunhao Liu | 1 works
 kyle-johnsen | Kyle Johnsen | 1 works
+kyle-mcdonald | Kyle McDonald | 3 works
 kyutai | Kyutai | 5 works
 laith-tahboub | Laith Tahboub | 1 works
+latitude | Latitude | 1 works
+lauren-lee-mccarthy | Lauren Lee McCarthy | 2 works
+lawrence-lek | Lawrence Lek | 2 works
 lei-zhang | Lei Zhang | 3 works
 leia-inc | Leia Inc. | 1 works
 lemonslice | LemonSlice | 1 works
+leo-cannone | Léo Cannone | 1 works
 leo-keber | Leo Keber | 1 works
 li-hu | Li Hu | 1 works
 liangyang-ouyang | Liangyang Ouyang | 1 works
@@ -332,12 +397,17 @@ lu-ling | Lu Ling | 1 works
 lukas-hollein | Lukas Höllein | 1 works
 luma-ai | Luma AI | 5 works
 lvmin-zhang | Lvmin Zhang | 1 works
+lynn-hershman-leeson | Lynn Hershman Leeson | 1 works
 madis-vasser | Madis Vasser | 1 works
+mango-tv | Mango TV | 1 works
 manycore | Manycore Tech | 2 works
 mar-gonzalez-franco | Mar Gonzalez-Franco | 2 works
 marcel-binz | Marcel Binz | 1 works
+mario-klingemann | Mario Klingemann | 2 works
 martin-de-la-gorce | Martin de La Gorce | 1 works
+martyna-marciniak | Martyna Marciniak | 1 works
 massimiliano-pascoli | Massimiliano Pascoli | 1 works
+mat-dryhurst | Mat Dryhurst | 4 works
 math-magic | Math Magic (Hi3D) | 1 works
 matt-deitke | Matt Deitke | 1 works
 matt-gottsacker | Matt Gottsacker | 1 works
@@ -347,22 +417,28 @@ matthew-j-smith | Matthew J. Smith | 1 works
 matthew-tancik | Matthew Tancik | 2 works
 max-kinateder | Max Kinateder | 1 works
 mbzuai-ifm | MBZUAI Institute of Foundation Models | 3 works
+meaning-machine | Meaning Machine | 1 works
 mehdi-moussaid | Mehdi Moussaïd | 1 works
 mehrnaz-hosseinzadeh | Mehrnaz Hosseinzadeh | 1 works
 meituan | Meituan | 6 works
 mel-slater | Mel Slater | 16 works
+memo-akten | Memo Akten | 2 works
 meng-li-shih | Meng-Li Shih | 1 works
 mengxu-pan | Mengxu Pan | 1 works
 meshy | Meshy | 6 works
 meta | Meta | 47 works
+method-studios | Method Studios | 1 works
 michael-wiesing | Michael Wiesing | 2 works
+michaela-ternasky-holland | Michaela Ternasky-Holland | 1 works
 michal-geyer | Michal Geyer | 1 works
-microsoft | Microsoft | 18 works
+microsoft | Microsoft | 19 works
 midjourney | Midjourney | 1 works
 mingyu-ouyang | Mingyu Ouyang | 2 works
+minhyuk-che | Minhyuk Che | 1 works
 minimax | MiniMax | 7 works
 mirelo | Mirelo | 1 works
 mirofish | MiroFish | 1 works
+mismatch-media | Mismatch Media | 1 works
 moonshot-ai | Moonshot AI | 1 works
 moonvalley | Moonvalley | 1 works
 moreah-zisquit | Moreah Zisquit | 1 works
@@ -374,14 +450,18 @@ muyao-niu | Muyao Niu | 1 works
 muzhe-wu | Muzhe Wu | 1 works
 naisha-agarwal | Naisha Agarwal | 1 works
 nathalia-gomez | Nathalia Gomez | 1 works
+native-foreign | Native Foreign | 1 works
 naver-labs-europe | NAVER LABS Europe | 2 works
+neal-agarwal | Neal Agarwal | 1 works
 nels-numan | Nels Numan | 1 works
-netease | NetEase Games | 1 works
+netease | NetEase Games | 3 works
+netflix | Netflix | 1 works
 niantic-spatial | Niantic Spatial | 3 works
 nick-yee | Nick Yee | 1 works
 nicolas-moenne-loccoz | Nicolas Moenne-Loccoz | 1 works
 nicolas-von-lutzow | Nicolas von Lützow | 1 works
 nikhil-keetha | Nikhil Keetha | 1 works
+nilor-studio | Nilor Studio | 2 works
 nima-zargham | Nima Zargham | 1 works
 noiz-ai | Noiz AI | 1 works
 nonny-de-la-pena | Nonny de la Peña | 1 works
@@ -389,32 +469,42 @@ nozomu-iwai | Nozomu Iwai | 1 works
 nuance-labs | Nuance Labs | 1 works
 nvidia | NVIDIA | 48 works
 odyssey | Odyssey | 8 works
-openai | OpenAI | 12 works
+openai | OpenAI | 18 works
 openbmb | OpenBMB | 1 works
 ophilus-ai | Ophilus.AI | 1 works
 orit-shaer | Orit Shaer | 1 works
+outliers-media | Outliers | 1 works
 overworld | Overworld | 1 works
 pao-ju-chen | Pao-Ju Chen | 1 works
+parag-k-mital | Parag K. Mital | 1 works
 parallel-domain | Parallel Domain | 1 works
+particle6 | Particle6 | 1 works
 patrick-kenny | Patrick Kenny | 1 works
 patrick-mcclanahan | Patrick McClanahan | 1 works
 patrick-pui-kin-kor | Patrick Pui Kin Kor | 1 works
 pau-mora | Pau Mora | 1 works
 paul-engstler | Paul Engstler | 1 works
+paul-trillo | Paul Trillo | 1 works
 pawel-kobylinski | Paweł Kobyliński | 1 works
 peiwen-sun | Peiwen Sun | 1 works
 peng-dai | Peng Dai | 1 works
 pengfei-zhang-cupl | Pengfei Zhang | 1 works
 pengjun-fang | Pengjun Fang | 1 works
+pglang | pgLang | 1 works
 philippa-garety | Philippa Garety | 1 works
 pico | PICO | 2 works
+pierre-huyghe | Pierre Huyghe | 4 works
 pika | Pika | 4 works
 pixverse | PixVerse | 5 works
+pj-accetturo | PJ Accetturo | 1 works
 playcanvas | PlayCanvas | 2 works
+playerunknown-productions | PLAYERUNKNOWN Productions | 1 works
 polycam | Polycam | 1 works
 pratham-arora | Pratham Arora | 1 works
 preferred-networks | Preferred Networks | 1 works
+primordial-soup | Primordial Soup | 1 works
 princeton-vl | Princeton Vision & Learning Lab | 1 works
+procedural-arts | Procedural Arts | 1 works
 proxima | Proxima | 1 works
 qi-wu | Qi Wu | 1 works
 qian-wang | Qian Wang | 1 works
@@ -425,14 +515,20 @@ rafail-fridman | Rafail Fridman | 1 works
 raina-cao | Raina Cao | 1 works
 rajmund-nagy | Rajmund Nagy | 1 works
 ramon-oliva | Ramon Oliva | 1 works
+rashaad-newsome | Rashaad Newsome | 1 works
 rashawn-ray | Rashawn Ray | 1 works
 reactor | Reactor | 1 works
 reality-design-lab | Reality Design Lab | 2 works
+refik-anadol | Refik Anadol | 6 works
 remy-sabathier | Remy Sabathier | 1 works
 replicate | Replicate | 1 works
+rhizomatiks | Rhizomatiks | 1 works
 rhos-ai | RhOS.ai | 1 works
+riccardo-fusetti | Riccardo Fusetti | 1 works
 ritik-vatsal | Ritik Vatsal | 1 works
 robbyant | Robbyant | 4 works
+robert-gaudette | Robert Gaudette | 1 works
+robert-zemeckis | Robert Zemeckis | 1 works
 roberto-coviello | Roberto Coviello | 1 works
 robin-s-rosenberg | Robin S. Rosenberg | 1 works
 roblox | Roblox | 7 works
@@ -443,7 +539,7 @@ ruiqi-wu | Ruiqi Wu | 1 works
 rundi-wu | Rundi Wu | 1 works
 runjia-li | Runjia Li | 2 works
 runjia-qian | Runjia Qian | 1 works
-runway | Runway | 10 works
+runway | Runway | 11 works
 ruofei-du | Ruofei Du | 2 works
 ruoshi-liu | Ruoshi Liu | 1 works
 ruoyu-wen | Ruoyu Wen | 1 works
@@ -457,17 +553,19 @@ samuel-garcin | Samuel Garcin | 1 works
 sand-ai | Sand AI | 2 works
 sandra-c-sandoval | Sandra C. Sandoval | 1 works
 sarah-rosskopf | Sarah Roßkopf | 1 works
+sarah-rothberg | Sarah Rothberg | 1 works
+sasha-stiles | Sasha Stiles | 1 works
 seedleap | Seedleap.ai | 2 works
 sensen-gao | Sensen Gao | 1 works
 sensetime | SenseTime | 2 works
 sesame | Sesame | 2 works
 seung-wook-kim | Seung Wook Kim | 1 works
 shaira-berg | Shaira Berg | 1 works
-shanghai-ai-lab | Shanghai AI Laboratory | 6 works
+shanghai-ai-lab | Shanghai AI Laboratory | 7 works
 shaoting-peng | Shaoting Peng | 1 works
 shenghai-yuan | Shenghai Yuan | 1 works
 shengjun-zhang | Shengjun Zhang | 1 works
-shengshu | Shengshu Technology (Vidu) | 7 works
+shengshu | Shengshu Technology (Vidu) | 8 works
 shenhan-qian | Shenhan Qian | 1 works
 shenyuan-gao | Shenyuan Gao | 2 works
 sherry-yang | Sherry Yang | 1 works
@@ -482,6 +580,7 @@ shuhong-zheng | Shuhong Zheng | 1 works
 shunsuke-saito | Shunsuke Saito | 1 works
 shuyuan-tu | Shuyuan Tu | 1 works
 shuzhe-wang | Shuzhe Wang | 1 works
+shy-kids | shy kids | 1 works
 siddharth-ahuja | Siddharth Ahuja | 1 works
 sidefx | SideFX | 1 works
 sihui-ji | Sihui Ji | 1 works
@@ -492,25 +591,32 @@ simli | Simli | 1 works
 sixiao-zheng | Sixiao Zheng | 1 works
 siyin-wang | Siyin Wang | 1 works
 skywork | Skywork (Kunlun Tech) | 5 works
+smartphone-orchestra | The Smartphone Orchestra | 1 works
 snap | Snap Inc. | 10 works
 sofia-adelaide-osimo | Sofia Adelaide Osimo | 1 works
+sofia-crespo | Sofia Crespo | 1 works
 sofia-seinfeld | Sofia Seinfeld | 1 works
 solene-neyret | Solène Neyret | 1 works
 sonia-jawaid-shaikh | Sonia Jawaid Shaikh | 1 works
 sony | Sony Group | 1 works
+sophie-compton | Sophie Compton | 1 works
+sougwen-chung | Sougwen Chung | 1 works
 soul-ai-lab | Soul AI Lab | 2 works
 soul-machines | Soul Machines | 1 works
 spaitial | SpAItial | 3 works
 sperid-labs | Speridlabs (Sperid) | 1 works
+sphere-entertainment | Sphere Entertainment | 1 works
 sruti-srinidhi | Sruti Srinidhi | 1 works
 stability-ai | Stability AI | 9 works
 stanislaw-szymanowicz | Stanislaw Szymanowicz | 1 works
 stanley-hamstra | Stanley J. Hamstra | 1 works
 stepfun | StepFun | 6 works
+stephanie-dinkins | Stephanie Dinkins | 2 works
 stijn-spanhove | Stijn Spanhove | 2 works
 streameval-team | StreamEval Team | 1 works
 strivr | Strivr | 1 works
 studio-atelico | Studio Atelico | 1 works
+studio-wayne-mcgregor | Studio Wayne McGregor | 2 works
 suhyeon-lee | Suhyeon Lee | 1 works
 suibi-che-chuan-weng | Suibi Che-Chuan Weng | 1 works
 sungnyun-kim | Sungnyun Kim | 1 works
@@ -522,19 +628,25 @@ taekyung-ki | Taekyung Ki | 1 works
 talespin | Talespin | 1 works
 tareq-alsaleh | Tareq Alsaleh | 1 works
 tavus | Tavus | 8 works
+tega-brain | Tega Brain | 1 works
 tencent | Tencent | 4 works
 tencent-arc | Tencent ARC Lab | 11 works
 tencent-hunyuan | Tencent Hunyuan | 25 works
 teng-hu | Teng Hu | 1 works
 tesla | Tesla | 2 works
+the-dali-museum | The Dalí Museum | 2 works
+theaitre | THEaiTRE | 1 works
+theo-triantafyllidis | Theo Triantafyllidis | 1 works
 thinking-machines | Thinking Machines Lab | 1 works
 thomas-muller | Thomas Müller | 1 works
+tianji-yu | Tianji Yu | 1 works
 tianqi-liu | Tianqi Liu | 1 works
 tianwei-yin | Tianwei Yin | 1 works
 tianye-li | Tianye Li | 1 works
 tianyi-xiao | Tianyi Xiao | 1 works
 tianyu-song-tum | Tianyu Song | 1 works
 tianyuan-zhang | Tianyuan Zhang | 1 works
+tim-yip | Tim Yip | 1 works
 ting-bing-xu | Ting-Bing Xu | 1 works
 ting-hsuan-chen | Ting-Hsuan Chen | 1 works
 tinghui-zhou | Tinghui Zhou | 1 works
@@ -543,6 +655,7 @@ tom-craig | Tom Craig | 1 works
 tomoki-itamiya | Tomoki Itamiya | 1 works
 tong-wu | Tong Wu | 1 works
 transitional-forms | Transitional Forms | 1 works
+trevor-paglen | Trevor Paglen | 1 works
 tripo-ai | Tripo AI (VAST) | 13 works
 tsai-shien-chen | Tsai-Shien Chen | 1 works
 tsehaye-haidemariam | Tsehaye Haidemariam | 1 works
@@ -552,10 +665,12 @@ ubisoft | Ubisoft | 1 works
 uneeq | Uneeq | 1 works
 unity | Unity | 2 works
 uriel-singer | Uriel Singer | 1 works
-usc-ict | USC Institute for Creative Technologies | 6 works
+usc-ict | USC Institute for Creative Technologies | 7 works
+usc-shoah-foundation | USC Shoah Foundation | 1 works
 uthana | Uthana | 1 works
 valve | Valve | 1 works
 varjo | Varjo | 1 works
+vedal | Vedal | 1 works
 video-rebirth | Video Rebirth | 1 works
 viggle | Viggle | 1 works
 vincent-leroy | Vincent Leroy | 1 works
@@ -564,6 +679,7 @@ volcano-engine | Volcano Engine (BytePlus) | 1 works
 volinga | Volinga | 1 works
 w3c | W3C Immersive Web Working Group | 1 works
 wangbo-yu | Wangbo Yu | 2 works
+waymark | Waymark | 1 works
 waymo | Waymo | 1 works
 wayve | Wayve | 4 works
 wei-liu-stanford | Wei Liu | 1 works
@@ -574,6 +690,8 @@ weixi-feng | Weixi Feng | 1 works
 weiyu-li | Weiyu Li | 1 works
 wenqiang-sun | Wenqiang Sun | 2 works
 willi-menapace | Willi Menapace | 1 works
+wingnut-films | WingNut Films | 1 works
+wonder-project | Wonder Project | 1 works
 world-labs | World Labs | 8 works
 xai | xAI (SpaceXSI) | 2 works
 xgen-labs | XGEN Labs | 1 works
@@ -624,6 +742,7 @@ yuanpeng-tu | Yuanpeng Tu | 1 works
 yudong-jin | Yudong Jin | 1 works
 yue-yang | Yue Yang | 1 works
 yupei-duan | Yupei Duan | 1 works
+yuqian-sun | Yuqian Sun | 2 works
 yusheng-dai | Yusheng Dai | 1 works
 yuting-wen | Yuting Wen | 1 works
 yuwei-guo | Yuwei Guo | 1 works
@@ -632,6 +751,7 @@ yuxuan-zhang-qwen | Yuxuan Zhang | 1 works
 yuxue-yang | Yuxue Yang | 1 works
 yuyang-zhao | Yuyang Zhao | 1 works
 yvain-tisserand | Yvain Tisserand | 1 works
+zack-london | Zack London (Gossip Goblin) | 1 works
 zehao-yu | Zehao Yu | 1 works
 zehuan-huang | Zehuan Huang | 1 works
 zeqi-xiao | Zeqi Xiao | 1 works

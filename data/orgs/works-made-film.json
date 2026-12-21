@@ -1,0 +1,193 @@
+{
+ "batch": "works-made-film",
+ "orgs": [
+  {
+   "id": "person--gary-hustwit",
+   "name": "Gary Hustwit",
+   "name_zh": "",
+   "type": "artist",
+   "themes": [
+    "video-generation"
+   ],
+   "fields": [
+    "video"
+   ],
+   "description": "Independent documentary filmmaker (Helvetica, Rams) whose Eno (2024) is assembled differently at every screening by generative software.",
+   "description_zh": "独立纪录片导演（《Helvetica》《Rams》），他的《Eno》（2024）每次放映都由生成软件组合出不同版本。",
+   "known_for": [
+    "Eno (2024)",
+    "Helvetica (2007)",
+    "Rams (2018)"
+   ],
+   "url": "https://hustwit.com/",
+   "links": [],
+   "based": "",
+   "based_zh": "",
+   "found_via": "https://hustwit.com/",
+   "creator_id": "gary-hustwit"
+  },
+  {
+   "id": "person--brendan-dawes",
+   "name": "Brendan Dawes",
+   "name_zh": "",
+   "type": "artist",
+   "themes": [
+    "video-generation"
+   ],
+   "fields": [
+    "video"
+   ],
+   "description": "Artist and designer who built Brain One, the generative software that edits a new version of Eno for each screening.",
+   "description_zh": "艺术家与设计师，开发了每次放映都为《Eno》剪出新版本的生成软件 Brain One。",
+   "known_for": [
+    "Brain One for Eno (2024)"
+   ],
+   "url": "https://brendandawes.com/",
+   "links": [],
+   "based": "",
+   "based_zh": "",
+   "found_via": "https://brendandawes.com/"
+  },
+  {
+   "id": "person--eliza-mcnitt",
+   "name": "Eliza McNitt",
+   "name_zh": "",
+   "type": "artist",
+   "themes": [
+    "video-generation",
+    "xr"
+   ],
+   "fields": [
+    "video"
+   ],
+   "description": "Filmmaker and VR director; her short Ancestra (Tribeca 2025) mixes live action with Veo-generated shots in the Primordial Soup × Google DeepMind partnership.",
+   "description_zh": "电影人与 VR 导演；她的短片《Ancestra》（2025 年翠贝卡）在 Primordial Soup 与 Google DeepMind 的合作中把实拍与 Veo 生成镜头结合。",
+   "known_for": [
+    "Ancestra (2025)",
+    "Spheres (2018)"
+   ],
+   "url": "https://www.elizamcnitt.com/",
+   "links": [],
+   "based": "",
+   "based_zh": "",
+   "found_via": "https://www.elizamcnitt.com/",
+   "creator_id": "eliza-mcnitt"
+  },
+  {
+   "id": "person--darren-aronofsky",
+   "name": "Darren Aronofsky",
+   "name_zh": "",
+   "type": "artist",
+   "themes": [
+    "video-generation"
+   ],
+   "fields": [
+    "video"
+   ],
+   "description": "Film director who founded the AI studio Primordial Soup; it partners with Google DeepMind and produced the generated web series On This Day… 1776 with TIME.",
+   "description_zh": "电影导演，创办 AI 工作室 Primordial Soup；该工作室与 Google DeepMind 合作，并与 TIME 联合制作生成式网络剧《On This Day… 1776》。",
+   "known_for": [
+    "Primordial Soup (2025)",
+    "On This Day… 1776 (2026)",
+    "Postcard from Earth at Sphere (2023)"
+   ],
+   "url": "https://www.aronofsky.net/",
+   "links": [],
+   "based": "",
+   "based_zh": "",
+   "found_via": "https://www.aronofsky.net/"
+  },
+  {
+   "id": "person--jon-erwin",
+   "name": "Jon Erwin",
+   "name_zh": "",
+   "type": "artist",
+   "themes": [
+    "video-generation"
+   ],
+   "fields": [
+    "video"
+   ],
+   "description": "Director and co-founder of Wonder Project; his Prime Video series House of David is the most openly documented use of generated shots in a scripted streaming series.",
+   "description_zh": "导演、Wonder Project 联合创始人；他的 Prime Video 剧集《大卫之家》是剧情类流媒体剧集中公开记录最详细的生成镜头使用案例。",
+   "known_for": [
+    "House of David (2025–)"
+   ],
+   "url": "https://wonderproject.com/",
+   "links": [],
+   "based": "",
+   "based_zh": "",
+   "found_via": "https://wonderproject.com/"
+  },
+  {
+   "id": "person--ash-koosha",
+   "name": "Ash Koosha",
+   "name_zh": "",
+   "type": "artist",
+   "themes": [
+    "video-generation"
+   ],
+   "fields": [
+    "video"
+   ],
+   "description": "Musician and filmmaker who runs the AI studio Fountain 0 with Pooya Koosha; director of the AI-generated docudrama Dreams of Violets (Tribeca 2026).",
+   "description_zh": "音乐人与电影人，与 Pooya Koosha 经营 AI 工作室 Fountain 0；AI 生成纪实剧情片《Dreams of Violets》（2026 年翠贝卡）的导演。",
+   "known_for": [
+    "Dreams of Violets (2026)"
+   ],
+   "url": "https://www.fountain0.com/",
+   "links": [],
+   "based": "",
+   "based_zh": "",
+   "found_via": "https://www.fountain0.com/",
+   "creator_id": "ash-koosha"
+  },
+  {
+   "id": "person--zack-london",
+   "name": "Zack London (Gossip Goblin)",
+   "name_zh": "",
+   "type": "artist",
+   "themes": [
+    "video-generation"
+   ],
+   "fields": [
+    "video"
+   ],
+   "description": "AI filmmaker known online as Gossip Goblin; director of Gods Don't Give Gifts (2026), a fully generated feature released in US cinemas.",
+   "description_zh": "网名 Gossip Goblin 的 AI 电影人；执导在美国院线上映的完全生成长片《Gods Don't Give Gifts》（2026）。",
+   "known_for": [
+    "Gods Don't Give Gifts (2026)"
+   ],
+   "url": "https://www.youtube.com/@GossipGoblin",
+   "links": [],
+   "based": "",
+   "based_zh": "",
+   "found_via": "https://www.youtube.com/@GossipGoblin",
+   "creator_id": "zack-london"
+  },
+  {
+   "id": "person--eline-van-der-velden",
+   "name": "Eline van der Velden",
+   "name_zh": "",
+   "type": "builder",
+   "themes": [
+    "virtual-humans",
+    "ethics"
+   ],
+   "fields": [
+    "avatars"
+   ],
+   "description": "Actor and producer who founded Particle6 and its AI studio Xicoia, creator of the synthetic performer Tilly Norwood (2025).",
+   "description_zh": "演员与制片人，创办 Particle6 及其 AI 工作室 Xicoia，创造了合成表演者 Tilly Norwood（2025）。",
+   "known_for": [
+    "Tilly Norwood (2025)",
+    "Particle6"
+   ],
+   "url": "https://www.particle6.com/",
+   "links": [],
+   "based": "UK",
+   "based_zh": "英国",
+   "found_via": "https://www.particle6.com/"
+  }
+ ]
+}

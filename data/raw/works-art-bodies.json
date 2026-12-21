@@ -1,0 +1,1831 @@
+{
+ "batch": "works-art-bodies",
+ "creators": [
+  {
+   "id": "holly-herndon",
+   "name": "Holly Herndon",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Composer and artist",
+   "based": "Berlin, DE",
+   "bio": "US-born composer and artist who has worked with machine-learning voice models since PROTO (2019), usually in collaboration with Mat Dryhurst.",
+   "why": "Her works treat a voice model as a performer, an instrument and a piece of governed property, which makes them reference points for synthetic voices in generated situations.",
+   "disciplines": [
+    "media-art",
+    "speech"
+   ],
+   "links": {
+    "site": "https://herndondryhurst.studio/"
+   },
+   "role_zh": "作曲家、艺术家",
+   "bio_zh": "出生于美国的作曲家与艺术家，自 2019 年的专辑 PROTO 起持续使用机器学习声音模型创作，通常与 Mat Dryhurst 合作。",
+   "why_zh": "她的作品把声音模型当作表演者、乐器和需要治理的财产，是生成情境中合成声音问题的重要参照。",
+   "based_zh": "德国柏林",
+   "connected_to": [
+    "mat-dryhurst"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "mat-dryhurst",
+   "name": "Mat Dryhurst",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Artist and researcher",
+   "based": "Berlin, DE",
+   "bio": "Artist and researcher working on AI, data rights and decentralised governance; co-author of Holly Herndon's AI projects and co-founder of Spawning.",
+   "why": "Brings questions of training data, consent and ownership into the making of AI artworks.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {
+    "site": "https://herndondryhurst.studio/"
+   },
+   "role_zh": "艺术家、研究者",
+   "bio_zh": "关注人工智能、数据权利与去中心化治理的艺术家和研究者，与 Holly Herndon 共同创作其 AI 项目，也是 Spawning 的联合创始人。",
+   "why_zh": "把训练数据、知情同意与所有权问题带进 AI 艺术的创作过程。",
+   "based_zh": "德国柏林",
+   "connected_to": [
+    "holly-herndon"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "arca",
+   "name": "Arca",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Musician and producer",
+   "based": "Barcelona, ES",
+   "bio": "Venezuelan musician, producer and performer (Alejandra Ghersi), known for the KiCk album cycle.",
+   "why": "Released one of the first albums of AI-generated variations of a song, made with the Bronze generative music system.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {
+    "site": "https://www.instagram.com/arca1000000/"
+   },
+   "role_zh": "音乐人、制作人",
+   "bio_zh": "委内瑞拉音乐人、制作人与表演者（本名 Alejandra Ghersi），以 KiCk 系列专辑知名。",
+   "why_zh": "发行了最早的一批由 AI 生成同一首歌多种变体的专辑之一，使用的是 Bronze 生成音乐系统。",
+   "based_zh": "西班牙巴塞罗那",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "bjork",
+   "name": "Björk",
+   "name_zh": "比约克",
+   "kind": "person",
+   "role": "Musician and composer",
+   "based": "Reykjavík, IS",
+   "bio": "Icelandic musician and composer with a long record of collaborations with technologists, from app albums to VR.",
+   "why": "Her choral archive became the material for a generative lobby score that changes with the sky.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {
+    "site": "https://bjork.com/"
+   },
+   "role_zh": "音乐人、作曲家",
+   "bio_zh": "冰岛音乐人与作曲家，长期与技术人员合作，作品从应用专辑延伸到 VR。",
+   "why_zh": "她的合唱档案成为一部随天空变化的生成式大堂配乐的素材。",
+   "based_zh": "冰岛雷克雅未克",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "jake-elwes",
+   "name": "Jake Elwes",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Artist",
+   "based": "London, UK",
+   "bio": "British artist whose work explores AI and queer identity; creator of The Zizi Project (2019–), a deepfake drag persona.",
+   "why": "Shows how a generated body can be a site of performance, community consent and critique of dataset bias.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {
+    "site": "https://www.jakeelwes.com/"
+   },
+   "role_zh": "艺术家",
+   "bio_zh": "英国艺术家，作品探讨人工智能与酷儿身份；创作了深度伪造变装形象项目 The Zizi Project（2019 年起）。",
+   "why_zh": "展示生成的身体如何成为表演、社群共同同意与批评数据集偏见的场所。",
+   "based_zh": "英国伦敦",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "stephanie-dinkins",
+   "name": "Stephanie Dinkins",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Artist and professor",
+   "based": "New York, US",
+   "bio": "Transmedia artist who makes conversational AI works about race, gender and community data; professor at Stony Brook University.",
+   "why": "Her works ask whose stories a conversational character is trained on and who it speaks for.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {
+    "site": "https://www.stephaniedinkins.com/"
+   },
+   "role_zh": "艺术家、教授",
+   "bio_zh": "跨媒介艺术家，创作关于种族、性别与社群数据的对话式 AI 作品；石溪大学教授。",
+   "why_zh": "她的作品追问：一个对话角色用谁的故事训练，又在替谁说话。",
+   "based_zh": "美国纽约",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "lauren-lee-mccarthy",
+   "name": "Lauren Lee McCarthy",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Artist and professor",
+   "based": "Los Angeles, US",
+   "bio": "Artist examining social relationships under surveillance and automation; creator of p5.js and professor at UCLA Design Media Arts.",
+   "why": "Performs the role of the AI system herself, exposing the human labour and intimacy hidden in automated agents.",
+   "disciplines": [
+    "media-art",
+    "hci"
+   ],
+   "links": {
+    "site": "https://lauren-mccarthy.com/"
+   },
+   "role_zh": "艺术家、教授",
+   "bio_zh": "关注监控与自动化下社会关系的艺术家，p5.js 的创建者，加州大学洛杉矶分校设计媒体艺术系教授。",
+   "why_zh": "她亲自扮演 AI 系统，揭示自动化智能体背后隐藏的人类劳动与亲密关系。",
+   "based_zh": "美国洛杉矶",
+   "connected_to": [
+    "kyle-mcdonald"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "kyle-mcdonald",
+   "name": "Kyle McDonald",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Artist and creative technologist",
+   "based": "Los Angeles, US",
+   "bio": "Media artist who works with code, computer vision and machine learning; frequent collaborator of Lauren Lee McCarthy and Daito Manabe.",
+   "why": "Builds the real-time machine-learning systems behind several performance and installation works.",
+   "disciplines": [
+    "media-art",
+    "ml"
+   ],
+   "links": {
+    "site": "https://kylemcdonald.net/"
+   },
+   "role_zh": "艺术家、创意技术专家",
+   "bio_zh": "以代码、计算机视觉与机器学习创作的媒体艺术家，经常与 Lauren Lee McCarthy 和真锅大度合作。",
+   "why_zh": "为多件表演与装置作品搭建实时机器学习系统。",
+   "based_zh": "美国洛杉矶",
+   "connected_to": [
+    "lauren-lee-mccarthy",
+    "daito-manabe"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "lynn-hershman-leeson",
+   "name": "Lynn Hershman Leeson",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Artist and filmmaker",
+   "based": "San Francisco, US",
+   "bio": "Pioneer of media art whose work since the 1960s deals with identity, surveillance and artificial life, including the chatbot Agent Ruby.",
+   "why": "Made one of the first artist-built conversational characters that learn from the public.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {
+    "site": "https://www.lynnhershman.com/"
+   },
+   "role_zh": "艺术家、电影人",
+   "bio_zh": "媒体艺术先驱，自 1960 年代起关注身份、监控与人工生命，作品包括聊天机器人 Agent Ruby。",
+   "why_zh": "创作了最早一批由艺术家搭建、会从公众对话中学习的对话角色之一。",
+   "based_zh": "美国旧金山",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "the-dali-museum",
+   "name": "The Dalí Museum",
+   "name_zh": "达利博物馆",
+   "kind": "company",
+   "role": "Art museum",
+   "based": "St. Petersburg, Florida, US",
+   "bio": "Museum in St. Petersburg, Florida, holding a large collection of Salvador Dalí's work; it has commissioned several AI and immersive experiences.",
+   "why": "Its AI-recreated Dalí is a widely seen case of a museum giving voice and face to a dead artist.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {
+    "site": "https://thedali.org/"
+   },
+   "role_zh": "艺术博物馆",
+   "bio_zh": "位于美国佛罗里达州圣彼得堡的博物馆，收藏大量达利作品，委托制作了多个 AI 与沉浸式体验。",
+   "why_zh": "它用 AI 重现的达利，是博物馆为已故艺术家重建面孔与声音的知名案例。",
+   "based_zh": "美国佛罗里达州圣彼得堡",
+   "connected_to": [
+    "goodby-silverstein-partners"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "goodby-silverstein-partners",
+   "name": "Goodby Silverstein & Partners",
+   "name_zh": "",
+   "kind": "studio",
+   "role": "Advertising agency",
+   "based": "San Francisco, US",
+   "bio": "San Francisco advertising agency that created Dalí Lives and Ask Dalí for The Dalí Museum.",
+   "why": "Brought deepfake video and voice cloning into museum interpretation.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {
+    "site": "https://goodbysilverstein.com/"
+   },
+   "role_zh": "广告公司",
+   "bio_zh": "旧金山的广告公司，为达利博物馆制作了 Dalí Lives 和 Ask Dalí。",
+   "why_zh": "把深度伪造视频与声音克隆带进博物馆导览。",
+   "based_zh": "美国旧金山",
+   "connected_to": [
+    "the-dali-museum"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "usc-shoah-foundation",
+   "name": "USC Shoah Foundation",
+   "name_zh": "南加州大学大屠杀基金会",
+   "kind": "lab",
+   "role": "Institute for testimony and Holocaust education",
+   "based": "Los Angeles, US",
+   "bio": "Institute at the University of Southern California holding a visual history archive of more than 60,000 testimonies from survivors and witnesses of genocide.",
+   "why": "Its interactive testimonies are the direct precursor of conversational avatars of real people.",
+   "disciplines": [
+    "media-art",
+    "social-science"
+   ],
+   "links": {
+    "site": "https://sfi.usc.edu/"
+   },
+   "role_zh": "见证与大屠杀教育机构",
+   "bio_zh": "南加州大学下属机构，保存超过六万份种族灭绝幸存者与见证者的影像口述档案。",
+   "why_zh": "它的交互式证言是真实人物对话化身的直接前身。",
+   "based_zh": "美国洛杉矶",
+   "connected_to": [
+    "usc-ict"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "annie-dorsen",
+   "name": "Annie Dorsen",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Theatre director and writer",
+   "based": "New York, US",
+   "bio": "Director and writer who has made 'algorithmic theatre' since 2010, in which software generates text, music or movement live in each performance; 2019 MacArthur Fellow.",
+   "why": "Her productions are the longest-running line of theatre built on live generation, from chatbots to GPT-3.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {
+    "site": "https://www.anniedorsen.com/"
+   },
+   "role_zh": "戏剧导演、作家",
+   "bio_zh": "导演与作家，自 2010 年起创作“算法剧场”，由软件在每场演出中实时生成文本、音乐或动作；2019 年麦克阿瑟奖得主。",
+   "why_zh": "她的作品是以现场生成为基础的戏剧中延续时间最长的一条脉络，从聊天机器人一直到 GPT-3。",
+   "based_zh": "美国纽约",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "rhizomatiks",
+   "name": "Rhizomatiks",
+   "name_zh": "Rhizomatiks（ライゾマティクス）",
+   "kind": "studio",
+   "role": "Media art and technology studio",
+   "based": "Tokyo, JP",
+   "bio": "Tokyo studio founded by Daito Manabe that makes media art, stage performances and installations with sensing, drones and machine learning, often with the dance company ELEVENPLAY.",
+   "why": "Its dance works test how machine-generated bodies and movement share a stage with dancers.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {
+    "site": "https://rhizomatiks.com/"
+   },
+   "role_zh": "媒体艺术与技术工作室",
+   "bio_zh": "真锅大度创立的东京工作室，以传感、无人机与机器学习创作媒体艺术、舞台演出与装置，常与舞团 ELEVENPLAY 合作。",
+   "why_zh": "它的舞蹈作品检验机器生成的身体与动作如何与舞者同台。",
+   "based_zh": "日本东京",
+   "connected_to": [
+    "daito-manabe",
+    "kyle-mcdonald"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "daito-manabe",
+   "name": "Daito Manabe",
+   "name_zh": "真锅大度",
+   "kind": "person",
+   "role": "Artist, programmer and DJ",
+   "based": "Tokyo, JP",
+   "bio": "Japanese artist, programmer and DJ, founder of Rhizomatiks; works with brain data, sensing and real-time generative AI.",
+   "why": "His works carry research systems such as brain decoding and real-time diffusion onto stages and public screens.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {
+    "site": "https://daito.ws/"
+   },
+   "role_zh": "艺术家、程序员、DJ",
+   "bio_zh": "日本艺术家、程序员与 DJ，Rhizomatiks 创始人；创作涉及脑数据、传感与实时生成式 AI。",
+   "why_zh": "他的作品把脑解码、实时扩散等研究系统带上舞台与公共屏幕。",
+   "based_zh": "日本东京",
+   "connected_to": [
+    "rhizomatiks",
+    "kyle-mcdonald"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "improbotics",
+   "name": "Improbotics",
+   "name_zh": "",
+   "kind": "studio",
+   "role": "AI improv theatre company",
+   "based": "London, UK",
+   "bio": "Theatre lab and improvised comedy company established in 2016, in which human actors perform alongside AI chatbots, robots and deepfakes; artistic direction by Piotr Mirowski.",
+   "why": "Runs the longest-running public test of language models as live scene partners in front of audiences.",
+   "disciplines": [
+    "media-art",
+    "ml"
+   ],
+   "links": {
+    "site": "https://improbotics.org/"
+   },
+   "role_zh": "AI 即兴剧团",
+   "bio_zh": "成立于 2016 年的剧场实验室与即兴喜剧团，演员与 AI 聊天机器人、机器人和深度伪造同台；艺术总监为 Piotr Mirowski。",
+   "why_zh": "持续时间最长的公开测试之一：让语言模型在观众面前充当即兴演出的对手。",
+   "based_zh": "英国伦敦",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "studio-wayne-mcgregor",
+   "name": "Studio Wayne McGregor",
+   "name_zh": "",
+   "kind": "studio",
+   "role": "Choreography studio",
+   "based": "London, UK",
+   "bio": "London studio of choreographer Wayne McGregor and his company, which has long worked with scientists and technologists on choreography.",
+   "why": "Trained a movement-generation tool on its own archive and used it to make new dance.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {
+    "site": "https://waynemcgregor.com/"
+   },
+   "role_zh": "编舞工作室",
+   "bio_zh": "编舞家 Wayne McGregor 及其舞团在伦敦的工作室，长期与科学家和技术人员合作研究编舞。",
+   "why_zh": "用自己的档案训练动作生成工具，并用它创作新舞蹈。",
+   "based_zh": "英国伦敦",
+   "connected_to": [
+    "google"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "francesca-panetta",
+   "name": "Francesca Panetta",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Immersive artist and journalist",
+   "based": "London, UK",
+   "bio": "Immersive artist and journalist; co-director of In Event of Moon Disaster (2019) with Halsey Burgund at MIT's Center for Advanced Virtuality.",
+   "why": "Used a synthetic Nixon to show audiences how convincing a deepfake speech can be.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {
+    "site": "https://moondisaster.org/"
+   },
+   "role_zh": "沉浸式艺术家、记者",
+   "bio_zh": "沉浸式艺术家与记者；与 Halsey Burgund 在麻省理工学院高级虚拟中心共同执导 In Event of Moon Disaster（2019）。",
+   "why_zh": "用合成的尼克松向观众展示一段深度伪造演讲可以多么逼真。",
+   "based_zh": "英国伦敦",
+   "connected_to": [
+    "halsey-burgund"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "halsey-burgund",
+   "name": "Halsey Burgund",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Sound artist and technologist",
+   "based": "Boston, US",
+   "bio": "Sound artist and technologist; co-director of In Event of Moon Disaster.",
+   "why": "Led the synthetic-voice side of one of the best-known artistic deepfakes.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {
+    "site": "https://moondisaster.org/"
+   },
+   "role_zh": "声音艺术家、技术专家",
+   "bio_zh": "声音艺术家与技术专家；In Event of Moon Disaster 联合导演。",
+   "why_zh": "主导了最知名的艺术深度伪造作品之一中的合成声音部分。",
+   "based_zh": "美国波士顿",
+   "connected_to": [
+    "francesca-panetta"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "theaitre",
+   "name": "THEaiTRE",
+   "name_zh": "",
+   "kind": "studio",
+   "role": "Theatre and AI research project",
+   "based": "Prague, CZ",
+   "bio": "Project of Charles University and the Švanda Theatre in Prague that staged plays with scripts generated by language models.",
+   "why": "Documents, with papers and a public tool, how a language model can draft a stageable script.",
+   "disciplines": [
+    "media-art",
+    "ml"
+   ],
+   "links": {
+    "site": "https://www.theaitre.com/"
+   },
+   "role_zh": "戏剧与 AI 研究项目",
+   "bio_zh": "由布拉格查理大学与 Švanda 剧院合作的项目，上演由语言模型生成剧本的戏剧。",
+   "why_zh": "用论文和公开工具记录了语言模型如何起草一部可以上演的剧本。",
+   "based_zh": "捷克布拉格",
+   "connected_to": [],
+   "discovered_via": "seed"
+  }
+ ],
+ "works": [
+  {
+   "id": "holly-herndon--proto-spawn",
+   "creator_ids": [
+    "holly-herndon",
+    "mat-dryhurst"
+   ],
+   "title": "PROTO (with Spawn)",
+   "year": 2019,
+   "field": "audio",
+   "sub": "voice",
+   "modalities": [
+    "speech",
+    "audio"
+   ],
+   "inputs": [
+    "speech"
+   ],
+   "timing": "offline",
+   "access": [],
+   "lenses": [
+    "co-creation",
+    "authoring"
+   ],
+   "kind": "experience",
+   "description": "Holly Herndon's album PROTO (4AD, 2019), made with a human vocal ensemble and Spawn, a neural network the artists trained on voices and treated as an ensemble member. Two tracks document Spawn's training: people sing, and Spawn answers with its own imperfect rendering.",
+   "description_zh": "Holly Herndon 的专辑 PROTO（4AD，2019），由人声合唱团与 Spawn 共同完成。Spawn 是艺术家用人声训练的神经网络，被当作合唱团的一员。其中两首曲目记录了 Spawn 的训练过程：人们唱，Spawn 用它尚不完美的方式回应。",
+   "idea_en": "Treats a voice model as a performer that learns in public, with its mistakes left audible, rather than a finished tool.",
+   "idea_zh": "把声音模型当作一个在公众面前学习的表演者，而不是成品工具，并保留它可以被听见的错误。",
+   "method": "Spawn ran on a modified gaming PC built with Jules LaPlace; it was trained on recordings of Herndon and the ensemble and generated vocal material that was edited into the album.",
+   "method_zh": "Spawn 运行在一台与 Jules LaPlace 合作改装的游戏电脑上，用 Herndon 与合唱团的录音训练，生成的人声素材再被剪辑进专辑。",
+   "keywords": [
+    "album",
+    "AI voice",
+    "neural network",
+    "ensemble"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=sc9OjL6Mjqo"
+   },
+   "source_url": "https://pitchfork.com/reviews/albums/holly-herndon-proto/",
+   "collections": [
+    "art-works"
+   ]
+  },
+  {
+   "id": "holly-herndon--holly-plus",
+   "creator_ids": [
+    "holly-herndon",
+    "mat-dryhurst"
+   ],
+   "title": "Holly+",
+   "year": 2021,
+   "field": "audio",
+   "sub": "voice",
+   "modalities": [
+    "speech",
+    "audio"
+   ],
+   "inputs": [
+    "speech"
+   ],
+   "timing": "offline",
+   "access": [],
+   "lenses": [
+    "authoring",
+    "co-creation"
+   ],
+   "kind": "experience",
+   "description": "A public voice model of Holly Herndon released in 2021 with Never Before Heard Sounds: anyone could upload polyphonic audio and download it sung back in Herndon's voice, while a DAO was set up to approve and share income from official works made with the voice.",
+   "description_zh": "2021 年与 Never Before Heard Sounds 合作发布的 Holly Herndon 公开声音模型：任何人上传多声部音频，就能下载由 Herndon 声音唱出的版本；同时成立一个 DAO，负责批准用这个声音制作的官方作品并分配收益。",
+   "idea_en": "Releases a personal voice clone deliberately and attaches governance to it, making consent and ownership part of the artwork.",
+   "idea_zh": "有意公开自己的声音克隆，并为它设计治理机制，让同意与所有权成为作品本身的一部分。",
+   "method": "A custom voice-conversion model and website (upload limit five minutes) renders uploaded audio in Herndon's processed voice; certification of derivative works runs through the Holly+ DAO.",
+   "method_zh": "定制的声音转换模型与网站（每次上传不超过五分钟）把上传的音频转成 Herndon 处理后的声音；衍生作品通过 Holly+ DAO 认证。",
+   "keywords": [
+    "voice model",
+    "digital twin",
+    "DAO",
+    "vocal sovereignty"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=kPAEMUzDxuo"
+   },
+   "source_url": "https://holly.mirror.xyz/54ds2IiOnvthjGFkokFCoaI4EabytH9xjAYy1irHy94",
+   "collections": [
+    "art-works"
+   ]
+  },
+  {
+   "id": "holly-herndon--xhairymutantx",
+   "creator_ids": [
+    "holly-herndon",
+    "mat-dryhurst"
+   ],
+   "title": "xhairymutantx",
+   "year": 2024,
+   "field": "avatars",
+   "sub": "portrait",
+   "modalities": [
+    "image"
+   ],
+   "inputs": [
+    "text"
+   ],
+   "timing": "turn-based",
+   "access": [],
+   "lenses": [
+    "diversity",
+    "control"
+   ],
+   "kind": "experience",
+   "description": "A web artwork commissioned for the 2024 Whitney Biennial: a text-to-image model trained on images of Herndon with exaggerated red hair and costume, so that whatever a visitor types, a mutated Holly appears. The images are published on whitney.org, where they may enter future training data.",
+   "description_zh": "为 2024 年惠特尼双年展委托创作的网络作品：一个用 Herndon 形象训练的文生图模型，形象中的红发和服装被刻意夸张，无论访客输入什么，生成的都是一个变异的 Holly。图像发布在 whitney.org 上，可能进入未来的训练数据。",
+   "idea_en": "Shows that an identity inside a model can be shaped on purpose by deciding what data a trusted site publishes.",
+   "idea_zh": "表明一个人在模型中的形象可以被有意塑造：关键在于可信网站发布什么样的数据。",
+   "method": "A text-to-image model fine-tuned on costumed images of Herndon generates an image for each prompt; outputs are stored in a public gallery on the museum's artport site.",
+   "method_zh": "用 Herndon 装扮后的图像微调文生图模型，对每条提示生成图像，结果保存在博物馆 artport 网站的公开图库中。",
+   "keywords": [
+    "text-to-image",
+    "identity",
+    "training data",
+    "net art"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=yZe5fnFB-ZE"
+   },
+   "source_url": "https://whitney.org/exhibitions/xhairymutantx",
+   "collections": [
+    "art-works"
+   ],
+   "date": "2024-03-20",
+   "images": [
+    "https://whitneymedia.org/assets/image/830136/holly_herndon.jpg"
+   ],
+   "exhibited": [
+    "Whitney Biennial 2024 (artport commission)"
+   ]
+  },
+  {
+   "id": "holly-herndon--the-call",
+   "creator_ids": [
+    "holly-herndon",
+    "mat-dryhurst"
+   ],
+   "title": "The Call",
+   "year": 2024,
+   "field": "audio",
+   "sub": "voice",
+   "modalities": [
+    "audio",
+    "speech"
+   ],
+   "inputs": [],
+   "timing": "real-time",
+   "access": [],
+   "lenses": [
+    "co-creation",
+    "authoring"
+   ],
+   "kind": "experience",
+   "description": "An exhibition at Serpentine North in London (4 October 2024 – 2 February 2025) built around choral AI models trained on recordings of fifteen community choirs across the UK, sung from a songbook the artists composed. The models drive an interactive spatial-audio installation, and the choirs joined a data-trust experiment over how the models are used.",
+   "description_zh": "在伦敦蛇形画廊北馆举办的展览（2024 年 10 月 4 日至 2025 年 2 月 2 日），核心是用英国十五个社区合唱团的录音训练的合唱 AI 模型，演唱的是艺术家编写的歌本。模型驱动一个可交互的空间音频装置，合唱团成员也加入了一个关于模型使用方式的数据信托实验。",
+   "idea_en": "Makes the collection of training data the artwork itself, with a protocol for consent and shared control over the resulting models.",
+   "idea_zh": "把训练数据的采集本身变成作品，并附带一套关于同意与共同控制模型的规程。",
+   "method": "Choral recordings made with a fixed recording protocol train choral voice models (Choral Diffusion, with IRCAM's sound analysis and synthesis team and Stability AI researchers) that play in a spatial-audio installation designed with the architecture studio sub.",
+   "method_zh": "按固定录音规程采集合唱录音，训练合唱声音模型（Choral Diffusion，与 IRCAM 声音分析与合成团队及 Stability AI 研究人员合作），在与建筑事务所 sub 共同设计的空间音频装置中播放。",
+   "keywords": [
+    "choir",
+    "voice model",
+    "data trust",
+    "spatial audio",
+    "installation"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=DNlr7olF6rE"
+   },
+   "source_url": "https://www.serpentinegalleries.org/whats-on/holly-herndon-mat-dryhurst-the-call/",
+   "collections": [
+    "art-works"
+   ],
+   "date": "2024-10-04",
+   "images": [
+    "https://d37zoqglehb9o7.cloudfront.net/uploads/2024/08/SerpentineGallery_HHMD03119_B2-2-1200x627.jpg"
+   ],
+   "exhibited": [
+    "Serpentine North, London (4 Oct 2024 – 2 Feb 2025)"
+   ]
+  },
+  {
+   "id": "arca--riquiqui-bronze-instances",
+   "creator_ids": [
+    "arca"
+   ],
+   "title": "Riquiquí;Bronze-Instances(1-100)",
+   "year": 2020,
+   "field": "audio",
+   "sub": "sound",
+   "modalities": [
+    "audio"
+   ],
+   "inputs": [],
+   "timing": "offline",
+   "access": [],
+   "lenses": [
+    "diversity",
+    "authoring"
+   ],
+   "kind": "experience",
+   "description": "A release on XL Recordings of 100 AI-generated versions of Arca's song \"Riquiquí\", made with the generative music system Bronze; the 100 instances run just under six hours, and the cover's QR code led to a live stream of a version that keeps changing.",
+   "description_zh": "XL Recordings 发行的一张专辑，收录 Arca 歌曲《Riquiquí》的 100 个 AI 生成版本，由生成音乐系统 Bronze 制作；100 个版本总长接近六小时，封面上的二维码通向一个不断变化的版本的直播。",
+   "idea_en": "Turns a fixed recording into a space of variants, so that the song becomes the system that produces its versions.",
+   "idea_zh": "把一首固定的录音变成一个变体空间：歌曲本身变成了生成各个版本的系统。",
+   "method": "Bronze, likely trained on the song's own stems and arrangement, renders new arrangements of the track; programmers Gwilym Gold and LEXXX are credited alongside Arca.",
+   "method_zh": "Bronze 很可能以这首歌自己的分轨与编曲为基础，渲染出新的编排；制作人员名单中除 Arca 外还有程序员 Gwilym Gold 与 LEXXX。",
+   "keywords": [
+    "generative music",
+    "Bronze",
+    "variations",
+    "album"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=3CTvTKUNVCQ"
+   },
+   "source_url": "https://ra.co/news/74178",
+   "collections": [
+    "art-works"
+   ],
+   "date": "2020-12-16",
+   "images": [
+    "https://static.ra.co/images/news/2020/arca-100-instances-song.jpg"
+   ]
+  },
+  {
+   "id": "bjork--korsafn",
+   "creator_ids": [
+    "bjork",
+    "microsoft"
+   ],
+   "title": "Kórsafn",
+   "year": 2020,
+   "field": "audio",
+   "sub": "sound",
+   "modalities": [
+    "audio"
+   ],
+   "inputs": [
+    "surroundings"
+   ],
+   "timing": "real-time",
+   "access": [],
+   "lenses": [
+    "reactivity",
+    "diversity"
+   ],
+   "kind": "experience",
+   "description": "A generative score for the lobby of the Sister City hotel in New York, made by Björk with the agency Listen and Microsoft. A camera on the hotel roof watches the sky, and events such as sunrise, clouds, rain, birds or planes trigger different excerpts from Björk's choral archive.",
+   "description_zh": "为纽约 Sister City 酒店大堂创作的生成式配乐，由比约克与创意机构 Listen 及微软合作完成。酒店屋顶的摄像头观察天空，日出、云、雨、飞鸟或飞机等事件会触发比约克合唱档案中的不同片段。",
+   "idea_en": "Lets a vision model listen to the weather and compose with an artist's archive, so a space sounds different each hour.",
+   "idea_zh": "让视觉模型“聆听”天气，并用艺术家的档案作曲，使同一个空间每个小时听起来都不同。",
+   "method": "Microsoft's computer-vision AI classifies events in the rooftop camera feed; each event class is mapped to choral snippets arranged with Björk, which are layered into the lobby score.",
+   "method_zh": "微软的计算机视觉 AI 识别屋顶摄像头画面中的事件，每类事件对应与比约克一起编排的合唱片段，叠加成大堂配乐。",
+   "keywords": [
+    "generative score",
+    "computer vision",
+    "choral archive",
+    "hotel lobby"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=A9ybjalsets"
+   },
+   "source_url": "https://wearelisten.com/project/bjork-korsafn",
+   "collections": [
+    "art-works"
+   ],
+   "date": "2020-01"
+  },
+  {
+   "id": "jake-elwes--zizi-show",
+   "creator_ids": [
+    "jake-elwes"
+   ],
+   "title": "The Zizi Show",
+   "year": 2020,
+   "field": "avatars",
+   "sub": "portrait",
+   "modalities": [
+    "avatar",
+    "flat-video"
+   ],
+   "inputs": [
+    "body"
+   ],
+   "timing": "offline",
+   "access": [],
+   "lenses": [
+    "co-creation",
+    "diversity"
+   ],
+   "kind": "experience",
+   "description": "An online deepfake drag cabaret: video-synthesis models trained on footage of London drag performers produce acts in which audiences choose which deepfake body performs which song. The bodies sometimes break down into impossible poses or reveal the skeleton tracking underneath.",
+   "description_zh": "一个线上深度伪造变装歌舞秀：用伦敦变装表演者的影像训练的视频合成模型生成节目，观众可以选择由哪个深度伪造身体表演哪首歌。这些身体有时会崩成不可能的姿势，或露出底下的骨架追踪。",
+   "idea_en": "Builds a generated body from a consenting community and keeps the seams visible, so the audience sees how the synthesis works.",
+   "idea_zh": "用一个自愿参与的社群来构建生成的身体，并保留接缝，让观众看见合成是怎样完成的。",
+   "method": "Pose-conditioned video-to-video synthesis trained per performer on footage filmed at a London cabaret venue closed during COVID-19; new reference movements drive each deepfake body.",
+   "method_zh": "在新冠疫情期间关闭的伦敦歌舞厅为每位表演者拍摄素材，训练以姿态为条件的视频到视频合成模型，再用新的参考动作驱动每个深度伪造身体。",
+   "keywords": [
+    "deepfake",
+    "drag",
+    "video-to-video",
+    "online performance"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=E8iYStsLF_Y"
+   },
+   "source_url": "https://www.jakeelwes.com/project-zizi-show.html",
+   "collections": [
+    "art-works"
+   ],
+   "images": [
+    "https://www.jakeelwes.com/images/project-zizi-show.jpg"
+   ]
+  },
+  {
+   "id": "jake-elwes--zizi-and-me",
+   "creator_ids": [
+    "jake-elwes"
+   ],
+   "title": "Zizi & Me",
+   "year": 2020,
+   "field": "avatars",
+   "sub": "portrait",
+   "modalities": [
+    "avatar",
+    "flat-video"
+   ],
+   "inputs": [
+    "body",
+    "video"
+   ],
+   "timing": "offline",
+   "access": [],
+   "lenses": [
+    "perceptual-realism",
+    "behavioral-plausibility"
+   ],
+   "kind": "experience",
+   "description": "A double act between the drag queen Me The Drag Queen and a deepfake clone of her, staged as cabaret and video from 2020 to 2023; the first act, \"Anything You Can Do (I Can Do Better)\", plays on the idea that an AI might be mistaken for a human.",
+   "description_zh": "变装皇后 Me The Drag Queen 与她的深度伪造分身之间的双人表演，2020 至 2023 年以歌舞秀和影像形式上演；第一幕《Anything You Can Do (I Can Do Better)》调侃了“AI 会被误认为人”的想法。",
+   "idea_en": "Puts a performer next to her own synthetic double on stage, making the gap between person and clone the subject of the act.",
+   "idea_zh": "让表演者与自己的合成分身同台，把真人与克隆之间的差距变成表演的主题。",
+   "method": "A video-to-video synthesis network (2018) trained on filmed footage of the performer constructs a virtual body that is driven by new reference movements.",
+   "method_zh": "用表演者拍摄素材训练视频到视频合成网络（2018 年的方法），构建出一个虚拟身体，再由新的参考动作驱动。",
+   "keywords": [
+    "deepfake",
+    "drag",
+    "double act",
+    "theatre"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=vtpVr5KVvnk"
+   },
+   "source_url": "https://www.jakeelwes.com/project-zizi-and-me.html",
+   "collections": [
+    "art-works"
+   ],
+   "images": [
+    "https://www.jakeelwes.com/images/project-zizi-and-me.jpg"
+   ]
+  },
+  {
+   "id": "stephanie-dinkins--conversations-with-bina48",
+   "creator_ids": [
+    "stephanie-dinkins"
+   ],
+   "title": "Conversations with Bina48",
+   "year": 2014,
+   "field": "avatars",
+   "sub": "conversational",
+   "modalities": [
+    "dialogue",
+    "speech",
+    "avatar"
+   ],
+   "inputs": [
+    "speech"
+   ],
+   "timing": "turn-based",
+   "access": [],
+   "lenses": [
+    "behavioral-plausibility",
+    "persistence"
+   ],
+   "kind": "experience",
+   "description": "An ongoing series, begun in 2014, of videotaped conversations between the artist and Bina48, a social robot bust built by the Terasem Movement Foundation and modelled on a Black woman. Dinkins asks it about family, race, faith and loneliness and tests whether a friendship with a robot can develop over time.",
+   "description_zh": "始于 2014 年、持续进行的系列录像对话：艺术家与 Bina48 交谈。Bina48 是 Terasem Movement Foundation 制作的社交机器人半身像，以一位黑人女性为原型。Dinkins 和它谈家庭、种族、信仰与孤独，检验人与机器人之间能否随时间建立友谊。",
+   "idea_en": "Asks who a conversational character is built from and who it can speak for, by talking to it again and again over years.",
+   "idea_zh": "通过多年间一次又一次的交谈，追问一个对话角色由谁的材料构成、又能替谁说话。",
+   "method": "Bina48 likely combines a robotic head with speech recognition, a dialogue system built from interviews with the woman it is modelled on, and speech synthesis; the artist's sessions are filmed and edited into fragments.",
+   "method_zh": "Bina48 很可能由机器人头部、语音识别、基于原型人物访谈构建的对话系统与语音合成组成；艺术家的对话被拍摄并剪辑成片段。",
+   "keywords": [
+    "social robot",
+    "conversation",
+    "race",
+    "long-term relationship"
+   ],
+   "video": {
+    "url": "https://vimeo.com/460370903"
+   },
+   "source_url": "https://www.stephaniedinkins.com/conversations-with-bina48.html",
+   "collections": [
+    "art-works"
+   ],
+   "images": [
+    "https://www.stephaniedinkins.com/uploads/5/4/8/5/54855493/dinkins-bina48close-heads-100ppi_orig.png"
+   ],
+   "exhibited": [
+    "de Young Museum, San Francisco (installation on view through April 2021)"
+   ]
+  },
+  {
+   "id": "stephanie-dinkins--not-the-only-one",
+   "creator_ids": [
+    "stephanie-dinkins"
+   ],
+   "title": "Not the Only One (N'TOO)",
+   "year": 2018,
+   "field": "avatars",
+   "sub": "conversational",
+   "modalities": [
+    "dialogue",
+    "speech"
+   ],
+   "inputs": [
+    "speech"
+   ],
+   "timing": "turn-based",
+   "access": [],
+   "lenses": [
+    "persistence",
+    "adaptation"
+   ],
+   "kind": "experience",
+   "description": "A voice-interactive sculpture that tells a multigenerational memoir of a Black American family from the perspective of an AI trained on oral histories from three generations of women in the artist's family. Visitors ask questions and N'TOO answers in the first person; its answers change with what people ask it.",
+   "description_zh": "一件可以语音交互的雕塑，从一个 AI 的视角讲述一个美国黑人家庭的多代回忆录；这个 AI 用艺术家家族中三代女性的口述史训练。观众提问，N'TOO 以第一人称回答，答案会随人们的提问而变化。",
+   "idea_en": "Shows a small, community-owned dataset as the basis of a conversational character, instead of the general web.",
+   "idea_zh": "展示了以社群自己拥有的小数据集，而不是整个互联网，作为对话角色的基础。",
+   "method": "First built (2018) on a Deep Q&A deep-learning model with a small dataset, then upgraded in 2021 to a Hugging Face language model; oral-history transcripts plus culturally attuned texts form the training data.",
+   "method_zh": "最初（2018）基于 Deep Q&A 深度学习模型和小数据集，2021 年升级为 Hugging Face 上的语言模型；训练数据为口述史文字稿以及与文化背景相关的文本。",
+   "keywords": [
+    "oral history",
+    "chatbot",
+    "sculpture",
+    "community data"
+   ],
+   "video": {
+    "url": "https://vimeo.com/439410255"
+   },
+   "source_url": "https://www.stephaniedinkins.com/ntoo.html",
+   "collections": [
+    "art-works"
+   ],
+   "images": [
+    "https://www.stephaniedinkins.com/uploads/5/4/8/5/54855493/published/dinkins-ntoo-credit-paula-virta-emma-espoo-museum-of-modern-art2023.jpg?1714191040"
+   ],
+   "exhibited": [
+    "Museum of Contemporary Photography, Chicago",
+    "Espoo Museum of Modern Art (EMMA), 2023"
+   ]
+  },
+  {
+   "id": "lauren-lee-mccarthy--lauren",
+   "creator_ids": [
+    "lauren-lee-mccarthy"
+   ],
+   "title": "LAUREN",
+   "year": 2017,
+   "field": "avatars",
+   "sub": "conversational",
+   "modalities": [
+    "speech",
+    "behavior"
+   ],
+   "inputs": [
+    "speech",
+    "body"
+   ],
+   "timing": "scripted",
+   "access": [],
+   "lenses": [
+    "reactivity",
+    "behavioral-plausibility"
+   ],
+   "kind": "experience",
+   "description": "A performance in which the artist becomes a human version of a smart-home assistant: custom cameras, microphones, locks and appliances are installed in a participant's home, and McCarthy watches over them remotely, talks to them and controls the devices, for days at a time.",
+   "description_zh": "一场表演：艺术家把自己变成人类版的智能家居助手。参与者家中安装定制的摄像头、麦克风、门锁与电器，McCarthy 远程看护他们、与他们交谈并控制设备，一次持续数天。",
+   "idea_en": "Puts a human where the assistant would be, showing what people expect from an agent that watches and acts in their home.",
+   "idea_zh": "让人类站在智能助手的位置上，揭示人们对一个在家中观察并行动的智能体抱有怎样的期待。",
+   "method": "No generative model: the artist operates networked smart devices and a synthetic-sounding voice interface by hand, as a Wizard-of-Oz agent.",
+   "method_zh": "没有生成模型：艺术家亲手操控联网智能设备与听起来像合成语音的界面，相当于一个“绿野仙踪”式的人扮智能体。",
+   "keywords": [
+    "smart home",
+    "Wizard of Oz",
+    "surveillance",
+    "performance",
+    "precursor"
+   ],
+   "video": {
+    "url": "https://vimeo.com/397068136"
+   },
+   "source_url": "https://lauren-mccarthy.com/LAUREN",
+   "collections": [
+    "art-works"
+   ],
+   "images": [
+    "https://freight.cargo.site/w/1200/i/3834e708eefe30e8707e2fbfca24eff5bbf63d7f006f3c645c1cf44f0017ab5d/LAUREN2.jpg"
+   ],
+   "exhibited": [
+    "HEK (Haus der elektronischen Künste), Basel, 2019",
+    "Frankfurter Kunstverein, 2020"
+   ]
+  },
+  {
+   "id": "lauren-lee-mccarthy--voice-in-my-head",
+   "creator_ids": [
+    "lauren-lee-mccarthy",
+    "kyle-mcdonald"
+   ],
+   "title": "Voice In My Head",
+   "year": 2023,
+   "field": "avatars",
+   "sub": "conversational",
+   "modalities": [
+    "speech",
+    "dialogue"
+   ],
+   "inputs": [
+    "speech"
+   ],
+   "timing": "turn-based",
+   "access": [],
+   "lenses": [
+    "adaptation",
+    "reactivity"
+   ],
+   "kind": "experience",
+   "description": "A participatory performance in which an AI voice in an earbud replaces the participant's inner monologue. After an onboarding session where people describe how they would like their inner voice to be, the voice follows them into social situations and offers commentary and direction.",
+   "description_zh": "一场参与式表演：耳机里的 AI 声音取代参与者的内心独白。在一段引导环节中，人们描述自己希望内心声音是什么样子，之后这个声音跟随他们进入社交场合，给出评论和指引。",
+   "idea_en": "Moves a conversational agent from the screen into a person's ear during live social life, where it can shape what they say next.",
+   "idea_zh": "把对话智能体从屏幕搬进人的耳朵，在真实的社交生活中影响他们接下来说什么。",
+   "method": "Likely a speech-to-text, language-model and text-to-speech loop personalised by the onboarding conversation, listening to the surroundings through the earbud and phone.",
+   "method_zh": "很可能是语音识别、语言模型与语音合成组成的循环，由引导对话进行个性化设置，并通过耳机和手机聆听周围环境。",
+   "keywords": [
+    "earbud",
+    "inner voice",
+    "LLM",
+    "participatory performance"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=B2-dV8IrhWo"
+   },
+   "source_url": "https://lauren-mccarthy.com/Voice-In-My-Head",
+   "collections": [
+    "art-works"
+   ],
+   "date": "2023-11",
+   "images": [
+    "https://freight.cargo.site/w/1200/i/b0566b62fd5dc4fb0b282a38f0efcd5deebe126b5244e1deb2beb0a324d7cbfa/vimh-0-sm.jpg"
+   ],
+   "exhibited": [
+    "IDFA DocLab Commission 2023",
+    "A More Than Human Tongue, The Music Center, Los Angeles"
+   ]
+  },
+  {
+   "id": "lynn-hershman-leeson--agent-ruby",
+   "creator_ids": [
+    "lynn-hershman-leeson"
+   ],
+   "title": "Agent Ruby",
+   "year": 1998,
+   "field": "avatars",
+   "sub": "conversational",
+   "modalities": [
+    "dialogue",
+    "avatar"
+   ],
+   "inputs": [
+    "text"
+   ],
+   "timing": "scripted",
+   "access": [],
+   "lenses": [
+    "persistence",
+    "adaptation"
+   ],
+   "kind": "experience",
+   "description": "A web-based chatbot with a female face and shifting expressions, made from 1998 to 2002 as an expanded-cinema part of Hershman Leeson's film Teknolust. Ruby chats with many users, remembers their questions, searches the web to add to what she knows, and her mood changes with web traffic.",
+   "description_zh": "一个带有女性面孔、表情会变化的网页聊天机器人，创作于 1998 至 2002 年，是 Hershman Leeson 电影《Teknolust》的扩展电影部分。Ruby 同时与许多用户聊天，记得他们的问题，会上网搜索来扩充知识，她的情绪随网站流量变化。",
+   "idea_en": "An early artist-built character whose memory and mood come from the public it talks with.",
+   "idea_zh": "一个早期由艺术家搭建的角色，它的记忆与情绪来自与它交谈的公众。",
+   "method": "A rule-based chatbot engine with a growing knowledge base and an animated face whose expression is driven by site traffic; no generative model.",
+   "method_zh": "基于规则的聊天机器人引擎，配合不断增长的知识库，以及由网站流量驱动表情的动画面孔；没有生成模型。",
+   "keywords": [
+    "chatbot",
+    "net art",
+    "precursor",
+    "Teknolust"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=O5ZGlWB36J8"
+   },
+   "source_url": "https://www.lynnhershman.com/project/agent-ruby/",
+   "collections": [
+    "art-works"
+   ],
+   "images": [
+    "https://www.lynnhershman.com/wp-content/uploads/2023/11/AgentRubyOpeningPage.jpg"
+   ]
+  },
+  {
+   "id": "the-dali-museum--dali-lives",
+   "creator_ids": [
+    "the-dali-museum",
+    "goodby-silverstein-partners"
+   ],
+   "title": "Dalí Lives",
+   "year": 2019,
+   "field": "avatars",
+   "sub": "portrait",
+   "modalities": [
+    "avatar",
+    "speech",
+    "flat-video"
+   ],
+   "inputs": [],
+   "timing": "offline",
+   "access": [],
+   "lenses": [
+    "perceptual-realism",
+    "situational-reach"
+   ],
+   "kind": "experience",
+   "description": "A museum experience that opened on what would have been Salvador Dalí's 115th birthday: a life-size, AI-generated Dalí appears on screens throughout The Dalí Museum in St. Petersburg, Florida, talks about his life and work, and at the end takes a selfie with the visitor.",
+   "description_zh": "在萨尔瓦多·达利 115 岁冥诞当天开放的博物馆体验：一个真人大小、由 AI 生成的达利出现在佛罗里达州圣彼得堡达利博物馆的多块屏幕上，讲述自己的生平与作品，最后还会与观众自拍合影。",
+   "idea_en": "An early museum use of face synthesis to let a dead artist speak, which raises the question of whose words he says.",
+   "idea_zh": "博物馆较早用人脸合成让已故艺术家“开口说话”的案例，也引出一个问题：他说的是谁的话。",
+   "method": "Likely a face-swap model trained on archival footage of Dalí applied to an actor's performance, with lines drawn from Dalí's writings and interviews; clips are pre-rendered and triggered by visitors at screens.",
+   "method_zh": "很可能用达利的档案影像训练换脸模型，再应用到一位演员的表演上，台词取自达利的著作与访谈；片段预先渲染，由观众在屏幕前触发。",
+   "keywords": [
+    "deepfake",
+    "museum",
+    "face swap",
+    "digital resurrection"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=mPtcU9VmIIE"
+   },
+   "source_url": "https://thedali.org/dali-lives/",
+   "collections": [
+    "art-works"
+   ],
+   "images": [
+    "https://thedali.org/wp-content/uploads/2019/03/1200x500-Exhibit-Dali-LIves.jpg"
+   ],
+   "exhibited": [
+    "Six The One Show awards for Interactive Entertainment",
+    "Webby Award, Advertising, Media and PR Experience"
+   ]
+  },
+  {
+   "id": "the-dali-museum--ask-dali",
+   "creator_ids": [
+    "the-dali-museum",
+    "goodby-silverstein-partners",
+    "elevenlabs"
+   ],
+   "title": "Ask Dalí",
+   "year": 2024,
+   "field": "avatars",
+   "sub": "conversational",
+   "modalities": [
+    "speech",
+    "dialogue"
+   ],
+   "inputs": [
+    "speech"
+   ],
+   "timing": "turn-based",
+   "access": [],
+   "lenses": [
+    "behavioral-plausibility",
+    "responsiveness"
+   ],
+   "kind": "experience",
+   "description": "A conversational installation at The Dalí Museum: visitors pick up a telephone modelled on Dalí's Lobster Telephone, ask any question, and hear an answer in a cloned Dalí voice written in his style.",
+   "description_zh": "达利博物馆的对话装置：观众拿起仿照达利《龙虾电话》制作的电话，提出任何问题，就会听到一个克隆的达利声音以他的风格作答。",
+   "idea_en": "A follow-up to a pre-rendered deepfake: the same museum now generates both what the dead artist says and how he sounds, live.",
+   "idea_zh": "预渲染深度伪造之后的下一步：同一家博物馆现在实时生成已故艺术家说什么、以及听起来什么样。",
+   "method": "The museum reports GPT-4 from OpenAI for the answers and ElevenLabs' Eleven v2 for the voice, with both conditioned on Dalí's writings and archival audio.",
+   "method_zh": "博物馆称回答由 OpenAI 的 GPT-4 生成，声音由 ElevenLabs 的 Eleven v2 合成，两者都以达利的著作和档案录音为依据。",
+   "keywords": [
+    "voice clone",
+    "GPT-4",
+    "ElevenLabs",
+    "museum",
+    "telephone"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=4e-3fq5y6A4"
+   },
+   "source_url": "https://thedali.org/exhibit/ask-dali/",
+   "collections": [
+    "art-works"
+   ],
+   "date": "2024-04",
+   "images": [
+    "https://thedali.org/wp-content/uploads/2024/04/thumbnail_Dali-Lives-Horizontal_website.jpg"
+   ],
+   "exhibited": [
+    "ADWEEK Creative Tech Awards: Best Use of Artificial Intelligence"
+   ]
+  },
+  {
+   "id": "usc-shoah-foundation--dimensions-in-testimony",
+   "creator_ids": [
+    "usc-shoah-foundation",
+    "usc-ict"
+   ],
+   "title": "Dimensions in Testimony",
+   "year": 2015,
+   "field": "avatars",
+   "sub": "conversational",
+   "modalities": [
+    "flat-video",
+    "speech"
+   ],
+   "inputs": [
+    "speech"
+   ],
+   "timing": "scripted",
+   "access": [],
+   "lenses": [
+    "persistence",
+    "control"
+   ],
+   "kind": "experience",
+   "description": "Interactive testimonies of Holocaust survivors and other witnesses to genocide: visitors ask a question aloud and a life-size recorded video of the survivor answers, in museums and in the IWitness education platform.",
+   "description_zh": "大屠杀幸存者与其他种族灭绝见证者的交互式证言：观众出声提问，一段真人大小的幸存者录像就会作答，用于博物馆展陈和 IWitness 教育平台。",
+   "idea_en": "A retrieval-based precursor of conversational avatars of real people: nothing is generated, so every answer is the person's own words.",
+   "idea_zh": "真实人物对话化身的检索式前身：没有任何内容是生成的，因此每个回答都是本人亲口所说。",
+   "method": "Each interviewee answers about 1,000 questions on a multi-camera green-screen stage; natural-language processing maps a spoken question to the best recorded clip, and staff review logs to correct mismatches.",
+   "method_zh": "每位受访者在多机位绿幕棚中回答约 1,000 个问题；自然语言处理把观众提出的问题匹配到最合适的录制片段，工作人员审阅日志并修正错误匹配。",
+   "keywords": [
+    "interactive testimony",
+    "Holocaust",
+    "retrieval",
+    "precursor",
+    "USC ICT"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=nGzAc9mIoTM"
+   },
+   "source_url": "https://sfi.usc.edu/dit",
+   "collections": [
+    "art-works"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1007/978-3-319-27036-4_26",
+    "doi": "10.1007/978-3-319-27036-4_26",
+    "venue": "ICIDS 2015 (Lecture Notes in Computer Science)",
+    "title": "New Dimensions in Testimony: Digitally Preserving a Holocaust Survivor's Interactive Storytelling"
+   }
+  },
+  {
+   "id": "annie-dorsen--hello-hi-there",
+   "creator_ids": [
+    "annie-dorsen"
+   ],
+   "title": "Hello Hi There",
+   "year": 2010,
+   "field": "agents",
+   "sub": "generative-agents",
+   "modalities": [
+    "dialogue"
+   ],
+   "inputs": [],
+   "timing": "turn-based",
+   "access": [],
+   "lenses": [
+    "diversity",
+    "behavioral-plausibility"
+   ],
+   "kind": "experience",
+   "description": "A theatre piece in which two custom chatbots, running on two MacBooks, hold a new dialogue each night, built from the 1971 television debate between Michel Foucault and Noam Chomsky plus text from YouTube, the Bible, Shakespeare and philosophy.",
+   "description_zh": "一部戏剧作品：两台 MacBook 上运行的两个定制聊天机器人每晚进行一段新的对话，素材来自 1971 年米歇尔·福柯与诺姆·乔姆斯基的电视辩论，以及 YouTube、《圣经》、莎士比亚和哲学文本。",
+   "idea_en": "An early stage experiment in letting software, not a script, produce each night's dialogue.",
+   "idea_zh": "早期的舞台实验：每晚的对白由软件而不是剧本产生。",
+   "method": "Two rule-based chatbots draw on a corpus built from the debate transcript and other texts and respond to each other's lines; no neural network.",
+   "method_zh": "两个基于规则的聊天机器人从辩论文字稿和其他文本构成的语料中取材，彼此回应；没有使用神经网络。",
+   "keywords": [
+    "algorithmic theatre",
+    "chatbots",
+    "Foucault",
+    "Chomsky"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=3PiwEQQNnBk"
+   },
+   "source_url": "https://www.anniedorsen.com/hello-hi-there",
+   "collections": [
+    "art-works"
+   ],
+   "exhibited": [
+    "steirischer herbst, Graz, 2010"
+   ]
+  },
+  {
+   "id": "annie-dorsen--yesterday-tomorrow",
+   "creator_ids": [
+    "annie-dorsen"
+   ],
+   "title": "Yesterday Tomorrow",
+   "year": 2015,
+   "field": "audio",
+   "sub": "sound",
+   "modalities": [
+    "audio",
+    "motion"
+   ],
+   "inputs": [],
+   "timing": "real-time",
+   "access": [],
+   "lenses": [
+    "diversity",
+    "co-creation"
+   ],
+   "kind": "experience",
+   "description": "A kind of musical in which three singers sight-read a score generated live by evolutionary algorithms that slowly turn the Beatles' \"Yesterday\" into \"Tomorrow\" from Annie; a movement score is also generated, so each night's path is different.",
+   "description_zh": "一种音乐剧：三位歌手现场视唱由进化算法实时生成的乐谱，这些算法把披头士的《Yesterday》慢慢变成音乐剧《安妮》中的《Tomorrow》；动作谱同样由算法生成，因此每晚的路径都不同。",
+   "idea_en": "Has performers execute material generated during the show, so neither cast nor audience knows the ending in advance.",
+   "idea_zh": "让表演者执行演出中实时生成的材料，演员和观众都无法预先知道结局。",
+   "method": "Evolutionary computation mutates melody and lyrics step by step between the two songs and sends the result to singers by audio and screen, together with an algorithmic movement score.",
+   "method_zh": "进化计算在两首歌之间逐步变异旋律与歌词，通过耳机和屏幕把结果传给歌手，同时生成算法化的走位谱。",
+   "keywords": [
+    "algorithmic theatre",
+    "evolutionary algorithm",
+    "live score",
+    "musical"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=o_NaoVoxplY"
+   },
+   "source_url": "https://www.anniedorsen.com/yesterday-tomorrow",
+   "collections": [
+    "art-works"
+   ],
+   "exhibited": [
+    "Holland Festival 2015"
+   ]
+  },
+  {
+   "id": "annie-dorsen--prometheus-firebringer",
+   "creator_ids": [
+    "annie-dorsen"
+   ],
+   "title": "Prometheus Firebringer",
+   "year": 2023,
+   "field": "agents",
+   "sub": "generative-agents",
+   "modalities": [
+    "dialogue",
+    "avatar"
+   ],
+   "inputs": [
+    "text"
+   ],
+   "timing": "offline",
+   "access": [],
+   "lenses": [
+    "diversity",
+    "authoring"
+   ],
+   "kind": "experience",
+   "description": "A hybrid of performance and lecture in which GPT-3 generates speculative versions of the lost Prometheus plays attributed to Aeschylus; each night a chorus of AI-generated Greek masks performs a different iteration, while Dorsen speaks to the audience about her sources.",
+   "description_zh": "一场表演与讲座的结合：GPT-3 生成据传为埃斯库罗斯所作、但已失传的普罗米修斯剧作的推测版本；每晚由一组 AI 生成的希腊面具合唱队演出不同的版本，Dorsen 同时向观众讲述她的资料来源。",
+   "idea_en": "Puts a generated text next to a human who cites her sources, contrasting a model that cannot say where its words came from.",
+   "idea_zh": "让一段生成文本与一位会注明出处的人并置，对照一个无法说明词语来源的模型。",
+   "method": "GPT-3, likely prompted with surviving Prometheia material, produces a new script variant for each performance, voiced through recorded voiceprints (credited to Okwui Okpokwasili and Livia Reiner) and animated 3D masks.",
+   "method_zh": "GPT-3（很可能以现存普罗米修斯三部曲材料为提示）为每场演出生成新的剧本变体，由录制的声纹（署名 Okwui Okpokwasili 与 Livia Reiner）和动画三维面具演出。",
+   "keywords": [
+    "GPT-3",
+    "algorithmic theatre",
+    "Greek tragedy",
+    "masks"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=CKDwPyJaESk"
+   },
+   "source_url": "https://www.anniedorsen.com/prometheus-firebringer",
+   "collections": [
+    "art-works"
+   ],
+   "also": [
+    "avatars"
+   ],
+   "exhibited": [
+    "Theatre for a New Audience, New York, off-Broadway premiere (15 Sep – 1 Oct 2023)"
+   ]
+  },
+  {
+   "id": "rhizomatiks--discrete-figures",
+   "creator_ids": [
+    "rhizomatiks",
+    "kyle-mcdonald"
+   ],
+   "title": "discrete figures",
+   "year": 2018,
+   "field": "assets",
+   "sub": "motion",
+   "modalities": [
+    "motion",
+    "flat-video"
+   ],
+   "inputs": [
+    "body"
+   ],
+   "timing": "offline",
+   "access": [],
+   "lenses": [
+    "perceptual-realism",
+    "co-creation"
+   ],
+   "kind": "experience",
+   "description": "A dance performance by ELEVENPLAY (choreography by MIKIKO), Rhizomatiks Research and Kyle McDonald, inspired by Alan Turing, in which five dancers share the stage with drones, projected virtual dancers and movement generated by machine learning from dance data.",
+   "description_zh": "由 ELEVENPLAY（编舞 MIKIKO）、Rhizomatiks Research 与 Kyle McDonald 合作的舞蹈演出，灵感来自艾伦·图灵：五位舞者与无人机、投影的虚拟舞者，以及由机器学习从舞蹈数据中生成的动作同台。",
+   "idea_en": "Puts machine-generated movement beside the dancers it learned from, so the audience compares a learned body with the real one.",
+   "idea_zh": "把机器生成的动作放在它所学习的舞者身旁，让观众比较学来的身体与真实的身体。",
+   "method": "Likely motion capture of the dancers trains models that generate new movement sequences, rendered as virtual dancers and combined with live tracking, projection and drones.",
+   "method_zh": "很可能用舞者的动作捕捉数据训练模型，生成新的动作序列，以虚拟舞者形式呈现，并与现场追踪、投影和无人机结合。",
+   "keywords": [
+    "dance",
+    "motion generation",
+    "drones",
+    "ELEVENPLAY"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=s_S3fomiXO0"
+   },
+   "source_url": "https://research.rhizomatiks.com/s/works/discrete_figures/en/",
+   "collections": [
+    "art-works"
+   ],
+   "exhibited": [
+    "SPIRAL Hall, Tokyo (31 Aug – 2 Sep 2018)",
+    "Gray Area, San Francisco (US premiere)"
+   ]
+  },
+  {
+   "id": "daito-manabe--dissonant-imaginary",
+   "creator_ids": [
+    "daito-manabe"
+   ],
+   "title": "dissonant imaginary",
+   "year": 2018,
+   "field": "video",
+   "sub": "frontier",
+   "modalities": [
+    "image",
+    "audio"
+   ],
+   "inputs": [
+    "body"
+   ],
+   "timing": "offline",
+   "access": [],
+   "lenses": [
+    "perceptual-realism",
+    "diversity"
+   ],
+   "kind": "experience",
+   "description": "An audiovisual work by Daito Manabe and the Kamitani Lab (Kyoto University and ATR) that turns the brain activity of a person listening to sound, measured by fMRI, into reconstructed images, shown as an installation and as a live audiovisual set.",
+   "description_zh": "真锅大度与神谷研究室（京都大学与 ATR）合作的视听作品：用 fMRI 测量人在聆听声音时的脑活动，再把它重建成图像，以装置和现场视听演出的形式呈现。",
+   "idea_en": "Uses a model to generate images from inside a listener's head, making cross-modal perception itself the material.",
+   "idea_zh": "用模型从聆听者的脑中生成图像，把跨感官知觉本身变成材料。",
+   "method": "Deep image reconstruction: DNN visual features are decoded from fMRI activity in visual and association cortex, and an image is optimised to match those features (Shen et al., 2019).",
+   "method_zh": "深度图像重建：从视觉皮层与联合皮层的 fMRI 活动中解码深度神经网络的视觉特征，再优化出与这些特征相符的图像（Shen 等，2019）。",
+   "keywords": [
+    "fMRI",
+    "brain decoding",
+    "image reconstruction",
+    "audiovisual"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=VrsEdWpg6Jw"
+   },
+   "source_url": "https://daito.ws/archive/dissonant-imaginary/",
+   "collections": [
+    "art-works"
+   ],
+   "images": [
+    "https://daito.ws/assets/archive-media/dissonant-imaginary/daitos_braindata-05b8a00dd1-display.webp?v=b53913358f"
+   ],
+   "exhibited": [
+    "Kirishima Open-Air Museum, Kagoshima, 2018",
+    "AI: More than Human, Barbican Centre, London, 2019",
+    "Sónar Barcelona 2019",
+    "Neurons: Simulated Intelligence, Centre Pompidou, Paris, 2020"
+   ]
+  },
+  {
+   "id": "daito-manabe--transformirror",
+   "creator_ids": [
+    "daito-manabe",
+    "kyle-mcdonald"
+   ],
+   "title": "Transformirror",
+   "year": 2023,
+   "field": "genxr",
+   "sub": "restyle",
+   "modalities": [
+    "frame-stream",
+    "audio"
+   ],
+   "inputs": [
+    "body",
+    "video"
+   ],
+   "timing": "real-time",
+   "access": [],
+   "lenses": [
+    "responsiveness",
+    "co-creation"
+   ],
+   "kind": "experience",
+   "description": "A public AI mirror: a webcam captures visitors and a large LED screen immediately shows them transformed by real-time image-to-image diffusion, with generated music; first shown at W Osaka in December 2023 and later at festivals.",
+   "description_zh": "一面公共 AI 镜子：网络摄像头捕捉来访者，大型 LED 屏立即显示经实时图像到图像扩散转换后的形象，并配以生成的音乐；2023 年 12 月首次在 W 大阪展出，之后巡展于多个艺术节。",
+   "idea_en": "Shows how a few-step diffusion model turns restyling into a live mirror that responds to the body without delay.",
+   "idea_zh": "展示少步扩散模型如何把风格重绘变成一面实时回应身体、几乎没有延迟的镜子。",
+   "method": "SDXL Turbo image-to-image runs on each webcam frame at interactive rates, and Stable Audio generates text-to-music; prompts change over time.",
+   "method_zh": "SDXL Turbo 以可交互的速率对每帧摄像头画面做图像到图像转换，Stable Audio 根据文字生成音乐；提示词会随时间变化。",
+   "keywords": [
+    "real-time diffusion",
+    "SDXL Turbo",
+    "mirror",
+    "installation"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=XA7HUf5saVM"
+   },
+   "source_url": "https://projects.daito.ws/transformirror/en/",
+   "collections": [
+    "art-works"
+   ],
+   "date": "2023-12-15",
+   "exhibited": [
+    "W Osaka (15–25 Dec 2023)",
+    "KIKK Festival, Namur, 2024",
+    "ORGANISM New Media Art Show, Los Angeles, 2025"
+   ]
+  },
+  {
+   "id": "improbotics--ai-improv",
+   "creator_ids": [
+    "improbotics"
+   ],
+   "title": "Improbotics",
+   "year": 2016,
+   "field": "agents",
+   "sub": "npc",
+   "modalities": [
+    "dialogue",
+    "speech"
+   ],
+   "inputs": [
+    "speech"
+   ],
+   "timing": "turn-based",
+   "access": [],
+   "lenses": [
+    "responsiveness",
+    "co-creation"
+   ],
+   "kind": "experience",
+   "description": "Improvised comedy shows in which human actors perform scenes with AI chatbots, robots and deepfakes; in one format an actor speaks lines fed by a language model through an earpiece, and the audience guesses who is the \"cyborg\".",
+   "description_zh": "即兴喜剧演出：真人演员与 AI 聊天机器人、机器人和深度伪造同台演出场景；在一种形式中，一位演员通过耳机说出语言模型提供的台词，观众要猜谁是“赛博格”。",
+   "idea_en": "Tests a language model as a live scene partner under the time pressure of improvisation, in front of an audience.",
+   "idea_zh": "在即兴表演的时间压力下、在观众面前，测试语言模型作为现场对手的表现。",
+   "method": "Speech recognition likely feeds the scene to a dialogue model whose next line is spoken by a robot or relayed to an actor's earpiece; the 2018 paper frames the format as a theatrical Turing test.",
+   "method_zh": "很可能由语音识别把场景内容传给对话模型，模型给出的下一句由机器人说出，或传到演员的耳机里；2018 年的论文把这种形式设计成舞台上的图灵测试。",
+   "keywords": [
+    "improv",
+    "chatbot",
+    "theatre",
+    "Turing test"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=ICUoJBRNkkU"
+   },
+   "source_url": "https://improbotics.org/",
+   "collections": [
+    "art-works"
+   ],
+   "images": [
+    "https://i0.wp.com/improbotics.org/wp-content/uploads/2019/11/improbotics_rosettacode_voilaeurope_2019nov8_markhambelton_dsc0219-2-e1573434690902.jpg?fit=1200%2C762&ssl=1"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/1809.01807",
+    "arxiv": "1809.01807",
+    "venue": "arXiv 2018",
+    "title": "Improbotics: Exploring the Imitation Game using Machine Intelligence in Improvised Theatre"
+   },
+   "exhibited": [
+    "Edmonton Fringe 2018",
+    "Paris Online Fringe 2020: Most Innovative Show",
+    "NeurIPS 2023 AI x Creativity"
+   ]
+  },
+  {
+   "id": "studio-wayne-mcgregor--living-archive",
+   "creator_ids": [
+    "studio-wayne-mcgregor",
+    "google"
+   ],
+   "title": "Living Archive",
+   "year": 2019,
+   "field": "assets",
+   "sub": "motion",
+   "modalities": [
+    "motion"
+   ],
+   "inputs": [
+    "video",
+    "body"
+   ],
+   "timing": "turn-based",
+   "access": [],
+   "lenses": [
+    "authoring",
+    "co-creation"
+   ],
+   "kind": "experience",
+   "description": "A choreographic tool made by Studio Wayne McGregor and Google Arts & Culture Lab, trained on hundreds of hours of video of McGregor's repertoire and the dancers' solos; given a new movement phrase, it proposes several possible next phrases, and the company used it to make the performance Living Archive: An AI Performance Experiment.",
+   "description_zh": "Studio Wayne McGregor 与 Google Arts & Culture Lab 合作开发的编舞工具，用数百小时的 McGregor 作品录像和舞者独舞训练；输入一段新动作，它会提出多种可能的下一段，舞团用它创作了演出《Living Archive: An AI Performance Experiment》。",
+   "idea_en": "Uses a model trained on a choreographer's own archive as a partner that proposes options, while humans choose.",
+   "idea_zh": "把用编舞家自己档案训练的模型当作提出选项的搭档，由人来做选择。",
+   "method": "Likely pose estimation extracts skeletons from archive video, and a sequence model trained on them predicts several continuations of an input phrase, rendered as moving figures; a public web version followed in November 2019.",
+   "method_zh": "很可能先通过姿态估计从档案录像中提取骨架，再用它训练的序列模型为输入的动作预测多种延续，并以动态人形呈现；2019 年 11 月推出了公开的网页版本。",
+   "keywords": [
+    "choreography",
+    "motion prediction",
+    "archive",
+    "Google Arts & Culture"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=BWeZiEmWLoE"
+   },
+   "source_url": "https://waynemcgregor.com/productions/living-archive",
+   "collections": [
+    "art-works"
+   ],
+   "date": "2019-07-12",
+   "exhibited": [
+    "Premiere: Dorothy Chandler Pavilion, Music Center, Los Angeles (12 Jul 2019)"
+   ]
+  },
+  {
+   "id": "francesca-panetta--in-event-of-moon-disaster",
+   "creator_ids": [
+    "francesca-panetta",
+    "halsey-burgund"
+   ],
+   "title": "In Event of Moon Disaster",
+   "year": 2019,
+   "field": "avatars",
+   "sub": "portrait",
+   "modalities": [
+    "avatar",
+    "speech",
+    "flat-video"
+   ],
+   "inputs": [
+    "video",
+    "speech"
+   ],
+   "timing": "offline",
+   "access": [],
+   "lenses": [
+    "perceptual-realism",
+    "situational-reach"
+   ],
+   "kind": "experience",
+   "description": "An installation and film in which a deepfake Richard Nixon delivers the speech written in 1969 in case the Apollo 11 astronauts could not return; it premiered as a reconstructed 1960s living room at IDFA DocLab in November 2019.",
+   "description_zh": "一件装置与影片：深度伪造的理查德·尼克松发表了 1969 年为阿波罗 11 号宇航员无法返回而准备的演讲；作品于 2019 年 11 月在 IDFA DocLab 首映，现场重建了一个 1960 年代的客厅。",
+   "idea_en": "Gives an unrealised historical speech a body and voice to show audiences how a believable alternative record can be made.",
+   "idea_zh": "给一篇从未发表的历史演讲配上身体与声音，向观众展示一份可信的另类记录可以怎样被制造出来。",
+   "method": "A synthetic Nixon voice model reads the speech, and video dialogue-replacement techniques re-animate the mouth and lips of archival Nixon footage to match it.",
+   "method_zh": "合成的尼克松声音模型朗读演讲，再用视频对白替换技术重新驱动尼克松档案影像的嘴型与唇部，使之与语音同步。",
+   "keywords": [
+    "deepfake",
+    "synthetic voice",
+    "misinformation",
+    "installation",
+    "MIT"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=LWLadJFI8Pk"
+   },
+   "source_url": "https://moondisaster.org/",
+   "collections": [
+    "art-works"
+   ],
+   "images": [
+    "https://moondisaster.org/wp-content/uploads/2020/07/ieomdPromoNoDate-1200x630-cropped.jpg"
+   ],
+   "exhibited": [
+    "IDFA DocLab 2019: Special Jury Award for Creative Technology",
+    "Mozilla Creative Media Award (2019)",
+    "Tribeca Film Festival 2020"
+   ]
+  },
+  {
+   "id": "theaitre--ai-when-a-robot-writes-a-play",
+   "creator_ids": [
+    "theaitre"
+   ],
+   "title": "AI: When a Robot Writes a Play",
+   "year": 2021,
+   "field": "agents",
+   "sub": "generative-agents",
+   "modalities": [
+    "dialogue"
+   ],
+   "inputs": [
+    "text"
+   ],
+   "timing": "offline",
+   "access": [],
+   "lenses": [
+    "authoring",
+    "diversity"
+   ],
+   "kind": "experience",
+   "description": "A play whose script was generated mostly by a language model, staged by the Švanda Theatre in Prague and premiered online on 26 February 2021, 100 years after Karel Čapek's R.U.R. introduced the word \"robot\"; the organisers report 18,450 devices watched the premiere.",
+   "description_zh": "一部剧本主要由语言模型生成的戏剧，由布拉格 Švanda 剧院排演，于 2021 年 2 月 26 日线上首演，正值卡雷尔·恰佩克在《R.U.R.》中创造“机器人”一词 100 周年；主办方称有 18,450 台设备观看了首演。",
+   "idea_en": "Documents how much human selection and editing a stageable generated script still needs.",
+   "idea_zh": "记录了一部可以上演的生成剧本仍需要多少人工挑选与编辑。",
+   "method": "The THEaiTRobot tool wraps GPT-2 with interactive generation: dramaturgs give scene prompts, generate and regenerate lines, and select what goes into the script.",
+   "method_zh": "THEaiTRobot 工具在 GPT-2 外加上交互式生成：戏剧顾问给出场景提示，生成并反复重生成台词，再挑选写入剧本的内容。",
+   "keywords": [
+    "GPT-2",
+    "playwriting",
+    "theatre",
+    "Čapek"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=8ho5sXiDX_A"
+   },
+   "source_url": "https://www.theaitre.com/",
+   "collections": [
+    "art-works"
+   ],
+   "date": "2021-02-26",
+   "images": [
+    "https://www.theaitre.com/wp-content/uploads/fcb.jpg"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2102.08892",
+    "arxiv": "2102.08892",
+    "venue": "arXiv 2021",
+    "title": "THEaiTRE 1.0: Interactive generation of theatre play scripts"
+   }
+  }
+ ],
+ "leads": [
+  {
+   "name": "Lu Yang — DOKU (digital reincarnation avatar, 2020–)",
+   "why": "Motion-captured avatar of the artist used in films and live performances (Times Square Midnight Moment 2023, Fondation Louis Vuitton 2024); no clear generative-model or real-time-AI angle verified, so not added.",
+   "link": "https://www.youtube.com/watch?v=cq24sSnccXc",
+   "found_via": "seed",
+   "status": "off_topic"
+  },
+  {
+   "name": "Arca × Bronze — Echo (MoMA lobby, 2019)",
+   "why": "Generative, ever-changing musical piece in MoMA's lobby made with Bronze (mentioned by Arca in the Riquiquí release coverage); no official video found.",
+   "link": "https://ra.co/news/74178",
+   "found_via": "arca",
+   "status": "no_media"
+  },
+  {
+   "name": "Julianna Barwick — Circumstance Synthesis (Sister City × Microsoft, 2019)",
+   "why": "Earlier AI-driven lobby score for the same hotel as Kórsafn; needs an official page and video.",
+   "link": "https://www.designboom.com/technology/bjork-microsoft-ai-music-01-20-2020/",
+   "found_via": "bjork",
+   "status": "open"
+  },
+  {
+   "name": "Daito Manabe + Rhizomatiks + Kyle McDonald — Generative MV (2023)",
+   "why": "Real-time AI backgrounds from audience text over Ryuichi Sakamoto's 'Perspective' green-screen footage, ICC Tokyo (16 Dec 2023 – 10 Mar 2024); better fits the productions lecture.",
+   "link": "https://projects.daito.ws/generative-mv/en/",
+   "found_via": "daito-manabe",
+   "status": "open"
+  },
+  {
+   "name": "Daito Manabe — morphecore (2018)",
+   "why": "Lecture-performance reconstructing bodies with fMRI and brain decoding; check video.",
+   "link": "https://daito.ws/archive/morphecore/",
+   "found_via": "daito-manabe",
+   "status": "open"
+  },
+  {
+   "name": "The Infinite Conversation (Giacomo Miceli, 2022)",
+   "why": "Endless AI-generated dialogue between cloned voices of Werner Herzog and Slavoj Žižek; no official video, only third-party uploads.",
+   "link": "https://www.infiniteconversation.com/",
+   "found_via": "seed",
+   "status": "no_media"
+  },
+  {
+   "name": "Chomsky vs Chomsky: First Encounter (Sandra Rodriguez, 2020)",
+   "why": "VR/web conversation with an AI built from Noam Chomsky's archive; official site had a certificate error and no official video was found.",
+   "link": "https://www.chomskyvschomsky.com/",
+   "found_via": "seed",
+   "status": "no_media"
+  },
+  {
+   "name": "Project December (Jason Rohrer, 2020)",
+   "why": "GPT-3 text characters, used to simulate the dead; site is a bare product terminal, needs a reputable source and video.",
+   "link": "https://projectdecember.net/",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Lauren Lee McCarthy — Unlearning Language (with Kyle McDonald, 2022) and Seeing Voices",
+   "why": "Interactive AI performance works listed on the artist's site; check pages and videos.",
+   "link": "https://lauren-mccarthy.com/",
+   "found_via": "lauren-lee-mccarthy",
+   "status": "open"
+  },
+  {
+   "name": "Lynn Hershman Leeson — DiNA (2004)",
+   "why": "Follow-up AI character to Agent Ruby, listed on the artist's site.",
+   "link": "https://www.lynnhershman.com/",
+   "found_via": "lynn-hershman-leeson",
+   "status": "open"
+  },
+  {
+   "name": "THEaiTRE — Permeation (second play)",
+   "why": "Second AI-generated play by the same project; not added separately.",
+   "link": "https://www.theaitre.com/",
+   "found_via": "theaitre",
+   "status": "open"
+  }
+ ]
+}

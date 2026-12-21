@@ -4840,6 +4840,182 @@
   "batch": "video"
  },
  {
+  "name": "Lu Yang — DOKU (digital reincarnation avatar, 2020–)",
+  "why": "Motion-captured avatar of the artist used in films and live performances (Times Square Midnight Moment 2023, Fondation Louis Vuitton 2024); no clear generative-model or real-time-AI angle verified, so not added.",
+  "link": "https://www.youtube.com/watch?v=cq24sSnccXc",
+  "found_via": "seed",
+  "status": "off_topic",
+  "batch": "works-art-bodies"
+ },
+ {
+  "name": "Arca × Bronze — Echo (MoMA lobby, 2019)",
+  "why": "Generative, ever-changing musical piece in MoMA's lobby made with Bronze (mentioned by Arca in the Riquiquí release coverage); no official video found.",
+  "link": "https://ra.co/news/74178",
+  "found_via": "arca",
+  "status": "no_media",
+  "batch": "works-art-bodies"
+ },
+ {
+  "name": "The Infinite Conversation (Giacomo Miceli, 2022)",
+  "why": "Endless AI-generated dialogue between cloned voices of Werner Herzog and Slavoj Žižek; no official video, only third-party uploads.",
+  "link": "https://www.infiniteconversation.com/",
+  "found_via": "seed",
+  "status": "no_media",
+  "batch": "works-art-bodies"
+ },
+ {
+  "name": "Chomsky vs Chomsky: First Encounter (Sandra Rodriguez, 2020)",
+  "why": "VR/web conversation with an AI built from Noam Chomsky's archive; official site had a certificate error and no official video was found.",
+  "link": "https://www.chomskyvschomsky.com/",
+  "found_via": "seed",
+  "status": "no_media",
+  "batch": "works-art-bodies"
+ },
+ {
+  "name": "Tom White — Perception Engines (2018)",
+  "why": "Risograph prints drawn by neural networks to be recognised by ImageNet classifiers; verified (drib.net, arXiv 1912.04217) but static prints with no video, so outside the temporal/immersive scope.",
+  "link": "https://drib.net/perception-engines",
+  "found_via": "seed",
+  "status": "no_media",
+  "batch": "works-art-latent"
+ },
+ {
+  "name": "Trevor Paglen — Adversarially Evolved Hallucinations (2017) / Evolved Hallucinations (2024)",
+  "why": "GAN images evolved against classifiers; still images, no temporal angle.",
+  "link": "https://paglen.studio",
+  "found_via": "trevor-paglen",
+  "status": "off_topic",
+  "batch": "works-art-latent"
+ },
+ {
+  "name": "Kate Crawford & Trevor Paglen — ImageNet Roulette / Training Humans (2019)",
+  "why": "Classification, not generation; key dataset critique but not a generative or immersive work.",
+  "link": "https://www.youtube.com/watch?v=P4JpD1PWBDI",
+  "found_via": "trevor-paglen",
+  "status": "off_topic",
+  "batch": "works-art-latent"
+ },
+ {
+  "name": "Dries Depoorter — The Follower (2022)",
+  "why": "Machine vision matching Instagram photos to open webcam footage; not generative.",
+  "link": "https://www.youtube.com/watch?v=mkqT32CEIk8",
+  "found_via": "seed",
+  "status": "off_topic",
+  "batch": "works-art-latent"
+ },
+ {
+  "name": "Ian Cheng — Emissaries Guide to Worlding (book, 2022)",
+  "why": "Book on 'worlding'; useful as keyword / note, not a work.",
+  "link": "https://www.gladstonegallery.com/artist/ian-cheng/",
+  "found_via": "ian-cheng",
+  "status": "off_topic",
+  "batch": "works-art-worlds"
+ },
+ {
+  "name": "Pierre Huyghe — Camata (2024)",
+  "why": "Robotics driven by machine learning; film edited in real time by AI with gallery sensors (Liminal guide). No dedicated official video found.",
+  "link": "https://www.pinaultcollection.com/palazzograssi/media/dl/pierre-huyghe.-liminal-en.pdf",
+  "found_via": "pierre-huyghe",
+  "status": "no_media",
+  "batch": "works-art-worlds"
+ },
+ {
+  "name": "愤怒把一个男人捣碎成很多男孩 (dir. 徐文君)",
+  "why": "Best Film (social group), 15th Beijing International Film Festival AIGC unit 2025, made with Kling; no public YouTube/Vimeo video found",
+  "link": "https://tech.huanqiu.com/article/4MQK1qnTKvp",
+  "found_via": "kuaishou",
+  "status": "no_media",
+  "batch": "works-fest-china"
+ },
+ {
+  "name": "霉 / Mold (观念僧, dir. 孟柯)",
+  "why": "Best Technical Breakthrough and Best Director, 16th Beijing International Film Festival AIGC unit 2026; Korean-language suspense film made with Hailuo (MiniMax); no video found",
+  "link": "https://news.bjd.com.cn/2026/04/30/11720764.shtml",
+  "found_via": "minimax",
+  "status": "no_media",
+  "batch": "works-fest-china"
+ },
+ {
+  "name": "潜入梦海 (Shanghai University team)",
+  "why": "'Best Creativity' honour in the first SIFF ING AIGC unit (Shanghai International Film Festival 2025, with Jimeng/Dreamina); no video found",
+  "link": "https://www.thepaper.cn/newsDetail_forward_31048505",
+  "found_via": "bytedance-seed",
+  "status": "no_media",
+  "batch": "works-fest-china"
+ },
+ {
+  "name": "Kling AI director co-creation program: other seven films (李少红《花满渚》, 俞白眉《百鬼勿扰》, 张吃鱼《最后的防线》, 董润年 …)",
+  "why": "Released 2024-12-06; no official YouTube uploads found for these",
+  "link": "https://tech.huanqiu.com/article/4KVTyd6NaTx",
+  "found_via": "kuaishou",
+  "status": "no_media",
+  "batch": "works-fest-china"
+ },
+ {
+  "name": "Between Before and After (Sifang Chen & Yang Wang)",
+  "why": "Chinese creators among the ten film winners of Runway AI Festival 2026; no video found yet",
+  "link": "https://aif.runwayml.com/2026",
+  "found_via": "runway",
+  "status": "no_media",
+  "batch": "works-fest-china"
+ },
+ {
+  "name": "Octopocalypse (Max Sacker, Arite Szadkowski)",
+  "why": "Venice Immersive 2026 competition; interactive music-video installation whose makers say generative AI was used to prototype worlds, characters, voices and scenes. No public trailer found.",
+  "link": "https://www.labiennale.org/en/cinema/2026/venice-immersive/octopocalypse",
+  "found_via": "seed",
+  "status": "no_media",
+  "batch": "works-fest-immersive"
+ },
+ {
+  "name": "Drift (Nienke Huitenga, Hay Kranen, Lieven Heeremans)",
+  "why": "IDFA DocLab 2024 Digital Storytelling competition; generative audio 'podcast that is not a podcast' fed by IPCC data and live KNMI forecasts. No video found.",
+  "link": "https://festival.idfa.nl/en/film/695303bd-8430-4dc1-b955-b923eb84b4a6/drift/",
+  "found_via": "seed",
+  "status": "no_media",
+  "batch": "works-fest-immersive"
+ },
+ {
+  "name": "You Can Sing Me on My Way (Seán Hannan, Bram van Es)",
+  "why": "IDFA DocLab 2024; installation that continuously generates new sean-nós songs (lyrics, melody, vocals) with a trained AI. No public video found.",
+  "link": "https://festival.idfa.nl/en/film/18d83eed-a061-4441-86bd-bef7c1a407eb/you-can-sing-me-on-my-way/",
+  "found_via": "seed",
+  "status": "no_media",
+  "batch": "works-fest-immersive"
+ },
+ {
+  "name": "Xenocene: A Manifesto in Motion (Claudix Vanesix)",
+  "why": "Prix Ars Electronica 2026 Interactive Art + HM; performance using the artist's body as live input to Stable Diffusion. No public video found.",
+  "link": "https://claudixvanesix.com/xenocene",
+  "found_via": "seed",
+  "status": "no_media",
+  "batch": "works-fest-immersive"
+ },
+ {
+  "name": "Endangered Gestures (Bruce Eesly)",
+  "why": "Prix Ars Electronica 2026 New Animation Art HM; AI-generated hand gestures for words removed from US government sites in 2025. Trailer only on Ars archive.",
+  "link": "https://eesly.xyz/endangered-gestures",
+  "found_via": "seed",
+  "status": "no_media",
+  "batch": "works-fest-immersive"
+ },
+ {
+  "name": "Coca-Cola 2025 AI holiday ad (Silverside, Secret Level)",
+  "why": "Repeat of the 2024 campaign; could be folded into the 2024 entry.",
+  "link": "https://www.eweek.com/news/coca-cola-ai-ads/",
+  "found_via": "coca-cola",
+  "status": "duplicate",
+  "batch": "works-made-film"
+ },
+ {
+  "name": "Retail Mage (Jam & Tea Studios, Steam 2024-11-12)",
+  "why": "Improv job-sim with GenAI at runtime (verified on Steam disclosure) but no official video found.",
+  "link": "https://store.steampowered.com/app/3224380/",
+  "found_via": "seed",
+  "status": "no_media",
+  "batch": "works-made-play"
+ },
+ {
   "name": "Starchild-1 (Odyssey, 2026-05-17)",
   "why": "Added in the 2026-10 update as odyssey--starchild-1.",
   "link": "https://odyssey.ml/introducing-starchild-1",

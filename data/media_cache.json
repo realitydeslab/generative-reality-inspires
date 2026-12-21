@@ -22271,5 +22271,2559 @@
   "ok": true,
   "type": "image",
   "content_type": "image/jpeg"
+ },
+ "video:youtube:sc9OjL6Mjqo": {
+  "url": "https://www.youtube.com/watch?v=sc9OjL6Mjqo",
+  "ok": true,
+  "platform": "youtube",
+  "id": "sc9OjL6Mjqo",
+  "title": "Holly Herndon & Jlin (feat. Spawn) - Godmother (Official Video)",
+  "author": "Holly Herndon",
+  "thumbnail": "https://i.ytimg.com/vi/sc9OjL6Mjqo/hqdefault.jpg"
+ },
+ "video:youtube:kPAEMUzDxuo": {
+  "url": "https://www.youtube.com/watch?v=kPAEMUzDxuo",
+  "ok": true,
+  "platform": "youtube",
+  "id": "kPAEMUzDxuo",
+  "title": "Holly Herndon - Jolene (feat. Holly+)",
+  "author": "Holly Herndon",
+  "thumbnail": "https://i.ytimg.com/vi/kPAEMUzDxuo/hqdefault.jpg"
+ },
+ "video:youtube:yZe5fnFB-ZE": {
+  "url": "https://www.youtube.com/watch?v=yZe5fnFB-ZE",
+  "ok": true,
+  "platform": "youtube",
+  "id": "yZe5fnFB-ZE",
+  "title": "Exploring AI and identity with Holly Herndon and Mat Dryhurst | xhairymutantx | Whitney artport",
+  "author": "Whitney Museum of American Art",
+  "thumbnail": "https://i.ytimg.com/vi/yZe5fnFB-ZE/hqdefault.jpg"
+ },
+ "img:https://whitneymedia.org/assets/image/830136/holly_herndon.jpg": {
+  "url": "https://whitneymedia.org/assets/image/830136/holly_herndon.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:DNlr7olF6rE": {
+  "url": "https://www.youtube.com/watch?v=DNlr7olF6rE",
+  "ok": true,
+  "platform": "youtube",
+  "id": "DNlr7olF6rE",
+  "title": "Holly Herndon and Mat Dryhurst: The Call | Serpentine",
+  "author": "Serpentine",
+  "thumbnail": "https://i.ytimg.com/vi/DNlr7olF6rE/hqdefault.jpg"
+ },
+ "img:https://d37zoqglehb9o7.cloudfront.net/uploads/2024/08/SerpentineGallery_HHMD03119_B2-2-1200x627.jpg": {
+  "url": "https://d37zoqglehb9o7.cloudfront.net/uploads/2024/08/SerpentineGallery_HHMD03119_B2-2-1200x627.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:3CTvTKUNVCQ": {
+  "url": "https://www.youtube.com/watch?v=3CTvTKUNVCQ",
+  "ok": true,
+  "platform": "youtube",
+  "id": "3CTvTKUNVCQ",
+  "title": "Riquiquí (i1) ;Bronze-Instance",
+  "author": "Arca - Topic",
+  "thumbnail": "https://i.ytimg.com/vi/3CTvTKUNVCQ/hqdefault.jpg"
+ },
+ "img:https://static.ra.co/images/news/2020/arca-100-instances-song.jpg": {
+  "url": "https://static.ra.co/images/news/2020/arca-100-instances-song.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:A9ybjalsets": {
+  "url": "https://www.youtube.com/watch?v=A9ybjalsets",
+  "ok": true,
+  "platform": "youtube",
+  "id": "A9ybjalsets",
+  "title": "Björk: Kórsafn | A generative music score shaped in real time by AI and the world all around",
+  "author": "Listen",
+  "thumbnail": "https://i.ytimg.com/vi/A9ybjalsets/hqdefault.jpg"
+ },
+ "video:youtube:E8iYStsLF_Y": {
+  "url": "https://www.youtube.com/watch?v=E8iYStsLF_Y",
+  "ok": true,
+  "platform": "youtube",
+  "id": "E8iYStsLF_Y",
+  "title": "Welcome to The Zizi Show",
+  "author": "Jake Elwes",
+  "thumbnail": "https://i.ytimg.com/vi/E8iYStsLF_Y/hqdefault.jpg"
+ },
+ "img:https://www.jakeelwes.com/images/project-zizi-show.jpg": {
+  "url": "https://www.jakeelwes.com/images/project-zizi-show.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:vtpVr5KVvnk": {
+  "url": "https://www.youtube.com/watch?v=vtpVr5KVvnk",
+  "ok": true,
+  "platform": "youtube",
+  "id": "vtpVr5KVvnk",
+  "title": "Deepfake Drag | Zizi & Me: a queer A.I. double-act do Anything You Can Do (I Can Do Better)",
+  "author": "Jake Elwes",
+  "thumbnail": "https://i.ytimg.com/vi/vtpVr5KVvnk/hqdefault.jpg"
+ },
+ "img:https://www.jakeelwes.com/images/project-zizi-and-me.jpg": {
+  "url": "https://www.jakeelwes.com/images/project-zizi-and-me.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:vimeo:460370903": {
+  "url": "https://vimeo.com/460370903",
+  "ok": true,
+  "platform": "vimeo",
+  "id": "460370903",
+  "embeddable": true,
+  "title": "Conversations with Bina48: Fragments 7, 6, 5, 2",
+  "thumbnail": "https://i.vimeocdn.com/video/961615052-19de7318bfbfbfab636a9fd6636e8a8e51398225853f975d35b7a90885acd4ba-d?f=webp&region=us"
+ },
+ "img:https://www.stephaniedinkins.com/uploads/5/4/8/5/54855493/dinkins-bina48close-heads-100ppi_orig.png": {
+  "url": "https://www.stephaniedinkins.com/uploads/5/4/8/5/54855493/dinkins-bina48close-heads-100ppi_orig.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "video:vimeo:439410255": {
+  "url": "https://vimeo.com/439410255",
+  "ok": true,
+  "platform": "vimeo",
+  "id": "439410255",
+  "embeddable": true,
+  "title": "Talking to Not The Only One, Spring 2020",
+  "thumbnail": "https://i.vimeocdn.com/video/926111949-49944fe595ba7108d5234f45853e33d94372cd2b99ac80c48cee56c5f4e4eb71-d?f=webp&region=us"
+ },
+ "img:https://www.stephaniedinkins.com/uploads/5/4/8/5/54855493/published/dinkins-ntoo-credit-paula-virta-emma-espoo-museum-of-modern-art2023.jpg?1714191040": {
+  "url": "https://www.stephaniedinkins.com/uploads/5/4/8/5/54855493/published/dinkins-ntoo-credit-paula-virta-emma-espoo-museum-of-modern-art2023.jpg?1714191040",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:vimeo:397068136": {
+  "url": "https://vimeo.com/397068136",
+  "ok": true,
+  "platform": "vimeo",
+  "id": "397068136",
+  "embeddable": true,
+  "title": "LAUREN Testimonials",
+  "thumbnail": "https://i.vimeocdn.com/video/864106494-274b176f4e47dce34f9c62cf42e6e4c28f474d544631fd43560d0354c0264f9b-d?f=webp&region=us"
+ },
+ "img:https://freight.cargo.site/w/1200/i/3834e708eefe30e8707e2fbfca24eff5bbf63d7f006f3c645c1cf44f0017ab5d/LAUREN2.jpg": {
+  "url": "https://freight.cargo.site/w/1200/i/3834e708eefe30e8707e2fbfca24eff5bbf63d7f006f3c645c1cf44f0017ab5d/LAUREN2.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:B2-dV8IrhWo": {
+  "url": "https://www.youtube.com/watch?v=B2-dV8IrhWo",
+  "ok": true,
+  "platform": "youtube",
+  "id": "B2-dV8IrhWo",
+  "title": "Voice In My Head",
+  "author": "Lauren McCarthy",
+  "thumbnail": "https://i.ytimg.com/vi/B2-dV8IrhWo/hqdefault.jpg"
+ },
+ "img:https://freight.cargo.site/w/1200/i/b0566b62fd5dc4fb0b282a38f0efcd5deebe126b5244e1deb2beb0a324d7cbfa/vimh-0-sm.jpg": {
+  "url": "https://freight.cargo.site/w/1200/i/b0566b62fd5dc4fb0b282a38f0efcd5deebe126b5244e1deb2beb0a324d7cbfa/vimh-0-sm.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:O5ZGlWB36J8": {
+  "url": "https://www.youtube.com/watch?v=O5ZGlWB36J8",
+  "ok": true,
+  "platform": "youtube",
+  "id": "O5ZGlWB36J8",
+  "title": "Lynn Hershman Leeson's seductive chat bot",
+  "author": "San Francisco Museum of Modern Art",
+  "thumbnail": "https://i.ytimg.com/vi/O5ZGlWB36J8/hqdefault.jpg"
+ },
+ "img:https://www.lynnhershman.com/wp-content/uploads/2023/11/AgentRubyOpeningPage.jpg": {
+  "url": "https://www.lynnhershman.com/wp-content/uploads/2023/11/AgentRubyOpeningPage.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:mPtcU9VmIIE": {
+  "url": "https://www.youtube.com/watch?v=mPtcU9VmIIE",
+  "ok": true,
+  "platform": "youtube",
+  "id": "mPtcU9VmIIE",
+  "title": "Dalí Lives – Art Meets Artificial Intelligence",
+  "author": "The Dalí Museum",
+  "thumbnail": "https://i.ytimg.com/vi/mPtcU9VmIIE/hqdefault.jpg"
+ },
+ "img:https://thedali.org/wp-content/uploads/2019/03/1200x500-Exhibit-Dali-LIves.jpg": {
+  "url": "https://thedali.org/wp-content/uploads/2019/03/1200x500-Exhibit-Dali-LIves.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:4e-3fq5y6A4": {
+  "url": "https://www.youtube.com/watch?v=4e-3fq5y6A4",
+  "ok": true,
+  "platform": "youtube",
+  "id": "4e-3fq5y6A4",
+  "title": "Ask Dalí Teaser",
+  "author": "The Dalí Museum",
+  "thumbnail": "https://i.ytimg.com/vi/4e-3fq5y6A4/hqdefault.jpg"
+ },
+ "img:https://thedali.org/wp-content/uploads/2024/04/thumbnail_Dali-Lives-Horizontal_website.jpg": {
+  "url": "https://thedali.org/wp-content/uploads/2024/04/thumbnail_Dali-Lives-Horizontal_website.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:nGzAc9mIoTM": {
+  "url": "https://www.youtube.com/watch?v=nGzAc9mIoTM",
+  "ok": true,
+  "platform": "youtube",
+  "id": "nGzAc9mIoTM",
+  "title": "Dimensions in Testimony | USC Shoah Foundation",
+  "author": "USC Shoah Foundation",
+  "thumbnail": "https://i.ytimg.com/vi/nGzAc9mIoTM/hqdefault.jpg"
+ },
+ "doi:10.1007/978-3-319-27036-4_26": {
+  "doi": "10.1007/978-3-319-27036-4_26",
+  "ok": true,
+  "type": "doi",
+  "title": "New Dimensions in Testimony: Digitally Preserving a Holocaust Survivor’s Interactive Storytelling",
+  "year": 2015,
+  "venue": "Lecture Notes in Computer Science",
+  "url": "https://doi.org/10.1007/978-3-319-27036-4_26"
+ },
+ "video:youtube:3PiwEQQNnBk": {
+  "url": "https://www.youtube.com/watch?v=3PiwEQQNnBk",
+  "ok": true,
+  "platform": "youtube",
+  "id": "3PiwEQQNnBk",
+  "title": "Hello Hi There by Annie Dorsen",
+  "author": "adorsen",
+  "thumbnail": "https://i.ytimg.com/vi/3PiwEQQNnBk/hqdefault.jpg"
+ },
+ "video:youtube:o_NaoVoxplY": {
+  "url": "https://www.youtube.com/watch?v=o_NaoVoxplY",
+  "ok": true,
+  "platform": "youtube",
+  "id": "o_NaoVoxplY",
+  "title": "Holland Festival 2015: Yesterday Tomorrow - Annie Dorsen",
+  "author": "Holland Festival",
+  "thumbnail": "https://i.ytimg.com/vi/o_NaoVoxplY/hqdefault.jpg"
+ },
+ "video:youtube:CKDwPyJaESk": {
+  "url": "https://www.youtube.com/watch?v=CKDwPyJaESk",
+  "ok": true,
+  "platform": "youtube",
+  "id": "CKDwPyJaESk",
+  "title": "Annie Dorsen's PROMETHEUS FIREBRINGER",
+  "author": "Theatre for a New Audience",
+  "thumbnail": "https://i.ytimg.com/vi/CKDwPyJaESk/hqdefault.jpg"
+ },
+ "video:youtube:s_S3fomiXO0": {
+  "url": "https://www.youtube.com/watch?v=s_S3fomiXO0",
+  "ok": true,
+  "platform": "youtube",
+  "id": "s_S3fomiXO0",
+  "title": "'discrete figures' by RHIZOMATIKS x ELEVENPLAY at GRAY AREA",
+  "author": "Gray Area",
+  "thumbnail": "https://i.ytimg.com/vi/s_S3fomiXO0/hqdefault.jpg"
+ },
+ "video:youtube:VrsEdWpg6Jw": {
+  "url": "https://www.youtube.com/watch?v=VrsEdWpg6Jw",
+  "ok": true,
+  "platform": "youtube",
+  "id": "VrsEdWpg6Jw",
+  "title": "dissonant imaginary at Sonar Barcelona 2019",
+  "author": "daito manabe",
+  "thumbnail": "https://i.ytimg.com/vi/VrsEdWpg6Jw/hqdefault.jpg"
+ },
+ "img:https://daito.ws/assets/archive-media/dissonant-imaginary/daitos_braindata-05b8a00dd1-display.webp?v=b53913358f": {
+  "url": "https://daito.ws/assets/archive-media/dissonant-imaginary/daitos_braindata-05b8a00dd1-display.webp?v=b53913358f",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "video:youtube:XA7HUf5saVM": {
+  "url": "https://www.youtube.com/watch?v=XA7HUf5saVM",
+  "ok": true,
+  "platform": "youtube",
+  "id": "XA7HUf5saVM",
+  "title": "\"Transformirror\" by Daito Manabe and Kyle McDonald, produced by Rhizomatiks (2023)",
+  "author": "daito manabe",
+  "thumbnail": "https://i.ytimg.com/vi/XA7HUf5saVM/hqdefault.jpg"
+ },
+ "video:youtube:ICUoJBRNkkU": {
+  "url": "https://www.youtube.com/watch?v=ICUoJBRNkkU",
+  "ok": true,
+  "platform": "youtube",
+  "id": "ICUoJBRNkkU",
+  "title": "Artificial Intelligence Improvisation by Improbotics - NeurIPS 2023 AI x Creativity",
+  "author": "Improbotics Theatre Company",
+  "thumbnail": "https://i.ytimg.com/vi/ICUoJBRNkkU/hqdefault.jpg"
+ },
+ "img:https://i0.wp.com/improbotics.org/wp-content/uploads/2019/11/improbotics_rosettacode_voilaeurope_2019nov8_markhambelton_dsc0219-2-e1573434690902.jpg?fit=1200%2C762&ssl=1": {
+  "url": "https://i0.wp.com/improbotics.org/wp-content/uploads/2019/11/improbotics_rosettacode_voilaeurope_2019nov8_markhambelton_dsc0219-2-e1573434690902.jpg?fit=1200%2C762&ssl=1",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "arxiv:1809.01807": {
+  "arxiv": "1809.01807",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Improbotics: Exploring the Imitation Game using Machine Intelligence in Improvised Theatre",
+  "year": 2018,
+  "url": "https://arxiv.org/abs/1809.01807"
+ },
+ "video:youtube:BWeZiEmWLoE": {
+  "url": "https://www.youtube.com/watch?v=BWeZiEmWLoE",
+  "ok": true,
+  "platform": "youtube",
+  "id": "BWeZiEmWLoE",
+  "title": "Living Archive: An AI Performance Experiment - Official Trailer",
+  "author": "StudioWayneMcGregor",
+  "thumbnail": "https://i.ytimg.com/vi/BWeZiEmWLoE/hqdefault.jpg"
+ },
+ "video:youtube:LWLadJFI8Pk": {
+  "url": "https://www.youtube.com/watch?v=LWLadJFI8Pk",
+  "ok": true,
+  "platform": "youtube",
+  "id": "LWLadJFI8Pk",
+  "title": "In Event of Moon Disaster - FULL FILM",
+  "author": "In Event of Moon Disaster",
+  "thumbnail": "https://i.ytimg.com/vi/LWLadJFI8Pk/hqdefault.jpg"
+ },
+ "img:https://moondisaster.org/wp-content/uploads/2020/07/ieomdPromoNoDate-1200x630-cropped.jpg": {
+  "url": "https://moondisaster.org/wp-content/uploads/2020/07/ieomdPromoNoDate-1200x630-cropped.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:8ho5sXiDX_A": {
+  "url": "https://www.youtube.com/watch?v=8ho5sXiDX_A",
+  "ok": true,
+  "platform": "youtube",
+  "id": "8ho5sXiDX_A",
+  "title": "AI:  When Robot Writes a Play • SHOWCASE",
+  "author": "Švandovo divadlo",
+  "thumbnail": "https://i.ytimg.com/vi/8ho5sXiDX_A/hqdefault.jpg"
+ },
+ "img:https://www.theaitre.com/wp-content/uploads/fcb.jpg": {
+  "url": "https://www.theaitre.com/wp-content/uploads/fcb.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2102.08892": {
+  "arxiv": "2102.08892",
+  "ok": true,
+  "type": "arxiv",
+  "title": "THEaiTRE 1.0: Interactive generation of theatre play scripts",
+  "year": 2021,
+  "url": "https://arxiv.org/abs/2102.08892"
+ },
+ "video:youtube:DE3402nH1wA": {
+  "url": "https://www.youtube.com/watch?v=DE3402nH1wA",
+  "ok": true,
+  "platform": "youtube",
+  "id": "DE3402nH1wA",
+  "title": "Learning to see: Gloomy Sunday",
+  "author": "Memo Akten",
+  "thumbnail": "https://i.ytimg.com/vi/DE3402nH1wA/hqdefault.jpg"
+ },
+ "img:https://media.superradiance.net/cdn-cgi/image/width=1200,fit=scale-down,format=auto,onerror=redirect/memotv/projects/2017/learning-to-see/images/learning-to-see.jpg": {
+  "url": "https://media.superradiance.net/cdn-cgi/image/width=1200,fit=scale-down,format=auto,onerror=redirect/memotv/projects/2017/learning-to-see/images/learning-to-see.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/avif"
+ },
+ "doi:10.1145/3306211.3320143": {
+  "doi": "10.1145/3306211.3320143",
+  "ok": true,
+  "type": "doi",
+  "title": "Learning to see",
+  "year": 2019,
+  "venue": "ACM SIGGRAPH 2019 Art Gallery",
+  "url": "https://doi.org/10.1145/3306211.3320143"
+ },
+ "video:youtube:8H4jQJ-bE40": {
+  "url": "https://www.youtube.com/watch?v=8H4jQJ-bE40",
+  "ok": true,
+  "platform": "youtube",
+  "id": "8H4jQJ-bE40",
+  "title": "Deep Meditations: A brief history of almost everything in 5 minutes",
+  "author": "Memo Akten",
+  "thumbnail": "https://i.ytimg.com/vi/8H4jQJ-bE40/hqdefault.jpg"
+ },
+ "img:https://media.superradiance.net/cdn-cgi/image/width=1200,fit=scale-down,format=auto,onerror=redirect/memotv/projects/2018/deep-meditations/images/deep-meditations.jpg": {
+  "url": "https://media.superradiance.net/cdn-cgi/image/width=1200,fit=scale-down,format=auto,onerror=redirect/memotv/projects/2018/deep-meditations/images/deep-meditations.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/avif"
+ },
+ "arxiv:2003.00910": {
+  "arxiv": "2003.00910",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Deep Meditations: Controlled navigation of latent space",
+  "year": 2020,
+  "url": "https://arxiv.org/abs/2003.00910"
+ },
+ "video:youtube:Jjv3m5oWICA": {
+  "url": "https://www.youtube.com/watch?v=Jjv3m5oWICA",
+  "ok": true,
+  "platform": "youtube",
+  "id": "Jjv3m5oWICA",
+  "title": "The Hypnotic Allure of the AI Art Generator",
+  "author": "Sotheby's",
+  "thumbnail": "https://i.ytimg.com/vi/Jjv3m5oWICA/hqdefault.jpg"
+ },
+ "img:https://sothebys-com.brightspotcdn.com/6b/62/1d95cbd4466aa23e2900eebad3c2/klingemann-ai-art-memories-of-passerby-5.jpg": {
+  "url": "https://sothebys-com.brightspotcdn.com/6b/62/1d95cbd4466aa23e2900eebad3c2/klingemann-ai-art-memories-of-passerby-5.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:Mq9mInPLWBw": {
+  "url": "https://www.youtube.com/watch?v=Mq9mInPLWBw",
+  "ok": true,
+  "platform": "youtube",
+  "id": "Mq9mInPLWBw",
+  "title": "Introduction to Botto | The beginning of an autonomous artist",
+  "author": "Botto",
+  "thumbnail": "https://i.ytimg.com/vi/Mq9mInPLWBw/hqdefault.jpg"
+ },
+ "img:https://cms.botto.com/assets/0e521682-f139-4a8e-a5db-587558da67c0?format=webp&quality=75&width=1200&height=630&fit=cover": {
+  "url": "https://cms.botto.com/assets/0e521682-f139-4a8e-a5db-587558da67c0?format=webp&quality=75&width=1200&height=630&fit=cover",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "video:youtube:FKfCrChDWpY": {
+  "url": "https://www.youtube.com/watch?v=FKfCrChDWpY",
+  "ok": true,
+  "platform": "youtube",
+  "id": "FKfCrChDWpY",
+  "title": "WDCH Dreams: Relive the Full Epic Performance in HD!",
+  "author": "LA Phil",
+  "thumbnail": "https://i.ytimg.com/vi/FKfCrChDWpY/hqdefault.jpg"
+ },
+ "video:vimeo:856306786": {
+  "url": "https://vimeo.com/856306786",
+  "ok": true,
+  "platform": "vimeo",
+  "id": "856306786",
+  "embeddable": true,
+  "title": "Unsupervised — Machine Hallucinations — MoMA",
+  "thumbnail": "https://i.vimeocdn.com/video/1713040264-2d409c33405805a3ff2834d0f8a1c0ff478a2bd953c9f9b19d80d81e8befb01b-d?f=webp&region=us"
+ },
+ "video:youtube:wah0qnxdjG4": {
+  "url": "https://www.youtube.com/watch?v=wah0qnxdjG4",
+  "ok": true,
+  "platform": "youtube",
+  "id": "wah0qnxdjG4",
+  "title": "Sphere Las Vegas' first art display: Refik Anadol's A.I. 'Machine Hallucinations: Sphere'",
+  "author": "Ian Harrison's Views of Las Vegas",
+  "thumbnail": "https://i.ytimg.com/vi/wah0qnxdjG4/hqdefault.jpg"
+ },
+ "video:vimeo:952230679": {
+  "url": "https://vimeo.com/952230679",
+  "ok": true,
+  "platform": "vimeo",
+  "id": "952230679",
+  "embeddable": true,
+  "title": "Echoes of the Earth : Living Archive @ Serpentine North",
+  "thumbnail": "https://i.vimeocdn.com/video/1879149743-4113b69114f1e6f0fb30fda019114a6a3f08be2ed1e9fcfcf121417e362b931c-d?f=webp&region=us"
+ },
+ "video:youtube:I0ZEZlI3J0s": {
+  "url": "https://www.youtube.com/watch?v=I0ZEZlI3J0s",
+  "ok": true,
+  "platform": "youtube",
+  "id": "I0ZEZlI3J0s",
+  "title": "Dataland / Launch Teaser / June 20",
+  "author": "DATALAND",
+  "thumbnail": "https://i.ytimg.com/vi/I0ZEZlI3J0s/hqdefault.jpg"
+ },
+ "img:https://cdn.sanity.io/images/cxgd3urn/production/3b644c7902c91b7b52023ef76f10168e7d1343cf-1908x1272.jpg?rect=0,64,1908,1145&w=1200&h=720&q=85&fit=crop&auto=format": {
+  "url": "https://cdn.sanity.io/images/cxgd3urn/production/3b644c7902c91b7b52023ef76f10168e7d1343cf-1908x1272.jpg?rect=0,64,1908,1145&w=1200&h=720&q=85&fit=crop&auto=format",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/avif"
+ },
+ "video:youtube:ggw22WTLNE8": {
+  "url": "https://www.youtube.com/watch?v=ggw22WTLNE8",
+  "ok": true,
+  "platform": "youtube",
+  "id": "ggw22WTLNE8",
+  "title": "in situ: Refik Anadol",
+  "author": "Guggenheim Bilbao",
+  "thumbnail": "https://i.ytimg.com/vi/ggw22WTLNE8/hqdefault.jpg"
+ },
+ "img:https://cms.guggenheim-bilbao.eus/uploads/2024/12/05GaleriaRefik-Anadol.jpg": {
+  "url": "https://cms.guggenheim-bilbao.eus/uploads/2024/12/05GaleriaRefik-Anadol.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:vimeo:399861718": {
+  "url": "https://vimeo.com/399861718",
+  "ok": true,
+  "platform": "vimeo",
+  "id": "399861718",
+  "embeddable": true,
+  "title": "Anna Ridler - Mosaic Virus",
+  "thumbnail": "https://i.vimeocdn.com/video/916881247-ed0b8316ef31930e504d6aee297a85eac22b251b7704b11a29d55e20024ebb50-d?f=webp&region=us"
+ },
+ "img:https://annaridler.com/thumbnails/works/mosaic-2019.webp": {
+  "url": "https://annaridler.com/thumbnails/works/mosaic-2019.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "video:vimeo:884929644": {
+  "url": "https://vimeo.com/884929644",
+  "ok": true,
+  "platform": "vimeo",
+  "id": "884929644",
+  "embeddable": true,
+  "title": "The Wizard of AI",
+  "thumbnail": "https://i.vimeocdn.com/video/1756501226-f5de544084a06ced595e266304c84a7a4a015b4d89a948193f68ceaec6e99f09-d?f=webp&region=us"
+ },
+ "img:https://culture.theodi.org/wp-content/uploads/2023/11/TWOAI_banner_3-crop.png": {
+  "url": "https://culture.theodi.org/wp-content/uploads/2023/11/TWOAI_banner_3-crop.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "video:youtube:WY5gnHV5dBE": {
+  "url": "https://www.youtube.com/watch?v=WY5gnHV5dBE",
+  "ok": true,
+  "platform": "youtube",
+  "id": "WY5gnHV5dBE",
+  "title": "Hito Steyerl: Power Plants | Serpentine",
+  "author": "Serpentine",
+  "thumbnail": "https://i.ytimg.com/vi/WY5gnHV5dBE/hqdefault.jpg"
+ },
+ "img:https://d37zoqglehb9o7.cloudfront.net/uploads/2020/04/dsc2550_1-1-scaled.jpg": {
+  "url": "https://d37zoqglehb9o7.cloudfront.net/uploads/2020/04/dsc2550_1-1-scaled.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:5mg3MXETfj4": {
+  "url": "https://www.youtube.com/watch?v=5mg3MXETfj4",
+  "ok": true,
+  "platform": "youtube",
+  "id": "5mg3MXETfj4",
+  "title": "Holland Festival 2018: Sight Machine - Trevor Paglen & Kronos Quartet",
+  "author": "Holland Festival",
+  "thumbnail": "https://i.ytimg.com/vi/5mg3MXETfj4/hqdefault.jpg"
+ },
+ "video:youtube:wURnrU6aVwY": {
+  "url": "https://www.youtube.com/watch?v=wURnrU6aVwY",
+  "ok": true,
+  "platform": "youtube",
+  "id": "wURnrU6aVwY",
+  "title": "Sasha Stiles : A LIVING POEM | MoMA",
+  "author": "Art Data",
+  "thumbnail": "https://i.ytimg.com/vi/wURnrU6aVwY/hqdefault.jpg"
+ },
+ "img:https://alivingpoemcodex.com/og-image.png": {
+  "url": "https://alivingpoemcodex.com/og-image.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "video:youtube:q-GXV4Fd1oA": {
+  "url": "https://www.youtube.com/watch?v=q-GXV4Fd1oA",
+  "ok": true,
+  "platform": "youtube",
+  "id": "q-GXV4Fd1oA",
+  "title": "Why I draw with robots | Sougwen Chung",
+  "author": "TED",
+  "thumbnail": "https://i.ytimg.com/vi/q-GXV4Fd1oA/hqdefault.jpg"
+ },
+ "video:youtube:enx-vyWn7UU": {
+  "url": "https://www.youtube.com/watch?v=enx-vyWn7UU",
+  "ok": true,
+  "platform": "youtube",
+  "id": "enx-vyWn7UU",
+  "title": "Pierre Huyghe: UUmwelt | Serpentine",
+  "author": "Serpentine",
+  "thumbnail": "https://i.ytimg.com/vi/enx-vyWn7UU/hqdefault.jpg"
+ },
+ "video:youtube:gAgbvy0lNQk": {
+  "url": "https://www.youtube.com/watch?v=gAgbvy0lNQk",
+  "ok": true,
+  "platform": "youtube",
+  "id": "gAgbvy0lNQk",
+  "title": "May Midnight Moment: Critically Extant by Sofia Crespo",
+  "author": "Times Square NYC",
+  "thumbnail": "https://i.ytimg.com/vi/gAgbvy0lNQk/hqdefault.jpg"
+ },
+ "img:https://entangledothers.studio/wp-content/uploads/2022/07/Sofia-Crespo-x-Entangled-Others-Critically-Extant-Times-Square-NYC-2.jpg": {
+  "url": "https://entangledothers.studio/wp-content/uploads/2022/07/Sofia-Crespo-x-Entangled-Others-Critically-Extant-Times-Square-NYC-2.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:TO6Luilc4Bo": {
+  "url": "https://www.youtube.com/watch?v=TO6Luilc4Bo",
+  "ok": true,
+  "platform": "youtube",
+  "id": "TO6Luilc4Bo",
+  "title": "Ian Cheng Interview: A Portal to Infinity",
+  "author": "Louisiana Channel",
+  "thumbnail": "https://i.ytimg.com/vi/TO6Luilc4Bo/hqdefault.jpg"
+ },
+ "video:youtube:XFmMrcW2ZsM": {
+  "url": "https://www.youtube.com/watch?v=XFmMrcW2ZsM",
+  "ok": true,
+  "platform": "youtube",
+  "id": "XFmMrcW2ZsM",
+  "title": "Ian Cheng: BOB, Emissaries | Serpentine",
+  "author": "Serpentine",
+  "thumbnail": "https://i.ytimg.com/vi/XFmMrcW2ZsM/hqdefault.jpg"
+ },
+ "img:https://images.ctfassets.net/cmz556ev1x99/11nj3ed8R1carSat9geJvu/47c352f26b779a9bdef55525f511caa1/IC_SerpentineGalleries_2018_Day_Inst_28.jpg": {
+  "url": "https://images.ctfassets.net/cmz556ev1x99/11nj3ed8R1carSat9geJvu/47c352f26b779a9bdef55525f511caa1/IC_SerpentineGalleries_2018_Day_Inst_28.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:AMg4JQIGjns": {
+  "url": "https://www.youtube.com/watch?v=AMg4JQIGjns",
+  "ok": true,
+  "platform": "youtube",
+  "id": "AMg4JQIGjns",
+  "title": "Ian Cheng: Life After BOB Trailer",
+  "author": "The Shed",
+  "thumbnail": "https://i.ytimg.com/vi/AMg4JQIGjns/hqdefault.jpg"
+ },
+ "video:youtube:RIdVLz-Le5s": {
+  "url": "https://www.youtube.com/watch?v=RIdVLz-Le5s",
+  "ok": true,
+  "platform": "youtube",
+  "id": "RIdVLz-Le5s",
+  "title": "Ian Cheng: Thousand Lives",
+  "author": "Matadero Madrid",
+  "thumbnail": "https://i.ytimg.com/vi/RIdVLz-Le5s/hqdefault.jpg"
+ },
+ "img:https://images.ctfassets.net/cmz556ev1x99/5bFTxBsE5jJDBUbavdNSYI/2ed47956ad4b938f4abe65682eb8974e/TL_still2.png": {
+  "url": "https://images.ctfassets.net/cmz556ev1x99/5bFTxBsE5jJDBUbavdNSYI/2ed47956ad4b938f4abe65682eb8974e/TL_still2.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "video:youtube:eWre6dlUAbo": {
+  "url": "https://www.youtube.com/watch?v=eWre6dlUAbo",
+  "ok": true,
+  "platform": "youtube",
+  "id": "eWre6dlUAbo",
+  "title": "Pierre Huyghe: After ALife Ahead / Skulptur Projekte Münster 2017",
+  "author": "VernissageTV",
+  "thumbnail": "https://i.ytimg.com/vi/eWre6dlUAbo/hqdefault.jpg"
+ },
+ "img:https://skulptur-projekte-archiv.de/media/cache/1e/f3/1ef359e23d4ff3b5436ccc73196cbafd.jpg": {
+  "url": "https://skulptur-projekte-archiv.de/media/cache/1e/f3/1ef359e23d4ff3b5436ccc73196cbafd.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:3UKSRjwsDUE": {
+  "url": "https://www.youtube.com/watch?v=3UKSRjwsDUE",
+  "ok": true,
+  "platform": "youtube",
+  "id": "3UKSRjwsDUE",
+  "title": "Pierre Huyghe \"Liminal\", a Punta della Dogana - Teaser",
+  "author": "Palazzo Grassi - Punta della Dogana",
+  "thumbnail": "https://i.ytimg.com/vi/3UKSRjwsDUE/hqdefault.jpg"
+ },
+ "video:youtube:sX1tk-6xsWE": {
+  "url": "https://www.youtube.com/watch?v=sX1tk-6xsWE",
+  "ok": true,
+  "platform": "youtube",
+  "id": "sX1tk-6xsWE",
+  "title": "\"Liminal\" a Punta della Dogana: intervista a Pierre Huyghe",
+  "author": "Palazzo Grassi - Punta della Dogana",
+  "thumbnail": "https://i.ytimg.com/vi/sX1tk-6xsWE/hqdefault.jpg"
+ },
+ "video:youtube:6Po0r5sX6oo": {
+  "url": "https://www.youtube.com/watch?v=6Po0r5sX6oo",
+  "ok": true,
+  "platform": "youtube",
+  "id": "6Po0r5sX6oo",
+  "title": "THE 4TH VH AWARD: Artist Interview - Lawrence Lek",
+  "author": "VH AWARD",
+  "thumbnail": "https://i.ytimg.com/vi/6Po0r5sX6oo/hqdefault.jpg"
+ },
+ "img:https://cdn.prod.website-files.com/65f0380da79777009462a09f/66b96b479ac465679620ba2c_00_LawrenceLek_BlackCloudHighway_%E9%BB%91%E4%BA%91%E9%AB%98%E9%80%9F%E5%85%AC%E8%B7%AF_Poster_Main_FinalPressImage_May2023_Landscape.jpg": {
+  "url": "https://cdn.prod.website-files.com/65f0380da79777009462a09f/66b96b479ac465679620ba2c_00_LawrenceLek_BlackCloudHighway_%E9%BB%91%E4%BA%91%E9%AB%98%E9%80%9F%E5%85%AC%E8%B7%AF_Poster_Main_FinalPressImage_May2023_Landscape.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:RfGJAJwof7A": {
+  "url": "https://www.youtube.com/watch?v=RfGJAJwof7A",
+  "ok": true,
+  "platform": "youtube",
+  "id": "RfGJAJwof7A",
+  "title": "Lawrence Lek: NOX",
+  "author": "LAS Art Foundation",
+  "thumbnail": "https://i.ytimg.com/vi/RfGJAJwof7A/hqdefault.jpg"
+ },
+ "img:https://cdn.prod.website-files.com/65f0380da79777009462a09f/6601a8534e723673c5a5a280_NOX-SCREENSHOT-03.jpg": {
+  "url": "https://cdn.prod.website-files.com/65f0380da79777009462a09f/6601a8534e723673c5a5a280_NOX-SCREENSHOT-03.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://media.timeout.com/images/105937683/image.jpg": {
+  "url": "https://media.timeout.com/images/105937683/image.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://www.ica.art/media/06895.jpg": {
+  "url": "https://www.ica.art/media/06895.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:xkrJwURBEfg": {
+  "url": "https://www.youtube.com/watch?v=xkrJwURBEfg",
+  "ok": true,
+  "platform": "youtube",
+  "id": "xkrJwURBEfg",
+  "title": "Harold Cohen: AARON | Discussing the Earliest Artificial Intelligence Program for Artmaking",
+  "author": "Whitney Museum of American Art",
+  "thumbnail": "https://i.ytimg.com/vi/xkrJwURBEfg/hqdefault.jpg"
+ },
+ "img:https://whitneymedia.org/assets/image/829164/RS73495_Harold-Cohen-AARON-for-KCat-2021_web.jpg": {
+  "url": "https://whitneymedia.org/assets/image/829164/RS73495_Harold-Cohen-AARON-for-KCat-2021_web.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:RZtZia4ZkX8": {
+  "url": "https://www.youtube.com/watch?v=RZtZia4ZkX8",
+  "ok": true,
+  "platform": "youtube",
+  "id": "RZtZia4ZkX8",
+  "title": "Evolved Virtual Creatures (1994)",
+  "author": "karlsims",
+  "thumbnail": "https://i.ytimg.com/vi/RZtZia4ZkX8/hqdefault.jpg"
+ },
+ "img:http://www.karlsims.com/creatures-crab-vs-arm.jpg": {
+  "url": "http://www.karlsims.com/creatures-crab-vs-arm.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:http://www.karlsims.com/galapagos/galapagos-icc.jpg": {
+  "url": "http://www.karlsims.com/galapagos/galapagos-icc.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://www.karlsims.com/galapagos/image39.jpg": {
+  "url": "https://www.karlsims.com/galapagos/image39.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://freight.cargo.site/w/300/i/de7c979b64dd70da02ce327594d6a4f95dc5e44583fcc925f96925c99b138983/deepswamp.jpeg": {
+  "url": "https://freight.cargo.site/w/300/i/de7c979b64dd70da02ce327594d6a4f95dc5e44583fcc925f96925c99b138983/deepswamp.jpeg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:GIPBR20xDMQ": {
+  "url": "https://www.youtube.com/watch?v=GIPBR20xDMQ",
+  "ok": true,
+  "platform": "youtube",
+  "id": "GIPBR20xDMQ",
+  "title": "The Triantafyllidis. radicalization pipeline",
+  "author": "Vicente Camarasa",
+  "thumbnail": "https://i.ytimg.com/vi/GIPBR20xDMQ/hqdefault.jpg"
+ },
+ "img:https://arxiv.org/html/2511.07161v3/assets/ss.png": {
+  "url": "https://arxiv.org/html/2511.07161v3/assets/ss.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2511.07161": {
+  "arxiv": "2511.07161",
+  "ok": true,
+  "type": "arxiv",
+  "title": "LLMscape",
+  "year": 2025,
+  "url": "https://arxiv.org/abs/2511.07161"
+ },
+ "video:youtube:zsdvvBlK-Ic": {
+  "url": "https://www.youtube.com/watch?v=zsdvvBlK-Ic",
+  "ok": true,
+  "platform": "youtube",
+  "id": "zsdvvBlK-Ic",
+  "title": "Generation — Short Film by Riccardo Fusetti",
+  "author": "Artificial Indie",
+  "thumbnail": "https://i.ytimg.com/vi/zsdvvBlK-Ic/hqdefault.jpg"
+ },
+ "video:youtube:n3R5wh8ufUY": {
+  "url": "https://www.youtube.com/watch?v=n3R5wh8ufUY",
+  "ok": true,
+  "platform": "youtube",
+  "id": "n3R5wh8ufUY",
+  "title": "Checkpoint — Creativity in the Age of AI",
+  "author": "Artificial Indie",
+  "thumbnail": "https://i.ytimg.com/vi/n3R5wh8ufUY/hqdefault.jpg"
+ },
+ "video:youtube:6nTbkhnTWtg": {
+  "url": "https://www.youtube.com/watch?v=6nTbkhnTWtg",
+  "ok": true,
+  "platform": "youtube",
+  "id": "6nTbkhnTWtg",
+  "title": "Given Again | Neural Radiance Field (NeRF) Short Film",
+  "author": "Jake Oleson",
+  "thumbnail": "https://i.ytimg.com/vi/6nTbkhnTWtg/hqdefault.jpg"
+ },
+ "video:youtube:0GInmi14IVE": {
+  "url": "https://www.youtube.com/watch?v=0GInmi14IVE",
+  "ok": true,
+  "platform": "youtube",
+  "id": "0GInmi14IVE",
+  "title": "2024 AI Film Festival | Get Me Out",
+  "author": "EDG",
+  "thumbnail": "https://i.ytimg.com/vi/0GInmi14IVE/hqdefault.jpg"
+ },
+ "video:youtube:NmxEqrlJmhU": {
+  "url": "https://www.youtube.com/watch?v=NmxEqrlJmhU",
+  "ok": true,
+  "platform": "youtube",
+  "id": "NmxEqrlJmhU",
+  "title": "e^iπ + 1 0 by Junie Lau - (Dec 2023）",
+  "author": "MASSIVE STUDIOS",
+  "thumbnail": "https://i.ytimg.com/vi/NmxEqrlJmhU/hqdefault.jpg"
+ },
+ "video:youtube:UCiSWcHSdYE": {
+  "url": "https://www.youtube.com/watch?v=UCiSWcHSdYE",
+  "ok": true,
+  "platform": "youtube",
+  "id": "UCiSWcHSdYE",
+  "title": "Dear \"Stranger\" | 浮生若夢 by Junie Lau · Google I/O 2025",
+  "author": "Junie Lau",
+  "thumbnail": "https://i.ytimg.com/vi/UCiSWcHSdYE/hqdefault.jpg"
+ },
+ "video:youtube:dRFuTIjkiSg": {
+  "url": "https://www.youtube.com/watch?v=dRFuTIjkiSg",
+  "ok": true,
+  "platform": "youtube",
+  "id": "dRFuTIjkiSg",
+  "title": "WHERE DO GRANDMAS GO WHEN THEY GET LOST? | Drama Short Film | Aideate Films",
+  "author": "Aideate Films",
+  "thumbnail": "https://i.ytimg.com/vi/dRFuTIjkiSg/hqdefault.jpg"
+ },
+ "video:youtube:wytfCS-N8Sk": {
+  "url": "https://www.youtube.com/watch?v=wytfCS-N8Sk",
+  "ok": true,
+  "platform": "youtube",
+  "id": "wytfCS-N8Sk",
+  "title": "A Face Only A Mother Could Love | A Short-Film by Robert Gaudette.",
+  "author": "Robert Gaudette AI",
+  "thumbnail": "https://i.ytimg.com/vi/wytfCS-N8Sk/hqdefault.jpg"
+ },
+ "video:youtube:dHE7Yj7Mdwo": {
+  "url": "https://www.youtube.com/watch?v=dHE7Yj7Mdwo",
+  "ok": true,
+  "platform": "youtube",
+  "id": "dHE7Yj7Mdwo",
+  "title": "SYNAPTICON – Albert.DATA",
+  "author": "Albert_DATA",
+  "thumbnail": "https://i.ytimg.com/vi/dHE7Yj7Mdwo/hqdefault.jpg"
+ },
+ "video:youtube:tvHm6Zghv4s": {
+  "url": "https://www.youtube.com/watch?v=tvHm6Zghv4s",
+  "ok": true,
+  "platform": "youtube",
+  "id": "tvHm6Zghv4s",
+  "title": "TO DEAR ME | Beijing Film Festival AIGC 2024 Best Short Film | Aideate Films",
+  "author": "Aideate Films",
+  "thumbnail": "https://i.ytimg.com/vi/tvHm6Zghv4s/hqdefault.jpg"
+ },
+ "video:youtube:Wyf6bGvxses": {
+  "url": "https://www.youtube.com/watch?v=Wyf6bGvxses",
+  "ok": true,
+  "platform": "youtube",
+  "id": "Wyf6bGvxses",
+  "title": "Love at First Sight — Kling AI x Jacopo Reale",
+  "author": "Kling AI",
+  "thumbnail": "https://i.ytimg.com/vi/Wyf6bGvxses/hqdefault.jpg"
+ },
+ "video:youtube:9nTlU8U54WA": {
+  "url": "https://www.youtube.com/watch?v=9nTlU8U54WA",
+  "ok": true,
+  "platform": "youtube",
+  "id": "9nTlU8U54WA",
+  "title": "Thank you, mom | Official Open AI x Tribeca Short Film (2024)",
+  "author": "MTH Studio",
+  "thumbnail": "https://i.ytimg.com/vi/9nTlU8U54WA/hqdefault.jpg"
+ },
+ "video:youtube:3V1dmLDRyuo": {
+  "url": "https://www.youtube.com/watch?v=3V1dmLDRyuo",
+  "ok": true,
+  "platform": "youtube",
+  "id": "3V1dmLDRyuo",
+  "title": "首部AI全流程微短剧《中国神话》第一集《补天》 |《中国神话》华语动漫",
+  "author": "华语动漫",
+  "thumbnail": "https://i.ytimg.com/vi/3V1dmLDRyuo/hqdefault.jpg"
+ },
+ "video:youtube:JCikaK9YVEI": {
+  "url": "https://www.youtube.com/watch?v=JCikaK9YVEI",
+  "ok": true,
+  "platform": "youtube",
+  "id": "JCikaK9YVEI",
+  "title": "🎬 Introducing \"Loading\", the world's first AI-generated anthology series, Kling AI & Outliers Media!",
+  "author": "Kling AI",
+  "thumbnail": "https://i.ytimg.com/vi/JCikaK9YVEI/hqdefault.jpg"
+ },
+ "video:youtube:7vJfyDgPc7o": {
+  "url": "https://www.youtube.com/watch?v=7vJfyDgPc7o",
+  "ok": true,
+  "platform": "youtube",
+  "id": "7vJfyDgPc7o",
+  "title": "JIA Zhang-Ke x KLING AI: Wheat Harvest🌾",
+  "author": "Kling AI",
+  "thumbnail": "https://i.ytimg.com/vi/7vJfyDgPc7o/hqdefault.jpg"
+ },
+ "video:youtube:YTVRhTgogsY": {
+  "url": "https://www.youtube.com/watch?v=YTVRhTgogsY",
+  "ok": true,
+  "platform": "youtube",
+  "id": "YTVRhTgogsY",
+  "title": "Tim YIP x KLING AI: Courier🪐",
+  "author": "Kling AI",
+  "thumbnail": "https://i.ytimg.com/vi/YTVRhTgogsY/hqdefault.jpg"
+ },
+ "video:youtube:Rt1DaZz0tZQ": {
+  "url": "https://www.youtube.com/watch?v=Rt1DaZz0tZQ",
+  "ok": true,
+  "platform": "youtube",
+  "id": "Rt1DaZz0tZQ",
+  "title": "NEXTGEN Creative Contest | Alzheimer",
+  "author": "Kling AI",
+  "thumbnail": "https://i.ytimg.com/vi/Rt1DaZz0tZQ/hqdefault.jpg"
+ },
+ "video:youtube:vNm_XbkiOcY": {
+  "url": "https://www.youtube.com/watch?v=vNm_XbkiOcY",
+  "ok": true,
+  "platform": "youtube",
+  "id": "vNm_XbkiOcY",
+  "title": "NEXTGEN Creative Contest | Ghost Lap",
+  "author": "Kling AI",
+  "thumbnail": "https://i.ytimg.com/vi/vNm_XbkiOcY/hqdefault.jpg"
+ },
+ "video:youtube:eoZyWHLHHLY": {
+  "url": "https://www.youtube.com/watch?v=eoZyWHLHHLY",
+  "ok": true,
+  "platform": "youtube",
+  "id": "eoZyWHLHHLY",
+  "title": "The Well",
+  "author": "Dorian & Daniel",
+  "thumbnail": "https://i.ytimg.com/vi/eoZyWHLHHLY/hqdefault.jpg"
+ },
+ "video:youtube:tHGDydjDr_Y": {
+  "url": "https://www.youtube.com/watch?v=tHGDydjDr_Y",
+  "ok": true,
+  "platform": "youtube",
+  "id": "tHGDydjDr_Y",
+  "title": "cai guo-qiang’s AI model makes its solo exhibition debut in macau with cAI™: soul scan",
+  "author": "designboom",
+  "thumbnail": "https://i.ytimg.com/vi/tHGDydjDr_Y/hqdefault.jpg"
+ },
+ "img:https://caiguoqiang.com/wp-content/uploads/2024/11/01-1.png": {
+  "url": "https://caiguoqiang.com/wp-content/uploads/2024/11/01-1.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "video:youtube:0t3sDB8cCZ4": {
+  "url": "https://www.youtube.com/watch?v=0t3sDB8cCZ4",
+  "ok": true,
+  "platform": "youtube",
+  "id": "0t3sDB8cCZ4",
+  "title": "drones, fireworks & AI unite in cai guo-qiang's arena-sized spectacle at LA memorial coliseum",
+  "author": "designboom",
+  "thumbnail": "https://i.ytimg.com/vi/0t3sDB8cCZ4/hqdefault.jpg"
+ },
+ "video:youtube:mnFZyQ3S4vs": {
+  "url": "https://www.youtube.com/watch?v=mnFZyQ3S4vs",
+  "ok": true,
+  "platform": "youtube",
+  "id": "mnFZyQ3S4vs",
+  "title": "Venice Immersive 2024 - In the Realm of Ripley",
+  "author": "BiennaleChannel",
+  "thumbnail": "https://i.ytimg.com/vi/mnFZyQ3S4vs/hqdefault.jpg"
+ },
+ "img:https://static.labiennale.org/cdn/ff/QWjkRabh-KALXFLvKkYBBUEkMxhiusTYZWguF97lKHQ/1797468853/public/styles/seo_thumbnail/public/cinema/2024/Schede_film/970x647/Ve_Immersive/in_the_realm_of_ripley.jpg?itok=IV5h1nFc": {
+  "url": "https://static.labiennale.org/cdn/ff/QWjkRabh-KALXFLvKkYBBUEkMxhiusTYZWguF97lKHQ/1797468853/public/styles/seo_thumbnail/public/cinema/2024/Schede_film/970x647/Ve_Immersive/in_the_realm_of_ripley.jpg?itok=IV5h1nFc",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:UQ3HCloXspk": {
+  "url": "https://www.youtube.com/watch?v=UQ3HCloXspk",
+  "ok": true,
+  "platform": "youtube",
+  "id": "UQ3HCloXspk",
+  "title": "Venice Immersive 2025 - 8 pm and the Cat",
+  "author": "BiennaleChannel",
+  "thumbnail": "https://i.ytimg.com/vi/UQ3HCloXspk/hqdefault.jpg"
+ },
+ "img:https://static.labiennale.org/cdn/ff/RjPNL2v5t-_A_WO3OW2oK70L20-FK9o13RxtsCMbivQ/1797755371/public/styles/seo_thumbnail/public/cinema/2025/Schede_film/970x647/Ve_Immersive/8_pm_and_the_cat.jpg?itok=Dy1GHgNZ": {
+  "url": "https://static.labiennale.org/cdn/ff/RjPNL2v5t-_A_WO3OW2oK70L20-FK9o13RxtsCMbivQ/1797755371/public/styles/seo_thumbnail/public/cinema/2025/Schede_film/970x647/Ve_Immersive/8_pm_and_the_cat.jpg?itok=Dy1GHgNZ",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:jNoNrALLoIE": {
+  "url": "https://www.youtube.com/watch?v=jNoNrALLoIE",
+  "ok": true,
+  "platform": "youtube",
+  "id": "jNoNrALLoIE",
+  "title": "Asteroid (2025)",
+  "author": "HSVA",
+  "thumbnail": "https://i.ytimg.com/vi/jNoNrALLoIE/hqdefault.jpg"
+ },
+ "img:https://static.labiennale.org/cdn/ff/ONBTGUdJoi85W5lr0gGZ0q1jxdmQkuXko0wnYl_ZtiY/1797461575/public/styles/seo_thumbnail/public/cinema/2025/Schede_film/970x647/Ve_Immersive/asteroid_2.jpg?itok=A_EVy6X0": {
+  "url": "https://static.labiennale.org/cdn/ff/ONBTGUdJoi85W5lr0gGZ0q1jxdmQkuXko0wnYl_ZtiY/1797461575/public/styles/seo_thumbnail/public/cinema/2025/Schede_film/970x647/Ve_Immersive/asteroid_2.jpg?itok=A_EVy6X0",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:mAfxvuoRqQU": {
+  "url": "https://www.youtube.com/watch?v=mAfxvuoRqQU",
+  "ok": true,
+  "platform": "youtube",
+  "id": "mAfxvuoRqQU",
+  "title": "Venice Immersive 2025 - Ancestors",
+  "author": "BiennaleChannel",
+  "thumbnail": "https://i.ytimg.com/vi/mAfxvuoRqQU/hqdefault.jpg"
+ },
+ "img:https://static.labiennale.org/cdn/ff/133bASpEAaN60B8rZsv3hCy-9wfZlCemvuZ68ynWhxk/1797455327/public/styles/seo_thumbnail/public/cinema/2025/Schede_film/970x647/Ve_Immersive/ancestors.jpg?itok=8uI0Vzug": {
+  "url": "https://static.labiennale.org/cdn/ff/133bASpEAaN60B8rZsv3hCy-9wfZlCemvuZ68ynWhxk/1797455327/public/styles/seo_thumbnail/public/cinema/2025/Schede_film/970x647/Ve_Immersive/ancestors.jpg?itok=8uI0Vzug",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:BOhPWreVAAM": {
+  "url": "https://www.youtube.com/watch?v=BOhPWreVAAM",
+  "ok": true,
+  "platform": "youtube",
+  "id": "BOhPWreVAAM",
+  "title": "Venice Immersive 2025 - Wayne McGregor: On The Other Earth",
+  "author": "BiennaleChannel",
+  "thumbnail": "https://i.ytimg.com/vi/BOhPWreVAAM/hqdefault.jpg"
+ },
+ "img:https://static.labiennale.org/cdn/ff/VtpDo_74v-Z2b9qiMaS9SuWw-6bUqq59vEH7_YVf5YA/1797614471/public/styles/seo_thumbnail/public/cinema/2025/Schede_film/970x647/Ve_Immersive/on_the_other_earth.jpg?itok=hcVyv5cf": {
+  "url": "https://static.labiennale.org/cdn/ff/VtpDo_74v-Z2b9qiMaS9SuWw-6bUqq59vEH7_YVf5YA/1797614471/public/styles/seo_thumbnail/public/cinema/2025/Schede_film/970x647/Ve_Immersive/on_the_other_earth.jpg?itok=hcVyv5cf",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:pF0o5fO0-a4": {
+  "url": "https://www.youtube.com/watch?v=pF0o5fO0-a4",
+  "ok": true,
+  "platform": "youtube",
+  "id": "pF0o5fO0-a4",
+  "title": "Rashaad Newsome: BEING (The Digital Griot)",
+  "author": "Stanford HAI",
+  "thumbnail": "https://i.ytimg.com/vi/pF0o5fO0-a4/hqdefault.jpg"
+ },
+ "video:youtube:QXoyPsIWnG4": {
+  "url": "https://www.youtube.com/watch?v=QXoyPsIWnG4",
+  "ok": true,
+  "platform": "youtube",
+  "id": "QXoyPsIWnG4",
+  "title": "Synthetic Memories: Visualising Edward's Memories with AI",
+  "author": "Domestic Data Streamers",
+  "thumbnail": "https://i.ytimg.com/vi/QXoyPsIWnG4/hqdefault.jpg"
+ },
+ "img:https://cdn.domesticstreamers.com/strapi-uploads/assets/og_image_synthetic_memories_35_9b5be453e3.jpg": {
+  "url": "https://cdn.domesticstreamers.com/strapi-uploads/assets/og_image_synthetic_memories_35_9b5be453e3.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:Iyrh_OPA2L0": {
+  "url": "https://www.youtube.com/watch?v=Iyrh_OPA2L0",
+  "ok": true,
+  "platform": "youtube",
+  "id": "Iyrh_OPA2L0",
+  "title": "AI Nüshu (AI女书)",
+  "author": "Yuqian Sun",
+  "thumbnail": "https://i.ytimg.com/vi/Iyrh_OPA2L0/hqdefault.jpg"
+ },
+ "img:https://freight.cargo.site/w/1200/i/1f6f00a66ba141586430f94d0c6ce16beb5ae16433171543f2799988a6324576/coverF.jpeg": {
+  "url": "https://freight.cargo.site/w/1200/i/1f6f00a66ba141586430f94d0c6ce16beb5ae16433171543f2799988a6324576/coverF.jpeg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:vimeo:1023520398": {
+  "url": "https://vimeo.com/1023520398",
+  "ok": true,
+  "platform": "vimeo",
+  "id": "1023520398",
+  "embeddable": true,
+  "title": "Bla Blavatar vs. Jaap Blonk - IZIS Festival 4 Oct 2024",
+  "thumbnail": "https://i.vimeocdn.com/video/1942690140-f31705f788d93640fbaba84f17bd108198e0ff91d2edf0dceaef4ce858b46e7d-d?f=webp&region=us"
+ },
+ "video:mp4:https://cdn.sanity.io/files/r3cqqvej/production/2a26f90c77f8eed1b8bcc6e65283c2d84e7643ab.mp4": {
+  "url": "https://cdn.sanity.io/files/r3cqqvej/production/2a26f90c77f8eed1b8bcc6e65283c2d84e7643ab.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://cdn.sanity.io/files/r3cqqvej/production/2a26f90c77f8eed1b8bcc6e65283c2d84e7643ab.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://cdn.sanity.io/images/r3cqqvej/production/327cf6f51957dfc2e170317ea4c18174e4723708-1280x720.jpg?w=1200&h=630&fit=max&fm=jpg&q=80&frame=1": {
+  "url": "https://cdn.sanity.io/images/r3cqqvej/production/327cf6f51957dfc2e170317ea4c18174e4723708-1280x720.jpg?w=1200&h=630&fit=max&fm=jpg&q=80&frame=1",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:6PEWd_vEI00": {
+  "url": "https://www.youtube.com/watch?v=6PEWd_vEI00",
+  "ok": true,
+  "platform": "youtube",
+  "id": "6PEWd_vEI00",
+  "title": "PING PONG Trailer – DOK Leipzig 2025",
+  "author": "DOK Leipzig",
+  "thumbnail": "https://i.ytimg.com/vi/6PEWd_vEI00/hqdefault.jpg"
+ },
+ "video:vimeo:1142042884": {
+  "url": "https://vimeo.com/1142042884",
+  "ok": true,
+  "platform": "vimeo",
+  "id": "1142042884",
+  "embeddable": true,
+  "title": "Ancestors (Kaltaiset)",
+  "thumbnail": "https://i.vimeocdn.com/video/2089661572-f834376d9db5d419ba10b27e7388f6f05dc40eacff3bff75c49fd3a1e12aa3ad-d?f=webp&region=us"
+ },
+ "video:youtube:BAGfbBYPrE0": {
+  "url": "https://www.youtube.com/watch?v=BAGfbBYPrE0",
+  "ok": true,
+  "platform": "youtube",
+  "id": "BAGfbBYPrE0",
+  "title": "FOREVER MEETINGS documentation",
+  "author": "Sarah Rothberg",
+  "thumbnail": "https://i.ytimg.com/vi/BAGfbBYPrE0/hqdefault.jpg"
+ },
+ "img:https://freight.cargo.site/w/1200/i/fd49d656521e6b06208abcae79bc8ff174a90a83f401b651d647047868f6f620/FOREVER-MEETINGS_Bitforms-Gallery_23649-2_5000px_300dpi.jpg": {
+  "url": "https://freight.cargo.site/w/1200/i/fd49d656521e6b06208abcae79bc8ff174a90a83f401b651d647047868f6f620/FOREVER-MEETINGS_Bitforms-Gallery_23649-2_5000px_300dpi.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:837Eem9oIhY": {
+  "url": "https://www.youtube.com/watch?v=837Eem9oIhY",
+  "ok": true,
+  "platform": "youtube",
+  "id": "837Eem9oIhY",
+  "title": "The Game of Whispers",
+  "author": "The Garden in the Machine",
+  "thumbnail": "https://i.ytimg.com/vi/837Eem9oIhY/hqdefault.jpg"
+ },
+ "video:youtube:b003cz5WYPs": {
+  "url": "https://www.youtube.com/watch?v=b003cz5WYPs",
+  "ok": true,
+  "platform": "youtube",
+  "id": "b003cz5WYPs",
+  "title": "Burn from Absence - Official Trailer",
+  "author": "Expériences Infinity",
+  "thumbnail": "https://i.ytimg.com/vi/b003cz5WYPs/hqdefault.jpg"
+ },
+ "img:https://my.idfa.nl/image-transforms/5dbb3aca-80c8-4ee3-9236-b1b59b2710a2/2500.jpeg": {
+  "url": "https://my.idfa.nl/image-transforms/5dbb3aca-80c8-4ee3-9236-b1b59b2710a2/2500.jpeg",
+  "ok": true,
+  "type": "image",
+  "content_type": "application/octet-stream"
+ },
+ "video:youtube:6aGywrS-_oM": {
+  "url": "https://www.youtube.com/watch?v=6aGywrS-_oM",
+  "ok": true,
+  "platform": "youtube",
+  "id": "6aGywrS-_oM",
+  "title": "Colección SOLO AI Award-winning film Sincerely Victor Pike, By Gregor Petrikovič",
+  "author": "Art Plugged",
+  "thumbnail": "https://i.ytimg.com/vi/6aGywrS-_oM/hqdefault.jpg"
+ },
+ "img:https://my.idfa.nl/image-transforms/75b7cb17-7f7a-4214-8b1f-d9faff8e6b0a/2500.jpeg": {
+  "url": "https://my.idfa.nl/image-transforms/75b7cb17-7f7a-4214-8b1f-d9faff8e6b0a/2500.jpeg",
+  "ok": true,
+  "type": "image",
+  "content_type": "application/octet-stream"
+ },
+ "video:youtube:jdqzOkmJATw": {
+  "url": "https://www.youtube.com/watch?v=jdqzOkmJATw",
+  "ok": true,
+  "platform": "youtube",
+  "id": "jdqzOkmJATw",
+  "title": "The Vivid Unknown @ BAM",
+  "author": "John Fitzgerald",
+  "thumbnail": "https://i.ytimg.com/vi/jdqzOkmJATw/hqdefault.jpg"
+ },
+ "img:https://competitionimmersive.festival-cannes.com/wp-content/uploads/2025/03/Beyond-The-Vivid-Unknown-Hero.jpg": {
+  "url": "https://competitionimmersive.festival-cannes.com/wp-content/uploads/2025/03/Beyond-The-Vivid-Unknown-Hero.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:rl7oM5fmsOY": {
+  "url": "https://www.youtube.com/watch?v=rl7oM5fmsOY",
+  "ok": true,
+  "platform": "youtube",
+  "id": "rl7oM5fmsOY",
+  "title": "tAxI Trailer",
+  "author": "nilor corp",
+  "thumbnail": "https://i.ytimg.com/vi/rl7oM5fmsOY/hqdefault.jpg"
+ },
+ "img:https://competitionimmersive.festival-cannes.com/wp-content/uploads/2025/03/tAxI-Image-Hero-scaled.jpg": {
+  "url": "https://competitionimmersive.festival-cannes.com/wp-content/uploads/2025/03/tAxI-Image-Hero-scaled.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:vimeo:1175507553": {
+  "url": "https://vimeo.com/1175507553",
+  "ok": true,
+  "platform": "vimeo",
+  "id": "1175507553",
+  "embeddable": true,
+  "title": "GAWD Trailer",
+  "thumbnail": "https://i.vimeocdn.com/video/2136358579-d5e1069cbb2c73b48c9f6430738e229cca66baefc2d564ac47155a47594ecba9-d?f=webp&region=us"
+ },
+ "img:https://competitionimmersive.festival-cannes.com/wp-content/uploads/2026/02/GAWD-Hero-Image-Light-scaled.jpg": {
+  "url": "https://competitionimmersive.festival-cannes.com/wp-content/uploads/2026/02/GAWD-Hero-Image-Light-scaled.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:4E5tZy0VUqw": {
+  "url": "https://www.youtube.com/watch?v=4E5tZy0VUqw",
+  "ok": true,
+  "platform": "youtube",
+  "id": "4E5tZy0VUqw",
+  "title": "AI Hyperrealism TRAILER",
+  "author": "Martyna Marciniak",
+  "thumbnail": "https://i.ytimg.com/vi/4E5tZy0VUqw/hqdefault.jpg"
+ },
+ "video:youtube:uAPUkgeiFVY": {
+  "url": "https://www.youtube.com/watch?v=uAPUkgeiFVY",
+  "ok": true,
+  "platform": "youtube",
+  "id": "uAPUkgeiFVY",
+  "title": "Kendrick Lamar - The Heart Part 5",
+  "author": "KendrickLamarVEVO",
+  "thumbnail": "https://i.ytimg.com/vi/uAPUkgeiFVY/hqdefault.jpg"
+ },
+ "video:youtube:DNyxZi9Gp_4": {
+  "url": "https://www.youtube.com/watch?v=DNyxZi9Gp_4",
+  "ok": true,
+  "platform": "youtube",
+  "id": "DNyxZi9Gp_4",
+  "title": "The Frost: Part 1 (2023) and Part 2 (2024)",
+  "author": "Waymark",
+  "thumbnail": "https://i.ytimg.com/vi/DNyxZi9Gp_4/hqdefault.jpg"
+ },
+ "video:youtube:Yy6fByUmPuE": {
+  "url": "https://www.youtube.com/watch?v=Yy6fByUmPuE",
+  "ok": true,
+  "platform": "youtube",
+  "id": "Yy6fByUmPuE",
+  "title": "Coca-Cola | Holidays Are Coming",
+  "author": "Coca-Cola",
+  "thumbnail": "https://i.ytimg.com/vi/Yy6fByUmPuE/hqdefault.jpg"
+ },
+ "video:youtube:mzXFURkcCt4": {
+  "url": "https://www.youtube.com/watch?v=mzXFURkcCt4",
+  "ok": true,
+  "platform": "youtube",
+  "id": "mzXFURkcCt4",
+  "title": "Kalshi - YOLO (Viral AI Ad)",
+  "author": "PJ Ace",
+  "thumbnail": "https://i.ytimg.com/vi/mzXFURkcCt4/hqdefault.jpg"
+ },
+ "video:youtube:UWMcm4upDDs": {
+  "url": "https://www.youtube.com/watch?v=UWMcm4upDDs",
+  "ok": true,
+  "platform": "youtube",
+  "id": "UWMcm4upDDs",
+  "title": "\"Welcome to Chechnya\": Protecting Identities with Digital Veils",
+  "author": "SPARK CG",
+  "thumbnail": "https://i.ytimg.com/vi/UWMcm4upDDs/hqdefault.jpg"
+ },
+ "video:youtube:qtY3RkmDC9E": {
+  "url": "https://www.youtube.com/watch?v=qtY3RkmDC9E",
+  "ok": true,
+  "platform": "youtube",
+  "id": "qtY3RkmDC9E",
+  "title": "Another Body | Official UK Trailer",
+  "author": "Modern Films",
+  "thumbnail": "https://i.ytimg.com/vi/qtY3RkmDC9E/hqdefault.jpg"
+ },
+ "video:youtube:APJAQoSCwuA": {
+  "url": "https://www.youtube.com/watch?v=APJAQoSCwuA",
+  "ok": true,
+  "platform": "youtube",
+  "id": "APJAQoSCwuA",
+  "title": "The Beatles - Now And Then - The Last Beatles Song (Short Film)",
+  "author": "TheBeatlesVEVO",
+  "thumbnail": "https://i.ytimg.com/vi/APJAQoSCwuA/hqdefault.jpg"
+ },
+ "video:youtube:YtjFyxOgdhY": {
+  "url": "https://www.youtube.com/watch?v=YtjFyxOgdhY",
+  "ok": true,
+  "platform": "youtube",
+  "id": "YtjFyxOgdhY",
+  "title": "Eno - A Generative Documentary",
+  "author": "Film First",
+  "thumbnail": "https://i.ytimg.com/vi/YtjFyxOgdhY/hqdefault.jpg"
+ },
+ "video:youtube:E4cLKIxt8W8": {
+  "url": "https://www.youtube.com/watch?v=E4cLKIxt8W8",
+  "ok": true,
+  "platform": "youtube",
+  "id": "E4cLKIxt8W8",
+  "title": "On This Day… 1776 | Official Trailer",
+  "author": "TIME",
+  "thumbnail": "https://i.ytimg.com/vi/E4cLKIxt8W8/hqdefault.jpg"
+ },
+ "video:youtube:F_WfIzYGlg4": {
+  "url": "https://www.youtube.com/watch?v=F_WfIzYGlg4",
+  "ok": true,
+  "platform": "youtube",
+  "id": "F_WfIzYGlg4",
+  "title": "The Origin of Toys“R”Us: Brand Film Teaser | Toys\"R\"Us",
+  "author": "Toys\"R\"Us",
+  "thumbnail": "https://i.ytimg.com/vi/F_WfIzYGlg4/hqdefault.jpg"
+ },
+ "video:youtube:PTngv5MmtXo": {
+  "url": "https://www.youtube.com/watch?v=PTngv5MmtXo",
+  "ok": true,
+  "platform": "youtube",
+  "id": "PTngv5MmtXo",
+  "title": "WATCH THE SKIES - World's first AI visual dubbed feature film",
+  "author": "CRAZY PICTURES",
+  "thumbnail": "https://i.ytimg.com/vi/PTngv5MmtXo/hqdefault.jpg"
+ },
+ "video:youtube:iqnBJHU7si4": {
+  "url": "https://www.youtube.com/watch?v=iqnBJHU7si4",
+  "ok": true,
+  "platform": "youtube",
+  "id": "iqnBJHU7si4",
+  "title": "Secret Invasion intro",
+  "author": "AttackZack Entertainment",
+  "thumbnail": "https://i.ytimg.com/vi/iqnBJHU7si4/hqdefault.jpg"
+ },
+ "video:youtube:1G5LArU7tmE": {
+  "url": "https://www.youtube.com/watch?v=1G5LArU7tmE",
+  "ok": true,
+  "platform": "youtube",
+  "id": "1G5LArU7tmE",
+  "title": "Gods Don't Give Gifts - Official Trailer (2026)",
+  "author": "Gossip Goblin",
+  "thumbnail": "https://i.ytimg.com/vi/1G5LArU7tmE/hqdefault.jpg"
+ },
+ "video:youtube:KN9NDpikYeM": {
+  "url": "https://www.youtube.com/watch?v=KN9NDpikYeM",
+  "ok": true,
+  "platform": "youtube",
+  "id": "KN9NDpikYeM",
+  "title": "DREAMS OF VIOLETS | Official Announcment Trailer (2026)",
+  "author": "FOUNTAIN Originals",
+  "thumbnail": "https://i.ytimg.com/vi/KN9NDpikYeM/hqdefault.jpg"
+ },
+ "video:youtube:CVzfQuC0aMU": {
+  "url": "https://www.youtube.com/watch?v=CVzfQuC0aMU",
+  "ok": true,
+  "platform": "youtube",
+  "id": "CVzfQuC0aMU",
+  "title": "Hell Grind | Official Trailer | Higgsfield Original Series",
+  "author": "Higgsfield AI",
+  "thumbnail": "https://i.ytimg.com/vi/CVzfQuC0aMU/hqdefault.jpg"
+ },
+ "video:youtube:3sVO_j4czYs": {
+  "url": "https://www.youtube.com/watch?v=3sVO_j4czYs",
+  "ok": true,
+  "platform": "youtube",
+  "id": "3sVO_j4czYs",
+  "title": "AI Commissioner | Comedy Sketch | Particle6",
+  "author": "Tilly Norwood",
+  "thumbnail": "https://i.ytimg.com/vi/3sVO_j4czYs/hqdefault.jpg"
+ },
+ "video:youtube:TqT4fDQQqCc": {
+  "url": "https://www.youtube.com/watch?v=TqT4fDQQqCc",
+  "ok": true,
+  "platform": "youtube",
+  "id": "TqT4fDQQqCc",
+  "title": "The Eternaut | Official Trailer | Netflix",
+  "author": "Netflix",
+  "thumbnail": "https://i.ytimg.com/vi/TqT4fDQQqCc/hqdefault.jpg"
+ },
+ "video:youtube:I_id-SkGU2k": {
+  "url": "https://www.youtube.com/watch?v=I_id-SkGU2k",
+  "ok": true,
+  "platform": "youtube",
+  "id": "I_id-SkGU2k",
+  "title": "Here - Official Trailer (HD)",
+  "author": "Sony Pictures Entertainment",
+  "thumbnail": "https://i.ytimg.com/vi/I_id-SkGU2k/hqdefault.jpg"
+ },
+ "video:youtube:HEs9miwtwh4": {
+  "url": "https://www.youtube.com/watch?v=HEs9miwtwh4",
+  "ok": true,
+  "platform": "youtube",
+  "id": "HEs9miwtwh4",
+  "title": "ANCESTRA by Eliza McNitt",
+  "author": "Primordial Soup",
+  "thumbnail": "https://i.ytimg.com/vi/HEs9miwtwh4/hqdefault.jpg"
+ },
+ "video:youtube:-qdx6VBJHBU": {
+  "url": "https://www.youtube.com/watch?v=-qdx6VBJHBU",
+  "ok": true,
+  "platform": "youtube",
+  "id": "-qdx6VBJHBU",
+  "title": "匚尺丨ㄒㄒ乇尺乙 -- An animated short created with AI",
+  "author": "The Critterz",
+  "thumbnail": "https://i.ytimg.com/vi/-qdx6VBJHBU/hqdefault.jpg"
+ },
+ "video:youtube:Lg4qUZ0Yrc0": {
+  "url": "https://www.youtube.com/watch?v=Lg4qUZ0Yrc0",
+  "ok": true,
+  "platform": "youtube",
+  "id": "Lg4qUZ0Yrc0",
+  "title": "Wonder AI on House of David",
+  "author": "Jon Erwin",
+  "thumbnail": "https://i.ytimg.com/vi/Lg4qUZ0Yrc0/hqdefault.jpg"
+ },
+ "video:youtube:1ZTEajxD6EU": {
+  "url": "https://www.youtube.com/watch?v=1ZTEajxD6EU",
+  "ok": true,
+  "platform": "youtube",
+  "id": "1ZTEajxD6EU",
+  "title": "An Inside Look at the Artists and AI Behind “The Wizard of Oz at Sphere”",
+  "author": "Sphere",
+  "thumbnail": "https://i.ytimg.com/vi/1ZTEajxD6EU/hqdefault.jpg"
+ },
+ "video:youtube:JU3qwmL3XYo": {
+  "url": "https://www.youtube.com/watch?v=JU3qwmL3XYo",
+  "ok": true,
+  "platform": "youtube",
+  "id": "JU3qwmL3XYo",
+  "title": "中国首部文生视频AI系列动画片《千秋诗颂》英文版今日发布",
+  "author": "中媒汇",
+  "thumbnail": "https://i.ytimg.com/vi/JU3qwmL3XYo/hqdefault.jpg"
+ },
+ "video:youtube:doQmimj0L_U": {
+  "url": "https://www.youtube.com/watch?v=doQmimj0L_U",
+  "ok": true,
+  "platform": "youtube",
+  "id": "doQmimj0L_U",
+  "title": "纯AI制作！2024科幻短剧《三星堆 未来启示录》预告，重现古蜀国青铜盛世",
+  "author": "电影时光",
+  "thumbnail": "https://i.ytimg.com/vi/doQmimj0L_U/hqdefault.jpg"
+ },
+ "video:youtube:5VZxtv1d-Ng": {
+  "url": "https://www.youtube.com/watch?v=5VZxtv1d-Ng",
+  "ok": true,
+  "platform": "youtube",
+  "id": "5VZxtv1d-Ng",
+  "title": "💥[MULTI SUB] 《山海奇镜之劈波斩浪》传闻中，获得山海镜的人都会不得善终。少年行舟为救母亲，毅然决然的拿起镜子，踏上了救母之路，途中又有哪些磨难在等着他呢？#古装#玄幻 #故事 #快手短剧",
+  "author": "快手短剧",
+  "thumbnail": "https://i.ytimg.com/vi/5VZxtv1d-Ng/hqdefault.jpg"
+ },
+ "video:youtube:WXqPBN7xkyM": {
+  "url": "https://www.youtube.com/watch?v=WXqPBN7xkyM",
+  "ok": true,
+  "platform": "youtube",
+  "id": "WXqPBN7xkyM",
+  "title": "10月23日，《三星堆：未来往事》全国上映！",
+  "author": "AI-Dream World",
+  "thumbnail": "https://i.ytimg.com/vi/WXqPBN7xkyM/hqdefault.jpg"
+ },
+ "video:youtube:Bh_tTrnUbLI": {
+  "url": "https://www.youtube.com/watch?v=Bh_tTrnUbLI",
+  "ok": true,
+  "platform": "youtube",
+  "id": "Bh_tTrnUbLI",
+  "title": "EP01【后西游记】齐天大圣封圣千年之际，山顶仙石经四十九日异象诞出小石猴孙小圣！#西游记 #玄幻 #ai #ai漫剧 #webtoon #后西游记",
+  "author": "芒果TV漫剧-Mango Animation",
+  "thumbnail": "https://i.ytimg.com/vi/Bh_tTrnUbLI/hqdefault.jpg"
+ },
+ "video:youtube:G4wJ4WeJrz4": {
+  "url": "https://www.youtube.com/watch?v=G4wJ4WeJrz4",
+  "ok": true,
+  "platform": "youtube",
+  "id": "G4wJ4WeJrz4",
+  "title": "air head 🎈 a sora short",
+  "author": "shy kids",
+  "thumbnail": "https://i.ytimg.com/vi/G4wJ4WeJrz4/hqdefault.jpg"
+ },
+ "video:youtube:-Nb-M1GAOX8": {
+  "url": "https://www.youtube.com/watch?v=-Nb-M1GAOX8",
+  "ok": true,
+  "platform": "youtube",
+  "id": "-Nb-M1GAOX8",
+  "title": "Washed Out - The Hardest Part (Official Video)",
+  "author": "Washed Out",
+  "thumbnail": "https://i.ytimg.com/vi/-Nb-M1GAOX8/hqdefault.jpg"
+ },
+ "video:youtube:sObLB1FWL9w": {
+  "url": "https://www.youtube.com/watch?v=sObLB1FWL9w",
+  "ok": true,
+  "platform": "youtube",
+  "id": "sObLB1FWL9w",
+  "title": "AI Film Festival 2023 | Runway",
+  "author": "Runway",
+  "thumbnail": "https://i.ytimg.com/vi/sObLB1FWL9w/hqdefault.jpg"
+ },
+ "video:youtube:zpAeygE4d1A": {
+  "url": "https://www.youtube.com/watch?v=zpAeygE4d1A",
+  "ok": true,
+  "platform": "youtube",
+  "id": "zpAeygE4d1A",
+  "title": "Total Pixel Space",
+  "author": "Jacob Adler",
+  "thumbnail": "https://i.ytimg.com/vi/zpAeygE4d1A/hqdefault.jpg"
+ },
+ "video:youtube:GmuLV9eMTkg": {
+  "url": "https://www.youtube.com/watch?v=GmuLV9eMTkg",
+  "ok": true,
+  "platform": "youtube",
+  "id": "GmuLV9eMTkg",
+  "title": "Façade trailer",
+  "author": "proceduralarts",
+  "thumbnail": "https://i.ytimg.com/vi/GmuLV9eMTkg/hqdefault.jpg"
+ },
+ "video:youtube:wUrwTYjFEmw": {
+  "url": "https://www.youtube.com/watch?v=wUrwTYjFEmw",
+  "ok": true,
+  "platform": "youtube",
+  "id": "wUrwTYjFEmw",
+  "title": "AI Dungeon Trailer",
+  "author": "AI Dungeon / Voyage",
+  "thumbnail": "https://i.ytimg.com/vi/wUrwTYjFEmw/hqdefault.jpg"
+ },
+ "img:https://latitude-standard-pull-zone-1.b-cdn.net/site_assets/aidungeon-landing/Pages/0ce07413-6623-4e8e-94ed-2d7cb5951a00.png": {
+  "url": "https://latitude-standard-pull-zone-1.b-cdn.net/site_assets/aidungeon-landing/Pages/0ce07413-6623-4e8e-94ed-2d7cb5951a00.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "video:youtube:8Xop95Fj89E": {
+  "url": "https://www.youtube.com/watch?v=8Xop95Fj89E",
+  "ok": true,
+  "platform": "youtube",
+  "id": "8Xop95Fj89E",
+  "title": "Turn story to life in 1001 Nights: A Co-Creative Game @ Yuqian Sun @ Ali Asadipour @ CH Lee @ RAY LC",
+  "author": "STUDIO FOR NARRATIVE SPACES",
+  "thumbnail": "https://i.ytimg.com/vi/8Xop95Fj89E/hqdefault.jpg"
+ },
+ "img:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2782660/header.jpg?t=1787257152": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2782660/header.jpg?t=1787257152",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2308.12915": {
+  "arxiv": "2308.12915",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Language as Reality: A Co-Creative Storytelling Game Experience in 1001 Nights using Generative AI",
+  "year": 2023,
+  "url": "https://arxiv.org/abs/2308.12915"
+ },
+ "video:youtube:4Sa653Ac9l4": {
+  "url": "https://www.youtube.com/watch?v=4Sa653Ac9l4",
+  "ok": true,
+  "platform": "youtube",
+  "id": "4Sa653Ac9l4",
+  "title": "The new frontier of interactive gaming | Vaudeville Demo | AI-driven whodunit",
+  "author": "Bumblebee Studios",
+  "thumbnail": "https://i.ytimg.com/vi/4Sa653Ac9l4/hqdefault.jpg"
+ },
+ "img:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2240920/313318b82be9d06f868356f415a04f07e39ee771/header.jpg?t=1770214371": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2240920/313318b82be9d06f868356f415a04f07e39ee771/header.jpg?t=1770214371",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:wHLXeyObc7s": {
+  "url": "https://www.youtube.com/watch?v=wHLXeyObc7s",
+  "ok": true,
+  "platform": "youtube",
+  "id": "wHLXeyObc7s",
+  "title": "顛覆傳統 MMO？逆水寒 AI 功能大揭秘！",
+  "author": "逆水寒",
+  "thumbnail": "https://i.ytimg.com/vi/wHLXeyObc7s/hqdefault.jpg"
+ },
+ "video:youtube:Jc3Sl_rvphw": {
+  "url": "https://www.youtube.com/watch?v=Jc3Sl_rvphw",
+  "ok": true,
+  "platform": "youtube",
+  "id": "Jc3Sl_rvphw",
+  "title": "\"Where Winds Meet\" Explore First 1 Hour - Opening, AI-based NPC, Character Creation & Multiplayer",
+  "author": "Linkai in Neverland",
+  "thumbnail": "https://i.ytimg.com/vi/Jc3Sl_rvphw/hqdefault.jpg"
+ },
+ "img:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3564740/0247f0fd5d9007ac397fbed65c62f6ed14e0341f/header_alt_assets_11.jpg?t=1794552485": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3564740/0247f0fd5d9007ac397fbed65c62f6ed14e0341f/header_alt_assets_11.jpg?t=1794552485",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:jHFpS6OjxzQ": {
+  "url": "https://www.youtube.com/watch?v=jHFpS6OjxzQ",
+  "ok": true,
+  "platform": "youtube",
+  "id": "jHFpS6OjxzQ",
+  "title": "DEAD MEAT Announcement Trailer",
+  "author": "Meaning Machine",
+  "thumbnail": "https://i.ytimg.com/vi/jHFpS6OjxzQ/hqdefault.jpg"
+ },
+ "img:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2628740/header.jpg?t=1794389770": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2628740/header.jpg?t=1794389770",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:NtFazaGaATg": {
+  "url": "https://www.youtube.com/watch?v=NtFazaGaATg",
+  "ok": true,
+  "platform": "youtube",
+  "id": "NtFazaGaATg",
+  "title": "Hidden Door Trailer - August 2025",
+  "author": "Hidden Door",
+  "thumbnail": "https://i.ytimg.com/vi/NtFazaGaATg/hqdefault.jpg"
+ },
+ "video:youtube:MFJHIr8nG5o": {
+  "url": "https://www.youtube.com/watch?v=MFJHIr8nG5o",
+  "ok": true,
+  "platform": "youtube",
+  "id": "MFJHIr8nG5o",
+  "title": "Infinite Craft [neal.fun]: Full Walkthrough - Crafting 500 Items!",
+  "author": "AliGames",
+  "thumbnail": "https://i.ytimg.com/vi/MFJHIr8nG5o/hqdefault.jpg"
+ },
+ "video:youtube:yn0iVOtr6FE": {
+  "url": "https://www.youtube.com/watch?v=yn0iVOtr6FE",
+  "ok": true,
+  "platform": "youtube",
+  "id": "yn0iVOtr6FE",
+  "title": "Nothing, Forever - Best Clips (AI Seinfeld) [Season 1]",
+  "author": "Superrome77",
+  "thumbnail": "https://i.ytimg.com/vi/yn0iVOtr6FE/hqdefault.jpg"
+ },
+ "video:youtube:JF2p0Hlg_5U": {
+  "url": "https://www.youtube.com/watch?v=JF2p0Hlg_5U",
+  "ok": true,
+  "platform": "youtube",
+  "id": "JF2p0Hlg_5U",
+  "title": "RELENTLESS DOPPELGANGER \\m/ \\m/ \\m/ \\m/ \\m/ \\m/ \\m/ \\m/ \\m/ \\m/ \\m/ \\m/ \\m/ \\m/",
+  "author": "DADABOTS",
+  "thumbnail": "https://i.ytimg.com/vi/JF2p0Hlg_5U/hqdefault.jpg"
+ },
+ "img:https://dadabots.com/img/albums/relentless-doppelganger.jpg": {
+  "url": "https://dadabots.com/img/albums/relentless-doppelganger.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:1811.06633": {
+  "arxiv": "1811.06633",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Generating Albums with SampleRNN to Imitate Metal, Rock, and Punk Bands",
+  "year": 2018,
+  "url": "https://arxiv.org/abs/1811.06633"
+ },
+ "video:youtube:Oow3FvAV6FQ": {
+  "url": "https://www.youtube.com/watch?v=Oow3FvAV6FQ",
+  "ok": true,
+  "platform": "youtube",
+  "id": "Oow3FvAV6FQ",
+  "title": "An AI Generated, never-ending discussion between Werner Herzog and Slavoj Zizek",
+  "author": "Being George ",
+  "thumbnail": "https://i.ytimg.com/vi/Oow3FvAV6FQ/hqdefault.jpg"
+ },
+ "img:https://infiniteconversation.com/img/infinite_conversation.jpg": {
+  "url": "https://infiniteconversation.com/img/infinite_conversation.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:LBEtS-sXqgY": {
+  "url": "https://www.youtube.com/watch?v=LBEtS-sXqgY",
+  "ok": true,
+  "platform": "youtube",
+  "id": "LBEtS-sXqgY",
+  "title": "Neuro-sama's OFFICAL 3D Debut!",
+  "author": "Neuro-sama",
+  "thumbnail": "https://i.ytimg.com/vi/LBEtS-sXqgY/hqdefault.jpg"
+ },
+ "video:youtube:sKs1OvIPdz8": {
+  "url": "https://www.youtube.com/watch?v=sKs1OvIPdz8",
+  "ok": true,
+  "platform": "youtube",
+  "id": "sKs1OvIPdz8",
+  "title": "Stellar Cafe - Launch Trailer",
+  "author": "AstroBeam",
+  "thumbnail": "https://i.ytimg.com/vi/sKs1OvIPdz8/hqdefault.jpg"
+ },
+ "img:https://www.stellarcafe.com/images/og-image.jpg": {
+  "url": "https://www.stellarcafe.com/images/og-image.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:YLdm77g5F2M": {
+  "url": "https://www.youtube.com/watch?v=YLdm77g5F2M",
+  "ok": true,
+  "platform": "youtube",
+  "id": "YLdm77g5F2M",
+  "title": "Prologue: Go Wayback! - Early Access Launch Trailer",
+  "author": "PLAYERUNKNOWN Productions",
+  "thumbnail": "https://i.ytimg.com/vi/YLdm77g5F2M/hqdefault.jpg"
+ },
+ "img:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2943740/862230cce78633d19b0e89cf013e830d4f26bb52/header.jpg?t=1781718474": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2943740/862230cce78633d19b0e89cf013e830d4f26bb52/header.jpg?t=1781718474",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:KTDghp7DTcc": {
+  "url": "https://www.youtube.com/watch?v=KTDghp7DTcc",
+  "ok": true,
+  "platform": "youtube",
+  "id": "KTDghp7DTcc",
+  "title": "AI2U: With You 'Til The End – Steam Early Access Release Trailer",
+  "author": "AI2U: With You 'Til The End",
+  "thumbnail": "https://i.ytimg.com/vi/KTDghp7DTcc/hqdefault.jpg"
+ },
+ "img:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2880730/2d88d82bffdd2fddceabfa9948d4ec86e749b150/header.jpg?t=1789534212": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2880730/2d88d82bffdd2fddceabfa9948d4ec86e749b150/header.jpg?t=1789534212",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:sc9OjL6Mjqo": {
+  "url": "https://i.ytimg.com/vi/sc9OjL6Mjqo/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:kPAEMUzDxuo": {
+  "url": "https://i.ytimg.com/vi/kPAEMUzDxuo/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:yZe5fnFB-ZE": {
+  "url": "https://i.ytimg.com/vi/yZe5fnFB-ZE/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:DNlr7olF6rE": {
+  "url": "https://i.ytimg.com/vi/DNlr7olF6rE/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:3CTvTKUNVCQ": {
+  "url": "https://i.ytimg.com/vi/3CTvTKUNVCQ/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:A9ybjalsets": {
+  "url": "https://i.ytimg.com/vi/A9ybjalsets/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:E8iYStsLF_Y": {
+  "url": "https://i.ytimg.com/vi/E8iYStsLF_Y/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:vtpVr5KVvnk": {
+  "url": "https://i.ytimg.com/vi/vtpVr5KVvnk/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:B2-dV8IrhWo": {
+  "url": "https://i.ytimg.com/vi/B2-dV8IrhWo/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:O5ZGlWB36J8": {
+  "url": "https://i.ytimg.com/vi/O5ZGlWB36J8/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:mPtcU9VmIIE": {
+  "url": "https://i.ytimg.com/vi/mPtcU9VmIIE/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:4e-3fq5y6A4": {
+  "url": "https://i.ytimg.com/vi/4e-3fq5y6A4/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:nGzAc9mIoTM": {
+  "url": "https://i.ytimg.com/vi/nGzAc9mIoTM/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:3PiwEQQNnBk": {
+  "url": "https://i.ytimg.com/vi/3PiwEQQNnBk/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:o_NaoVoxplY": {
+  "url": "https://i.ytimg.com/vi/o_NaoVoxplY/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:CKDwPyJaESk": {
+  "url": "https://i.ytimg.com/vi/CKDwPyJaESk/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:s_S3fomiXO0": {
+  "url": "https://i.ytimg.com/vi/s_S3fomiXO0/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:VrsEdWpg6Jw": {
+  "url": "https://i.ytimg.com/vi/VrsEdWpg6Jw/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:XA7HUf5saVM": {
+  "url": "https://i.ytimg.com/vi/XA7HUf5saVM/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:ICUoJBRNkkU": {
+  "url": "https://i.ytimg.com/vi/ICUoJBRNkkU/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:BWeZiEmWLoE": {
+  "url": "https://i.ytimg.com/vi/BWeZiEmWLoE/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:LWLadJFI8Pk": {
+  "url": "https://i.ytimg.com/vi/LWLadJFI8Pk/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:8ho5sXiDX_A": {
+  "url": "https://i.ytimg.com/vi/8ho5sXiDX_A/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:DE3402nH1wA": {
+  "url": "https://i.ytimg.com/vi/DE3402nH1wA/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:8H4jQJ-bE40": {
+  "url": "https://i.ytimg.com/vi/8H4jQJ-bE40/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:Jjv3m5oWICA": {
+  "url": "https://i.ytimg.com/vi/Jjv3m5oWICA/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:Mq9mInPLWBw": {
+  "url": "https://i.ytimg.com/vi/Mq9mInPLWBw/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:FKfCrChDWpY": {
+  "url": "https://i.ytimg.com/vi/FKfCrChDWpY/maxresdefault.jpg",
+  "ok": false,
+  "type": "image",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ "ytmax:wah0qnxdjG4": {
+  "url": "https://i.ytimg.com/vi/wah0qnxdjG4/maxresdefault.jpg",
+  "ok": false,
+  "type": "image",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ "ytmax:I0ZEZlI3J0s": {
+  "url": "https://i.ytimg.com/vi/I0ZEZlI3J0s/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:ggw22WTLNE8": {
+  "url": "https://i.ytimg.com/vi/ggw22WTLNE8/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:WY5gnHV5dBE": {
+  "url": "https://i.ytimg.com/vi/WY5gnHV5dBE/maxresdefault.jpg",
+  "ok": false,
+  "type": "image",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ "ytmax:5mg3MXETfj4": {
+  "url": "https://i.ytimg.com/vi/5mg3MXETfj4/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:wURnrU6aVwY": {
+  "url": "https://i.ytimg.com/vi/wURnrU6aVwY/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:q-GXV4Fd1oA": {
+  "url": "https://i.ytimg.com/vi/q-GXV4Fd1oA/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:enx-vyWn7UU": {
+  "url": "https://i.ytimg.com/vi/enx-vyWn7UU/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:gAgbvy0lNQk": {
+  "url": "https://i.ytimg.com/vi/gAgbvy0lNQk/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:TO6Luilc4Bo": {
+  "url": "https://i.ytimg.com/vi/TO6Luilc4Bo/maxresdefault.jpg",
+  "ok": false,
+  "type": "image",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ "ytmax:XFmMrcW2ZsM": {
+  "url": "https://i.ytimg.com/vi/XFmMrcW2ZsM/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:AMg4JQIGjns": {
+  "url": "https://i.ytimg.com/vi/AMg4JQIGjns/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:RIdVLz-Le5s": {
+  "url": "https://i.ytimg.com/vi/RIdVLz-Le5s/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:eWre6dlUAbo": {
+  "url": "https://i.ytimg.com/vi/eWre6dlUAbo/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:3UKSRjwsDUE": {
+  "url": "https://i.ytimg.com/vi/3UKSRjwsDUE/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:sX1tk-6xsWE": {
+  "url": "https://i.ytimg.com/vi/sX1tk-6xsWE/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:6Po0r5sX6oo": {
+  "url": "https://i.ytimg.com/vi/6Po0r5sX6oo/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:RfGJAJwof7A": {
+  "url": "https://i.ytimg.com/vi/RfGJAJwof7A/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:xkrJwURBEfg": {
+  "url": "https://i.ytimg.com/vi/xkrJwURBEfg/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:RZtZia4ZkX8": {
+  "url": "https://i.ytimg.com/vi/RZtZia4ZkX8/maxresdefault.jpg",
+  "ok": false,
+  "type": "image",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ "ytmax:GIPBR20xDMQ": {
+  "url": "https://i.ytimg.com/vi/GIPBR20xDMQ/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:zsdvvBlK-Ic": {
+  "url": "https://i.ytimg.com/vi/zsdvvBlK-Ic/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:n3R5wh8ufUY": {
+  "url": "https://i.ytimg.com/vi/n3R5wh8ufUY/maxresdefault.jpg",
+  "ok": false,
+  "type": "image",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ "ytmax:6nTbkhnTWtg": {
+  "url": "https://i.ytimg.com/vi/6nTbkhnTWtg/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:0GInmi14IVE": {
+  "url": "https://i.ytimg.com/vi/0GInmi14IVE/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:NmxEqrlJmhU": {
+  "url": "https://i.ytimg.com/vi/NmxEqrlJmhU/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:UCiSWcHSdYE": {
+  "url": "https://i.ytimg.com/vi/UCiSWcHSdYE/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:dRFuTIjkiSg": {
+  "url": "https://i.ytimg.com/vi/dRFuTIjkiSg/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:wytfCS-N8Sk": {
+  "url": "https://i.ytimg.com/vi/wytfCS-N8Sk/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:dHE7Yj7Mdwo": {
+  "url": "https://i.ytimg.com/vi/dHE7Yj7Mdwo/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:tvHm6Zghv4s": {
+  "url": "https://i.ytimg.com/vi/tvHm6Zghv4s/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:Wyf6bGvxses": {
+  "url": "https://i.ytimg.com/vi/Wyf6bGvxses/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:9nTlU8U54WA": {
+  "url": "https://i.ytimg.com/vi/9nTlU8U54WA/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:3V1dmLDRyuo": {
+  "url": "https://i.ytimg.com/vi/3V1dmLDRyuo/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:JCikaK9YVEI": {
+  "url": "https://i.ytimg.com/vi/JCikaK9YVEI/maxresdefault.jpg",
+  "ok": false,
+  "type": "image",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ "ytmax:7vJfyDgPc7o": {
+  "url": "https://i.ytimg.com/vi/7vJfyDgPc7o/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:YTVRhTgogsY": {
+  "url": "https://i.ytimg.com/vi/YTVRhTgogsY/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:Rt1DaZz0tZQ": {
+  "url": "https://i.ytimg.com/vi/Rt1DaZz0tZQ/maxresdefault.jpg",
+  "ok": false,
+  "type": "image",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ "ytmax:vNm_XbkiOcY": {
+  "url": "https://i.ytimg.com/vi/vNm_XbkiOcY/maxresdefault.jpg",
+  "ok": false,
+  "type": "image",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ "ytmax:eoZyWHLHHLY": {
+  "url": "https://i.ytimg.com/vi/eoZyWHLHHLY/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:tHGDydjDr_Y": {
+  "url": "https://i.ytimg.com/vi/tHGDydjDr_Y/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:0t3sDB8cCZ4": {
+  "url": "https://i.ytimg.com/vi/0t3sDB8cCZ4/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:mnFZyQ3S4vs": {
+  "url": "https://i.ytimg.com/vi/mnFZyQ3S4vs/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:UQ3HCloXspk": {
+  "url": "https://i.ytimg.com/vi/UQ3HCloXspk/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:jNoNrALLoIE": {
+  "url": "https://i.ytimg.com/vi/jNoNrALLoIE/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:mAfxvuoRqQU": {
+  "url": "https://i.ytimg.com/vi/mAfxvuoRqQU/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:BOhPWreVAAM": {
+  "url": "https://i.ytimg.com/vi/BOhPWreVAAM/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:pF0o5fO0-a4": {
+  "url": "https://i.ytimg.com/vi/pF0o5fO0-a4/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:QXoyPsIWnG4": {
+  "url": "https://i.ytimg.com/vi/QXoyPsIWnG4/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:Iyrh_OPA2L0": {
+  "url": "https://i.ytimg.com/vi/Iyrh_OPA2L0/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:6PEWd_vEI00": {
+  "url": "https://i.ytimg.com/vi/6PEWd_vEI00/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:BAGfbBYPrE0": {
+  "url": "https://i.ytimg.com/vi/BAGfbBYPrE0/maxresdefault.jpg",
+  "ok": false,
+  "type": "image",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ "ytmax:837Eem9oIhY": {
+  "url": "https://i.ytimg.com/vi/837Eem9oIhY/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:b003cz5WYPs": {
+  "url": "https://i.ytimg.com/vi/b003cz5WYPs/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:6aGywrS-_oM": {
+  "url": "https://i.ytimg.com/vi/6aGywrS-_oM/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:jdqzOkmJATw": {
+  "url": "https://i.ytimg.com/vi/jdqzOkmJATw/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:rl7oM5fmsOY": {
+  "url": "https://i.ytimg.com/vi/rl7oM5fmsOY/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:4E5tZy0VUqw": {
+  "url": "https://i.ytimg.com/vi/4E5tZy0VUqw/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:uAPUkgeiFVY": {
+  "url": "https://i.ytimg.com/vi/uAPUkgeiFVY/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:DNyxZi9Gp_4": {
+  "url": "https://i.ytimg.com/vi/DNyxZi9Gp_4/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:Yy6fByUmPuE": {
+  "url": "https://i.ytimg.com/vi/Yy6fByUmPuE/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:mzXFURkcCt4": {
+  "url": "https://i.ytimg.com/vi/mzXFURkcCt4/maxresdefault.jpg",
+  "ok": false,
+  "type": "image",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ "ytmax:UWMcm4upDDs": {
+  "url": "https://i.ytimg.com/vi/UWMcm4upDDs/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:qtY3RkmDC9E": {
+  "url": "https://i.ytimg.com/vi/qtY3RkmDC9E/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:APJAQoSCwuA": {
+  "url": "https://i.ytimg.com/vi/APJAQoSCwuA/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:YtjFyxOgdhY": {
+  "url": "https://i.ytimg.com/vi/YtjFyxOgdhY/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:E4cLKIxt8W8": {
+  "url": "https://i.ytimg.com/vi/E4cLKIxt8W8/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:F_WfIzYGlg4": {
+  "url": "https://i.ytimg.com/vi/F_WfIzYGlg4/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:PTngv5MmtXo": {
+  "url": "https://i.ytimg.com/vi/PTngv5MmtXo/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:iqnBJHU7si4": {
+  "url": "https://i.ytimg.com/vi/iqnBJHU7si4/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:1G5LArU7tmE": {
+  "url": "https://i.ytimg.com/vi/1G5LArU7tmE/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:KN9NDpikYeM": {
+  "url": "https://i.ytimg.com/vi/KN9NDpikYeM/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:CVzfQuC0aMU": {
+  "url": "https://i.ytimg.com/vi/CVzfQuC0aMU/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:3sVO_j4czYs": {
+  "url": "https://i.ytimg.com/vi/3sVO_j4czYs/maxresdefault.jpg",
+  "ok": false,
+  "type": "image",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ "ytmax:TqT4fDQQqCc": {
+  "url": "https://i.ytimg.com/vi/TqT4fDQQqCc/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:I_id-SkGU2k": {
+  "url": "https://i.ytimg.com/vi/I_id-SkGU2k/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:HEs9miwtwh4": {
+  "url": "https://i.ytimg.com/vi/HEs9miwtwh4/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:-qdx6VBJHBU": {
+  "url": "https://i.ytimg.com/vi/-qdx6VBJHBU/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:Lg4qUZ0Yrc0": {
+  "url": "https://i.ytimg.com/vi/Lg4qUZ0Yrc0/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:1ZTEajxD6EU": {
+  "url": "https://i.ytimg.com/vi/1ZTEajxD6EU/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:JU3qwmL3XYo": {
+  "url": "https://i.ytimg.com/vi/JU3qwmL3XYo/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:doQmimj0L_U": {
+  "url": "https://i.ytimg.com/vi/doQmimj0L_U/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:5VZxtv1d-Ng": {
+  "url": "https://i.ytimg.com/vi/5VZxtv1d-Ng/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:WXqPBN7xkyM": {
+  "url": "https://i.ytimg.com/vi/WXqPBN7xkyM/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:Bh_tTrnUbLI": {
+  "url": "https://i.ytimg.com/vi/Bh_tTrnUbLI/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:G4wJ4WeJrz4": {
+  "url": "https://i.ytimg.com/vi/G4wJ4WeJrz4/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:-Nb-M1GAOX8": {
+  "url": "https://i.ytimg.com/vi/-Nb-M1GAOX8/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:sObLB1FWL9w": {
+  "url": "https://i.ytimg.com/vi/sObLB1FWL9w/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:zpAeygE4d1A": {
+  "url": "https://i.ytimg.com/vi/zpAeygE4d1A/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:GmuLV9eMTkg": {
+  "url": "https://i.ytimg.com/vi/GmuLV9eMTkg/maxresdefault.jpg",
+  "ok": false,
+  "type": "image",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ "ytmax:wUrwTYjFEmw": {
+  "url": "https://i.ytimg.com/vi/wUrwTYjFEmw/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:8Xop95Fj89E": {
+  "url": "https://i.ytimg.com/vi/8Xop95Fj89E/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:4Sa653Ac9l4": {
+  "url": "https://i.ytimg.com/vi/4Sa653Ac9l4/maxresdefault.jpg",
+  "ok": false,
+  "type": "image",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ "ytmax:wHLXeyObc7s": {
+  "url": "https://i.ytimg.com/vi/wHLXeyObc7s/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:Jc3Sl_rvphw": {
+  "url": "https://i.ytimg.com/vi/Jc3Sl_rvphw/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:jHFpS6OjxzQ": {
+  "url": "https://i.ytimg.com/vi/jHFpS6OjxzQ/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:NtFazaGaATg": {
+  "url": "https://i.ytimg.com/vi/NtFazaGaATg/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:MFJHIr8nG5o": {
+  "url": "https://i.ytimg.com/vi/MFJHIr8nG5o/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:yn0iVOtr6FE": {
+  "url": "https://i.ytimg.com/vi/yn0iVOtr6FE/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:JF2p0Hlg_5U": {
+  "url": "https://i.ytimg.com/vi/JF2p0Hlg_5U/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:Oow3FvAV6FQ": {
+  "url": "https://i.ytimg.com/vi/Oow3FvAV6FQ/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:LBEtS-sXqgY": {
+  "url": "https://i.ytimg.com/vi/LBEtS-sXqgY/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:sKs1OvIPdz8": {
+  "url": "https://i.ytimg.com/vi/sKs1OvIPdz8/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:YLdm77g5F2M": {
+  "url": "https://i.ytimg.com/vi/YLdm77g5F2M/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:KTDghp7DTcc": {
+  "url": "https://i.ytimg.com/vi/KTDghp7DTcc/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://daito.ws/assets/daito-portfolio.jpeg?v=c142a05375": {
+  "url": "https://daito.ws/assets/daito-portfolio.jpeg?v=c142a05375",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
  }
 }

@@ -1,0 +1,106 @@
+{
+ "batch": "works-art-worlds",
+ "orgs": [
+  {
+   "id": "person--lawrence-lek",
+   "name": "Lawrence Lek",
+   "name_zh": "",
+   "type": "artist",
+   "themes": [
+    "agents",
+    "xr"
+   ],
+   "fields": [
+    "genxr"
+   ],
+   "description": "Artist, filmmaker and game designer who builds Sinofuturist worlds in real-time game engines and pairs films with playable site-specific simulations about AI characters.",
+   "description_zh": "艺术家、电影人与游戏设计师，在实时游戏引擎中搭建“中华未来主义”世界，把电影与关于 AI 角色的可玩特定场域模拟配对呈现。",
+   "known_for": [
+    "Black Cloud (2021)",
+    "NOX (2023)",
+    "Frieze London Artist Award 2024"
+   ],
+   "url": "https://lawrencelek.com/",
+   "links": [],
+   "based": "London, UK",
+   "based_zh": "英国伦敦",
+   "creator_id": "lawrence-lek",
+   "found_via": "https://lawrencelek.com/",
+   "born": 1982
+  },
+  {
+   "id": "person--karl-sims",
+   "name": "Karl Sims",
+   "name_zh": "",
+   "type": "artist",
+   "themes": [
+    "world-models",
+    "agents"
+   ],
+   "fields": [
+    "world-models"
+   ],
+   "description": "Computer graphics artist and researcher whose evolved virtual creatures and interactive evolution installations anticipated worlds grown by processes rather than authored.",
+   "description_zh": "计算机图形艺术家与研究者，他的进化虚拟生物与交互式进化装置，预示了“由过程生长而非人工设计”的世界。",
+   "known_for": [
+    "Evolved Virtual Creatures (1994)",
+    "Galápagos (1997)"
+   ],
+   "url": "https://www.karlsims.com/",
+   "links": [],
+   "based": "Cambridge, MA, US",
+   "based_zh": "美国马萨诸塞州剑桥",
+   "creator_id": "karl-sims",
+   "found_via": "https://www.karlsims.com/"
+  },
+  {
+   "id": "person--harold-cohen",
+   "name": "Harold Cohen",
+   "name_zh": "",
+   "type": "artist",
+   "themes": [
+    "agents"
+   ],
+   "fields": [
+    "agents"
+   ],
+   "description": "Painter (1928–2016) who created AARON, the earliest sustained AI program for making art, and worked with it as a collaborator for four decades.",
+   "description_zh": "画家（1928–2016），创造了 AARON，最早长期发展的 AI 艺术创作程序，并与它作为合作者共事四十年。",
+   "known_for": [
+    "AARON (1973–2016)",
+    "Harold Cohen: AARON, Whitney Museum (2024)"
+   ],
+   "url": "https://whitney.org/exhibitions/harold-cohen-aaron",
+   "links": [],
+   "based": "San Diego, US",
+   "based_zh": "美国圣迭戈",
+   "creator_id": "harold-cohen",
+   "found_via": "https://whitney.org/exhibitions/harold-cohen-aaron",
+   "born": 1928
+  },
+  {
+   "id": "person--tega-brain",
+   "name": "Tega Brain",
+   "name_zh": "",
+   "type": "artist",
+   "themes": [
+    "agents",
+    "ethics"
+   ],
+   "fields": [
+    "agents"
+   ],
+   "description": "Artist and environmental engineer whose installations hand living ecosystems to software agents and data, exposing what an optimiser's goals do to a world.",
+   "description_zh": "艺术家与环境工程师，她的装置把活的生态系统交给软件智能体与数据，揭示优化器的目标会对一个世界造成什么影响。",
+   "known_for": [
+    "Deep Swamp (2018)"
+   ],
+   "url": "https://tegabrain.com/",
+   "links": [],
+   "based": "",
+   "based_zh": "",
+   "creator_id": "tega-brain",
+   "found_via": "https://tegabrain.com/"
+  }
+ ]
+}

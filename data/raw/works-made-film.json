@@ -1,0 +1,1071 @@
+{
+ "batch": "works-made-film",
+ "creators": [
+  {
+   "id": "netflix",
+   "name": "Netflix",
+   "name_zh": "网飞",
+   "kind": "company",
+   "role": "Streaming service and studio",
+   "based": "Los Gatos, California, US",
+   "bio": "Global subscription streaming service that commissions and produces film and television in many countries.",
+   "why": "Its 2025 disclosure about The Eternaut made generative video an acknowledged part of streaming-series production.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {
+    "site": "https://about.netflix.com/"
+   },
+   "role_zh": "流媒体平台与制片公司",
+   "bio_zh": "全球订阅制流媒体平台，在多个国家委托和制作电影与剧集。",
+   "why_zh": "它在 2025 年公开《永航员》使用生成式视频，使生成式视频成为流媒体剧集制作中被正式承认的一环。",
+   "based_zh": "美国加州洛斯加托斯",
+   "connected_to": [
+    "eyeline-labs"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "robert-zemeckis",
+   "name": "Robert Zemeckis",
+   "name_zh": "罗伯特·泽米吉斯",
+   "kind": "person",
+   "role": "Film director",
+   "based": "",
+   "bio": "American director of Back to the Future, Forrest Gump and The Polar Express, long associated with new visual-effects and performance-capture methods.",
+   "why": "Here (2024) put real-time generative face replacement on set as a working tool for a studio feature.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {},
+   "role_zh": "电影导演",
+   "bio_zh": "美国导演，作品包括《回到未来》《阿甘正传》《极地特快》，长期尝试新的视效与表演捕捉方法。",
+   "why_zh": "《此心安处》（2024）把实时生成式换脸作为片场工具用于一部大制片厂长片。",
+   "based_zh": "",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "eliza-mcnitt",
+   "name": "Eliza McNitt",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Filmmaker and VR director",
+   "based": "",
+   "bio": "Filmmaker known for science-themed VR works such as Spheres (2018) and for the short film Ancestra (2025), made with Google DeepMind.",
+   "why": "Her Ancestra is a documented case of a director mixing live action with Veo-generated shots under a studio–lab partnership.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {
+    "site": "https://www.elizamcnitt.com/"
+   },
+   "role_zh": "电影人、VR 导演",
+   "bio_zh": "以科学题材 VR 作品《Spheres》（2018）以及与 Google DeepMind 合作的短片《Ancestra》（2025）知名的电影人。",
+   "why_zh": "她的《Ancestra》是一个有详细记录的案例：导演在制片方与实验室合作下把实拍与 Veo 生成镜头混合使用。",
+   "based_zh": "",
+   "connected_to": [
+    "primordial-soup",
+    "google-deepmind"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "chad-nelson",
+   "name": "Chad Nelson",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Creative director and producer",
+   "based": "",
+   "bio": "Creative specialist at OpenAI who made the 2023 animated short Critterz with DALL·E, and producer of the feature adaptation with Vertigo Films and Native Foreign.",
+   "why": "Critterz is the main test of whether a lab-tool-dependent animated feature can survive a change of tools.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {},
+   "role_zh": "创意总监、制片人",
+   "bio_zh": "OpenAI 的创意专家，2023 年用 DALL·E 制作动画短片《Critterz》，并与 Vertigo Films、Native Foreign 一起制作其长片版本。",
+   "why_zh": "《Critterz》是检验依赖某家实验室工具的动画长片能否挺过工具更替的主要案例。",
+   "based_zh": "",
+   "connected_to": [
+    "openai",
+    "native-foreign"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "wonder-project",
+   "name": "Wonder Project",
+   "name_zh": "",
+   "kind": "studio",
+   "role": "Faith-based studio and Prime Video channel",
+   "based": "",
+   "bio": "Studio co-founded by filmmaker Jon Erwin that produces House of David for Amazon Prime Video and runs a subscription add-on channel there.",
+   "why": "Its House of David is the most openly documented use of generative shots in a scripted streaming series.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {
+    "site": "https://wonderproject.com/"
+   },
+   "role_zh": "信仰题材制片公司与 Prime Video 频道",
+   "bio_zh": "由导演 Jon Erwin 联合创办的制片公司，为 Amazon Prime Video 制作《大卫之家》，并在该平台运营付费附加频道。",
+   "why_zh": "它的《大卫之家》是剧情类流媒体剧集中公开记录最详细的生成镜头使用案例。",
+   "based_zh": "",
+   "connected_to": [
+    "amazon"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "sphere-entertainment",
+   "name": "Sphere Entertainment",
+   "name_zh": "",
+   "kind": "company",
+   "role": "Owner of the Sphere venue in Las Vegas",
+   "based": "New York, US",
+   "bio": "Company behind Sphere, a spherical venue in Las Vegas with a 16K wrap-around LED screen, and its in-house content arm Sphere Studios.",
+   "why": "Sphere's screen format forced generative outpainting and upscaling to be used at a scale no ordinary cinema needs.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {
+    "site": "https://www.sphereentertainmentco.com/"
+   },
+   "role_zh": "拉斯维加斯 Sphere 场馆的运营公司",
+   "bio_zh": "运营拉斯维加斯 Sphere 球形场馆的公司，场馆内有 16K 环绕 LED 屏，旗下有内容制作部门 Sphere Studios。",
+   "why_zh": "Sphere 的屏幕规格迫使生成式外扩与超分辨率以普通影院不需要的规模被使用。",
+   "based_zh": "美国纽约",
+   "connected_to": [
+    "google"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "bona-film",
+   "name": "Bona Film Group",
+   "name_zh": "博纳影业",
+   "kind": "company",
+   "role": "Chinese film studio",
+   "based": "Beijing, China",
+   "bio": "Film production and distribution company that set up an AIGMS production centre in late 2023 and made the Sanxingdui AI series and feature.",
+   "why": "Bona took AI-generated drama from a short-video series to a licensed theatrical feature within two years.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {},
+   "role_zh": "中国电影制片公司",
+   "bio_zh": "电影制作与发行公司，2023 年末设立 AIGMS 制作中心，制作了三星堆 AI 短剧与院线电影。",
+   "why_zh": "博纳在两年内把 AI 生成剧集从短视频短剧推进到持证上映的院线长片。",
+   "based_zh": "中国北京",
+   "connected_to": [
+    "shengshu"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "mango-tv",
+   "name": "Mango TV",
+   "name_zh": "芒果TV",
+   "kind": "company",
+   "role": "Streaming platform of Hunan Broadcasting",
+   "based": "Changsha, China",
+   "bio": "Video platform of Hunan Broadcasting System, simulcasting with Hunan Satellite TV; it runs the AI production platform Mango Linghuang.",
+   "why": "Its Hou Xiyouji moved AI-generated drama from minute-long episodes to long-form television.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {
+    "site": "https://www.mgtv.com/"
+   },
+   "role_zh": "湖南广电旗下流媒体平台",
+   "bio_zh": "湖南广电旗下视频平台，与湖南卫视同步播出节目；运营 AI 制作平台芒果灵创。",
+   "why_zh": "它的《后西游记》把 AI 生成剧集从几分钟一集推进到电视长剧。",
+   "based_zh": "中国长沙",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "shy-kids",
+   "name": "shy kids",
+   "name_zh": "",
+   "kind": "studio",
+   "role": "Toronto multimedia production company",
+   "based": "Toronto, Canada",
+   "bio": "Production trio of Walter Woodman, Sidney Leeder and Patrick Cederberg; among the first artists given access to OpenAI's Sora in 2024.",
+   "why": "Their Air Head became the reference short for what early text-to-video could and could not hold together.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {
+    "site": "https://www.youtube.com/@shykids"
+   },
+   "role_zh": "多伦多多媒体制作团队",
+   "bio_zh": "由 Walter Woodman、Sidney Leeder 与 Patrick Cederberg 组成的制作团队，2024 年最早获准使用 OpenAI Sora 的艺术家之一。",
+   "why_zh": "他们的《Air Head》成为早期文生视频能做到什么、做不到什么的参照短片。",
+   "based_zh": "加拿大多伦多",
+   "connected_to": [
+    "openai"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "paul-trillo",
+   "name": "Paul Trillo",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Director and visual artist",
+   "based": "",
+   "bio": "Director of music videos, commercials and experimental shorts, and an early artist-tester of OpenAI's Sora.",
+   "why": "His Sora music video showed how a single continuous camera move can hide the short clip length of a video model.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {
+    "site": "https://paultrillo.com/"
+   },
+   "role_zh": "导演、视觉艺术家",
+   "bio_zh": "执导音乐录影带、广告与实验短片的导演，OpenAI Sora 的早期艺术家测试者。",
+   "why_zh": "他用 Sora 制作的 MV 展示了连续推进的镜头运动如何掩盖视频模型片段过短的问题。",
+   "based_zh": "",
+   "connected_to": [
+    "openai"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "jacob-adler",
+   "name": "Jacob Adler",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Composer and AI filmmaker",
+   "based": "Arizona, US",
+   "bio": "Classically trained musician and composer who turned to filmmaking with generative tools; his Total Pixel Space won the Grand Prix of Runway's AI Film Festival 2025.",
+   "why": "His work treats the space of all possible images, the space a video model samples from, as the film's subject.",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {
+    "site": "https://www.youtube.com/watch?v=zpAeygE4d1A"
+   },
+   "role_zh": "作曲家、AI 电影人",
+   "bio_zh": "受过古典训练的音乐人与作曲家，借助生成工具转向电影创作；作品《Total Pixel Space》获 Runway 2025 年 AI 电影节大奖。",
+   "why_zh": "他的作品把一切可能图像构成的空间，也就是视频模型采样的空间，当作影片的主题。",
+   "based_zh": "美国亚利桑那州",
+   "connected_to": [],
+   "discovered_via": "seed"
+  }
+ ],
+ "works": [
+  {
+   "id": "netflix--the-eternaut-ai-shot",
+   "creator_ids": [
+    "netflix"
+   ],
+   "title": "The Eternaut (El Eternauta) – generative VFX shot",
+   "year": 2025,
+   "date": "2025-04-30",
+   "field": "video",
+   "sub": "frontier",
+   "also": [],
+   "modalities": [
+    "flat-video"
+   ],
+   "inputs": [
+    "text"
+   ],
+   "timing": "offline",
+   "access": [
+    "product"
+   ],
+   "lenses": [
+    "authoring",
+    "perceptual-realism"
+   ],
+   "kind": "experience",
+   "description": "Netflix's Argentine science-fiction series The Eternaut (premiered 30 April 2025) contains a building-collapse sequence in Buenos Aires made with generative video. On the July 2025 earnings call co-CEO Ted Sarandos called it the first generative-AI final footage in a Netflix original and said it was finished about ten times faster than with traditional VFX.",
+   "description_zh": "Netflix 阿根廷科幻剧《永航员》（El Eternauta，2025 年 4 月 30 日上线）中，布宜诺斯艾利斯一栋楼倒塌的段落用生成式视频制作。联席 CEO Ted Sarandos 在 2025 年 7 月的财报电话会上称这是 Netflix 原创作品中第一段进入成片的生成式 AI 画面，并说完成速度约为传统视效的十倍。",
+   "idea_en": "A two-shot effect became the industry marker: once a major streamer admits generated footage in a finished episode, generation becomes a normal line item in a VFX budget.",
+   "idea_zh": "两个镜头的特效成了行业标志：一旦大型流媒体承认成片中有生成画面，生成就成为视效预算里的常规项目。",
+   "method": "The production team prompted an unnamed generative video tool to create the collapse shots, which were then composited into the live-action sequence; Netflix has not named the model.",
+   "method_zh": "制作团队用一款未公开名称的生成式视频工具通过提示词生成倒塌镜头，再合成进实拍段落；Netflix 没有公开所用模型。",
+   "specs": "2 shots · ~10× faster than traditional VFX (Netflix claim)",
+   "keywords": [
+    "Netflix",
+    "streaming series",
+    "generative VFX",
+    "Argentina",
+    "official trailer (AI shot not isolated)"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=TqT4fDQQqCc"
+   },
+   "source_url": "https://www.vice.com/en/article/netflix-generative-ai-the-eternaut",
+   "collections": [
+    "made-with"
+   ]
+  },
+  {
+   "id": "robert-zemeckis--here",
+   "creator_ids": [
+    "robert-zemeckis"
+   ],
+   "title": "Here",
+   "year": 2024,
+   "date": "2024-10-25",
+   "field": "avatars",
+   "sub": "portrait",
+   "also": [],
+   "modalities": [
+    "avatar",
+    "flat-video"
+   ],
+   "inputs": [
+    "video",
+    "body"
+   ],
+   "timing": "real-time",
+   "access": [
+    "product"
+   ],
+   "lenses": [
+    "perceptual-realism",
+    "responsiveness"
+   ],
+   "kind": "experience",
+   "description": "Robert Zemeckis's feature Here (Sony/TriStar, US release 1 November 2024) follows Tom Hanks and Robin Wright across decades from a single fixed camera position. Their younger and older faces were produced with Metaphysic Live, a generative face-swap system that ran in real time on set so actors and director could see the de-aged performance while shooting.",
+   "description_zh": "罗伯特·泽米吉斯的长片《此心安处》（Here，索尼/TriStar，2024 年 11 月 1 日在美国上映）以一个固定机位讲述汤姆·汉克斯与罗宾·赖特跨越数十年的人生。年轻与年老的面孔由 Metaphysic Live 生成：这一生成式换脸系统在片场实时运行，演员和导演拍摄时就能看到减龄后的表演。",
+   "idea_en": "Real-time generation on set changes what actors can do: they can watch and adjust a performance in a body that is not their own age, much like embodiment in VR.",
+   "idea_zh": "片场的实时生成改变了演员的工作方式：他们能看到并调整自己在另一个年龄身体中的表演，类似 VR 中的具身体验。",
+   "method": "Metaphysic trained face models of each actor (likely on archival footage of their younger selves) and ran them live on the camera feed, with post-production refinement for the final frames (likely with conventional VFX passes by DNEG and others).",
+   "method_zh": "Metaphysic 为每位演员训练人脸模型（很可能使用其年轻时的影像），在摄影机画面上实时运行，成片再做后期精修（很可能由 DNEG 等公司做常规视效处理）。",
+   "keywords": [
+    "de-aging",
+    "face swap",
+    "Metaphysic Live",
+    "on-set real-time",
+    "feature film"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=I_id-SkGU2k"
+   },
+   "source_url": "https://www.sonypictures.com/movies/here",
+   "collections": [
+    "made-with"
+   ]
+  },
+  {
+   "id": "eliza-mcnitt--ancestra",
+   "creator_ids": [
+    "eliza-mcnitt",
+    "google-deepmind"
+   ],
+   "title": "Ancestra",
+   "year": 2025,
+   "date": "2025-06-13",
+   "field": "video",
+   "sub": "frontier",
+   "also": [],
+   "modalities": [
+    "flat-video"
+   ],
+   "inputs": [
+    "text",
+    "image",
+    "video"
+   ],
+   "timing": "offline",
+   "access": [
+    "product"
+   ],
+   "lenses": [
+    "authoring",
+    "perceptual-realism"
+   ],
+   "kind": "experience",
+   "description": "A short film by Eliza McNitt about the day she was born, premiered at the Tribeca Festival on 13 June 2025 as the first of three films from the Primordial Soup × Google DeepMind partnership. Live-action scenes are combined with Veo-generated shots, including a generated newborn and cosmic imagery.",
+   "description_zh": "Eliza McNitt 以自己出生那天为题材的短片，2025 年 6 月 13 日在翠贝卡电影节首映，是 Primordial Soup 与 Google DeepMind 合作的三部影片中的第一部。影片把实拍场景与 Veo 生成的镜头结合，包括生成的新生儿和宇宙意象。",
+   "idea_en": "Shows the hybrid workflow most productions will actually use: generated shots inserted into live action, steered by reference footage, art-direction models and a human crew.",
+   "idea_zh": "展示了多数制作真正会采用的混合流程：生成镜头插入实拍，并由参考影像、美术风格模型与人类团队来控制。",
+   "method": "Gemini described archival photos into prompts, a fine-tuned Imagen model fixed the art direction, and Veo animated images, matched camera motion to reference footage and composited a generated baby into live-action plates (Google's account).",
+   "method_zh": "据 Google 介绍：Gemini 把旧照片描述成提示词，微调的 Imagen 模型确定美术风格，Veo 将图像动画化、匹配参考影像的镜头运动，并把生成的婴儿合成进实拍画面。",
+   "keywords": [
+    "Veo",
+    "Imagen",
+    "Gemini",
+    "Primordial Soup",
+    "Darren Aronofsky",
+    "short film"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=HEs9miwtwh4"
+   },
+   "source_url": "https://blog.google/technology/google-deepmind/ancestra-behind-the-scenes/",
+   "collections": [
+    "made-with"
+   ],
+   "exhibited": [
+    "Tribeca Festival 2025"
+   ]
+  },
+  {
+   "id": "chad-nelson--critterz",
+   "creator_ids": [
+    "chad-nelson",
+    "openai"
+   ],
+   "title": "Critterz",
+   "year": 2023,
+   "field": "video",
+   "sub": "frontier",
+   "also": [],
+   "modalities": [
+    "flat-video"
+   ],
+   "inputs": [
+    "text"
+   ],
+   "timing": "offline",
+   "access": [
+    "product"
+   ],
+   "lenses": [
+    "authoring",
+    "persistence"
+   ],
+   "kind": "experience",
+   "description": "An animated short made at OpenAI by Chad Nelson in 2023 with DALL·E images and early Sora, later remastered with Sora. A feature version, produced with Vertigo Films and Native Foreign on a reported budget under US$30 million, aimed for a Cannes 2026 premiere but missed it after OpenAI shut down Sora (app closed April 2026, API September 2026); as of late 2026 it has no announced release date.",
+   "description_zh": "Chad Nelson 2023 年在 OpenAI 用 DALL·E 图像和早期 Sora 制作的动画短片，后来用 Sora 重制。其长片版本由 Vertigo Films 与 Native Foreign 制作，据报道预算不到 3000 万美元，原计划 2026 年在戛纳首映，但因 OpenAI 关停 Sora（应用 2026 年 4 月关闭、API 9 月停止）而错过；截至 2026 年底尚未公布上映日期。",
+   "idea_en": "A production built on one lab's model inherits that lab's product decisions: when Sora was shut down, the feature lost its pipeline.",
+   "idea_zh": "依赖某一家实验室模型的作品也继承了这家实验室的产品决策：Sora 一关停，这部长片就失去了制作管线。",
+   "method": "The short combined DALL·E-generated character stills with animation and early Sora clips; the feature was planned as a 'human-led, AI-assisted' pipeline with human-written script and voices (reported).",
+   "method_zh": "短片把 DALL·E 生成的角色静帧与动画及早期 Sora 片段结合；长片计划采用“人主导、AI 辅助”的流程，剧本和配音由人完成（据报道）。",
+   "keywords": [
+    "DALL·E",
+    "Sora",
+    "animated feature",
+    "platform risk",
+    "Cannes 2026 missed"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=-qdx6VBJHBU"
+   },
+   "source_url": "https://thenextweb.com/news/critterz-misses-cannes-openai-sora-shutdown",
+   "collections": [
+    "made-with",
+    "trend-platform-risk"
+   ]
+  },
+  {
+   "id": "wonder-project--house-of-david",
+   "creator_ids": [
+    "wonder-project",
+    "amazon"
+   ],
+   "title": "House of David",
+   "year": 2025,
+   "date": "2025-02-27",
+   "field": "video",
+   "sub": "frontier",
+   "also": [],
+   "modalities": [
+    "flat-video"
+   ],
+   "inputs": [
+    "text",
+    "image"
+   ],
+   "timing": "offline",
+   "access": [
+    "product"
+   ],
+   "lenses": [
+    "authoring",
+    "situational-reach"
+   ],
+   "kind": "experience",
+   "description": "Amazon Prime Video's biblical drama series, created by Jon Erwin (season 1 from 27 February 2025). Generative video was used with conventional VFX for scenes such as Goliath's origin sequence; Variety reported 72 AI-involved shots in season 1 and roughly 350–400 in season 2, including LED-wall environments for virtual production.",
+   "description_zh": "Amazon Prime Video 的圣经题材剧集，由 Jon Erwin 创作（第一季 2025 年 2 月 27 日上线）。生成式视频与传统视效结合，用于歌利亚起源等段落；据 Variety 报道，第一季有 72 个镜头用到 AI，第二季约 350–400 个，包括虚拟制片 LED 墙上的环境。",
+   "idea_en": "Generated environments on an LED volume make generation part of the shoot, not only of post-production.",
+   "idea_zh": "在 LED 虚拟摄影棚里使用生成环境，让生成成为拍摄的一部分，而不只是后期。",
+   "method": "Artists combined Midjourney, Magnific, Topaz, Runway and Kling with Unreal Engine, Nuke, Photoshop and After Effects; generated plates were composited or played back on LED panels (as reported by the creator and Variety).",
+   "method_zh": "据创作者与 Variety 报道，美术团队将 Midjourney、Magnific、Topaz、Runway、Kling 与 Unreal Engine、Nuke、Photoshop、After Effects 结合使用；生成画面用于合成或在 LED 屏上播放。",
+   "specs": "S1: 72 AI shots · S2: ~350–400 AI shots (reported)",
+   "keywords": [
+    "Prime Video",
+    "Jon Erwin",
+    "Runway",
+    "Kling",
+    "Midjourney",
+    "virtual production",
+    "series"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Lg4qUZ0Yrc0"
+   },
+   "source_url": "https://wonderproject.com/",
+   "collections": [
+    "made-with"
+   ]
+  },
+  {
+   "id": "sphere-entertainment--wizard-of-oz-at-sphere",
+   "creator_ids": [
+    "sphere-entertainment",
+    "google"
+   ],
+   "title": "The Wizard of Oz at Sphere",
+   "year": 2025,
+   "date": "2025-08-28",
+   "field": "video",
+   "sub": "immersive",
+   "also": [],
+   "modalities": [
+    "immersive-video"
+   ],
+   "inputs": [
+    "video",
+    "image",
+    "text"
+   ],
+   "timing": "offline",
+   "access": [
+    "product"
+   ],
+   "lenses": [
+    "perceptual-realism",
+    "situational-reach"
+   ],
+   "kind": "experience",
+   "description": "A 75-minute reworking of the 1939 film The Wizard of Oz for Sphere's 16K wrap-around screen in Las Vegas, running since 28 August 2025 with wind, fog and other 4D effects. Google DeepMind and Google Cloud upscaled the original frames and generated imagery beyond the original frame edges; by June 2026 it had sold more than three million tickets.",
+   "description_zh": "把 1939 年电影《绿野仙踪》改造为适合拉斯维加斯 Sphere 16K 环绕屏的 75 分钟版本，自 2025 年 8 月 28 日起放映，配有风、雾等 4D 效果。Google DeepMind 与 Google Cloud 对原片画面做超分辨率，并生成超出原画框的影像；截至 2026 年 6 月已售出超过 300 万张票。",
+   "idea_en": "Outpainting a flat film into a dome shows how generative models can turn archival media into immersive surroundings, and where invented periphery conflicts with the original.",
+   "idea_zh": "把平面电影外扩到穹顶上，展示了生成模型如何把历史影像变成沉浸式环境，也暴露了虚构的边缘画面与原作冲突之处。",
+   "method": "Versions of Veo, Imagen and Gemini were fine-tuned on the film, its script, production drawings and set plans, then used for super-resolution, outpainting and 'performance generation' that extends actors into the expanded frame; Magnopus and VFX houses handled integration.",
+   "method_zh": "以影片本身、剧本、美术设计图与布景图微调的 Veo、Imagen、Gemini 版本用于超分辨率、外扩和“表演生成”，把演员延伸到扩展后的画面中；Magnopus 与多家视效公司负责整合。",
+   "specs": "16K LED dome · 75 min (from 101) · 1.2 PB processed (reported)",
+   "keywords": [
+    "Sphere",
+    "outpainting",
+    "super-resolution",
+    "Veo",
+    "Imagen",
+    "16K",
+    "Las Vegas"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=1ZTEajxD6EU"
+   },
+   "source_url": "https://blog.google/products/google-cloud/sphere-wizard-of-oz/",
+   "collections": [
+    "made-with"
+   ],
+   "exhibited": [
+    "VES Award 2026, Outstanding Visual Effects in a Special Venue Project"
+   ]
+  },
+  {
+   "id": "china-media-group--qianqiu-shisong",
+   "creator_ids": [
+    "china-media-group",
+    "shanghai-ai-lab"
+   ],
+   "title": "Qianqiu Shisong (Ode to Chinese Poetry)",
+   "year": 2024,
+   "date": "2024-02-26",
+   "field": "video",
+   "sub": "frontier",
+   "also": [],
+   "modalities": [
+    "flat-video"
+   ],
+   "inputs": [
+    "text",
+    "image"
+   ],
+   "timing": "offline",
+   "access": [
+    "product"
+   ],
+   "lenses": [
+    "authoring",
+    "diversity"
+   ],
+   "kind": "experience",
+   "description": "An ink-painting-style animated series that turns classical poems from China's national school textbooks into short episodes, presented by China Media Group as the country's first text-to-video AI animated series. It premiered on CCTV-1 on 26 February 2024 with six episodes and has continued with new poems.",
+   "description_zh": "以水墨国风把国家统编语文教材中的古诗词改编为短集动画的系列片，中央广播电视总台称其为中国首部文生视频 AI 系列动画片。2024 年 2 月 26 日在 CCTV-1 首播，首批 6 集，此后持续推出新的诗词篇目。",
+   "idea_en": "A national broadcaster used generation to scale a fixed curriculum (200+ poems) into a consistent visual series, an education use where the text is given and only the pictures are generated.",
+   "idea_zh": "国家级电视台用生成技术把固定课程（200 多首诗词）扩展为风格统一的系列片：文本既定、只生成画面，是一种教育用途。",
+   "method": "Built on the CMG audio-visual media model developed with Shanghai AI Laboratory on its InternLM foundation model, using controllable image generation, character-motion generation and text-to-video; CMG estimated production time fell from 8 to about 4 months for the same budget.",
+   "method_zh": "基于总台与上海人工智能实验室以“书生”基础模型共同研发的央视听媒体大模型，采用可控图像生成、人物动作生成与文生视频；总台估计同等预算下制作周期从 8 个月缩短到约 4 个月。",
+   "keywords": [
+    "CCTV",
+    "China Media Group",
+    "ink painting",
+    "classical poetry",
+    "animated series",
+    "third-party video"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=JU3qwmL3XYo"
+   },
+   "source_url": "https://www.sfccn.com/2024/2-26/3NMDE1MTRfMTg5OTU3NQ.html",
+   "collections": [
+    "made-with"
+   ]
+  },
+  {
+   "id": "bona-film--sanxingdui-future-revelation",
+   "creator_ids": [
+    "bona-film"
+   ],
+   "title": "Sanxingdui: Future Revelation",
+   "year": 2024,
+   "date": "2024-07-09",
+   "field": "video",
+   "sub": "frontier",
+   "also": [],
+   "modalities": [
+    "flat-video"
+   ],
+   "inputs": [
+    "text",
+    "image"
+   ],
+   "timing": "offline",
+   "access": [
+    "product"
+   ],
+   "lenses": [
+    "authoring"
+   ],
+   "kind": "experience",
+   "description": "A science-fiction micro-drama about the Bronze Age Sanxingdui civilisation, produced by Bona Film with Douyin and launched on Douyin in July 2024 (season 1, 13 episodes of 3–4 minutes according to People's Daily Overseas Edition). ByteDance's Jimeng AI was credited as chief technical support.",
+   "description_zh": "以三星堆古蜀青铜文明为题材的科幻微短剧，由博纳影业出品、抖音联合出品，2024 年 7 月在抖音上线（据人民日报海外版，第一季 13 集，每集 3–4 分钟）。字节跳动旗下即梦 AI 担任首席技术支持。",
+   "idea_en": "A studio used a short-video series as a low-cost test bed before committing to a theatrical AI feature on the same story world.",
+   "idea_zh": "电影公司先用短视频剧集作为低成本试验，再在同一故事世界上投入 AI 院线长片。",
+   "method": "Bona's AIGMS centre generated images and shots with Jimeng text-to-image and image-to-video tools, with human scripting, editing and sound (likely; details not published).",
+   "method_zh": "博纳 AIGMS 制作中心使用即梦的文生图与图生视频工具生成画面和镜头，剧本、剪辑与声音由人完成（很可能如此，细节未公开）。",
+   "keywords": [
+    "Douyin",
+    "Jimeng",
+    "Bona",
+    "micro-drama",
+    "Sanxingdui",
+    "third-party video"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=doQmimj0L_U"
+   },
+   "source_url": "http://paper.people.com.cn/rmrbhwb/html/2024-08/02/content_26072484.htm",
+   "collections": [
+    "made-with"
+   ]
+  },
+  {
+   "id": "kuaishou--shanhai-qijing",
+   "creator_ids": [
+    "kuaishou"
+   ],
+   "title": "Shanhai Qijing: Pibo Zhanlang (Mirror of Mountains and Seas: Cleaving the Waves)",
+   "year": 2024,
+   "date": "2024-07-13",
+   "field": "video",
+   "sub": "frontier",
+   "also": [],
+   "modalities": [
+    "flat-video"
+   ],
+   "inputs": [
+    "text",
+    "image"
+   ],
+   "timing": "offline",
+   "access": [
+    "product"
+   ],
+   "lenses": [
+    "authoring"
+   ],
+   "kind": "experience",
+   "description": "A fantasy micro-drama in which a youth takes up a cursed mirror to save his mother, released by Kuaishou's short-drama unit from 13 July 2024 and billed as China's first original AIGC fantasy micro-drama. Directed by Chen Kun (known online as Xianren Yikun) with Kling AI as technical support, its first five episodes passed 52 million views by Kuaishou's count, while viewers criticised stiff faces.",
+   "description_zh": "奇幻微短剧：少年为救母亲拿起被诅咒的山海镜踏上旅程。快手短剧自 2024 年 7 月 13 日起上线，称其为国内首部 AIGC 原创奇幻微短剧。导演陈坤（闲人一坤），可灵 AI 提供技术支持；据快手统计前五集播放量超过 5200 万，同时也有观众批评人物表情僵硬。",
+   "idea_en": "Platform-owned video models give platforms their own showcase content: Kuaishou produced, generated and distributed the series itself.",
+   "idea_zh": "平台自有的视频模型让平台拥有自己的展示内容：快手自己出品、自己生成、自己分发。",
+   "method": "All shots were generated with Kling text-to-video and image-to-video, without live-action performance or footage-to-animation conversion (director's account), then edited with conventional tools.",
+   "method_zh": "据导演介绍，全部镜头用可灵的文生视频与图生视频生成，不使用真人表演或实拍转动画，再用常规工具剪辑。",
+   "specs": "5 episodes · 52M views in 2 weeks (Kuaishou figure)",
+   "keywords": [
+    "Kling",
+    "Kuaishou",
+    "micro-drama",
+    "fantasy",
+    "Shanhaijing"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=5VZxtv1d-Ng"
+   },
+   "source_url": "https://www.donews.com/news/detail/9/4383282.html",
+   "collections": [
+    "made-with"
+   ]
+  },
+  {
+   "id": "bona-film--sanxingdui-past-of-the-future",
+   "creator_ids": [
+    "bona-film",
+    "shengshu"
+   ],
+   "title": "Sanxingdui: Past of the Future",
+   "year": 2026,
+   "date": "2026-10-23",
+   "field": "video",
+   "sub": "frontier",
+   "also": [],
+   "modalities": [
+    "flat-video"
+   ],
+   "inputs": [
+    "text",
+    "image"
+   ],
+   "timing": "offline",
+   "access": [
+    "product"
+   ],
+   "lenses": [
+    "authoring",
+    "perceptual-realism"
+   ],
+   "kind": "experience",
+   "description": "A 100-minute 'hyper-real' AI science-fiction feature, released in Chinese cinemas on 23 October 2026 as the first AI-made feature to receive a China Film Administration screening licence. Shengshu's Vidu provided chief technical support; the film opened on about 11,000 screenings but earned only about ¥0.9 million in its first three days against a reported cost above ¥10 million.",
+   "description_zh": "100 分钟的“超写实”AI 科幻长片，2026 年 10 月 23 日在全国院线上映，是首部获得国家电影局公映许可证的 AI 制作长片。生数科技 Vidu 提供首席技术支持；首日排映约 1.1 万场，但上映三天票房约 90 万元，而报道的制作成本超过千万元。",
+   "idea_en": "The first licensed AI cinema release shows both sides: an entire feature can now be generated, but audiences still judge it as a film, and stitched-together shots were the main complaint.",
+   "idea_zh": "首部持证上映的 AI 院线片两面都看得到：整部长片已经可以生成，但观众仍按电影标准评判，镜头拼接感是主要批评。",
+   "method": "A 17-role crew modelled on a live-action unit used Vidu to generate characters, scenes and shots over two years, producing more than 1.2 million base images and over a hundred full-film iterations; humans kept creative decisions (Xinhua).",
+   "method_zh": "据新华网报道，团队参照实拍剧组设置 17 个工种，两年间用 Vidu 生成角色、场景与镜头，累计生成 120 多万张底图、经过上百次全片迭代；创意判断由人类主创负责。",
+   "specs": "100 min · 1.2M+ base images · 2 years",
+   "keywords": [
+    "Vidu",
+    "Shengshu",
+    "Bona",
+    "theatrical feature",
+    "China Film Administration licence",
+    "third-party video"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=WXqPBN7xkyM"
+   },
+   "source_url": "https://www.news.cn/ent/20261023/2df20f3cd7384c7fa95096fca20d1f8b/c.html",
+   "collections": [
+    "made-with"
+   ]
+  },
+  {
+   "id": "mango-tv--hou-xiyouji",
+   "creator_ids": [
+    "mango-tv"
+   ],
+   "title": "Hou Xiyouji (Later Journey to the West)",
+   "year": 2026,
+   "date": "2026-08-31",
+   "field": "video",
+   "sub": "frontier",
+   "also": [],
+   "modalities": [
+    "flat-video"
+   ],
+   "inputs": [
+    "text",
+    "image",
+    "sketch"
+   ],
+   "timing": "offline",
+   "access": [
+    "product"
+   ],
+   "lenses": [
+    "authoring",
+    "persistence"
+   ],
+   "kind": "experience",
+   "description": "An AI-generated long-form fantasy series adapted from a late-Ming novel about a new Monkey King, premiered on Hunan Satellite TV and Mango TV on 31 August 2026. Xinhua describes it as China's first AIGC long-form drama broadcast while still under review, and a step for AI video from micro-dramas to full-length series.",
+   "description_zh": "改编自明末清初同名神魔小说、讲述新一代石猴的 AI 生成长剧，2026 年 8 月 31 日在湖南卫视与芒果TV 同步开播。新华网称其为国内首部边审边播的 AIGC 长剧，标志 AI 视频从微短剧走向长剧。",
+   "idea_en": "Long-form generated drama depends less on the video model than on the production layer around it: asset libraries, virtual cameras, lighting and shot logs that keep characters consistent across hours.",
+   "idea_zh": "生成长剧更依赖视频模型周围的制作层，而不是模型本身：资产库、虚拟摄影机、灯光系统与镜头记录，让角色在数小时内保持一致。",
+   "method": "Made on Mango TV's Mango Linghuang platform with a library of 109 character and 143 scene assets, a virtual camera and 3D lighting system, skeleton-based pose control, regional editing and per-shot generation logs (underlying models not named).",
+   "method_zh": "在芒果TV 的芒果灵创平台上制作：109 个角色资产与 143 个场景资产库、虚拟摄影机与三维灯光系统、基于骨骼的姿态控制、局部编辑以及逐镜头生成记录（未公开底层模型）。",
+   "keywords": [
+    "Mango TV",
+    "Hunan TV",
+    "long-form series",
+    "Journey to the West",
+    "asset library"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Bh_tTrnUbLI"
+   },
+   "source_url": "https://www.news.cn/ent/20260831/a22d979e470346da8b891f84a6338fe4/c.html",
+   "collections": [
+    "made-with"
+   ]
+  },
+  {
+   "id": "shy-kids--air-head",
+   "creator_ids": [
+    "shy-kids",
+    "openai"
+   ],
+   "title": "Air Head",
+   "year": 2024,
+   "date": "2024-03-25",
+   "field": "video",
+   "sub": "frontier",
+   "also": [],
+   "modalities": [
+    "flat-video"
+   ],
+   "inputs": [
+    "text"
+   ],
+   "timing": "offline",
+   "access": [
+    "product"
+   ],
+   "lenses": [
+    "authoring",
+    "persistence"
+   ],
+   "kind": "experience",
+   "description": "A short film by Toronto trio shy kids about a man with a yellow balloon for a head, one of the first artist films made with OpenAI's Sora and published in OpenAI's 'Sora: first impressions' post on 25 March 2024.",
+   "description_zh": "多伦多三人组 shy kids 制作的短片，主角是一个头是黄色气球的男人；它是最早用 OpenAI Sora 制作的艺术家短片之一，2024 年 3 月 25 日发表于 OpenAI 的“Sora 初印象”文章。",
+   "idea_en": "Chose a character whose head is a plain balloon because early video models could not keep a face consistent; the story was written around the model's weakness.",
+   "idea_zh": "选一个头是普通气球的角色，正是因为早期视频模型无法保持人脸一致；故事是围绕模型的弱点来写的。",
+   "method": "Many Sora clips were generated from text prompts, then selected and edited, with post-production cleanup and colour work (likely; the team also published a behind-the-scenes video).",
+   "method_zh": "用文字提示生成大量 Sora 片段，挑选剪辑，并在后期修图、调色（很可能如此；团队也发布了幕后视频）。",
+   "keywords": [
+    "Sora",
+    "short film",
+    "shy kids",
+    "character consistency"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=G4wJ4WeJrz4"
+   },
+   "source_url": "https://openai.com/index/sora-first-impressions/",
+   "collections": [
+    "made-with"
+   ]
+  },
+  {
+   "id": "paul-trillo--the-hardest-part",
+   "creator_ids": [
+    "paul-trillo",
+    "openai"
+   ],
+   "title": "Washed Out – The Hardest Part",
+   "year": 2024,
+   "date": "2024-05-02",
+   "field": "video",
+   "sub": "frontier",
+   "also": [],
+   "modalities": [
+    "flat-video"
+   ],
+   "inputs": [
+    "text"
+   ],
+   "timing": "offline",
+   "access": [
+    "product"
+   ],
+   "lenses": [
+    "authoring"
+   ],
+   "kind": "experience",
+   "description": "The music video for Washed Out's single 'The Hardest Part' (May 2024), directed by Paul Trillo and made with OpenAI's Sora: one continuous forward camera move through scenes of a couple's life from school to old age.",
+   "description_zh": "Washed Out 单曲《The Hardest Part》的 MV（2024 年 5 月），由 Paul Trillo 执导、用 OpenAI Sora 制作：一个连续向前推进的镜头穿过一对恋人从校园到暮年的生活场景。",
+   "idea_en": "An infinite-zoom structure turns short, unrelated clips into one continuous journey, a pattern for stitching generated segments without visible cuts.",
+   "idea_zh": "无限推进的结构把短小、互不相关的片段连成一段连续旅程，是在看不出剪辑点的情况下拼接生成片段的一种模式。",
+   "method": "Trillo generated many Sora clips from text prompts written as continuous forward motion, then chained and blended them in editing (as he described it in interviews).",
+   "method_zh": "据 Trillo 在采访中介绍，他用描写连续前进运动的文字提示生成大量 Sora 片段，再在剪辑中串接、融合。",
+   "keywords": [
+    "Sora",
+    "music video",
+    "Washed Out",
+    "infinite zoom"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=-Nb-M1GAOX8"
+   },
+   "source_url": "https://en.wikipedia.org/wiki/Washed_Out",
+   "collections": [
+    "made-with"
+   ]
+  },
+  {
+   "id": "runway--ai-film-festival",
+   "creator_ids": [
+    "runway"
+   ],
+   "title": "AI Film Festival (AIFF)",
+   "year": 2023,
+   "field": "video",
+   "sub": "frontier",
+   "also": [],
+   "modalities": [
+    "flat-video"
+   ],
+   "inputs": [
+    "text",
+    "image",
+    "video"
+   ],
+   "timing": "offline",
+   "access": [
+    "product"
+   ],
+   "lenses": [
+    "authoring",
+    "diversity"
+   ],
+   "kind": "experience",
+   "description": "Runway's annual festival for films made with AI tools, held since 2023: about 300 submissions and small New York screenings in its first year, over 6,000 submissions in 2025. Grand Prix winners include Get Me Out by Daniel Antebi (2024), Total Pixel Space by Jacob Adler (2025) and A Face Only A Mother Could Love by Robert Gaudette (2026).",
+   "description_zh": "Runway 自 2023 年起每年举办的 AI 工具制作影片电影节：首届约 300 部投稿、在纽约小影院放映，2025 年投稿超过 6000 部。历届大奖包括 Daniel Antebi 的《Get Me Out》（2024）、Jacob Adler 的《Total Pixel Space》（2025）和 Robert Gaudette 的《A Face Only A Mother Could Love》（2026）。",
+   "idea_en": "A tool company built the venue that defines what counts as an AI film, so the canon of the form is curated by a model vendor.",
+   "idea_zh": "由工具公司搭建的放映场合界定了什么算 AI 电影，这种形式的经典作品因此由模型厂商来遴选。",
+   "method": "Open call for short films made with generative tools (not only Runway's), judged by a jury of filmmakers and shown in theatres in New York, Los Angeles and other cities, with prizes in cash and Runway credits.",
+   "method_zh": "面向用生成工具（不限于 Runway）制作的短片公开征集，由电影人评审团评选，在纽约、洛杉矶等城市影院放映，奖励为现金与 Runway 额度。",
+   "specs": "2023: ~300 submissions · 2025: 6,000+",
+   "keywords": [
+    "Runway",
+    "film festival",
+    "AIFF",
+    "short films"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=sObLB1FWL9w"
+   },
+   "source_url": "https://aif.runwayml.com/",
+   "collections": [
+    "made-with"
+   ]
+  },
+  {
+   "id": "jacob-adler--total-pixel-space",
+   "creator_ids": [
+    "jacob-adler"
+   ],
+   "title": "Total Pixel Space",
+   "year": 2025,
+   "date": "2025-06",
+   "field": "video",
+   "sub": "frontier",
+   "also": [],
+   "modalities": [
+    "flat-video"
+   ],
+   "inputs": [
+    "text",
+    "image"
+   ],
+   "timing": "offline",
+   "access": [
+    "product"
+   ],
+   "lenses": [
+    "diversity"
+   ],
+   "kind": "experience",
+   "description": "A nine-and-a-half-minute essay film about the set of every possible digital image, which it calculates as a finite but enormous number. It won the Grand Prix at Runway's AI Film Festival 2025, chosen by a jury that included Harmony Korine and Gaspar Noé.",
+   "description_zh": "一部约九分半的散文电影，讨论一切可能数字图像的集合，并计算出一个有限却极其庞大的数字。它获得 Runway 2025 年 AI 电影节大奖，评审团包括 Harmony Korine 与 Gaspar Noé。",
+   "idea_en": "Names the design space of generation itself: every image a model could produce already exists as a point in pixel space, and authorship becomes a matter of where to look.",
+   "idea_zh": "点出了生成本身的设计空间：模型能产生的每张图像早已是像素空间中的一个点，作者身份变成了往哪里看的问题。",
+   "method": "Narrated essay built from generated images and video clips selected and edited to a voice-over and score by Adler (tools not fully disclosed).",
+   "method_zh": "由 Adler 挑选生成的图像与视频片段，配合旁白和他自己的配乐剪辑而成的散文片（未完全公开所用工具）。",
+   "specs": "9 min 28 s",
+   "keywords": [
+    "AIFF 2025",
+    "Grand Prix",
+    "essay film",
+    "latent space",
+    "Runway"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=zpAeygE4d1A"
+   },
+   "source_url": "https://fortune.com/2025/07/03/runway-video-ai-3-billion-film-festival-founders-gaming-building-immersive-worlds/",
+   "collections": [
+    "made-with"
+   ],
+   "exhibited": [
+    "Runway AI Film Festival 2025, Grand Prix"
+   ]
+  }
+ ],
+ "leads": [
+  {
+   "name": "Uncanny Valley (Natasha Lyonne, Asteria × Moonvalley Marey)",
+   "why": "Hybrid live-action / Marey-generated feature announced 2025; no release found as of Dec 2026.",
+   "link": "https://www.hollywoodreporter.com/movies/movie-news/natasha-lyonne-jaron-lanier-ai-movie-uncanny-valley-1236202957",
+   "found_via": "moonvalley",
+   "status": "open"
+  },
+  {
+   "name": "As Deep as the Grave (Val Kilmer AI performance)",
+   "why": "Posthumous generative performance of Val Kilmer approved by his estate; trailer at CinemaCon 2026, release not confirmed.",
+   "link": "https://abc7.com/post/ai-rendered-val-kilmer-will-posthumously-appear-new-film/18740924/",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Sonantic × Val Kilmer voice model (2021)",
+   "why": "Assigned item; could not verify Sonantic's role on an official or reputable page within the search budget.",
+   "link": "https://en.wikipedia.org/wiki/Val_(film)",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Showrunner (Fable Studio) / SHOW-1 South Park episodes (2023)",
+   "why": "Agent-generated TV episodes and a user-generated streaming platform (alpha July 2025, Amazon Alexa Fund); belongs with agents/infinite-stream productions.",
+   "link": "https://en.wikipedia.org/wiki/Fable_Studio",
+   "found_via": "zack-london",
+   "status": "open"
+  },
+  {
+   "name": "Monkey King 美猴王 (CMG AI micro-drama, Jan 2025)",
+   "why": "Sequel to Zhongguo Shenhua on CCTV Video and Douyin.",
+   "link": "https://www.chinanews.com.cn/cul/2024/12-31/10345650.shtml",
+   "found_via": "china-media-group",
+   "status": "open"
+  },
+  {
+   "name": "The Sweet Idleness (Andrea Iervolino, 'AI-directed' film)",
+   "why": "Announced for Feb 2026; no confirmation of release found.",
+   "link": "https://en.wikipedia.org/wiki/The_Sweet_Idleness",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Lionsgate × Runway custom model; AMC Networks × Runway",
+   "why": "Studio-scale deals (2024, 2025) rather than single productions; candidates for a trend note.",
+   "link": "https://en.wikipedia.org/wiki/Runway_(company)",
+   "found_via": "runway",
+   "status": "open"
+  },
+  {
+   "name": "Disney × OpenAI Sora licensing deal (Dec 2025) and its end with the Sora shutdown (2026)",
+   "why": "Status change relevant to existing Sora / Sora 2 entries: OpenAI announced on 2026-03-24 that the Sora app (closed 2026-04-26) and API (closed 2026-09-24) are discontinued.",
+   "link": "https://en.wikipedia.org/wiki/Sora_(text-to-video_model)",
+   "found_via": "openai",
+   "status": "open"
+  },
+  {
+   "name": "Coca-Cola 2025 AI holiday ad (Silverside, Secret Level)",
+   "why": "Repeat of the 2024 campaign; could be folded into the 2024 entry.",
+   "link": "https://www.eweek.com/news/coca-cola-ai-ads/",
+   "found_via": "coca-cola",
+   "status": "duplicate"
+  }
+ ]
+}

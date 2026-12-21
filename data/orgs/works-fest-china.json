@@ -1,0 +1,134 @@
+{
+ "batch": "works-fest-china",
+ "orgs": [
+  {
+   "id": "person--junie-lau",
+   "name": "Junie Lau",
+   "name_zh": "",
+   "type": "artist",
+   "themes": [
+    "video-generation"
+   ],
+   "fields": [
+    "video"
+   ],
+   "description": "London- and Shanghai-based director working with generative video; Silver at Runway's AI Film Festival 2024 and a Flow partner director whose Dear Stranger premiered at Google I/O 2025.",
+   "description_zh": "常驻伦敦与上海、以生成式视频创作的导演；获得 2024 年 Runway AI 电影节银奖，作为 Google Flow 合作导演，其《浮生若梦》在 Google I/O 2025 首映。",
+   "known_for": [
+    "e^(iπ) + 1 = 0 (2023)",
+    "Dear Stranger (2025)"
+   ],
+   "url": "https://junielau.com/",
+   "based": "London, UK / Shanghai, CN",
+   "based_zh": "英国伦敦 / 中国上海",
+   "creator_id": "junie-lau",
+   "found_via": "https://aiff.runwayml.com/2024"
+  },
+  {
+   "id": "person--cai-guo-qiang",
+   "name": "Cai Guo-Qiang",
+   "name_zh": "蔡国强",
+   "type": "artist",
+   "themes": [
+    "agents"
+   ],
+   "fields": [
+    "agents"
+   ],
+   "description": "Chinese artist known for gunpowder art and explosion events who since 2024 has worked with cAI™, an AI model he and his team developed, giving it its own exhibition in Macau.",
+   "description_zh": "以火药艺术和爆破项目闻名的中国艺术家，2024 年起与他和团队开发的 AI 模型 cAI™ 合作，并在澳门为它举办个展。",
+   "known_for": [
+    "cAI™: Soul Scan (2024)",
+    "WE ARE: Explosion Event for PST ART (2024)"
+   ],
+   "url": "https://caiguoqiang.com/",
+   "creator_id": "cai-guo-qiang",
+   "found_via": "https://caiguoqiang.com/projects/projects-2024/"
+  },
+  {
+   "id": "person--jia-zhangke",
+   "name": "Jia Zhangke",
+   "name_zh": "贾樟柯",
+   "type": "artist",
+   "themes": [
+    "video-generation"
+   ],
+   "fields": [
+    "video"
+   ],
+   "description": "Chinese film director who made his first AIGC short, Wheat Harvest (2024), with Kling AI, using a trained face model and dialect lip-sync.",
+   "description_zh": "中国电影导演，2024 年用可灵 AI 完成第一部 AIGC 短片《麦收》，使用训练过的人脸模型与方言对口型。",
+   "known_for": [
+    "Wheat Harvest (2024)"
+   ],
+   "url": "https://tech.huanqiu.com/article/4KVTyd6NaTx",
+   "based": "Beijing, CN",
+   "based_zh": "中国北京",
+   "creator_id": "jia-zhangke",
+   "found_via": "https://tech.huanqiu.com/article/4KVTyd6NaTx"
+  },
+  {
+   "id": "person--tim-yip",
+   "name": "Tim Yip",
+   "name_zh": "叶锦添",
+   "type": "artist",
+   "themes": [
+    "video-generation"
+   ],
+   "fields": [
+    "video"
+   ],
+   "description": "Oscar-winning art director who made the AI short Courier (2024) with Kling AI and judged Kling's NEXTGEN Creative Contest in 2025.",
+   "description_zh": "奥斯卡最佳艺术指导得主，2024 年用可灵 AI 创作短片《快递员》，2025 年担任可灵 NEXTGEN 大赛评委。",
+   "known_for": [
+    "Courier (2024)"
+   ],
+   "url": "https://tech.huanqiu.com/article/4OwEcLOUZGu",
+   "creator_id": "tim-yip",
+   "found_via": "https://tech.huanqiu.com/article/4KVTyd6NaTx"
+  },
+  {
+   "id": "person--robert-gaudette",
+   "name": "Robert Gaudette",
+   "name_zh": "",
+   "type": "artist",
+   "themes": [
+    "video-generation"
+   ],
+   "fields": [
+    "video"
+   ],
+   "description": "Canadian filmmaker whose A Face Only A Mother Could Love won both the Runway AI Festival 2026 Grand Prix and the Reply AI Film Festival 2026.",
+   "description_zh": "加拿大电影人，《A Face Only A Mother Could Love》同时获得 2026 年 Runway AI Festival 大奖和 2026 年 Reply AI 电影节冠军。",
+   "known_for": [
+    "A Face Only A Mother Could Love (2026)"
+   ],
+   "url": "https://www.reply.com/en/newsroom/news/robert-gaudette-wins-the-reply-ai-film-festival-2026",
+   "based": "Canada",
+   "based_zh": "加拿大",
+   "creator_id": "robert-gaudette",
+   "found_via": "https://aif.runwayml.com/2026"
+  },
+  {
+   "id": "person--michaela-ternasky-holland",
+   "name": "Michaela Ternasky-Holland",
+   "name_zh": "",
+   "type": "artist",
+   "themes": [
+    "video-generation",
+    "xr"
+   ],
+   "fields": [
+    "video"
+   ],
+   "description": "Emmy-winning VR and emerging-media director who made Thank You, Mom for Tribeca's 2024 SORA Shorts.",
+   "description_zh": "获得艾美奖的 VR 与新媒体导演，为 2024 年翠贝卡 SORA Shorts 创作《Thank You, Mom》。",
+   "known_for": [
+    "Thank You, Mom (2024)"
+   ],
+   "url": "https://www.nbcnewyork.com/tribeca-festival/openai-sora-shorts-debut-tribeca-film-festival/5515224/",
+   "creator_id": "michaela-ternasky-holland",
+   "found_via": "https://tribecafilm.com/films/sora-shorts-2024"
+  }
+ ]
+}

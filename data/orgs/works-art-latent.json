@@ -1,0 +1,234 @@
+{
+ "batch": "works-art-latent",
+ "orgs": [
+  {
+   "id": "person--memo-akten",
+   "name": "Memo Akten",
+   "name_zh": "",
+   "type": "artist",
+   "themes": [
+    "video-generation"
+   ],
+   "fields": [
+    "video",
+    "genxr"
+   ],
+   "description": "Artist and computer scientist who made some of the first real-time and latent-space-navigation works with deep generative models.",
+   "description_zh": "艺术家与计算机科学家，较早用深度生成模型创作实时作品与潜空间导航作品。",
+   "known_for": [
+    "Learning to See (2017)",
+    "Deep Meditations (2018)"
+   ],
+   "url": "https://www.memo.tv",
+   "links": [],
+   "based": "Los Angeles, US",
+   "based_zh": "美国洛杉矶",
+   "people": [],
+   "creator_id": "memo-akten",
+   "found_via": "https://www.memo.tv"
+  },
+  {
+   "id": "person--mario-klingemann",
+   "name": "Mario Klingemann",
+   "name_zh": "",
+   "type": "artist",
+   "themes": [
+    "video-generation",
+    "agents"
+   ],
+   "fields": [
+    "avatars",
+    "agents"
+   ],
+   "description": "Artist (Quasimondo) working with neural networks since the GAN era; made the autonomous installation Memories of Passersby I and the community-steered AI artist Botto.",
+   "description_zh": "艺术家（Quasimondo），GAN 时代起即以神经网络创作；作品包括自主运行的装置《Memories of Passersby I》和由社群引导的 AI 艺术家 Botto。",
+   "known_for": [
+    "Memories of Passersby I (2018)",
+    "Botto (2021–)"
+   ],
+   "url": "https://quasimondo.com",
+   "links": [],
+   "based": "Munich, DE",
+   "based_zh": "德国慕尼黑",
+   "people": [],
+   "creator_id": "mario-klingemann",
+   "found_via": "https://quasimondo.com"
+  },
+  {
+   "id": "person--anna-ridler",
+   "name": "Anna Ridler",
+   "name_zh": "",
+   "type": "artist",
+   "themes": [
+    "video-generation",
+    "ethics"
+   ],
+   "fields": [
+    "video"
+   ],
+   "description": "Artist who builds her own training datasets by hand and makes them part of her GAN works.",
+   "description_zh": "亲手建立训练数据集、并把数据集作为 GAN 作品一部分的艺术家。",
+   "known_for": [
+    "Mosaic Virus (2018–19)",
+    "Myriad (Tulips) (2018)"
+   ],
+   "url": "https://annaridler.com",
+   "links": [],
+   "based": "London, UK",
+   "based_zh": "英国伦敦",
+   "people": [],
+   "creator_id": "anna-ridler",
+   "found_via": "https://annaridler.com"
+  },
+  {
+   "id": "person--alan-warburton",
+   "name": "Alan Warburton",
+   "name_zh": "",
+   "type": "artist",
+   "themes": [
+    "video-generation",
+    "ethics"
+   ],
+   "fields": [
+    "video"
+   ],
+   "description": "Artist and researcher making video essays on CGI and generative AI image culture.",
+   "description_zh": "制作关于 CGI 与生成式 AI 图像文化的视频随笔的艺术家与研究者。",
+   "known_for": [
+    "The Wizard of AI (2023)",
+    "Goodbye Uncanny Valley (2017)"
+   ],
+   "url": "https://culture.theodi.org/the-wizard-of-ai/",
+   "links": [],
+   "based": "London, UK",
+   "based_zh": "英国伦敦",
+   "people": [],
+   "creator_id": "alan-warburton",
+   "found_via": "https://culture.theodi.org/the-wizard-of-ai/"
+  },
+  {
+   "id": "person--hito-steyerl",
+   "name": "Hito Steyerl",
+   "name_zh": "",
+   "type": "artist",
+   "themes": [
+    "ethics"
+   ],
+   "fields": [
+    "video"
+   ],
+   "description": "Artist, filmmaker and writer on digital images, computation and power; her AI works treat prediction as a political act.",
+   "description_zh": "研究数字图像、计算与权力的艺术家、电影人和作家；她的 AI 作品把预测看作政治行为。",
+   "known_for": [
+    "Power Plants (2019)",
+    "This is the Future (2019)"
+   ],
+   "url": "https://www.serpentinegalleries.org/whats-on/hito-steyerl-power-plants/",
+   "links": [],
+   "based": "Berlin, DE",
+   "based_zh": "德国柏林",
+   "people": [],
+   "creator_id": "hito-steyerl",
+   "found_via": "https://www.serpentinegalleries.org/whats-on/hito-steyerl-power-plants/"
+  },
+  {
+   "id": "person--trevor-paglen",
+   "name": "Trevor Paglen",
+   "name_zh": "",
+   "type": "artist",
+   "themes": [
+    "ethics"
+   ],
+   "fields": [
+    "video"
+   ],
+   "description": "Artist who makes machine vision and training datasets visible, from live performances to dataset critiques.",
+   "description_zh": "让机器视觉和训练数据集变得可见的艺术家，作品从现场演出到数据集批评。",
+   "known_for": [
+    "Sight Machine (2017)",
+    "Training Humans (2019, with Kate Crawford)"
+   ],
+   "url": "https://paglen.studio",
+   "links": [],
+   "based": "Berlin, DE",
+   "based_zh": "德国柏林",
+   "people": [],
+   "creator_id": "trevor-paglen",
+   "found_via": "https://paglen.studio"
+  },
+  {
+   "id": "person--sasha-stiles",
+   "name": "Sasha Stiles",
+   "name_zh": "",
+   "type": "artist",
+   "themes": [
+    "agents"
+   ],
+   "fields": [
+    "agents"
+   ],
+   "description": "Poet and artist who writes with Technelegy, a language model trained on her own voice; her A LIVING POEM ran at MoMA in 2025–26.",
+   "description_zh": "与依据其本人声音训练的语言模型 Technelegy 共同写作的诗人与艺术家；《A LIVING POEM》于 2025–26 年在 MoMA 展出。",
+   "known_for": [
+    "A LIVING POEM (MoMA, 2025)",
+    "Technelegy (2021)"
+   ],
+   "url": "https://www.sashastiles.com",
+   "links": [],
+   "based": "New York, US",
+   "based_zh": "美国纽约",
+   "people": [],
+   "creator_id": "sasha-stiles",
+   "found_via": "https://www.sashastiles.com"
+  },
+  {
+   "id": "person--sougwen-chung",
+   "name": "Sougwen Chung",
+   "name_zh": "愫君",
+   "type": "artist",
+   "themes": [
+    "agents"
+   ],
+   "fields": [
+    "agents"
+   ],
+   "description": "Artist who has drawn live alongside robotic systems since 2015, including arms driven by models trained on her own drawings.",
+   "description_zh": "自 2015 年起与机器人系统现场同台绘画的艺术家，其中包括由基于她本人画作训练的模型驱动的机械臂。",
+   "known_for": [
+    "Drawing Operations Unit (D.O.U.G.) (2015–)"
+   ],
+   "url": "https://sougwen.com",
+   "links": [],
+   "based": "London, UK",
+   "based_zh": "英国伦敦",
+   "people": [],
+   "creator_id": "sougwen-chung",
+   "found_via": "https://sougwen.com"
+  },
+  {
+   "id": "person--sofia-crespo",
+   "name": "Sofia Crespo",
+   "name_zh": "",
+   "type": "artist",
+   "themes": [
+    "video-generation"
+   ],
+   "fields": [
+    "video"
+   ],
+   "description": "Artist (with Entangled Others) who uses generative models trained on nature imagery, and the gaps in that data, as her material.",
+   "description_zh": "艺术家（Entangled Others 成员），以自然图像训练的生成模型及其数据缺口为创作材料。",
+   "known_for": [
+    "Critically Extant (2022)",
+    "Neural Zoo"
+   ],
+   "url": "https://entangledothers.studio",
+   "links": [],
+   "based": "Lisbon, PT",
+   "based_zh": "葡萄牙里斯本",
+   "people": [],
+   "creator_id": "sofia-crespo",
+   "found_via": "https://entangledothers.studio"
+  }
+ ]
+}

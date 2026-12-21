@@ -1,0 +1,225 @@
+{
+ "batch": "works-fest-immersive",
+ "orgs": [
+  {
+   "id": "domestic-data-streamers",
+   "name": "Domestic Data Streamers",
+   "name_zh": "",
+   "type": "artist",
+   "themes": [
+    "video-generation",
+    "ethics"
+   ],
+   "fields": [
+    "genxr"
+   ],
+   "description": "Barcelona art and research studio; its Synthetic Memories project uses image generation in guided sessions to picture memories that were never photographed.",
+   "description_zh": "巴塞罗那的艺术与研究工作室；其 Synthetic Memories 项目在有引导的面谈中用图像生成呈现从未被拍下的记忆。",
+   "known_for": [
+    "Synthetic Memories (2023–)",
+    "S+T+ARTS Prize 2025 Honorary Mention"
+   ],
+   "url": "https://www.domesticstreamers.com",
+   "links": [],
+   "based": "Barcelona, ES",
+   "based_zh": "西班牙巴塞罗那",
+   "creator_id": "domestic-data-streamers",
+   "found_via": "https://www.domesticstreamers.com"
+  },
+  {
+   "id": "person--hanna-haaslahti",
+   "name": "Hanna Haaslahti",
+   "name_zh": "",
+   "type": "artist",
+   "themes": [
+    "virtual-humans",
+    "agents"
+   ],
+   "fields": [
+    "agents",
+    "avatars"
+   ],
+   "description": "Finnish media artist whose installations capture visitors' faces and turn them into digital doubles that live on in a simulated community.",
+   "description_zh": "芬兰媒体艺术家，其装置采集观众面孔，把他们变成在模拟社群中继续生活的数字分身。",
+   "known_for": [
+    "Ancestors (2025)"
+   ],
+   "url": "https://www.hannahaaslahti.net",
+   "links": [],
+   "based": "Helsinki, FI",
+   "based_zh": "芬兰赫尔辛基",
+   "creator_id": "hanna-haaslahti",
+   "found_via": "https://www.hannahaaslahti.net"
+  },
+  {
+   "id": "person--sarah-rothberg",
+   "name": "Sarah Rothberg",
+   "name_zh": "",
+   "type": "artist",
+   "themes": [
+    "agents",
+    "virtual-humans"
+   ],
+   "fields": [
+    "agents"
+   ],
+   "description": "American artist making software-driven works on conversation and technology, including endless local-LLM dialogues between avatars.",
+   "description_zh": "美国艺术家，以软件驱动的作品探讨对话与技术，包括化身之间无休止的本地大语言模型对话。",
+   "known_for": [
+    "FOREVER MEETINGS (2025)"
+   ],
+   "url": "https://sarahrothberg.com",
+   "links": [],
+   "based": "New York, US",
+   "based_zh": "美国纽约",
+   "creator_id": "sarah-rothberg",
+   "found_via": "https://sarahrothberg.com"
+  },
+  {
+   "id": "person--jonathan-chaim-reus",
+   "name": "Jonathan Chaim Reus",
+   "name_zh": "",
+   "type": "artist",
+   "themes": [
+    "speech-audio",
+    "ethics"
+   ],
+   "fields": [
+    "audio"
+   ],
+   "description": "Artist and musician who builds real-time AI voice instruments and stages the making of voice datasets as performance.",
+   "description_zh": "艺术家与音乐人，开发实时 AI 声音乐器，并把制作声音数据集的过程变成表演。",
+   "known_for": [
+    "Bla Blavatar vs Jaap Blonk (2024)",
+    "Tungnaá"
+   ],
+   "url": "https://jonathanreus.com",
+   "links": [],
+   "based": "Netherlands",
+   "based_zh": "荷兰",
+   "creator_id": "jonathan-chaim-reus",
+   "found_via": "https://jonathanreus.com"
+  },
+  {
+   "id": "person--andrew-herzog",
+   "name": "Andrew Herzog",
+   "name_zh": "",
+   "type": "artist",
+   "themes": [
+    "video-generation"
+   ],
+   "fields": [
+    "video"
+   ],
+   "description": "American artist and filmmaker making hybrid documentaries in which model-generated subjects are inserted into real footage.",
+   "description_zh": "美国艺术家与电影人，制作混合纪录影像，把模型生成的主体放进真实画面。",
+   "known_for": [
+    "Deer Hunter (2026), Prix Ars Electronica Golden Nica"
+   ],
+   "url": "https://www.andrewherzog.com",
+   "links": [],
+   "based": "USA",
+   "based_zh": "美国",
+   "creator_id": "andrew-herzog",
+   "found_via": "https://www.andrewherzog.com"
+  },
+  {
+   "id": "nilor-studio",
+   "name": "Nilor Studio",
+   "name_zh": "",
+   "type": "artist",
+   "themes": [
+    "agents",
+    "video-generation",
+    "xr"
+   ],
+   "fields": [
+    "genxr",
+    "agents"
+   ],
+   "description": "London studio that builds AI and VFX pipelines for immersive installations and live performances with conversational AI characters.",
+   "description_zh": "伦敦工作室，为沉浸式装置以及带有对话式 AI 角色的现场演出搭建 AI 与视觉特效流程。",
+   "known_for": [
+    "tAxI (Cannes Immersive 2025)",
+    "GAWD v. The People (Cannes Immersive 2026)"
+   ],
+   "url": "https://nilor.cool",
+   "links": [],
+   "based": "London, UK",
+   "based_zh": "英国伦敦",
+   "creator_id": "nilor-studio",
+   "found_via": "https://nilor.cool"
+  },
+  {
+   "id": "smartphone-orchestra",
+   "name": "The Smartphone Orchestra",
+   "name_zh": "",
+   "type": "artist",
+   "themes": [
+    "xr"
+   ],
+   "fields": [
+    "genxr"
+   ],
+   "description": "Amsterdam studio led by Steye Hallema that uses audiences' own phones for collective live experiences.",
+   "description_zh": "由 Steye Hallema 领导的阿姆斯特丹工作室，用观众自己的手机创作集体现场体验。",
+   "known_for": [
+    "Ancestors (IDFA DocLab 2024, Venice Immersive 2025)"
+   ],
+   "url": "https://smartphoneorchestra.com",
+   "links": [],
+   "based": "Amsterdam, NL",
+   "based_zh": "荷兰阿姆斯特丹",
+   "creator_id": "smartphone-orchestra",
+   "found_via": "https://smartphoneorchestra.com"
+  },
+  {
+   "id": "person--martyna-marciniak",
+   "name": "Martyna Marciniak",
+   "name_zh": "",
+   "type": "artist",
+   "themes": [
+    "video-generation",
+    "ethics"
+   ],
+   "fields": [
+    "avatars"
+   ],
+   "description": "Polish artist and researcher studying synthetic images, visual hoaxes and the aesthetics of evidence.",
+   "description_zh": "波兰艺术家与研究者，研究合成图像、视觉骗局与证据的美学。",
+   "known_for": [
+    "Anatomy of Non-Fact. Chapter 1: AI Hyperrealism (2024)"
+   ],
+   "url": "https://www.martyna.digital",
+   "links": [],
+   "based": "Poland",
+   "based_zh": "波兰",
+   "creator_id": "martyna-marciniak",
+   "found_via": "https://www.martyna.digital"
+  },
+  {
+   "id": "30-ninjas",
+   "name": "30 Ninjas",
+   "name_zh": "",
+   "type": "builder",
+   "themes": [
+    "xr",
+    "virtual-humans"
+   ],
+   "fields": [
+    "avatars"
+   ],
+   "description": "Doug Liman's immersive production company, maker of the Android XR launch film Asteroid with an AI-generated character conversation.",
+   "description_zh": "导演 Doug Liman 的沉浸式制作公司，制作了 Android XR 首发影片《Asteroid》，片尾可与 AI 生成的角色对话。",
+   "known_for": [
+    "Asteroid (Venice Immersive 2025)"
+   ],
+   "url": "https://www.30ninjas.com",
+   "links": [],
+   "based": "Brooklyn, US",
+   "based_zh": "美国布鲁克林",
+   "creator_id": "30-ninjas",
+   "found_via": "https://www.30ninjas.com"
+  }
+ ]
+}

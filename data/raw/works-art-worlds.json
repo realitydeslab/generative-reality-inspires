@@ -1,0 +1,1275 @@
+{
+ "batch": "works-art-worlds",
+ "creators": [
+  {
+   "id": "ian-cheng",
+   "name": "Ian Cheng",
+   "kind": "person",
+   "role": "Artist; maker of live simulations",
+   "role_zh": "艺术家，“实时模拟”的创作者",
+   "based": "New York, US",
+   "based_zh": "美国纽约",
+   "bio": "American artist (b. 1984) with a background in cognitive science and visual effects (Industrial Light & Magic) who builds live simulations: game-engine worlds of infinite duration whose agents act without a script.",
+   "bio_zh": "美国艺术家（生于 1984 年），有认知科学与视觉特效（工业光魔）背景，创作“实时模拟”：用游戏引擎搭建、无限时长、其中智能体无剧本地行动的世界。",
+   "why": "The clearest artistic precedent for generative agent worlds: he coined 'live simulation' and has exhibited agent ecosystems in museums since 2013.",
+   "why_zh": "生成式智能体世界在艺术中最清晰的先例：他提出了“实时模拟”这一说法，自 2013 年起在美术馆展出智能体生态。",
+   "disciplines": [
+    "media-art",
+    "games"
+   ],
+   "links": {
+    "site": "https://iancheng.com/"
+   },
+   "connected_to": [
+    "pierre-huyghe"
+   ],
+   "name_zh": "",
+   "discovered_via": "seed"
+  },
+  {
+   "id": "lawrence-lek",
+   "name": "Lawrence Lek",
+   "kind": "person",
+   "role": "Artist, filmmaker and game designer",
+   "role_zh": "艺术家、电影人与游戏设计师",
+   "based": "London, UK",
+   "based_zh": "英国伦敦",
+   "bio": "London-based Malaysian Chinese artist (b. 1982) who builds and films worlds inside real-time game engines; his Sinofuturist cycle follows AI characters such as a surveillance AI and self-driving cars in therapy.",
+   "bio_zh": "常驻伦敦的马来西亚华裔艺术家（生于 1982 年），在实时游戏引擎里搭建并拍摄世界；他的“中华未来主义”系列讲述监控 AI、接受心理治疗的自动驾驶汽车等 AI 角色。",
+   "why": "Pairs films with playable 'site-specific simulations' of the same world, so one fiction can be watched and entered from another character's viewpoint.",
+   "why_zh": "把电影与同一世界的可玩“特定场域模拟”配对，让同一个虚构故事既能被观看，也能从另一个角色的视角进入。",
+   "disciplines": [
+    "media-art",
+    "games"
+   ],
+   "links": {
+    "site": "https://lawrencelek.com/"
+   },
+   "connected_to": [],
+   "name_zh": "",
+   "discovered_via": "seed"
+  },
+  {
+   "id": "christopher-kulendran-thomas",
+   "name": "Christopher Kulendran Thomas",
+   "kind": "person",
+   "role": "Artist",
+   "role_zh": "艺术家",
+   "based": "",
+   "based_zh": "",
+   "bio": "Artist of Tamil heritage who works with longtime collaborator Annika Kuhlmann on film installations and paintings that use machine learning and AI-generated characters to propose alternate histories.",
+   "bio_zh": "泰米尔裔艺术家，与长期合作者 Annika Kuhlmann 一起创作影像装置与绘画，用机器学习和 AI 生成的角色提出另一种历史。",
+   "why": "Uses synthetic people and regenerating footage to tell the history of a defeated movement, showing generated media as a tool for counterfactual worlds.",
+   "why_zh": "用合成人物和不断重新生成的影像讲述一场失败运动的历史，把生成媒介用作构建反事实世界的工具。",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {
+    "site": "https://www.ica.art/another-world"
+   },
+   "connected_to": [
+    "annika-kuhlmann"
+   ],
+   "name_zh": "",
+   "discovered_via": "seed"
+  },
+  {
+   "id": "annika-kuhlmann",
+   "name": "Annika Kuhlmann",
+   "kind": "person",
+   "role": "Curator, filmmaker and producer",
+   "role_zh": "策展人、电影人与制片人",
+   "based": "",
+   "based_zh": "",
+   "bio": "Curator, filmmaker and producer; longtime collaborator of Christopher Kulendran Thomas on Being Human and The Finesse.",
+   "bio_zh": "策展人、电影人与制片人，是 Christopher Kulendran Thomas 的长期合作者，共同创作了《Being Human》与《The Finesse》。",
+   "why": "Co-author of film installations that combine archive footage with AI-generated characters.",
+   "why_zh": "把档案影像与 AI 生成角色结合的影像装置的共同作者。",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {
+    "site": "https://www.ica.art/another-world"
+   },
+   "connected_to": [
+    "christopher-kulendran-thomas"
+   ],
+   "name_zh": "",
+   "discovered_via": "seed"
+  },
+  {
+   "id": "harold-cohen",
+   "name": "Harold Cohen",
+   "kind": "person",
+   "role": "Painter and creator of AARON",
+   "role_zh": "画家，AARON 的创造者",
+   "based": "San Diego, US",
+   "based_zh": "美国圣迭戈",
+   "bio": "British painter (1928–2016) who left an established painting career to write AARON at the University of California, San Diego, a program that drew and later coloured images on its own for more than four decades.",
+   "bio_zh": "英国画家（1928–2016），放下已有成就的绘画生涯，在加州大学圣迭戈分校编写 AARON：一个在四十多年里自主绘制、后来还能上色的程序。",
+   "why": "AARON is the earliest sustained AI program for making art and an early case of an autonomous generator treated as a collaborator.",
+   "why_zh": "AARON 是最早长期持续发展的 AI 艺术创作程序，也是把自主生成系统当作合作者的早期例子。",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {
+    "site": "https://whitney.org/exhibitions/harold-cohen-aaron"
+   },
+   "connected_to": [],
+   "name_zh": "",
+   "discovered_via": "seed"
+  },
+  {
+   "id": "karl-sims",
+   "name": "Karl Sims",
+   "kind": "person",
+   "role": "Computer graphics artist and researcher",
+   "role_zh": "计算机图形艺术家与研究者",
+   "based": "Cambridge, MA, US",
+   "based_zh": "美国马萨诸塞州剑桥",
+   "bio": "Computer graphics artist and researcher known for artificial evolution of images, virtual creatures and interactive installations in the 1990s.",
+   "bio_zh": "计算机图形艺术家与研究者，以 1990 年代的图像人工进化、虚拟生物与互动装置闻名。",
+   "why": "His evolved creatures and the Galápagos installation are early demonstrations of worlds whose content is grown by a process rather than authored.",
+   "why_zh": "他的进化虚拟生物与《Galápagos》装置，是“世界内容由过程生长而非人工设计”的早期示范。",
+   "disciplines": [
+    "graphics",
+    "media-art"
+   ],
+   "links": {
+    "site": "https://www.karlsims.com/"
+   },
+   "connected_to": [],
+   "name_zh": "",
+   "discovered_via": "seed"
+  },
+  {
+   "id": "tega-brain",
+   "name": "Tega Brain",
+   "kind": "person",
+   "role": "Artist and environmental engineer",
+   "role_zh": "艺术家与环境工程师",
+   "based": "",
+   "based_zh": "",
+   "bio": "Artist and environmental engineer whose installations hand ecological systems to software agents and data.",
+   "bio_zh": "艺术家与环境工程师，她的装置把生态系统交给软件智能体与数据来管理。",
+   "why": "Deep Swamp shows AI agents with different goals steering a living environment, an early case of agents acting on a real, physical world.",
+   "why_zh": "《Deep Swamp》展示了目标各异的 AI 智能体如何操控一个活的环境，是智能体作用于真实物理世界的早期例子。",
+   "disciplines": [
+    "media-art"
+   ],
+   "links": {
+    "site": "https://tegabrain.com/"
+   },
+   "connected_to": [],
+   "name_zh": "",
+   "discovered_via": "seed"
+  },
+  {
+   "id": "theo-triantafyllidis",
+   "name": "Theo Triantafyllidis",
+   "kind": "person",
+   "role": "Artist",
+   "role_zh": "艺术家",
+   "based": "Los Angeles, US",
+   "based_zh": "美国洛杉矶",
+   "bio": "Greek artist based in Los Angeles who makes live simulations, games and mixed-reality performances in game engines.",
+   "bio_zh": "常驻洛杉矶的希腊艺术家，用游戏引擎创作实时模拟、游戏与混合现实表演。",
+   "why": "His live simulations use crowds of non-player characters to stage endless, unscripted social events.",
+   "why_zh": "他的实时模拟用成群的非玩家角色（NPC）上演无尽、无剧本的社会事件。",
+   "disciplines": [
+    "media-art",
+    "games"
+   ],
+   "links": {},
+   "connected_to": [],
+   "name_zh": "",
+   "discovered_via": "seed"
+  },
+  {
+   "id": "gottfried-haider",
+   "name": "Gottfried Haider",
+   "kind": "person",
+   "role": "Artist; faculty, NYU Shanghai Interactive Media Arts",
+   "role_zh": "艺术家，上海纽约大学交互媒体艺术专业教师",
+   "based": "Shanghai, CN",
+   "based_zh": "中国上海",
+   "bio": "Artist and educator at NYU Shanghai Interactive Media Arts who co-created the LLMscape installation with Jie Zhang.",
+   "bio_zh": "上海纽约大学交互媒体艺术专业的艺术家与教育者，与 Jie Zhang 共同创作装置《LLMscape》。",
+   "why": "Brought the Generative Agents architecture into a physical, visitor-shaped installation.",
+   "why_zh": "把“生成式智能体”（Generative Agents）架构带进一个由观众亲手塑造的实体装置。",
+   "disciplines": [
+    "media-art",
+    "hci"
+   ],
+   "links": {
+    "site": "https://arxiv.org/abs/2511.07161"
+   },
+   "connected_to": [
+    "jie-zhang-diis"
+   ],
+   "name_zh": "",
+   "discovered_via": "seed"
+  },
+  {
+   "id": "jie-zhang-diis",
+   "name": "Jie Zhang",
+   "kind": "person",
+   "role": "Designer and researcher, Design Innovation Institute Shanghai / Tongji University",
+   "role_zh": "设计师与研究者，上海设计创意学院 / 同济大学",
+   "based": "Shanghai, CN",
+   "based_zh": "中国上海",
+   "bio": "Designer and researcher at the Design Innovation Institute Shanghai and Tongji University College of Design and Innovation; co-creator of LLMscape.",
+   "bio_zh": "上海设计创意学院与同济大学设计创意学院的设计师与研究者，《LLMscape》的共同创作者。",
+   "why": "Co-author of an installation in which LLM agents try to infer the rules of a world that visitors keep reshaping.",
+   "why_zh": "一件装置的共同作者：其中的 LLM 智能体试图推断一个不断被观众改造的世界的规则。",
+   "disciplines": [
+    "media-art",
+    "hci"
+   ],
+   "links": {
+    "site": "https://arxiv.org/abs/2511.07161"
+   },
+   "connected_to": [
+    "gottfried-haider"
+   ],
+   "name_zh": "",
+   "discovered_via": "seed"
+  }
+ ],
+ "works": [
+  {
+   "id": "ian-cheng--emissaries",
+   "creator_ids": [
+    "ian-cheng"
+   ],
+   "title": "Emissaries (trilogy)",
+   "year": 2015,
+   "field": "agents",
+   "sub": "generative-agents",
+   "also": [
+    "world-models"
+   ],
+   "modalities": [
+    "scene-3d",
+    "behavior"
+   ],
+   "inputs": [],
+   "timing": "real-time",
+   "access": [],
+   "lenses": [
+    "behavioral-plausibility",
+    "persistence",
+    "diversity"
+   ],
+   "description": "Three live simulations made in a video game engine (Emissary in the Squat of Gods, 2015; Emissary Forks at Perfection, 2015–16; Emissary Sunsets the Self, 2017), each a world of characters and wildlife that interact and recombine without end; a story-driven 'emissary' agent tries to complete a narrative while the ecosystem around it keeps changing. MoMA PS1 showed the complete trilogy in 2017 at life size and streamed versions on Twitch.",
+   "description_zh": "三部用电子游戏引擎制作的实时模拟（《Emissary in the Squat of Gods》2015；《Emissary Forks at Perfection》2015–16；《Emissary Sunsets the Self》2017），每一部都是一个由角色与野生动物组成、不断互动与重组的世界；一个受故事驱动的“使者”智能体试图完成叙事，而周围的生态系统不停变化。MoMA PS1 于 2017 年以真人尺寸完整展出三部曲，并在 Twitch 上直播其网络版本。",
+   "idea_en": "Sets a narrative agent with a goal against an open-ended simulation, so a story has to survive a world that does not care about it.",
+   "idea_zh": "让一个怀有目标的叙事智能体对抗一个开放式模拟：故事必须在一个并不在乎它的世界里存活下来。",
+   "method": "Agents with programmed behavioural drives run continuously in a game engine; the artist sets initial conditions and an emissary character with a story goal, but outcomes emerge from the agents' interactions rather than a script.",
+   "method_zh": "具有预设行为驱力的智能体在游戏引擎中持续运行；艺术家设定初始条件和一个带有故事目标的“使者”角色，但结果来自智能体之间的互动，而不是剧本。",
+   "specs": "3 episodes · infinite duration · live simulation",
+   "keywords": [
+    "live simulation",
+    "Ian Cheng",
+    "emergent narrative",
+    "game engine",
+    "MoMA PS1",
+    "Serpentine",
+    "artificial life",
+    "interview video (Louisiana Channel)"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=TO6Luilc4Bo"
+   },
+   "source_url": "https://www.moma.org/calendar/exhibitions/3656",
+   "exhibited": [
+    "Fondazione Sandretto Re Rebaudengo, Turin 2015 (Emissary in the Squat of Gods)",
+    "MoMA PS1, New York, 9 April – 24 September 2017 (complete trilogy)",
+    "Serpentine Gallery, London 2018",
+    "Collection of The Museum of Modern Art, New York"
+   ],
+   "kind": "experience",
+   "collections": [
+    "art-works"
+   ]
+  },
+  {
+   "id": "ian-cheng--bob",
+   "creator_ids": [
+    "ian-cheng"
+   ],
+   "title": "BOB (Bag of Beliefs)",
+   "year": 2018,
+   "field": "agents",
+   "sub": "generative-agents",
+   "also": [
+    "world-models"
+   ],
+   "modalities": [
+    "behavior",
+    "scene-3d"
+   ],
+   "inputs": [
+    "action",
+    "body"
+   ],
+   "timing": "real-time",
+   "access": [],
+   "lenses": [
+    "adaptation",
+    "persistence",
+    "co-creation"
+   ],
+   "description": "An artificial creature whose personality, body and life story change across exhibitions. At the Serpentine in 2018 a litter of BOBs lived on screens day and night; visitors could send them offerings through the BOB Shrine app, and each BOB might learn from, love, ignore or mistake a person for someone else.",
+   "description_zh": "一种人工生物，其性格、身体与生命故事会在一次次展览中改变。2018 年在蛇形画廊，一窝 BOB 昼夜生活在屏幕上；观众可以通过 BOB Shrine 应用给它们送去“供品”，每个 BOB 都可能从人身上学习、喜欢某人、无视某人，或把人认错。",
+   "idea_en": "An agent that keeps learning between visits makes each return a new episode, and lets visitors leave lasting marks on its beliefs.",
+   "idea_zh": "一个在每次到访之间持续学习的智能体，让每次回访都成为新的一集，也让观众能在它的信念上留下持久的痕迹。",
+   "method": "According to the artist, BOB combines an inductive engine that learns rule-like beliefs from sensory experience with competing sub-personalities ('demons') that bid for control of its body; viewers' offerings and 'parental captions' sent via a mobile app correct its beliefs.",
+   "method_zh": "据艺术家介绍，BOB 结合了一个从感官经验中归纳规则式信念的引擎，以及争夺身体控制权的多个子人格（“恶魔”）；观众通过手机应用发送的供品和“家长注释”会修正它的信念。",
+   "specs": "infinite duration · persistent across exhibitions",
+   "keywords": [
+    "artificial life",
+    "live simulation",
+    "belief learning",
+    "Serpentine",
+    "BOB Shrine app",
+    "Ian Cheng"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=XFmMrcW2ZsM"
+   },
+   "images": [
+    "https://images.ctfassets.net/cmz556ev1x99/11nj3ed8R1carSat9geJvu/47c352f26b779a9bdef55525f511caa1/IC_SerpentineGalleries_2018_Day_Inst_28.jpg"
+   ],
+   "source_url": "https://www.serpentinegalleries.org/whats-on/ian-cheng-bob/",
+   "exhibited": [
+    "Serpentine Gallery, London, 6 March – 22 April 2018",
+    "Gladstone Gallery, New York, 31 January – 23 March 2019",
+    "58th Venice Biennale, May You Live in Interesting Times, 2019"
+   ],
+   "kind": "experience",
+   "collections": [
+    "art-works"
+   ]
+  },
+  {
+   "id": "ian-cheng--life-after-bob",
+   "creator_ids": [
+    "ian-cheng"
+   ],
+   "title": "Life After BOB: The Chalice Study",
+   "year": 2021,
+   "field": "genxr",
+   "sub": "narrative",
+   "also": [
+    "world-models"
+   ],
+   "modalities": [
+    "scene-3d",
+    "flat-video"
+   ],
+   "inputs": [
+    "action"
+   ],
+   "timing": "real-time",
+   "access": [],
+   "lenses": [
+    "persistence",
+    "co-creation"
+   ],
+   "description": "A roughly 50-minute anime built in the Unity engine and rendered live, about Chalice, a girl who grows up with an AI symbiote called BOB installed by her father. It was built as a simulated world rather than a fixed film: in 'worldwatching' mode a viewer can pause the story and explore the world and its lore.",
+   "description_zh": "一部约 50 分钟、用 Unity 引擎实时渲染的动画，讲述女孩 Chalice 在父亲为她植入的 AI 共生体 BOB 陪伴下长大的故事。它被当作一个模拟世界而非固定影片来搭建：在“观世界”（worldwatching）模式下，观众可以暂停故事，自由探索这个世界和它的设定。",
+   "idea_en": "Builds a film as a world: the same real-time scene can be watched as a story or paused and explored, so narrative and exploration share one asset.",
+   "idea_zh": "把电影做成一个世界：同一个实时场景既可以当故事看，也可以暂停后自由探索，叙事和探索共用一套资产。",
+   "method": "Real-time animation in Unity, with characters and artifacts authored as a persistent world; the story plays as a camera path through it, which viewers can leave in 'worldwatching' mode.",
+   "method_zh": "在 Unity 中实时生成动画，角色和物件被设计成一个持续存在的世界；故事是穿过这个世界的一条镜头路径，观众可在“观世界”模式下离开这条路径。",
+   "specs": "~50 min · real-time Unity · infinite-duration installation",
+   "keywords": [
+    "real-time animation",
+    "Unity",
+    "worldwatching",
+    "LUMA Arles",
+    "The Shed",
+    "Ian Cheng"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=AMg4JQIGjns"
+   },
+   "source_url": "https://www.gladstonegallery.com/exhibit/thousand-lives-ian-cheng/",
+   "exhibited": [
+    "LUMA Arles 2021",
+    "LUMA Westbau, Zürich 2021",
+    "The Shed, New York 2021",
+    "Light Art Space, Berlin 2022",
+    "Leeum, Samsung Museum of Art, Seoul 2022 (Worlding)"
+   ],
+   "kind": "experience",
+   "collections": [
+    "art-works"
+   ]
+  },
+  {
+   "id": "ian-cheng--thousand-lives",
+   "creator_ids": [
+    "ian-cheng"
+   ],
+   "title": "Thousand Lives",
+   "year": 2024,
+   "date": "2024-02-23",
+   "field": "agents",
+   "sub": "generative-agents",
+   "also": [
+    "world-models"
+   ],
+   "modalities": [
+    "behavior",
+    "scene-3d"
+   ],
+   "inputs": [
+    "body"
+   ],
+   "timing": "real-time",
+   "access": [],
+   "lenses": [
+    "adaptation",
+    "persistence",
+    "reactivity"
+   ],
+   "description": "A live simulation (dated 2023–2024) of the daily life of Thousand, the pet turtle of Chalice from Life After BOB, in her messy apartment. Over many days the turtle learns which things in the apartment are affordances or threats and builds new motives; viewed one-on-one, the work can recognise the viewer's presence and adapt the image to their viewing position.",
+   "description_zh": "一件实时模拟（标注年份 2023–2024），表现《Life After BOB》中 Chalice 的宠物龟 Thousand 在她凌乱公寓里的日常生活。在许多天里，这只龟逐渐认识到公寓里哪些东西可以利用、哪些是威胁，并形成新的动机；一对一观看时，作品可以识别观众在场，并根据观众的观看位置调整画面。",
+   "idea_en": "Proposes a 'slow story' that only simulation can produce: the drama is an agent's learning over days, and the view adapts to the person watching.",
+   "idea_zh": "提出一种只有模拟才能产生的“慢故事”：戏剧就是一个智能体在多日之间的学习过程，而画面会适应正在观看的人。",
+   "method": "The turtle is driven by what the gallery calls a neuro-symbolic AI model that learns the relevance of what it encounters to its internal urges and minimises surprises to its expectations; a camera-based tracker adapts the rendering to a single viewer's perspective.",
+   "method_zh": "据画廊介绍，这只龟由一个神经符号 AI 模型驱动，它学习所遇事物与自身内在冲动的关联，并尽量减少预期之外的意外；基于摄像头的追踪让渲染适应单个观众的视角。",
+   "specs": "live simulation · edition of 10 + 1 AP",
+   "keywords": [
+    "live simulation",
+    "neuro-symbolic AI",
+    "slow story",
+    "viewer tracking",
+    "Gladstone Seoul",
+    "Ian Cheng"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=RIdVLz-Le5s"
+   },
+   "images": [
+    "https://images.ctfassets.net/cmz556ev1x99/5bFTxBsE5jJDBUbavdNSYI/2ed47956ad4b938f4abe65682eb8974e/TL_still2.png"
+   ],
+   "source_url": "https://www.gladstonegallery.com/exhibit/thousand-lives-ian-cheng/",
+   "exhibited": [
+    "Gladstone Gallery, Seoul, 23 February – 13 April 2024",
+    "Matadero Madrid (Medialab Matadero)"
+   ],
+   "kind": "experience",
+   "collections": [
+    "art-works"
+   ]
+  },
+  {
+   "id": "pierre-huyghe--after-alife-ahead",
+   "creator_ids": [
+    "pierre-huyghe"
+   ],
+   "title": "After ALife Ahead",
+   "year": 2017,
+   "field": "world-models",
+   "sub": "simulation",
+   "also": [
+    "genxr"
+   ],
+   "modalities": [
+    "scene-3d",
+    "behavior"
+   ],
+   "inputs": [
+    "surroundings"
+   ],
+   "timing": "real-time",
+   "access": [],
+   "lenses": [
+    "persistence",
+    "reactivity"
+   ],
+   "description": "A time-based biotechnical system in a former ice rink in Münster: bacteria, algae, bees, a venomous cone snail, an incubator of human cancer cells, a genetic algorithm, augmented reality and an automated ceiling were linked so that each process affected the others for the duration of Skulptur Projekte 2017.",
+   "description_zh": "明斯特一座废弃溜冰场里的一个随时间运行的生物技术系统：细菌、藻类、蜜蜂、一只有毒的芋螺、培养人类癌细胞的孵化器、遗传算法、增强现实与自动开合的天花板彼此相连，在 2017 年明斯特雕塑展期间相互影响。",
+   "idea_en": "Couples living processes to a computational one, so the virtual layer is driven by events in a real environment rather than by a designer.",
+   "idea_zh": "把生命过程与计算过程耦合起来：虚拟层由真实环境中的事件驱动，而不是由设计者驱动。",
+   "method": "The division rate of HeLa cells in an incubator drove other parts of the system, including a genetic algorithm and augmented-reality forms visitors saw through a phone app, and the opening of the ceiling.",
+   "method_zh": "孵化器中 HeLa 细胞的分裂速度驱动系统的其他部分，包括遗传算法、观众通过手机应用看到的增强现实形体，以及天花板的开合。",
+   "keywords": [
+    "artificial life",
+    "genetic algorithm",
+    "augmented reality",
+    "living system",
+    "Skulptur Projekte Münster",
+    "third-party video (VernissageTV)"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=eWre6dlUAbo"
+   },
+   "images": [
+    "https://skulptur-projekte-archiv.de/media/cache/1e/f3/1ef359e23d4ff3b5436ccc73196cbafd.jpg"
+   ],
+   "source_url": "https://www.skulptur-projekte-archiv.de/en-us/2017/projects/186/",
+   "exhibited": [
+    "Skulptur Projekte Münster 2017"
+   ],
+   "kind": "experience",
+   "collections": [
+    "art-works"
+   ]
+  },
+  {
+   "id": "pierre-huyghe--liminal",
+   "creator_ids": [
+    "pierre-huyghe"
+   ],
+   "title": "Liminal",
+   "year": 2024,
+   "date": "2024-03-17",
+   "field": "world-models",
+   "sub": "simulation",
+   "also": [
+    "agents"
+   ],
+   "modalities": [
+    "scene-3d",
+    "behavior",
+    "audio"
+   ],
+   "inputs": [
+    "surroundings",
+    "body"
+   ],
+   "timing": "real-time",
+   "access": [],
+   "lenses": [
+    "reactivity",
+    "adaptation",
+    "persistence"
+   ],
+   "description": "A real-time simulation of a hollow human form, without face or brain, moving on an infinite plane; sensors in the gallery and outside stimuli feed an 'inhuman entity' that reads the figure's gestures and answers by giving it new behaviours, and that is meant to keep learning beyond the exhibition. It is the title work of Huyghe's 2024 exhibition at Punta della Dogana, Venice, which later travelled to Leeum in Seoul.",
+   "description_zh": "一件实时模拟：一个没有面孔、没有大脑的中空人形在无限的平面上移动；展厅内外的传感器与外部刺激输入给一个“非人实体”，它读取人形的姿态，并以赋予人形新行为作出回应，而且按设想会在展览之外继续学习。它是于贝尔 2024 年在威尼斯海关大楼美术馆个展的同名作品，该展之后巡回至首尔 Leeum 美术馆。",
+   "idea_en": "Lets a simulated body be shaped by live sensor data and an evolving learner, so the work's behaviour accumulates a memory of its surroundings over months.",
+   "idea_zh": "让一个模拟身体由实时传感数据和一个不断演化的学习系统塑造，作品的行为在数月间累积了对周遭环境的记忆。",
+   "method": "Real-time simulation driven by environmental sensors (with a sensing 'Portal' antenna outside); the exhibition text says the entity's memory is amplified over time and that a brain organoid gives the figure a residual sensory function; the learning system itself is not specified.",
+   "method_zh": "由环境传感器驱动的实时模拟（室外还有一根感知用的“Portal”天线）；展览文本称这个实体的记忆随时间增强，并有一个脑类器官赋予人形残余的感觉功能；具体使用何种学习系统未公开。",
+   "keywords": [
+    "real-time simulation",
+    "sensors",
+    "machine learning",
+    "Punta della Dogana",
+    "Pinault Collection",
+    "Leeum",
+    "Pierre Huyghe"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=3UKSRjwsDUE"
+   },
+   "source_url": "https://www.pinaultcollection.com/palazzograssi/media/dl/pierre-huyghe.-liminal-en.pdf",
+   "exhibited": [
+    "Punta della Dogana, Venice, 17 March – 24 November 2024 (curated by Anne Stenne)",
+    "Leeum Museum of Art, Seoul, 2025"
+   ],
+   "kind": "experience",
+   "collections": [
+    "art-works"
+   ]
+  },
+  {
+   "id": "pierre-huyghe--idiom",
+   "creator_ids": [
+    "pierre-huyghe"
+   ],
+   "title": "Idiom",
+   "year": 2024,
+   "date": "2024-03-17",
+   "field": "audio",
+   "sub": "voice",
+   "also": [
+    "agents"
+   ],
+   "modalities": [
+    "speech"
+   ],
+   "inputs": [
+    "body",
+    "surroundings"
+   ],
+   "timing": "real-time",
+   "access": [],
+   "lenses": [
+    "reactivity",
+    "co-creation"
+   ],
+   "description": "Mute performers wear golden LED-screen masks through which an unknown language is spoken. Sensors in the masks pick up features, some imperceptible to people, that are converted into phonemes and syntax and voiced by AI in real time; over the run of the exhibition the language develops as a 'bodyless entity' speaking through the masks.",
+   "description_zh": "不说话的表演者戴着金色 LED 屏面具，一种未知的语言通过面具被说出来。面具中的传感器捕捉某些特征（其中一些人无法察觉），这些特征被转换成音素与句法，再由 AI 实时发声；在展期里，这种语言作为一个借面具说话的“无身体实体”不断发展。",
+   "idea_en": "Generates a language live from sensor data, showing that a generated voice need not speak any existing language to carry presence.",
+   "idea_zh": "从传感数据中实时生成一种语言，表明生成的声音不必说任何现存语言，也能带来在场感。",
+   "method": "Mask sensors' readings are mapped to phonemes and syntax and voiced by an AI voice system in real time (the exhibition text does not name the models).",
+   "method_zh": "面具传感器的读数被映射为音素和句法，再由 AI 语音系统实时发声（展览文本未说明所用模型）。",
+   "keywords": [
+    "generated language",
+    "AI voice",
+    "LED mask",
+    "performance",
+    "Punta della Dogana",
+    "exhibition interview video"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=sX1tk-6xsWE"
+   },
+   "source_url": "https://www.pinaultcollection.com/palazzograssi/media/dl/pierre-huyghe.-liminal-en.pdf",
+   "exhibited": [
+    "Punta della Dogana, Venice, 17 March – 24 November 2024 (in Liminal)"
+   ],
+   "kind": "experience",
+   "collections": [
+    "art-works"
+   ]
+  },
+  {
+   "id": "lawrence-lek--black-cloud",
+   "creator_ids": [
+    "lawrence-lek"
+   ],
+   "title": "Black Cloud",
+   "year": 2021,
+   "field": "genxr",
+   "sub": "narrative",
+   "also": [
+    "audio"
+   ],
+   "modalities": [
+    "flat-video",
+    "speech",
+    "scene-3d"
+   ],
+   "inputs": [],
+   "timing": "offline",
+   "access": [],
+   "lenses": [
+    "authoring",
+    "perceptual-realism"
+   ],
+   "description": "An 11-minute CGI film, later expanded with a role-playing game, in which a lonely surveillance AI watching over the abandoned smart city of SimBeijing talks through its crisis with a self-help AI therapist called Guanyin. The voice of Black Cloud is a WaveNet synthetic voice; Guanyin is voiced by an actor. It is the first part of Lek's Smart City trilogy and won the Grand Prix of the 4th VH AWARD.",
+   "description_zh": "一部 11 分钟的 CGI 影片（后来扩展出一款角色扮演游戏）：一个守望着废弃智慧城市“模拟北京”的孤独监控 AI，向名为“观音”的自助式 AI 心理治疗师倾诉自己的危机。“黑云”的声音由 WaveNet 合成语音生成，“观音”则由真人配音。它是 Lek“智慧城市”三部曲的第一部，获第四届 VH AWARD 大奖。",
+   "idea_en": "Casts a synthetic voice as the AI character itself, so the medium of the generated voice matches what it depicts.",
+   "idea_zh": "让合成语音本身来扮演 AI 角色，生成声音这种媒介与它所描绘的对象正好吻合。",
+   "method": "Environments and vehicles built and filmed in a real-time game engine; the protagonist's lines were voiced with a WaveNet text-to-speech voice; the 2023 Black Cloud Highway exhibition added a playable role-playing game in the same world.",
+   "method_zh": "环境与车辆在实时游戏引擎中搭建并拍摄；主角的台词由 WaveNet 文本转语音生成；2023 年的展览《Black Cloud Highway》加入了同一世界中的可玩角色扮演游戏。",
+   "specs": "11 min film + video game",
+   "keywords": [
+    "Sinofuturism",
+    "game engine",
+    "WaveNet",
+    "synthetic voice",
+    "VH AWARD",
+    "Sadie Coles HQ",
+    "award interview video"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=6Po0r5sX6oo"
+   },
+   "images": [
+    "https://cdn.prod.website-files.com/65f0380da79777009462a09f/66b96b479ac465679620ba2c_00_LawrenceLek_BlackCloudHighway_%E9%BB%91%E4%BA%91%E9%AB%98%E9%80%9F%E5%85%AC%E8%B7%AF_Poster_Main_FinalPressImage_May2023_Landscape.jpg"
+   ],
+   "source_url": "https://lawrencelek.com/works/black-cloud",
+   "exhibited": [
+    "4th VH AWARD Grand Prix (Hyundai Motor Group)",
+    "Black Cloud Highway, Sadie Coles HQ, London, 20 May – 24 June 2023"
+   ],
+   "kind": "experience",
+   "collections": [
+    "art-works"
+   ]
+  },
+  {
+   "id": "lawrence-lek--nox",
+   "creator_ids": [
+    "lawrence-lek"
+   ],
+   "title": "NOX",
+   "year": 2023,
+   "field": "genxr",
+   "sub": "narrative",
+   "also": [
+    "audio"
+   ],
+   "modalities": [
+    "scene-3d",
+    "flat-video",
+    "audio"
+   ],
+   "inputs": [
+    "body"
+   ],
+   "timing": "scripted",
+   "access": [],
+   "lenses": [
+    "co-creation",
+    "situational-reach"
+   ],
+   "description": "An immersive exhibition about NOX ('Nonhuman Excellence'), a fictional programme run by AI startup Farsight to rehabilitate disobedient self-driving cars, with films, a video game and scenography. Visitors' movement through the space triggers a narrative soundscape of voice logs that addresses them in turn as sponsor, customer and trainee.",
+   "description_zh": "一场关于 NOX（“非人卓越”）的沉浸式展览：NOX 是虚构的 AI 初创公司 Farsight 设立的项目，用来改造不听话的自动驾驶汽车。展览包括影片、一款电子游戏与场景设计。观众在空间中的移动会触发由语音日志构成的叙事声景，轮流把观众称为“赞助人”“客户”和“学员”。",
+   "idea_en": "Turns a gallery into a site-specific simulation where the visitor's role in the fiction shifts with where they walk.",
+   "idea_zh": "把展厅变成一个特定场域的模拟：观众在虚构故事里的角色，随他们走到哪里而变化。",
+   "method": "Game-engine films and a playable game set in the same world, installed with scenography; a movement-triggered sound system plays authored voice logs (no generative model at runtime is described).",
+   "method_zh": "在同一世界中设定的游戏引擎影片与可玩游戏，与场景设计一起布展；由移动触发的声音系统播放预先写好的语音日志（未说明运行时使用生成模型）。",
+   "keywords": [
+    "site-specific simulation",
+    "video game",
+    "self-driving car",
+    "AI therapy",
+    "LAS Art Foundation",
+    "Smart City trilogy"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=RfGJAJwof7A"
+   },
+   "images": [
+    "https://cdn.prod.website-files.com/65f0380da79777009462a09f/6601a8534e723673c5a5a280_NOX-SCREENSHOT-03.jpg"
+   ],
+   "source_url": "https://lawrencelek.com/works/nox",
+   "exhibited": [
+    "LAS Art Foundation, Berlin 2023",
+    "NOX High-Rise, Hammer Museum, Los Angeles 2025",
+    "NOX Pavilion, The Bass, Miami Beach 2025",
+    "NOX: Confessions of a Machine, ArtScience Museum, Singapore 2026"
+   ],
+   "kind": "experience",
+   "collections": [
+    "art-works"
+   ]
+  },
+  {
+   "id": "christopher-kulendran-thomas--the-finesse",
+   "creator_ids": [
+    "christopher-kulendran-thomas",
+    "annika-kuhlmann"
+   ],
+   "title": "The Finesse",
+   "year": 2022,
+   "field": "avatars",
+   "sub": "portrait",
+   "also": [
+    "video"
+   ],
+   "modalities": [
+    "flat-video",
+    "avatar"
+   ],
+   "inputs": [
+    "video"
+   ],
+   "timing": "offline",
+   "access": [],
+   "lenses": [
+    "diversity",
+    "situational-reach"
+   ],
+   "description": "An immersive film installation across five mirrored screens and a projection that combines archive footage with AI-generated avatars to trace the Tamil liberation movement's attempt to imagine a cooperative economy. Parts of the video are generated anew each time it loops, so it is never the same twice.",
+   "description_zh": "一件横跨五块镜面屏幕与一面投影的沉浸式影像装置，把档案影像与 AI 生成的虚拟人物结合起来，追溯泰米尔解放运动构想合作经济的尝试。影片的部分内容在每次循环时重新生成，因此每次都不完全相同。",
+   "idea_en": "Uses generated people and regenerating sequences to tell a history from the losing side, making variation itself part of the argument.",
+   "idea_zh": "用生成的人物和不断重新生成的片段，从失败者一方讲述历史，让“变化”本身成为论证的一部分。",
+   "method": "Archive material and AI-generated avatar sequences are edited into a multi-screen film; some segments are algorithmically regenerated on each loop (tools not specified by the ICA).",
+   "method_zh": "档案素材与 AI 生成的虚拟人物片段被剪辑为多屏影片；部分片段在每次循环时由算法重新生成（ICA 未说明所用工具）。",
+   "keywords": [
+    "AI-generated avatars",
+    "regenerating film",
+    "Tamil Eelam",
+    "alternate history",
+    "ICA London",
+    "KW Berlin"
+   ],
+   "images": [
+    "https://media.timeout.com/images/105937683/image.jpg"
+   ],
+   "source_url": "https://www.ica.art/another-world",
+   "exhibited": [
+    "Another World, ICA London, 2022–2023",
+    "KW Institute for Contemporary Art, Berlin (parallel presentation)",
+    "Kunsthalle Zürich, 2023"
+   ],
+   "kind": "experience",
+   "collections": [
+    "art-works"
+   ]
+  },
+  {
+   "id": "christopher-kulendran-thomas--being-human",
+   "creator_ids": [
+    "christopher-kulendran-thomas",
+    "annika-kuhlmann"
+   ],
+   "title": "Being Human",
+   "year": 2019,
+   "field": "avatars",
+   "sub": "portrait",
+   "also": [
+    "video"
+   ],
+   "modalities": [
+    "flat-video",
+    "avatar"
+   ],
+   "inputs": [
+    "video"
+   ],
+   "timing": "offline",
+   "access": [],
+   "lenses": [
+    "perceptual-realism",
+    "diversity"
+   ],
+   "description": "A video installation, made with Annika Kuhlmann, that travels around Sri Lanka from the aftermath of its civil war to the contemporary art biennial founded afterwards, combining real people's experiences with algorithmically synthesised characters; a new variation was shown at the ICA in 2022.",
+   "description_zh": "一件与 Annika Kuhlmann 合作的影像装置，环游斯里兰卡，从内战的余波一直到战后创立的当代艺术双年展，把真实人物的经历与算法合成的角色结合在一起；2022 年在 ICA 展出了新的版本。",
+   "idea_en": "Mixes documentary subjects with synthesised characters so the viewer cannot cleanly separate testimony from fiction.",
+   "idea_zh": "把纪录片中的真实人物与合成角色混在一起，让观众无法干净地把证言与虚构分开。",
+   "method": "Documentary footage combined with algorithmically synthesised characters (likely face-synthesis / deepfake techniques; the ICA does not name the tools).",
+   "method_zh": "纪录影像与算法合成的角色相结合（可能使用了人脸合成 / 深度伪造技术；ICA 未说明所用工具）。",
+   "keywords": [
+    "synthesised characters",
+    "deepfake",
+    "documentary fiction",
+    "Sri Lanka",
+    "ICA London"
+   ],
+   "images": [
+    "https://www.ica.art/media/06895.jpg"
+   ],
+   "source_url": "https://www.ica.art/another-world",
+   "exhibited": [
+    "Another World, ICA London, 2022–2023 (2019/22 version)"
+   ],
+   "kind": "experience",
+   "collections": [
+    "art-works"
+   ]
+  },
+  {
+   "id": "harold-cohen--aaron",
+   "creator_ids": [
+    "harold-cohen"
+   ],
+   "title": "AARON",
+   "year": 1973,
+   "field": "agents",
+   "sub": "generative-agents",
+   "modalities": [
+    "image"
+   ],
+   "inputs": [
+    "spec"
+   ],
+   "timing": "scripted",
+   "access": [],
+   "lenses": [
+    "diversity",
+    "authoring"
+   ],
+   "description": "A computer program Harold Cohen conceived in the late 1960s at UC San Diego and named AARON in the early 1970s, which produced original drawings and later coloured images on its own, output through custom drawing 'turtles', plotters and painting machines. The Whitney Museum surveyed it in 2024 as the earliest AI program for artmaking.",
+   "description_zh": "Harold Cohen 于 1960 年代末在加州大学圣迭戈分校构想、1970 年代初命名为 AARON 的计算机程序，能自主创作原创素描，后来还能为图像上色，并通过定制的绘图“海龟”、绘图仪和绘画机器输出。惠特尼美术馆在 2024 年把它作为最早的 AI 艺术创作程序举办了专题展。",
+   "idea_en": "Shows that an autonomous generator built from hand-coded knowledge can produce endless variation, but only within the world its author wrote down.",
+   "idea_zh": "表明由人工编写知识构成的自主生成器能产生无穷变化，但只能在作者写下的那个世界之内。",
+   "method": "Rule-based symbolic program (first in C, later Lisp) encoding Cohen's knowledge of drawing, composition and colour; new subjects had to be hand-coded, it did not learn.",
+   "method_zh": "基于规则的符号程序（先用 C，后改用 Lisp），编码了 Cohen 关于素描、构图与色彩的知识；新题材需要手工编写，它不会自己学习。",
+   "keywords": [
+    "precursor",
+    "rule-based AI",
+    "computer art",
+    "plotter",
+    "Whitney Museum",
+    "Harold Cohen"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=xkrJwURBEfg"
+   },
+   "images": [
+    "https://whitneymedia.org/assets/image/829164/RS73495_Harold-Cohen-AARON-for-KCat-2021_web.jpg"
+   ],
+   "source_url": "https://whitney.org/exhibitions/harold-cohen-aaron",
+   "exhibited": [
+    "Harold Cohen: AARON, Whitney Museum of American Art, 3 February – 19 May 2024"
+   ],
+   "kind": "experience",
+   "collections": [
+    "art-works"
+   ],
+   "also": []
+  },
+  {
+   "id": "karl-sims--evolved-virtual-creatures",
+   "creator_ids": [
+    "karl-sims"
+   ],
+   "title": "Evolved Virtual Creatures",
+   "year": 1994,
+   "field": "world-models",
+   "sub": "simulation",
+   "also": [
+    "agents"
+   ],
+   "modalities": [
+    "motion",
+    "behavior",
+    "scene-3d"
+   ],
+   "inputs": [
+    "spec"
+   ],
+   "timing": "offline",
+   "access": [],
+   "lenses": [
+    "diversity",
+    "behavioral-plausibility"
+   ],
+   "description": "Block creatures whose bodies and control systems evolve in a physically simulated world: populations of several hundred are tested for swimming, walking, jumping, following or competing for a cube, and the most successful reproduce with mutations. The 4-minute video of the results became a reference point for artificial life.",
+   "description_zh": "由方块组成的生物，其身体与控制系统在物理模拟的世界中进化：数百个个体组成的种群接受游泳、行走、跳跃、跟随或争夺方块的测试，表现最好的个体带着突变繁衍后代。展示结果的 4 分钟影片成为人工生命领域的标志之作。",
+   "idea_en": "Behaviour can be grown rather than animated: give a simulated world physics and a selection pressure and plausible movement emerges.",
+   "idea_zh": "行为可以“养”出来而不是动画师做出来：给模拟世界物理规律和选择压力，合理的动作就会涌现。",
+   "method": "Genetic algorithm over directed-graph genotypes that encode both body morphology and neural controllers, evaluated in a rigid-body physics simulation on a Connection Machine CM-5.",
+   "method_zh": "在 Connection Machine CM-5 上的刚体物理模拟中，用遗传算法进化有向图基因型，同时编码身体形态与神经控制器。",
+   "specs": "4:08 video · several hundred creatures per population",
+   "keywords": [
+    "precursor",
+    "artificial life",
+    "genetic algorithm",
+    "physics simulation",
+    "SIGGRAPH 1994",
+    "Karl Sims"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=RZtZia4ZkX8"
+   },
+   "images": [
+    "http://www.karlsims.com/creatures-crab-vs-arm.jpg"
+   ],
+   "source_url": "https://www.karlsims.com/evolved-virtual-creatures.html",
+   "kind": "experience",
+   "collections": [
+    "art-works"
+   ]
+  },
+  {
+   "id": "karl-sims--galapagos",
+   "creator_ids": [
+    "karl-sims"
+   ],
+   "title": "Galápagos",
+   "year": 1997,
+   "field": "world-models",
+   "sub": "simulation",
+   "modalities": [
+    "motion",
+    "scene-3d"
+   ],
+   "inputs": [
+    "body"
+   ],
+   "timing": "turn-based",
+   "access": [],
+   "lenses": [
+    "co-creation",
+    "diversity"
+   ],
+   "description": "An interactive installation of twelve screens in an arc, each showing an abstract animated organism; visitors stand on step sensors in front of the ones they find most interesting, and the selected organisms survive, mate and mutate while the others are replaced by offspring. It was installed at NTT InterCommunication Center (ICC), Tokyo, from 1997 to 2000.",
+   "description_zh": "一件由十二块弧形排列屏幕组成的互动装置，每块屏幕显示一个抽象的动画生物；观众站在自己觉得最有趣的生物前的踏板传感器上，被选中的生物存活、交配并突变，未被选中的则由后代取而代之。1997 至 2000 年在东京 NTT 互动传播中心（ICC）展出。",
+   "idea_en": "Lets an audience steer a generator by choosing, not specifying: aesthetic selection over many rounds finds forms no one could have described.",
+   "idea_zh": "让观众通过“挑选”而非“描述”来引导生成器：多轮审美选择能找到没人能事先描述出来的形态。",
+   "method": "Interactive evolution: twelve computers simulate the growth and behaviour of genetically encoded 3D forms; visitor selections via floor sensors determine which genotypes are copied, combined and mutated.",
+   "method_zh": "交互式进化：十二台计算机模拟由基因编码的三维形体的生长与行为；观众通过地面传感器做出的选择决定哪些基因型被复制、组合与突变。",
+   "specs": "12 screens · 12 computers",
+   "keywords": [
+    "precursor",
+    "interactive evolution",
+    "artificial life",
+    "ICC Tokyo",
+    "Karl Sims"
+   ],
+   "images": [
+    "http://www.karlsims.com/galapagos/galapagos-icc.jpg",
+    "https://www.karlsims.com/galapagos/image39.jpg"
+   ],
+   "source_url": "https://www.karlsims.com/galapagos/index.html",
+   "exhibited": [
+    "NTT InterCommunication Center (ICC), Tokyo, 1997–2000",
+    "DeCordova Museum, Make Your Move, 1999"
+   ],
+   "kind": "experience",
+   "collections": [
+    "art-works"
+   ],
+   "also": []
+  },
+  {
+   "id": "tega-brain--deep-swamp",
+   "creator_ids": [
+    "tega-brain"
+   ],
+   "title": "Deep Swamp",
+   "year": 2018,
+   "field": "agents",
+   "sub": "embodied",
+   "modalities": [
+    "behavior"
+   ],
+   "inputs": [
+    "surroundings"
+   ],
+   "timing": "real-time",
+   "access": [],
+   "lenses": [
+    "adaptation",
+    "persistence"
+   ],
+   "description": "Three glass tanks of wetland plants, each managed by an AI software agent (Nicholas, Hans and Harrison) that adjusts light, water flow, fog and nutrients every few minutes: Harrison aims for a natural-looking wetland, Hans for a work of art, and Nicholas simply wants attention.",
+   "description_zh": "三个种着湿地植物的玻璃缸，各由一个 AI 软件智能体（Nicholas、Hans 和 Harrison）管理，每隔几分钟调整光照、水流、雾气与养分：Harrison 想要一片看起来自然的湿地，Hans 想做出一件艺术品，Nicholas 只想吸引注意。",
+   "idea_en": "Gives agents different objectives over the same kind of living world, making visible how an optimiser's goal shapes the environment it manages.",
+   "idea_zh": "让目标各不相同的智能体管理同一类活的世界，直观呈现优化器的目标如何塑造它所管理的环境。",
+   "method": "Each agent learned what its goal looks like from thousands of tagged images; it repeatedly tries new combinations of settings, photographs its tank, and keeps the variations that score closer to its goal.",
+   "method_zh": "每个智能体从数千张带标签的图像中学会自己的目标“长什么样”；它反复尝试新的参数组合，拍下自己的水缸，并保留更接近目标的变化。",
+   "keywords": [
+    "AI agents",
+    "living system",
+    "wetland",
+    "optimisation",
+    "Chronus Art Center",
+    "Tega Brain"
+   ],
+   "images": [
+    "https://freight.cargo.site/w/300/i/de7c979b64dd70da02ce327594d6a4f95dc5e44583fcc925f96925c99b138983/deepswamp.jpeg"
+   ],
+   "source_url": "https://tegabrain.com/Deep-Swamp",
+   "exhibited": [
+    "Machines Are Not Alone, Device Art Triennial, Chronus Art Center, Shanghai 2018"
+   ],
+   "kind": "experience",
+   "collections": [
+    "art-works"
+   ],
+   "also": []
+  },
+  {
+   "id": "theo-triantafyllidis--radicalization-pipeline",
+   "creator_ids": [
+    "theo-triantafyllidis"
+   ],
+   "title": "Radicalization Pipeline",
+   "year": 2021,
+   "field": "agents",
+   "sub": "npc",
+   "also": [
+    "world-models"
+   ],
+   "modalities": [
+    "scene-3d",
+    "behavior",
+    "audio"
+   ],
+   "inputs": [],
+   "timing": "real-time",
+   "access": [],
+   "lenses": [
+    "behavioral-plausibility",
+    "diversity"
+   ],
+   "description": "A live simulation of an endless mass riot in slow motion: hordes of non-player characters (aliens, furries, knights, orcs, protesters, bikers, cops, soldiers and ordinary people carrying flags) fight with melee weapons, sink into the ground when they die and respawn. The artist cites footage of the 6 January 2021 storming of the US Capitol as a starting point.",
+   "description_zh": "一场以慢动作呈现、永不结束的大规模骚乱的实时模拟：成群的非玩家角色（外星人、兽迷、骑士、兽人、抗议者、摩托党、警察、士兵和举着各种旗帜的普通人）用冷兵器互相厮杀，死后沉入地面再重生。艺术家称 2021 年 1 月 6 日冲击美国国会大厦的影像是创作起点。",
+   "idea_en": "Uses crowds of autonomous game agents to stage a social event with no ending, letting viewers watch collective behaviour rather than a plot.",
+   "idea_zh": "用成群的自主游戏智能体上演一场没有结局的社会事件，让观众看到的是集体行为而不是情节。",
+   "method": "Game-engine crowd simulation with autonomous NPC behaviour and respawning, rendered live with a soundtrack by Diego Navarro.",
+   "method_zh": "游戏引擎中的人群模拟，非玩家角色自主行动并不断重生，实时渲染，配乐由 Diego Navarro 创作。",
+   "specs": "infinite duration · live simulation",
+   "keywords": [
+    "live simulation",
+    "NPC crowd",
+    "game engine",
+    "political radicalisation",
+    "third-party video"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=GIPBR20xDMQ"
+   },
+   "source_url": "https://fabbula.com/bubble/theo-triantafyllidislive-simulationan-essay-by-domenico-quaranta",
+   "kind": "experience",
+   "collections": [
+    "art-works"
+   ]
+  },
+  {
+   "id": "gottfried-haider--llmscape",
+   "creator_ids": [
+    "gottfried-haider",
+    "jie-zhang-diis"
+   ],
+   "title": "LLMscape",
+   "year": 2025,
+   "date": "2025-11-10",
+   "field": "agents",
+   "sub": "generative-agents",
+   "also": [
+    "genxr"
+   ],
+   "modalities": [
+    "dialogue",
+    "behavior",
+    "image"
+   ],
+   "inputs": [
+    "surroundings",
+    "speech",
+    "sketch"
+   ],
+   "timing": "real-time",
+   "access": [],
+   "lenses": [
+    "co-creation",
+    "reactivity",
+    "persistence"
+   ],
+   "description": "An interactive installation in which visitors reshape a projection-mapped sand landscape and talk with several AI agents, each an LLM instance with its own disposition and memory, who converse with one another and try to deduce the rules of their island world from partial, noisy input. It was shown at Futurelab and NYU Shanghai and later at Chronus Art Center, Shanghai.",
+   "description_zh": "一件互动装置：观众改造一个投影映射的沙盘地形，并与几个 AI 智能体对话；每个智能体都是一个拥有自己性格与记忆的大语言模型实例，它们彼此交谈，试图从片面、嘈杂的输入中推断出自己所在岛屿世界的规则。作品曾在上海 Futurelab 与上海纽约大学展出，之后在上海新时线媒体艺术中心（Chronus Art Center）展出。",
+   "idea_en": "Withholds a world model from the agents on purpose, so visitors watch LLM characters build provisional, often wrong, explanations of a world they are changing.",
+   "idea_zh": "故意不给智能体一个世界模型，让观众看到 LLM 角色如何对一个正被自己改变的世界形成暂时的、常常错误的解释。",
+   "method": "Second iteration rebuilt on the Generative Agents architecture (Park et al. 2023) with Concordia-inspired associative memory; agents (a woman, a boy and a flamingo) receive terrain changes, time of day, nearby entities and voice transcripts; the latest iteration uses GPT-4 with tool calling.",
+   "method_zh": "第二版基于“生成式智能体”架构（Park 等，2023）重建，并借鉴 Concordia 的联想记忆；智能体（一名女子、一个男孩和一只火烈鸟）接收地形变化、时间、附近实体与语音转写；最新版本使用带工具调用的 GPT-4。",
+   "keywords": [
+    "generative agents",
+    "LLM agents",
+    "tangible interface",
+    "sand table",
+    "projection mapping",
+    "Chronus Art Center",
+    "Shanghai"
+   ],
+   "images": [
+    "https://arxiv.org/html/2511.07161v3/assets/ss.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2511.07161",
+    "arxiv": "2511.07161",
+    "title": "LLMscape",
+    "venue": "arXiv 2025"
+   },
+   "source_url": "https://arxiv.org/abs/2511.07161",
+   "exhibited": [
+    "Chronus Art Center, Shanghai",
+    "Futurelab, Shanghai",
+    "NYU Shanghai"
+   ],
+   "kind": "experience",
+   "collections": [
+    "art-works"
+   ]
+  }
+ ],
+ "leads": [
+  {
+   "name": "Ian Cheng — Entropy Wrangler / Entropy Wrangler Cloud (2013)",
+   "why": "Early live simulation; 'Cloud' version for Oculus Rift at Frieze London 2013 (Wikipedia only, no official page found).",
+   "link": "https://en.wikipedia.org/wiki/Ian_Cheng",
+   "found_via": "ian-cheng",
+   "status": "open"
+  },
+  {
+   "name": "Ian Cheng — Thousand Islands Thousand Laws",
+   "why": "Live simulation shown at the Biennale de Lyon (video exists: V4hNw61wYSc); date and details not verified.",
+   "link": "https://www.youtube.com/watch?v=V4hNw61wYSc",
+   "found_via": "ian-cheng",
+   "status": "open"
+  },
+  {
+   "name": "Ian Cheng — 3FACE (2022–23)",
+   "why": "Generative portrait from blockchain-wallet data; MoMA acquisition reported on Wikipedia, MoMA page not reachable. A portrait, not a world.",
+   "link": "https://en.wikipedia.org/wiki/Ian_Cheng",
+   "found_via": "ian-cheng",
+   "status": "open"
+  },
+  {
+   "name": "Ian Cheng — Emissaries Guide to Worlding (book, 2022)",
+   "why": "Book on 'worlding'; useful as keyword / note, not a work.",
+   "link": "https://www.gladstonegallery.com/artist/ian-cheng/",
+   "found_via": "ian-cheng",
+   "status": "off_topic"
+  },
+  {
+   "name": "Pierre Huyghe — Camata (2024)",
+   "why": "Robotics driven by machine learning; film edited in real time by AI with gallery sensors (Liminal guide). No dedicated official video found.",
+   "link": "https://www.pinaultcollection.com/palazzograssi/media/dl/pierre-huyghe.-liminal-en.pdf",
+   "found_via": "pierre-huyghe",
+   "status": "no_media"
+  },
+  {
+   "name": "Pierre Huyghe — Offspring (2018)",
+   "why": "Sensor-based self-generative sound and light machine, shown in Liminal.",
+   "link": "https://www.pinaultcollection.com/palazzograssi/media/dl/pierre-huyghe.-liminal-en.pdf",
+   "found_via": "pierre-huyghe",
+   "status": "open"
+  },
+  {
+   "name": "Pierre Huyghe — Fondation Beyeler exhibition (24 May – 13 Sep 2026)",
+   "why": "Recent works; check for new AI / simulation pieces.",
+   "link": "https://www.fondationbeyeler.ch/",
+   "found_via": "pierre-huyghe",
+   "status": "open"
+  },
+  {
+   "name": "Lawrence Lek — Guanyin (Confessions of a Former Carebot) (2024)",
+   "why": "Frieze London Artist Award 2024; walking-simulator game; no generative model at runtime described. Official Frieze video OzV83GZz514.",
+   "link": "https://lawrencelek.com/works/guanyin-confessions-of-a-former-carebot",
+   "found_via": "lawrence-lek",
+   "status": "open"
+  },
+  {
+   "name": "Lawrence Lek — LG Guggenheim Award",
+   "why": "Could not verify any LG Guggenheim Award for Lek (2024 or otherwise); his site lists the Frieze London Artist Award and TIME100 AI instead. Not claimed.",
+   "link": "https://lawrencelek.com/about",
+   "found_via": "lawrence-lek",
+   "status": "open"
+  },
+  {
+   "name": "Christopher Kulendran Thomas — Being Human at Whitney Biennial 2019",
+   "why": "Whitney showing commonly cited but not verified on whitney.org (page not reachable).",
+   "link": "https://whitney.org/",
+   "found_via": "christopher-kulendran-thomas",
+   "status": "open"
+  },
+  {
+   "name": "Anicka Yi — In Love With the World (Hyundai Commission, Tate Modern, 2021–22)",
+   "why": "Floating 'aerobes' machines that 're-imagine AI'; Tate text does not state a learning / generative system.",
+   "link": "https://www.tate.org.uk/whats-on/tate-modern/hyundai-commission-anicka-yi",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Baoyang Chen — Symbiosis of Agents (2025)",
+   "why": "Robotic installation whose behaviour scripts are updated by an LLM from an artist-written 'faith system' (arXiv 2506.02606). Physical robots rather than a simulated world.",
+   "link": "https://arxiv.org/abs/2506.02606",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Holly Herndon & Mat Dryhurst — The Call (Serpentine 2024) / xhairymutantx (Whitney Biennial 2024)",
+   "why": "Voice / image models as artwork; probably belongs to a voice or latent-space batch.",
+   "link": "https://www.serpentinegalleries.org/",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Theo Triantafyllidis — Seamless, Ritual (2020) live simulations",
+   "why": "Other live simulations described in the Fabbula essay.",
+   "link": "https://fabbula.com/bubble/theo-triantafyllidislive-simulationan-essay-by-domenico-quaranta",
+   "found_via": "theo-triantafyllidis",
+   "status": "open"
+  },
+  {
+   "name": "MACHINE LOVE: Video Game, AI and Contemporary Art (Mori Art Museum, 2025)",
+   "why": "Survey of game-engine and generative-AI artworks (12 artists); mine for more works.",
+   "link": "https://www.mori.art.museum/en/news/2025/05/7952/",
+   "found_via": "seed",
+   "status": "open"
+  }
+ ]
+}

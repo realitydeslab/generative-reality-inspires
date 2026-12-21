@@ -1,0 +1,222 @@
+{
+ "batch": "works-art-bodies",
+ "orgs": [
+  {
+   "id": "person--holly-herndon",
+   "name": "Holly Herndon",
+   "name_zh": "",
+   "type": "artist",
+   "themes": [
+    "speech-audio",
+    "ethics"
+   ],
+   "fields": [
+    "audio"
+   ],
+   "description": "Composer and artist who, with Mat Dryhurst, makes works with voice models and training data, from the AI ensemble member Spawn (PROTO, 2019) to the public voice twin Holly+ (2021) and the choral models of The Call (Serpentine, 2024).",
+   "description_zh": "作曲家与艺术家，与 Mat Dryhurst 一起用声音模型和训练数据创作，从专辑 PROTO（2019）中的 AI 合唱成员 Spawn，到公开的声音分身 Holly+（2021），再到蛇形画廊《The Call》（2024）中的合唱模型。",
+   "known_for": [
+    "PROTO with Spawn (2019)",
+    "Holly+ (2021)",
+    "xhairymutantx (Whitney Biennial 2024)",
+    "The Call (Serpentine, 2024)"
+   ],
+   "url": "https://herndondryhurst.studio/",
+   "links": [
+    {
+     "label": "The Call (Serpentine)",
+     "url": "https://www.serpentinegalleries.org/whats-on/holly-herndon-mat-dryhurst-the-call/"
+    }
+   ],
+   "based": "Berlin, DE",
+   "based_zh": "德国柏林",
+   "people": [],
+   "creator_id": "holly-herndon",
+   "found_via": "https://herndondryhurst.studio/"
+  },
+  {
+   "id": "person--jake-elwes",
+   "name": "Jake Elwes",
+   "name_zh": "",
+   "type": "artist",
+   "themes": [
+    "virtual-humans",
+    "ethics"
+   ],
+   "fields": [
+    "avatars"
+   ],
+   "description": "British artist whose Zizi Project builds deepfake drag performers from footage of consenting drag artists, staged as an online cabaret and as a live double act.",
+   "description_zh": "英国艺术家，其 Zizi 项目用自愿参与的变装艺术家影像构建深度伪造变装表演者，以线上歌舞秀和现场双人表演的形式呈现。",
+   "known_for": [
+    "The Zizi Show (2020)",
+    "Zizi & Me (2020–2023)",
+    "Zizi – Queering the Dataset (2019)"
+   ],
+   "url": "https://www.jakeelwes.com/",
+   "links": [],
+   "based": "London, UK",
+   "based_zh": "英国伦敦",
+   "people": [],
+   "creator_id": "jake-elwes",
+   "found_via": "https://www.jakeelwes.com/"
+  },
+  {
+   "id": "person--stephanie-dinkins",
+   "name": "Stephanie Dinkins",
+   "name_zh": "",
+   "type": "artist",
+   "themes": [
+    "agents",
+    "ethics"
+   ],
+   "fields": [
+    "avatars"
+   ],
+   "description": "Transmedia artist who makes conversational AI works about race, memory and community-owned data, including long-running conversations with the robot Bina48 and the oral-history chatbot N'TOO.",
+   "description_zh": "跨媒介艺术家，创作关于种族、记忆与社群自有数据的对话式 AI 作品，包括与机器人 Bina48 的长期对话，以及口述史聊天机器人 N'TOO。",
+   "known_for": [
+    "Conversations with Bina48 (2014–)",
+    "Not the Only One (2018–)"
+   ],
+   "url": "https://www.stephaniedinkins.com/",
+   "links": [],
+   "based": "New York, US",
+   "based_zh": "美国纽约",
+   "people": [],
+   "creator_id": "stephanie-dinkins",
+   "found_via": "https://www.stephaniedinkins.com/"
+  },
+  {
+   "id": "person--lauren-lee-mccarthy",
+   "name": "Lauren Lee McCarthy",
+   "name_zh": "",
+   "type": "artist",
+   "themes": [
+    "agents",
+    "ethics"
+   ],
+   "fields": [
+    "avatars"
+   ],
+   "description": "Artist who performs the role of automated systems herself (a human smart-home assistant in LAUREN) and builds AI performances such as Voice In My Head with Kyle McDonald; creator of p5.js.",
+   "description_zh": "亲自扮演自动化系统的艺术家（在 LAUREN 中成为人类智能家居助手），并与 Kyle McDonald 一起创作《Voice In My Head》等 AI 表演；p5.js 的创建者。",
+   "known_for": [
+    "LAUREN (2017)",
+    "Voice In My Head (2023, with Kyle McDonald)"
+   ],
+   "url": "https://lauren-mccarthy.com/",
+   "links": [],
+   "based": "Los Angeles, US",
+   "based_zh": "美国洛杉矶",
+   "people": [],
+   "creator_id": "lauren-lee-mccarthy",
+   "found_via": "https://lauren-mccarthy.com/"
+  },
+  {
+   "id": "person--lynn-hershman-leeson",
+   "name": "Lynn Hershman Leeson",
+   "name_zh": "",
+   "type": "artist",
+   "themes": [
+    "agents",
+    "virtual-humans"
+   ],
+   "fields": [
+    "avatars"
+   ],
+   "description": "Media-art pioneer whose work on identity and artificial life includes Agent Ruby (1998–2002), an early web chatbot with a face that learns from the people it talks to.",
+   "description_zh": "媒体艺术先驱，其关于身份与人工生命的创作包括 Agent Ruby（1998–2002）：一个早期的、带面孔的网页聊天机器人，会从与它交谈的人那里学习。",
+   "known_for": [
+    "Agent Ruby (1998–2002)",
+    "Teknolust (2002)"
+   ],
+   "url": "https://www.lynnhershman.com/",
+   "links": [],
+   "based": "San Francisco, US",
+   "based_zh": "美国旧金山",
+   "people": [],
+   "creator_id": "lynn-hershman-leeson",
+   "found_via": "https://www.lynnhershman.com/"
+  },
+  {
+   "id": "person--annie-dorsen",
+   "name": "Annie Dorsen",
+   "name_zh": "",
+   "type": "artist",
+   "themes": [
+    "agents"
+   ],
+   "fields": [
+    "agents"
+   ],
+   "description": "Theatre director and writer of 'algorithmic theatre', in which software generates each performance live, from chatbots (Hello Hi There, 2010) to GPT-3 (Prometheus Firebringer, 2023); 2019 MacArthur Fellow.",
+   "description_zh": "“算法剧场”的导演与作者，由软件实时生成每场演出，从聊天机器人（《Hello Hi There》，2010）到 GPT-3（《Prometheus Firebringer》，2023）；2019 年麦克阿瑟奖得主。",
+   "known_for": [
+    "Hello Hi There (2010)",
+    "Yesterday Tomorrow (2015)",
+    "Prometheus Firebringer (2023)"
+   ],
+   "url": "https://www.anniedorsen.com/",
+   "links": [],
+   "based": "New York, US",
+   "based_zh": "美国纽约",
+   "people": [],
+   "creator_id": "annie-dorsen",
+   "found_via": "https://www.anniedorsen.com/"
+  },
+  {
+   "id": "person--daito-manabe",
+   "name": "Daito Manabe",
+   "name_zh": "真锅大度",
+   "type": "artist",
+   "themes": [
+    "video-generation",
+    "xr"
+   ],
+   "fields": [
+    "genxr"
+   ],
+   "description": "Japanese artist, programmer and DJ, founder of Rhizomatiks, who brings brain decoding, motion generation and real-time diffusion onto stages and public screens.",
+   "description_zh": "日本艺术家、程序员与 DJ，Rhizomatiks 创始人，把脑解码、动作生成与实时扩散带上舞台与公共屏幕。",
+   "known_for": [
+    "dissonant imaginary (2018, with Kamitani Lab)",
+    "discrete figures (2018)",
+    "Transformirror (2023, with Kyle McDonald)"
+   ],
+   "url": "https://daito.ws/",
+   "links": [],
+   "based": "Tokyo, JP",
+   "based_zh": "日本东京",
+   "people": [],
+   "creator_id": "daito-manabe",
+   "found_via": "https://daito.ws/",
+   "image": "https://daito.ws/assets/daito-portfolio.jpeg?v=c142a05375"
+  },
+  {
+   "id": "improbotics",
+   "name": "Improbotics",
+   "name_zh": "",
+   "type": "artist",
+   "themes": [
+    "agents"
+   ],
+   "fields": [
+    "agents"
+   ],
+   "description": "Theatre lab and improv comedy company, established in 2016 and directed by Piotr Mirowski, in which actors perform with AI chatbots, robots and deepfakes in front of live audiences.",
+   "description_zh": "成立于 2016 年、由 Piotr Mirowski 担任艺术总监的剧场实验室与即兴喜剧团，演员在现场观众面前与 AI 聊天机器人、机器人和深度伪造同台。",
+   "known_for": [
+    "AI improv shows (2016–)",
+    "Improbotics: Exploring the Imitation Game (2018)"
+   ],
+   "url": "https://improbotics.org/",
+   "links": [],
+   "based": "London, UK",
+   "based_zh": "英国伦敦",
+   "people": [],
+   "creator_id": "improbotics",
+   "found_via": "https://improbotics.org/"
+  }
+ ]
+}

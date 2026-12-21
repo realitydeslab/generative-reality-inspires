@@ -2,7 +2,7 @@
 
 生成式沉浸技术目录：可以用来生成并进入情境的模型、产品、API、研究演示、研究与设备。领域包括：视频生成、交互式虚拟人、语音与空间音频、交互式世界模型、三维场景与世界生成、三维资产与动作、捕捉/重建与 4D、智能体与模拟社会、生成式扩展现实体验、沉浸式行为研究与训练，以及平台/API/交付。每个条目都列出核心想法、实现方式、输入、输出、时序（预先生成、回合制、实时、全双工、脚本驱动）与获取方式（开源权重、API、产品、候补、仅研究），并附视频、论文和官方页面链接。由 Reality Design Lab 整理，是一项面向行为科学的生成式沉浸研究议程背后持续更新的综述。技术能力以开发者公布为准。
 
-https://generative.reality.design · 2026-12-20 · 670 个机构与创作者 · 1046 个条目
+https://generative.reality.design · 2026-12-21 · 790 个机构与创作者 · 1195 个条目
 
 ## AI 助手应如何使用这个文件
 
@@ -18,6 +18,18 @@ https://generative.reality.design · 2026-12-20 · 670 个机构与创作者 · 
 ### 前沿文生 / 图生视频
 
 闭源旗舰模型（Sora、Veo、可灵、Runway、Luma、海螺、Seedance……），许多已能同时生成声音。
+
+#### 猎鹿人（Deer Hunter） — Andrew Herzog (2026)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成
+- 输入: 视频, 图像 → 输出: 平面视频
+- 核心想法: 只生成缺失的主体，让真实画面承担镜头与光线：看似观察记录，实则是构造出来的。
+- 内容: 一部由档案影像、家庭录像与“推测性纪录”拼接而成的影片：一只由定制模型生成的白尾鹿被放进罗马法西斯时代建筑区 EUR 的真实画面中，原有的摄影机运动与光线保持不变。
+- 实现方式: 以白尾鹿数据微调的视频模型，在现有镜头的首帧和末帧中合成鹿，再由模型补全中间帧，同时保留原画面的运动与光线。
+- 能力维度: 感知真实感, 实验控制
+- 获奖与认可: Prix Ars Electronica 2026, New Animation Art, Golden Nica
+- 视频: https://cdn.sanity.io/files/r3cqqvej/production/2a26f90c77f8eed1b8bcc6e65283c2d84e7643ab.mp4
+- 图片: https://cdn.sanity.io/images/r3cqqvej/production/327cf6f51957dfc2e170317ea4c18174e4723708-1280x720.jpg?w=1200&h=630&fit=max&fm=jpg&q=80&frame=1
+- 项目主页: https://www.andrewherzog.com/deer-hunter
 
 #### Muse Video 2 — Meta (2026-12-16)
 - 类型: 模型 · 时序: 预先生成 · 获取方式: 产品 / 应用, 公开 API
@@ -70,6 +82,16 @@ https://generative.reality.design · 2026-12-20 · 670 个机构与创作者 · 
 - 项目主页: https://help.aliyun.com/en/model-studio/newly-released-models
 - API 文档: https://help.aliyun.com/en/model-studio/happywan-video-generation-api-reference
 
+#### 神不赐礼（Gods Don't Give Gifts）（Gods Don't Give Gifts） — Zack London (Gossip Goblin) (2026-12-04)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成 · 获取方式: 产品 / 应用
+- 输入: 文字提示, 图像 → 输出: 平面视频
+- 核心想法: 标志着完全生成的长片进入美国院线，也标志着行业机构开始在“作为手艺的动画”与生成之间划定类别界线。
+- 内容: 由 Zack London（Gossip Goblin）执导、Fable Studio 制作的反乌托邦科幻长片，所有画面均为生成，配音与音乐由人完成。2026 年 12 月 4 日在洛杉矶有限上映，计划 2027 年 1 月扩大上映；美国电影学院裁定其不具备最佳动画长片资格。
+- 实现方式: 据 CBS News，约 31 人的团队用商用图像与视频模型（未具体说明）生成画面，配音、音乐与剪辑由人完成。
+- 能力维度: 创作可及性, 感知真实感
+- 视频: https://www.youtube.com/watch?v=1G5LArU7tmE
+- 项目主页: https://www.cbsnews.com/news/gods-dont-give-gifts-first-fully-ai-movie-theaters/
+
 #### MAGI-2 — Sand AI (2026-11-24)
 - 类型: 模型 · 时序: 预先生成 · 获取方式: 公开 API, 产品 / 应用
 - 输入: 文字提示, 图像, 视频 → 输出: 平面视频, 音效、音乐与空间音频
@@ -80,6 +102,17 @@ https://generative.reality.design · 2026-12-20 · 670 个机构与创作者 · 
 - 能力维度: 感知真实感, 创作可及性
 - 视频: https://www.youtube.com/watch?v=in5bRvId5BM
 - 项目主页: https://sand.ai/blog/magi-2/
+
+#### 三星堆：未来往事（Sanxingdui: Past of the Future） — 博纳影业, 生数科技（Vidu） (2026-10-23)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成 · 获取方式: 产品 / 应用
+- 输入: 文字提示, 图像 → 输出: 平面视频
+- 核心想法: 首部持证上映的 AI 院线片两面都看得到：整部长片已经可以生成，但观众仍按电影标准评判，镜头拼接感是主要批评。
+- 内容: 100 分钟的“超写实”AI 科幻长片，2026 年 10 月 23 日在全国院线上映，是首部获得国家电影局公映许可证的 AI 制作长片。生数科技 Vidu 提供首席技术支持；首日排映约 1.1 万场，但上映三天票房约 90 万元，而报道的制作成本超过千万元。
+- 实现方式: 据新华网报道，团队参照实拍剧组设置 17 个工种，两年间用 Vidu 生成角色、场景与镜头，累计生成 120 多万张底图、经过上百次全片迭代；创意判断由人类主创负责。
+- 参数: 100 min · 1.2M+ base images · 2 years
+- 能力维度: 创作可及性, 感知真实感
+- 视频: https://www.youtube.com/watch?v=WXqPBN7xkyM
+- 项目主页: https://www.news.cn/ent/20261023/2df20f3cd7384c7fa95096fca20d1f8b/c.html
 
 #### Vidu Q4 Preview — 生数科技（Vidu） (2026-10-07)
 - 类型: 模型 · 时序: 预先生成 · 获取方式: 候补 / 抢先体验, 产品 / 应用
@@ -105,6 +138,16 @@ https://generative.reality.design · 2026-12-20 · 670 个机构与创作者 · 
 - 视频: https://www.youtube.com/watch?v=nlM7kL3kv_Y
 - 项目主页: https://kling.ai/blog/kling-4-vs-3
 - API 文档: https://kling.ai/dev
+
+#### 后西游记（Hou Xiyouji (Later Journey to the West)） — 芒果TV (2026-08-31)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成 · 获取方式: 产品 / 应用
+- 输入: 文字提示, 图像, 草图与手势 → 输出: 平面视频
+- 核心想法: 生成长剧更依赖视频模型周围的制作层，而不是模型本身：资产库、虚拟摄影机、灯光系统与镜头记录，让角色在数小时内保持一致。
+- 内容: 改编自明末清初同名神魔小说、讲述新一代石猴的 AI 生成长剧，2026 年 8 月 31 日在湖南卫视与芒果TV 同步开播。新华网称其为国内首部边审边播的 AIGC 长剧，标志 AI 视频从微短剧走向长剧。
+- 实现方式: 在芒果TV 的芒果灵创平台上制作：109 个角色资产与 143 个场景资产库、虚拟摄影机与三维灯光系统、基于骨骼的姿态控制、局部编辑以及逐镜头生成记录（未公开底层模型）。
+- 能力维度: 创作可及性, 持久性
+- 视频: https://www.youtube.com/watch?v=Bh_tTrnUbLI
+- 项目主页: https://www.news.cn/ent/20260831/a22d979e470346da8b891f84a6338fe4/c.html
 
 #### 通义万相 3.0（Wan 3.0） — 阿里通义 (2026-08-06)
 - 类型: 模型 · 时序: 预先生成 · 获取方式: 公开 API
@@ -144,6 +187,41 @@ https://generative.reality.design · 2026-12-20 · 670 个机构与创作者 · 
 - 项目主页: https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5
 - API 文档: https://docs.byteplus.com/en/docs/ModelArk/1520757
 
+#### 只有母亲才会爱的脸（A Face Only A Mother Could Love） — Robert Gaudette (2026-06-11)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成
+- 输入: 文字提示, 图像 → 输出: 平面视频, 音效、音乐与空间音频
+- 核心想法: 到 2026 年，获奖的 AI 短片已经是一部靠同一张稳定面孔撑起八分钟的人物喜剧，这正是如今的模型能够守住的。
+- 内容: Marcel Dupont 有一张“只有母亲才会爱”的脸，他满怀自信地穿行巴黎，世界却纷纷避开他；这是关于两个孤独的人和一位手风琴手的故事。它获得 2026 年 Runway AI Festival 大奖和 2026 年威尼斯 Reply AI 电影节冠军。
+- 实现方式: 用 2026 年具备参考角色一致性的视频模型生成（电影节页面未列出工具），再配上音乐和对白剪辑完成。
+- 参数: 7:50
+- 能力维度: 感知真实感, 持久性, 行为似真性
+- 获奖与认可: Runway AI Festival 2026 Grand Prix; Reply AI Film Festival 2026 winner (Venice)
+- 视频: https://www.youtube.com/watch?v=wytfCS-N8Sk
+- 项目主页: https://aif.runwayml.com/2026
+
+#### 井（THE WELL） — Dorian & Daniel (2026-06-11)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成
+- 输入: 文字提示, 图像 → 输出: 平面视频, 语音 / 声音
+- 核心想法: 推理故事要求同一批嫌疑人在各场景中保持可辨认，这是对多角色一致性的考验。
+- 内容: 在一个积雪覆盖的拖车营地里，狼被发现死在井底，一只机灵的野兔展开调查。它是 2026 年 Runway AI Festival 十部获奖影片之一。
+- 实现方式: 用 2026 年支持参考角色的视频模型生成（电影节未列出工具），并配有对白。
+- 参数: 5:29
+- 能力维度: 持久性, 行为似真性
+- 获奖与认可: Runway AI Festival 2026 film winner
+- 视频: https://www.youtube.com/watch?v=eoZyWHLHHLY
+- 项目主页: https://aif.runwayml.com/2026
+
+#### 紫罗兰之梦（Dreams of Violets）（Dreams of Violets） — Ash Koosha (2026-06-10)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成 · 获取方式: 产品 / 应用
+- 输入: 文字提示, 图像 → 输出: 平面视频
+- 核心想法: 依据证词生成重建，与研究者依据案例报告生成情境的做法相近，也面临同样的保真与披露问题。
+- 内容: 由 Ash Koosha 编剧、导演并与 Pooya Koosha 共同制作的纪实剧情片，所有画面与人物都依据新闻报道、照片与目击者陈述由 AI 生成。2026 年 6 月 10 日在翠贝卡电影节放映，之后在兄弟俩的工作室 Fountain 0 网站上提供租看。
+- 实现方式: 依据报道、照片与目击陈述编写提示词，用 AI 视频工具生成场景（未完全公开所用工具），再剪辑并配上声音与音乐。
+- 能力维度: 创作可及性, 情境可达性
+- 获奖与认可: Tribeca Festival 2026
+- 视频: https://www.youtube.com/watch?v=KN9NDpikYeM
+- 项目主页: https://en.wikipedia.org/wiki/Dreams_of_Violets
+
 #### Grok Imagine Video 1.5 — xAI (SpaceXSI) (2026-06-03)
 - 类型: 模型 · 时序: 预先生成 · 获取方式: 产品 / 应用, 公开 API
 - 输入: 图像, 文字提示, 语音与音频 → 输出: 平面视频, 音效、音乐与空间音频
@@ -168,6 +246,17 @@ https://generative.reality.design · 2026-12-20 · 670 个机构与创作者 · 
 - 视频: https://www.youtube.com/watch?v=KUyRq7szZsM
 - 项目主页: https://deepmind.google/models/gemini-omni/
 - API 文档: https://ai.google.dev/gemini-api/docs/video
+
+#### Hell Grind（地狱磨坊）（Hell Grind） — Aitore Zholdaskali (2026-05-16)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成 · 获取方式: 产品 / 应用
+- 输入: 文字提示, 图像 → 输出: 平面视频
+- 核心想法: 公开的成本与团队数字使它成为少见的参照：预算大头是算力而不是人力，一致性靠超长提示词和大量重新生成换来。
+- 内容: 由 Aitore Zholdaskali 执导、与 Adilkhan Yerzhanov 合写的动作奇幻长片，15 人团队用 Higgsfield AI 的工具在两周内完成，成本约 50 万美元，其中 80% 是算力费用。2026 年 5 月 16 日在戛纳的一场行业活动上放映，与电影节同期但不属于电影节。
+- 实现方式: 用 Higgsfield 的 Soul Cinema、Soul Cast 产品与 Seedance 2.0 视频模型反复生成 15 秒片段，提示词平均约 3000 词，用来约束物理、镜头与角色一致性。
+- 参数: 15 crew · 2 weeks · ~US$500k (80% compute) · 15 s clips
+- 能力维度: 创作可及性, 持久性
+- 视频: https://www.youtube.com/watch?v=CVzfQuC0aMU
+- 项目主页: https://en.wikipedia.org/wiki/Hell_Grind
 
 #### HappyHorse — Alibaba Token Hub (ATH) (2026-04-21)
 - 类型: 模型 · 时序: 预先生成 · 获取方式: 公开 API
@@ -230,6 +319,28 @@ https://generative.reality.design · 2026-12-20 · 670 个机构与创作者 · 
 - 项目主页: https://www.vidu.com/
 - API 文档: https://platform.vidu.com/
 
+#### On This Day… 1776（1776 年的今天）（On This Day… 1776） — Primordial Soup, 谷歌 DeepMind (2026-01)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成 · 获取方式: 产品 / 应用
+- 输入: 文字提示, 图像 → 输出: 平面视频
+- 核心想法: 按日历每日更新的剧集是只有生成才负担得起的形式，而反响说明产量并不能换来观众信任。
+- 内容: Darren Aronofsky 的 Primordial Soup 与 TIME 合作的 YouTube 系列，在 2026 年按日期逐日讲述 1776 年美国独立前后的事件。画面用 Google DeepMind 的视频模型生成，配音由 SAG-AFTRA 工会演员完成；许多评论者称其为“AI 垃圾”。
+- 实现方式: 每集剧本很可能由人撰写；镜头用 Google DeepMind 的模型（Veo）生成，再与工会演员录制的配音和音乐剪辑在一起（很可能与《Ancestra》流程相同）。
+- 能力维度: 创作可及性, 情境多样性
+- 视频: https://www.youtube.com/watch?v=E4cLKIxt8W8
+- 项目主页: https://en.wikipedia.org/wiki/On_This_Day..._1776
+
+#### 一见钟情（Love at First Sight） — Jacopo Reale, 快手 / 可灵 (2025)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成
+- 输入: 文字提示, 图像 → 输出: 平面视频
+- 核心想法: 一部厂商委约的展示短片同时赢得了评审制电影节：产品演示和电影节作品之间的界线很薄。
+- 内容: 一部关于观看与想象之爱（“谁在想象谁”）的短片，与可灵合作、用可灵 AI 制作。它获得 2025 年 Reply AI 电影节冠军，由 Gabriele Muccino 领衔的评审团于 2025 年 9 月 4 日在威尼斯宣布。
+- 实现方式: 用 2025 年的可灵 AI 视频模型生成，由身为剪辑师的导演完成剪辑。
+- 参数: 2:23
+- 能力维度: 感知真实感, 创作可及性
+- 获奖与认可: Reply AI Film Festival 2025 winner (Venice)
+- 视频: https://www.youtube.com/watch?v=Wyf6bGvxses
+- 项目主页: https://www.reply.com/en/newsroom/news/love-at-first-sight-by-jacopo-reale-is-the-winning-short-film-of-the-reply-ai-film-festival-the-international-competition-that-bridges-cinema-and-ai
+
 #### Seedance 1.5 pro — 字节跳动 Seed (2025-12-16)
 - 类型: 模型 · 时序: 预先生成 · 获取方式: 产品 / 应用, 公开 API
 - 输入: 文字提示, 图像 → 输出: 平面视频, 语音 / 声音, 音效、音乐与空间音频
@@ -255,6 +366,29 @@ https://generative.reality.design · 2026-12-20 · 670 个机构与创作者 · 
 - 图片: https://d3phaj0sisr2ct.cloudfront.net/site/images/research/gen/launch-post/card-gen-4.5.png
 - 项目主页: https://runwayml.com/research/introducing-runway-gen-4.5
 - API 文档: https://docs.dev.runwayml.com/
+
+#### 幽灵圈（Ghost Lap） — Josh Williams, 快手 / 可灵 (2025-10-30)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成
+- 输入: 文字提示, 图像 → 输出: 平面视频
+- 核心想法: 高速、昂贵、难以拍摄的动作场面，正是学生从视频模型中获益最多的地方。
+- 内容: 一部以 F1 为灵感的短片，讲述被过去困扰的年轻赛车手，包含写实的赛车追逐场面，由伯恩茅斯大学视效专业学生制作。它获得 2025 年 10 月可灵 AI NEXTGEN 大赛评审团（新锐）奖。
+- 实现方式: 用 2025 年的可灵 AI 视频模型（2.x）生成，再以视效专业的剪辑和声音完成。
+- 能力维度: 感知真实感, 情境可达性
+- 获奖与认可: Kling AI NEXTGEN Creative Contest 2025 Jury Prize
+- 视频: https://www.youtube.com/watch?v=vNm_XbkiOcY
+- 项目主页: https://www.hollywoodreporter.com/movies/movie-news/how-ai-helped-one-student-moviemaking-josh-williams-ghost-lap-1236426006/
+
+#### 阿尔茨海默（Alzheimer） — 曹懿喆, 快手 / 可灵 (2025-10-29)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成
+- 输入: 文字提示, 图像 → 输出: 平面视频
+- 核心想法: 记忆衰退是生成模型的天然题材：变动的房间和面孔被理解为人物的体验，而不是模型的错误。
+- 内容: 曹懿喆、魏筝创作的短片，从家人的亲身经历出发，呈现阿尔茨海默症老人的内心世界。它获得可灵 AI NEXTGEN 全球新影像创作大赛最佳影像奖（来自 122 个国家和地区的 4600 余部作品），2025 年 10 月 29 日在东京 TIFFCOM 颁奖。
+- 实现方式: 用 2025 年的可灵 AI（2.x 模型）以温暖色调生成，配合旁白剪辑；创作者表示模型还会给出超出提示词的画面。
+- 参数: 6:54
+- 能力维度: 创作可及性, 感知真实感
+- 获奖与认可: Kling AI NEXTGEN Creative Contest 2025 Best Film (Tokyo)
+- 视频: https://www.youtube.com/watch?v=Rt1DaZz0tZQ
+- 项目主页: https://tech.huanqiu.com/article/4OwEcLOUZGu
 
 #### Veo 3.1 — 谷歌 DeepMind (2025-10-15)
 - 类型: 模型 · 时序: 预先生成 · 获取方式: 公开 API, 产品 / 应用
@@ -316,6 +450,28 @@ https://generative.reality.design · 2026-12-20 · 670 个机构与创作者 · 
 - 视频: https://www.youtube.com/watch?v=YbhQnzYAIjM
 - 项目主页: https://www.moonvalley.com/
 
+#### Kalshi NBA 总决赛 AI 广告（Kalshi NBA Finals ad） — PJ Accetturo, 谷歌 DeepMind (2025-06)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成 · 获取方式: 产品 / 应用
+- 输入: 文字提示 → 输出: 平面视频, 语音 / 声音
+- 核心想法: 视频模型自带音频，把拍摄、选角和台词录制都压缩成写提示词，这就是一个人能做出电视广告的原因。
+- 内容: 预测市场 Kalshi 的快节奏广告，由 AI 电影人 PJ Accetturo 用 Google Veo 3 与 ChatGPT 制作，在 2025 年 NBA 总决赛期间播出：一连串荒诞角色各自说着生成的台词，下注各种事件。
+- 实现方式: 据 CNBC 与导演介绍，ChatGPT 协助写剧本与镜头提示词，Veo 3 生成每个带同步语音与声音的片段，再剪辑在一起。
+- 能力维度: 创作可及性, 情境多样性
+- 视频: https://www.youtube.com/watch?v=mzXFURkcCt4
+- 项目主页: https://en.wikipedia.org/wiki/Kalshi
+
+#### 全像素空间（Total Pixel Space）（Total Pixel Space） — Jacob Adler (2025-06)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成 · 获取方式: 产品 / 应用
+- 输入: 文字提示, 图像 → 输出: 平面视频
+- 核心想法: 点出了生成本身的设计空间：模型能产生的每张图像早已是像素空间中的一个点，作者身份变成了往哪里看的问题。
+- 内容: 一部约九分半的散文电影，讨论一切可能数字图像的集合，并计算出一个有限却极其庞大的数字。它获得 Runway 2025 年 AI 电影节大奖，评审团包括 Harmony Korine 与 Gaspar Noé。
+- 实现方式: 由 Adler 挑选生成的图像与视频片段，配合旁白和他自己的配乐剪辑而成的散文片（未完全公开所用工具）。
+- 参数: 9 min 28 s
+- 能力维度: 情境多样性
+- 获奖与认可: Runway AI Film Festival 2025, Grand Prix
+- 视频: https://www.youtube.com/watch?v=zpAeygE4d1A
+- 项目主页: https://fortune.com/2025/07/03/runway-video-ai-3-billion-film-festival-founders-gaming-building-immersive-worlds/
+
 #### 海螺 02（Hailuo 02） — 稀宇科技 MiniMax（海螺 AI） (2025-06-18)
 - 类型: 模型 · 时序: 预先生成 · 获取方式: 产品 / 应用, 公开 API
 - 输入: 文字提示, 图像 → 输出: 平面视频
@@ -339,6 +495,17 @@ https://generative.reality.design · 2026-12-20 · 670 个机构与创作者 · 
 - 视频: https://www.youtube.com/watch?v=E9PvSeIO5NY
 - 项目主页: https://updates.midjourney.com/introducing-our-v1-video-model/
 
+#### Ancestra — Eliza McNitt, 谷歌 DeepMind (2025-06-13)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成 · 获取方式: 产品 / 应用
+- 输入: 文字提示, 图像, 视频 → 输出: 平面视频
+- 核心想法: 展示了多数制作真正会采用的混合流程：生成镜头插入实拍，并由参考影像、美术风格模型与人类团队来控制。
+- 内容: Eliza McNitt 以自己出生那天为题材的短片，2025 年 6 月 13 日在翠贝卡电影节首映，是 Primordial Soup 与 Google DeepMind 合作的三部影片中的第一部。影片把实拍场景与 Veo 生成的镜头结合，包括生成的新生儿和宇宙意象。
+- 实现方式: 据 Google 介绍：Gemini 把旧照片描述成提示词，微调的 Imagen 模型确定美术风格，Veo 将图像动画化、匹配参考影像的镜头运动，并把生成的婴儿合成进实拍画面。
+- 能力维度: 创作可及性, 感知真实感
+- 获奖与认可: Tribeca Festival 2025
+- 视频: https://www.youtube.com/watch?v=HEs9miwtwh4
+- 项目主页: https://blog.google/technology/google-deepmind/ancestra-behind-the-scenes/
+
 #### Seedance 1.0 — 字节跳动 Seed (2025-06-11)
 - 类型: 模型 · 时序: 预先生成 · 获取方式: 产品 / 应用, 公开 API
 - 输入: 文字提示, 图像 → 输出: 平面视频
@@ -351,6 +518,18 @@ https://generative.reality.design · 2026-12-20 · 670 个机构与创作者 · 
 - 视频: https://www.youtube.com/watch?v=F7wNbB0_uyk
 - 项目主页: https://seed.bytedance.com/en/seedance
 - API 文档: https://docs.byteplus.com/en/docs/ModelArk/1520757
+
+#### 浮生若梦（Dear Stranger (浮生若梦)） — Junie Lau (2025-05)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成
+- 输入: 文字提示, 图像 → 输出: 平面视频, 音效、音乐与空间音频
+- 核心想法: 参与工具开发的导演拍出了发布影片：说明模型厂商如今会委托艺术家来定义视频模型发布时的面貌。
+- 内容: Junie Lau 用 Google Flow 执导的近十分钟短片，在 Google I/O 2025 的 Flow TV 上首映，并作为 Google 合作项目入选 2025 年翠贝卡电影节。
+- 实现方式: 在 Google Flow（基于 Veo 与 Imagen）中制作，导演在 Flow 开发期间以 AI 导演合作伙伴身份参与。
+- 参数: 9:48
+- 能力维度: 感知真实感, 持久性, 创作可及性
+- 获奖与认可: Google I/O 2025 (Flow TV premiere); Tribeca Festival 2025 selection
+- 视频: https://www.youtube.com/watch?v=UCiSWcHSdYE
+- 项目主页: https://junielau.com/about.html
 
 #### Veo 3 — 谷歌 DeepMind (2025-05-20)
 - 类型: 模型 · 时序: 预先生成 · 获取方式: 产品 / 应用
@@ -365,6 +544,17 @@ https://generative.reality.design · 2026-12-20 · 670 个机构与创作者 · 
 - 图片: https://storage.googleapis.com/gweb-uniblog-publish-prod/images/5.20v2_SS_1920x1080.width-1300.png
 - 项目主页: https://blog.google/innovation-and-ai/products/generative-media-models-io-2025/
 - API 文档: https://ai.google.dev/gemini-api/docs/video
+
+#### 永航员（生成式视效镜头）（The Eternaut (El Eternauta) – generative VFX shot） — 网飞 (2025-04-30)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成 · 获取方式: 产品 / 应用
+- 输入: 文字提示 → 输出: 平面视频
+- 核心想法: 两个镜头的特效成了行业标志：一旦大型流媒体承认成片中有生成画面，生成就成为视效预算里的常规项目。
+- 内容: Netflix 阿根廷科幻剧《永航员》（El Eternauta，2025 年 4 月 30 日上线）中，布宜诺斯艾利斯一栋楼倒塌的段落用生成式视频制作。联席 CEO Ted Sarandos 在 2025 年 7 月的财报电话会上称这是 Netflix 原创作品中第一段进入成片的生成式 AI 画面，并说完成速度约为传统视效的十倍。
+- 实现方式: 制作团队用一款未公开名称的生成式视频工具通过提示词生成倒塌镜头，再合成进实拍段落；Netflix 没有公开所用模型。
+- 参数: 2 shots · ~10× faster than traditional VFX (Netflix claim)
+- 能力维度: 创作可及性, 感知真实感
+- 视频: https://www.youtube.com/watch?v=TqT4fDQQqCc
+- 项目主页: https://www.vice.com/en/article/netflix-generative-ai-the-eternaut
 
 #### Vidu Q1 — 生数科技（Vidu） (2025-04-21)
 - 类型: 模型 · 时序: 预先生成 · 获取方式: 产品 / 应用, 公开 API
@@ -404,6 +594,17 @@ https://generative.reality.design · 2026-12-20 · 670 个机构与创作者 · 
 - 项目主页: https://runwayml.com/research/introducing-runway-gen-4
 - API 文档: https://docs.dev.runwayml.com/
 
+#### 大卫之家（House of David） — Wonder Project, Amazon (2025-02-27)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成 · 获取方式: 产品 / 应用
+- 输入: 文字提示, 图像 → 输出: 平面视频
+- 核心想法: 在 LED 虚拟摄影棚里使用生成环境，让生成成为拍摄的一部分，而不只是后期。
+- 内容: Amazon Prime Video 的圣经题材剧集，由 Jon Erwin 创作（第一季 2025 年 2 月 27 日上线）。生成式视频与传统视效结合，用于歌利亚起源等段落；据 Variety 报道，第一季有 72 个镜头用到 AI，第二季约 350–400 个，包括虚拟制片 LED 墙上的环境。
+- 实现方式: 据创作者与 Variety 报道，美术团队将 Midjourney、Magnific、Topaz、Runway、Kling 与 Unreal Engine、Nuke、Photoshop、After Effects 结合使用；生成画面用于合成或在 LED 屏上播放。
+- 参数: S1: 72 AI shots · S2: ~350–400 AI shots (reported)
+- 能力维度: 创作可及性, 情境可达性
+- 视频: https://www.youtube.com/watch?v=Lg4qUZ0Yrc0
+- 项目主页: https://wonderproject.com/
+
 #### Firefly 视频模型（Firefly Video Model） — Adobe (2025-02-12)
 - 类型: 模型 · 时序: 预先生成 · 获取方式: 产品 / 应用
 - 输入: 文字提示, 图像 → 输出: 平面视频
@@ -415,6 +616,38 @@ https://generative.reality.design · 2026-12-20 · 670 个机构与创作者 · 
 - 视频: https://www.youtube.com/watch?v=fjk2mMFBpRo
 - 图片: https://blog.adobe.com/en/publish/2025/02/12/media_19846d436079bbe9de6505cc71ae92758436e7468.png?width=1200&format=pjpg&optimize=medium
 - 项目主页: https://blog.adobe.com/en/publish/2025/02/12/meet-firefly-video-model-ai-powered-creation-with-unparalleled-creative-control
+
+#### 新世界加载中（Loading (新世界加载中)） — 异类Outliers, 快手 / 可灵 (2025-02-07)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成
+- 输入: 文字提示, 图像 → 输出: 平面视频, 语音 / 声音
+- 核心想法: 单元剧形式绕开了长程一致性难题：每一集都是新世界，模型只需要在几分钟内守住一个世界。
+- 内容: 一部由可灵 AI 制作的七单元剧集（《桃源》《马丁症》《祝你做个好梦》《宇宙肥肠》《我在犹豫》等），由快手星芒短剧与可灵 AI 联合出品；先导片于 2025 年 2 月上线，其中单元在第十五届北京国际电影节 AIGC 单元获得最佳技术奖和两项优秀奖。
+- 实现方式: 每一集都在总导演陈翔宇带领下用可灵 AI 视频模型生成；媒体指出角色一致性不足、群像场景偶有人脸失真。
+- 参数: 7 episodes
+- 能力维度: 情境多样性, 创作可及性, 持久性
+- 获奖与认可: 15th Beijing International Film Festival AIGC unit: Best Technology (Martin Syndrome) and two Excellence awards (2025)
+- 视频: https://www.youtube.com/watch?v=JCikaK9YVEI
+- 项目主页: https://tech.huanqiu.com/article/4MQK1qnTKvp
+
+#### 可口可乐“假期来了”AI 重制版（Holidays Are Coming (AI remake)） — 可口可乐公司 (2024)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成 · 获取方式: 产品 / 应用
+- 输入: 文字提示, 图像 → 输出: 平面视频
+- 核心想法: 生成让按城市定制的变体变得便宜，广告因此成为一组版本，而不是一部片子。
+- 内容: 可口可乐 2024 年假日广告用生成式视频重制了 1995 年的“假期来了”卡车广告，由 Secret Level、The Wild Card 与 Silverside AI 制作三个版本，并针对不同城市生成本地化变体；广告招致大量批评，2025 年可口可乐再次采用这种做法。
+- 实现方式: 三家工作室使用多种生成图像与视频模型（Forbes 报道为四种），配合人工剪辑与合成；可口可乐列出的活动合作方包括 Accenture、Microsoft、Mimic、OpenAI 与 Leonardo.ai。
+- 能力维度: 创作可及性, 情境多样性
+- 视频: https://www.youtube.com/watch?v=Yy6fByUmPuE
+- 项目主页: https://www.coca-colacompany.com/media-center/groundbreaking-digital-experience-and-films-fuse-holiday-heritage-with-cutting-edge-tech
+
+#### Toys"R"Us 起源品牌片（The Origin of Toys"R"Us） — Native Foreign, OpenAI (2024)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成 · 获取方式: 产品 / 应用
+- 输入: 文字提示 → 输出: 平面视频
+- 核心想法: 把品牌创始故事处理成梦境，为生成画面的不稳定提供了理由：选择的类型掩盖了模型的局限。
+- 内容: 讲述 Toys"R"Us 创始人 Charles Lazarus 童年的品牌片：他在父亲的自行车店里梦见长颈鹿 Geoffrey；由 Native Foreign 用 OpenAI Sora 制作，2024 年发布，被称为第一支用 Sora 制作的商业广告，也因明显的画面瑕疵受到批评。
+- 实现方式: 用当时仍处于有限预览阶段的 Sora 以文字提示生成镜头，再做修正视效、剪辑与配乐（很可能如此）。
+- 能力维度: 创作可及性
+- 视频: https://www.youtube.com/watch?v=F_WfIzYGlg4
+- 项目主页: https://en.wikipedia.org/wiki/Toys_%22R%22_Us
 
 #### Veo 2 — 谷歌 DeepMind (2024-12-16)
 - 类型: 模型 · 时序: 预先生成 · 获取方式: 产品 / 应用
@@ -429,6 +662,28 @@ https://generative.reality.design · 2026-12-20 · 670 个机构与创作者 · 
 - 项目主页: https://blog.google/innovation-and-ai/models-and-research/google-labs/video-image-generation-update-december-2024/
 - API 文档: https://ai.google.dev/gemini-api/docs/video
 
+#### 快递员（Courier (快递员)） — 叶锦添, 快手 / 可灵 (2024-12-06)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成
+- 输入: 文字提示, 图像 → 输出: 平面视频
+- 核心想法: 一位美术设计师的世界不用搭景就呈现出来：模型成了美术部门，设计师的审美就是约束。
+- 内容: 叶锦添的第一部 AI 短片：在一个虚构的太空世界里，外星快递员丽丽寻找银龙、唤醒地球。2024 年 12 月 6 日作为可灵 AI 导演共创计划作品上线。
+- 实现方式: 根据导演的设计和提示词，全部用 2024 年底的可灵 AI 视频模型（很可能是可灵 1.5）生成。
+- 参数: 5:49
+- 能力维度: 感知真实感, 创作可及性, 情境多样性
+- 视频: https://www.youtube.com/watch?v=YTVRhTgogsY
+- 项目主页: https://tech.huanqiu.com/article/4KVTyd6NaTx
+
+#### 麦收（Wheat Harvest (麦收)） — 贾樟柯, 快手 / 可灵 (2024-12-06)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成
+- 输入: 文字提示, 图像, 语音与音频 → 输出: 平面视频, 语音 / 声音
+- 核心想法: 导演围绕模型能稳定保持的东西来写故事：一个用训练过的人脸生成的机器人，把技术限制变成了故事前提。
+- 内容: 一部六分钟的“硅基人公路片”，主角是长着人脸、说山西汾阳话的仿生机器人。这是贾樟柯的第一部 AIGC 短片，2024 年 12 月 6 日作为可灵 AI 导演共创计划九部短片之一上线。
+- 实现方式: 全部用可灵 AI 生成；用少量视频训练的人脸模型保持主角一致，可灵的对口型功能让角色说出汾阳方言对白。
+- 参数: 6:14
+- 能力维度: 持久性, 行为似真性, 创作可及性
+- 视频: https://www.youtube.com/watch?v=7vJfyDgPc7o
+- 项目主页: https://tech.huanqiu.com/article/4KVTyd6NaTx
+
 #### Movie Gen — Meta (2024-10-04)
 - 类型: 研究演示 · 时序: 预先生成 · 获取方式: 仅限研究
 - 输入: 文字提示, 图像 → 输出: 平面视频, 音效、音乐与空间音频
@@ -440,6 +695,27 @@ https://generative.reality.design · 2026-12-20 · 670 个机构与创作者 · 
 - 论文: https://arxiv.org/abs/2410.13720 (arXiv 2024)
 - 视频: https://www.youtube.com/watch?v=FHSSx4dUs7E
 - 项目主页: https://ai.meta.com/research/movie-gen/
+
+#### 山海奇镜之劈波斩浪（Shanhai Qijing: Pibo Zhanlang (Mirror of Mountains and Seas: Cleaving the Waves)） — 快手 / 可灵 (2024-07-13)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成 · 获取方式: 产品 / 应用
+- 输入: 文字提示, 图像 → 输出: 平面视频
+- 核心想法: 平台自有的视频模型让平台拥有自己的展示内容：快手自己出品、自己生成、自己分发。
+- 内容: 奇幻微短剧：少年为救母亲拿起被诅咒的山海镜踏上旅程。快手短剧自 2024 年 7 月 13 日起上线，称其为国内首部 AIGC 原创奇幻微短剧。导演陈坤（闲人一坤），可灵 AI 提供技术支持；据快手统计前五集播放量超过 5200 万，同时也有观众批评人物表情僵硬。
+- 实现方式: 据导演介绍，全部镜头用可灵的文生视频与图生视频生成，不使用真人表演或实拍转动画，再用常规工具剪辑。
+- 参数: 5 episodes · 52M views in 2 weeks (Kuaishou figure)
+- 能力维度: 创作可及性
+- 视频: https://www.youtube.com/watch?v=5VZxtv1d-Ng
+- 项目主页: https://www.donews.com/news/detail/9/4383282.html
+
+#### 三星堆：未来启示录（Sanxingdui: Future Revelation） — 博纳影业 (2024-07-09)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成 · 获取方式: 产品 / 应用
+- 输入: 文字提示, 图像 → 输出: 平面视频
+- 核心想法: 电影公司先用短视频剧集作为低成本试验，再在同一故事世界上投入 AI 院线长片。
+- 内容: 以三星堆古蜀青铜文明为题材的科幻微短剧，由博纳影业出品、抖音联合出品，2024 年 7 月在抖音上线（据人民日报海外版，第一季 13 集，每集 3–4 分钟）。字节跳动旗下即梦 AI 担任首席技术支持。
+- 实现方式: 博纳 AIGMS 制作中心使用即梦的文生图与图生视频工具生成画面和镜头，剧本、剪辑与声音由人完成（很可能如此，细节未公开）。
+- 能力维度: 创作可及性
+- 视频: https://www.youtube.com/watch?v=doQmimj0L_U
+- 项目主页: http://paper.people.com.cn/rmrbhwb/html/2024-08/02/content_26072484.htm
 
 #### Gen-3 Alpha — Runway (2024-06-17)
 - 类型: 模型 · 时序: 预先生成 · 获取方式: 产品 / 应用, 公开 API
@@ -453,6 +729,18 @@ https://generative.reality.design · 2026-12-20 · 670 个机构与创作者 · 
 - 图片: https://d3phaj0sisr2ct.cloudfront.net/site/blog/images/research-001.jpg
 - 项目主页: https://runwayml.com/research/introducing-gen-3-alpha
 - API 文档: https://docs.dev.runwayml.com/
+
+#### 谢谢你，妈妈（Thank You, Mom） — Michaela Ternasky-Holland, OpenAI (2024-06-15)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成
+- 输入: 文字提示 → 输出: 平面视频, 语音 / 声音
+- 核心想法: 第一个 Sora 电影节单元里，模型周围仍然需要约八人的团队（动画、配音、作曲）。
+- 内容: 一部三分钟的自传式短片，借日记讲述作为寡母之女长大、以及母亲的哀伤。它是翠贝卡电影节与 OpenAI 委约的五部 SORA Shorts 之一，2024 年 6 月 15 日在翠贝卡首映。
+- 实现方式: 核心画面由提前开放的 Sora 生成，再加入动画师、配音和原创配乐，并在 Adobe Premiere 中精修画面。
+- 参数: 3:00
+- 能力维度: 创作可及性, 感知真实感
+- 获奖与认可: Tribeca Festival 2024, SORA Shorts
+- 视频: https://www.youtube.com/watch?v=9nTlU8U54WA
+- 项目主页: https://www.nbcnewyork.com/tribeca-festival/openai-sora-shorts-debut-tribeca-film-festival/5515224/
 
 #### Dream Machine — Luma AI (2024-06-12)
 - 类型: 产品 / 应用 · 时序: 预先生成 · 获取方式: 产品 / 应用, 公开 API
@@ -479,6 +767,30 @@ https://generative.reality.design · 2026-12-20 · 670 个机构与创作者 · 
 - 项目主页: https://kling.ai/
 - API 文档: https://app.klingai.com/global/dev
 
+#### 让我出去（Get Me Out / 囚われて） — Daniel Antebi (2024-05)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成
+- 输入: 视频, 文字提示 → 输出: 平面视频
+- 核心想法: 2024 年的获奖作品把生成影像用于人物内心（惊恐、房子反过来困住他），其余部分则用实拍摄影。
+- 内容: Aka 每次想逃离一栋怪异的美国郊区住宅，房子都不让他离开；影片讲述一名日本男子面对幼年移民美国所留下的心理创伤。它获得 2024 年 Runway AI 电影节大奖。
+- 实现方式: 实拍摄影与表现主角惊恐发作的 AI 生成段落相结合，剪辑成 6 分半钟的短片。
+- 参数: 6:34
+- 能力维度: 感知真实感, 创作可及性
+- 获奖与认可: Runway AI Film Festival 2024 Grand Prix
+- 视频: https://www.youtube.com/watch?v=0GInmi14IVE
+- 项目主页: https://aiff.runwayml.com/2024
+
+#### 奶奶走丢了会去哪里？（Where Do Grandmas Go When They Get Lost?） — Léo Cannone (2024-05)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成
+- 输入: 文字提示, 图像 → 输出: 平面视频
+- 核心想法: 孩子的旁白让模型梦一般的不连贯变得合理：画面只需要像孩子的想象那样连贯。
+- 内容: 一个孩子想象奶奶“走丢”后去了哪里，以此面对奶奶的离世。它是 2024 年 Runway AI 电影节十部获奖影片之一。
+- 实现方式: 用 2024 年初的视频模型把生成图像动起来，配合孩子的旁白剪辑。
+- 参数: 2:27
+- 能力维度: 创作可及性, 情境多样性
+- 获奖与认可: Runway AI Film Festival 2024 winner
+- 视频: https://www.youtube.com/watch?v=dRFuTIjkiSg
+- 项目主页: https://aiff.runwayml.com/2024
+
 #### Veo — 谷歌 DeepMind (2024-05-14)
 - 类型: 模型 · 时序: 预先生成 · 获取方式: 候补 / 抢先体验
 - 输入: 文字提示, 图像, 视频 → 输出: 平面视频
@@ -490,6 +802,59 @@ https://generative.reality.design · 2026-12-20 · 670 个机构与创作者 · 
 - 视频: https://www.youtube.com/watch?v=dKAVFLB75xs
 - 图片: https://storage.googleapis.com/gweb-uniblog-publish-prod/images/IO24_Gen_Media_Header_1.width-1300.png
 - 项目主页: https://blog.google/innovation-and-ai/products/google-generative-ai-veo-imagen-3/
+
+#### Washed Out《The Hardest Part》MV（Washed Out – The Hardest Part） — Paul Trillo, OpenAI (2024-05-02)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成 · 获取方式: 产品 / 应用
+- 输入: 文字提示 → 输出: 平面视频
+- 核心想法: 无限推进的结构把短小、互不相关的片段连成一段连续旅程，是在看不出剪辑点的情况下拼接生成片段的一种模式。
+- 内容: Washed Out 单曲《The Hardest Part》的 MV（2024 年 5 月），由 Paul Trillo 执导、用 OpenAI Sora 制作：一个连续向前推进的镜头穿过一对恋人从校园到暮年的生活场景。
+- 实现方式: 据 Trillo 在采访中介绍，他用描写连续前进运动的文字提示生成大量 Sora 片段，再在剪辑中串接、融合。
+- 能力维度: 创作可及性
+- 视频: https://www.youtube.com/watch?v=-Nb-M1GAOX8
+- 项目主页: https://en.wikipedia.org/wiki/Washed_Out
+
+#### 致亲爱的我（To Dear Me） — Gisele Tong (Tong Hua) (2024-04)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成
+- 输入: 视频, 图像 → 输出: 平面视频
+- 核心想法: 先拍演员，再转绘：实拍表演提供了 2024 年文生视频所缺少的面部与动作控制。
+- 内容: 一个因父母离异和母亲的孤独而受伤的女孩，最终学会爱自己；这部动画短片由 AI 转绘实拍素材制成。它获得第十四届北京国际电影节 AIGC 电影短片单元最佳影片，以及首届威尼斯 Reply AI 电影节最佳短片（2024）。
+- 实现方式: 先由演员实拍，再用 ComfyUI 与 ControlNet 转绘为绘画风格的动画，历时约三个月，色彩取自毕加索蓝色时期与点彩画法。
+- 参数: 5:30
+- 能力维度: 持久性, 感知真实感, 创作可及性
+- 获奖与认可: 14th Beijing International Film Festival AIGC Short Film Unit Best Film (2024); Reply AI Film Festival 2024 Best Short Film (Venice)
+- 视频: https://www.youtube.com/watch?v=tvHm6Zghv4s
+- 项目主页: https://www.globaltimes.cn/page/202410/1321807.shtml
+
+#### Air Head（气球人）（Air Head） — shy kids, OpenAI (2024-03-25)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成 · 获取方式: 产品 / 应用
+- 输入: 文字提示 → 输出: 平面视频
+- 核心想法: 选一个头是普通气球的角色，正是因为早期视频模型无法保持人脸一致；故事是围绕模型的弱点来写的。
+- 内容: 多伦多三人组 shy kids 制作的短片，主角是一个头是黄色气球的男人；它是最早用 OpenAI Sora 制作的艺术家短片之一，2024 年 3 月 25 日发表于 OpenAI 的“Sora 初印象”文章。
+- 实现方式: 用文字提示生成大量 Sora 片段，挑选剪辑，并在后期修图、调色（很可能如此；团队也发布了幕后视频）。
+- 能力维度: 创作可及性, 持久性
+- 视频: https://www.youtube.com/watch?v=G4wJ4WeJrz4
+- 项目主页: https://openai.com/index/sora-first-impressions/
+
+#### 中国神话（Chinese Mythology (中国神话)） — 中央广播电视总台 (2024-03-22)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成
+- 输入: 文字提示, 图像 → 输出: 平面视频, 语音 / 声音, 音效、音乐与空间音频
+- 核心想法: 国家级广播机构在 2024 年播出全流程生成的剧集，让 AI 微短剧成为一种形式，而不只是实验。
+- 内容: 一部六集微短剧，讲述《补天》《逐日》《奔月》《填海》《治水》《尝百草》等中国神话，2024 年 3 月 22 日在央视频上线，被称为国内首部 AI 全流程微短剧。
+- 实现方式: 美术、分镜、视频、配音、配乐全部由 AI 完成，由央视频、总台人工智能工作室与清华大学新闻与传播学院元宇宙文化实验室合作制作。
+- 参数: 6 episodes
+- 能力维度: 创作可及性, 情境多样性
+- 视频: https://www.youtube.com/watch?v=3V1dmLDRyuo
+- 项目主页: https://www.ithome.com/0/757/470.htm
+
+#### 千秋诗颂（Qianqiu Shisong (Ode to Chinese Poetry)） — 中央广播电视总台, 上海人工智能实验室 (2024-02-26)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成 · 获取方式: 产品 / 应用
+- 输入: 文字提示, 图像 → 输出: 平面视频
+- 核心想法: 国家级电视台用生成技术把固定课程（200 多首诗词）扩展为风格统一的系列片：文本既定、只生成画面，是一种教育用途。
+- 内容: 以水墨国风把国家统编语文教材中的古诗词改编为短集动画的系列片，中央广播电视总台称其为中国首部文生视频 AI 系列动画片。2024 年 2 月 26 日在 CCTV-1 首播，首批 6 集，此后持续推出新的诗词篇目。
+- 实现方式: 基于总台与上海人工智能实验室以“书生”基础模型共同研发的央视听媒体大模型，采用可控图像生成、人物动作生成与文生视频；总台估计同等预算下制作周期从 8 个月缩短到约 4 个月。
+- 能力维度: 创作可及性, 情境多样性
+- 视频: https://www.youtube.com/watch?v=JU3qwmL3XYo
+- 项目主页: https://www.sfccn.com/2024/2-26/3NMDE1MTRfMTg5OTU3NQ.html
 
 #### Sora — OpenAI (2024-02-15)
 - 类型: 模型 · 时序: 预先生成 · 获取方式: 仅限研究
@@ -517,6 +882,51 @@ https://generative.reality.design · 2026-12-20 · 670 个机构与创作者 · 
 - 图片: https://lumiere-video.github.io/images/lumiere_frame_poster.jpg
 - 项目主页: https://lumiere-video.github.io/
 
+#### Runway AI 电影节（AIFF）（AI Film Festival (AIFF)） — Runway (2023)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成 · 获取方式: 产品 / 应用
+- 输入: 文字提示, 图像, 视频 → 输出: 平面视频
+- 核心想法: 由工具公司搭建的放映场合界定了什么算 AI 电影，这种形式的经典作品因此由模型厂商来遴选。
+- 内容: Runway 自 2023 年起每年举办的 AI 工具制作影片电影节：首届约 300 部投稿、在纽约小影院放映，2025 年投稿超过 6000 部。历届大奖包括 Daniel Antebi 的《Get Me Out》（2024）、Jacob Adler 的《Total Pixel Space》（2025）和 Robert Gaudette 的《A Face Only A Mother Could Love》（2026）。
+- 实现方式: 面向用生成工具（不限于 Runway）制作的短片公开征集，由电影人评审团评选，在纽约、洛杉矶等城市影院放映，奖励为现金与 Runway 额度。
+- 参数: 2023: ~300 submissions · 2025: 6,000+
+- 能力维度: 创作可及性, 情境多样性
+- 视频: https://www.youtube.com/watch?v=sObLB1FWL9w
+- 项目主页: https://aif.runwayml.com/
+
+#### Critterz — Chad Nelson, OpenAI (2023)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成 · 获取方式: 产品 / 应用
+- 输入: 文字提示 → 输出: 平面视频
+- 核心想法: 依赖某一家实验室模型的作品也继承了这家实验室的产品决策：Sora 一关停，这部长片就失去了制作管线。
+- 内容: Chad Nelson 2023 年在 OpenAI 用 DALL·E 图像和早期 Sora 制作的动画短片，后来用 Sora 重制。其长片版本由 Vertigo Films 与 Native Foreign 制作，据报道预算不到 3000 万美元，原计划 2026 年在戛纳首映，但因 OpenAI 关停 Sora（应用 2026 年 4 月关闭、API 9 月停止）而错过；截至 2026 年底尚未公布上映日期。
+- 实现方式: 短片把 DALL·E 生成的角色静帧与动画及早期 Sora 片段结合；长片计划采用“人主导、AI 辅助”的流程，剧本和配音由人完成（据报道）。
+- 能力维度: 创作可及性, 持久性
+- 视频: https://www.youtube.com/watch?v=-qdx6VBJHBU
+- 项目主页: https://thenextweb.com/news/critterz-misses-cannes-openai-sora-shutdown
+
+#### 此致，维克多·派克（Sincerely, Victor Pike） — Gregor Petrikovič (2023)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成
+- 输入: 文字提示, 语音与音频 → 输出: 平面视频
+- 核心想法: 视频模型的失误——漂浮的汽车、融合的身体——可以成为“回忆”的视觉语法。
+- 内容: 一部影片：把自 2016 年起录下的亲友轶事录音，配上颗粒感的 AI 生成影像，围绕一个半虚构人物 Victor Pike 拼出一段集体记忆；画面中汽车漂浮、身体相互融合。
+- 实现方式: 根据转写的轶事内容进行文生视频与图生视频生成，再与原始录音剪辑在一起。
+- 能力维度: 感知真实感
+- 获奖与认可: SOLO AI Award 2024; IDFA DocLab 2024, Competition for Digital Storytelling
+- 视频: https://www.youtube.com/watch?v=6aGywrS-_oM
+- 图片: https://my.idfa.nl/image-transforms/75b7cb17-7f7a-4214-8b1f-d9faff8e6b0a/2500.jpeg
+- 项目主页: https://festival.idfa.nl/en/film/6d521276-f9db-4897-850d-8b6af77ab0f0/sincerely-victor-pike/
+
+#### e^(iπ) + 1 = 0 — Junie Lau (2023-12)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成
+- 输入: 文字提示, 图像 → 输出: 平面视频
+- 核心想法: 把模型在不同风格之间漂移的倾向变成故事前提：不断生成新世界的世界。
+- 内容: 一位退休数学家创作数字漫画，开启了一个无限宇宙，他的虚拟孩子们试图在其中破解存在方程背后的“真理”。它获得 2024 年 Runway AI 电影节银奖，并受邀参加 2024 年翠贝卡电影节。
+- 实现方式: 用 2023 年底的图像与视频模型（很可能包括 Runway Gen-2）生成画面与片段，配以设计好的声音剪辑成五分钟短片。
+- 参数: 5:07
+- 能力维度: 创作可及性, 情境多样性
+- 获奖与认可: Runway AI Film Festival 2024 Silver; Tribeca Festival 2024 (invited)
+- 视频: https://www.youtube.com/watch?v=NmxEqrlJmhU
+- 项目主页: https://junielau.com/about.html
+
 #### Pika 1.0 — Pika (2023-11-28)
 - 类型: 产品 / 应用 · 时序: 预先生成 · 获取方式: 产品 / 应用
 - 输入: 文字提示, 图像, 视频 → 输出: 平面视频
@@ -527,6 +937,40 @@ https://generative.reality.design · 2026-12-20 · 670 个机构与创作者 · 
 - 视频: https://www.youtube.com/watch?v=6b10jGNNbXQ
 - 图片: https://pika.art/brand/opengraph.png
 - 项目主页: https://pika.art/
+
+#### AI 魔法师（The Wizard of AI） — Alan Warburton (2023-11-07)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成
+- 输入: 文字提示, 图像 → 输出: 平面视频, 语音 / 声音
+- 核心想法: 用它所批评的工具制作的批评随笔：展示了一位艺术家在几周内能用 2023 年的图像、视频与数字人工具做到什么程度，以及代价是什么。
+- 内容: 一部 19 分钟的视频随笔，ODI 称其 99% 由 AI 生成，讨论生成式 AI 对艺术家和文化机构的影响；一位戴兜帽、没有面孔、由艺术家配音的“AI 合作者”带领观众穿过“惊奇—恐慌”。由开放数据研究所（ODI）的 Data as Culture 项目为 ODI Summit 2023 委约，可免费在线观看。
+- 实现方式: 2023 年 10 月下旬约三周内，用 Midjourney、DALL·E 3、Stable Diffusion、Runway、Pika 与 HeyGen 制作数千张图像和片段，剪辑成有旁白的随笔。
+- 参数: 19 min 19 s
+- 能力维度: 创作可及性
+- 获奖与认可: ODI Summit 2023
+- 视频: https://vimeo.com/884929644
+- 图片: https://culture.theodi.org/wp-content/uploads/2023/11/TWOAI_banner_3-crop.png
+- 项目主页: https://culture.theodi.org/the-wizard-of-ai/
+
+#### 《秘密入侵》片头（Secret Invasion – opening titles） — Method Studios (2023-06-21)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成 · 获取方式: 产品 / 应用
+- 输入: 文字提示, 图像 → 输出: 平面视频, 图像 / 全景图
+- 核心想法: 生成图像的不稳定被用作意义（无法固定的身份），但反响表明，决定能否被接受的更多是语境与劳动议题，而不是是否贴切。
+- 内容: 漫威剧集《秘密入侵》（Disney+，2023 年 6 月 21 日起播出）的片头，由 Method Studios 用生成式 AI 制作：表现变形外星人斯克鲁人的不断变化、融合的画面。片头在 2023 年编剧工会罢工期间推出，而 AI 正是罢工的核心议题之一，因此引发强烈反对。
+- 实现方式: 设计师用图像模型根据提示词与参考美术生成静帧，再在静帧之间做过渡动画（很可能是扩散图像生成加形变插值与合成）。
+- 能力维度: 创作可及性
+- 视频: https://www.youtube.com/watch?v=iqnBJHU7si4
+- 项目主页: https://en.wikipedia.org/wiki/Secret_Invasion_(miniseries)
+
+#### The Frost（霜）（The Frost） — Waymark, OpenAI (2023-06-01)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成 · 获取方式: 产品 / 应用
+- 输入: 文字提示 → 输出: 平面视频, 图像 / 全景图
+- 核心想法: 在视频模型出现之前，生成电影是被动画化的静帧；《The Frost》记录了这一阶段及其拼贴式的观感。
+- 内容: 讲述一支队伍在冰封山上的 12 分钟短片，由 Waymark 的 Josh Rubin 编剧并导演，2023 年 6 月 1 日由《麻省理工科技评论》首发。每个镜头都从一张 DALL·E 2 图像开始；2024 年推出第二部。
+- 实现方式: 每个镜头先用 DALL·E 2 生成静帧，通过反复试验提示词保持风格统一，再用 D-ID 加入眨眼、口型等动作，最后剪辑并配上声音与人声。
+- 参数: 12 min
+- 能力维度: 创作可及性
+- 视频: https://www.youtube.com/watch?v=DNyxZi9Gp_4
+- 项目主页: https://www.technologyreview.com/2023/06/01/1073858/surreal-ai-generative-video-changing-film/
 
 #### Gen-2 — Runway (2023-03-20)
 - 类型: 模型 · 时序: 预先生成 · 获取方式: 产品 / 应用
@@ -539,6 +983,30 @@ https://generative.reality.design · 2026-12-20 · 670 个机构与创作者 · 
 - 视频: https://www.youtube.com/watch?v=trXPfpV5iRQ
 - 图片: https://runway-static-assets.s3.amazonaws.com/site/images/news/Researchhub_014.jpg
 - 项目主页: https://runwayml.com/research/gen-2
+
+#### Checkpoint — Áron Filkey, Joss Fong (2023-02-21)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成
+- 输入: 文字提示, 图像 → 输出: 平面视频
+- 核心想法: 媒介自我解释的早期例子：用生成影像来讨论生成影像从何而来。
+- 内容: 一部六分钟的影像随笔，把生成式 AI 放进创意技术的长历史中讲述，画面大量使用生成影像。它获得 2023 年 Runway AI 电影节金奖。
+- 实现方式: 由旁白驱动的解释性随笔，画面用 2023 年初的图像和视频生成工具制作，再在常规剪辑中合成。
+- 参数: 6:00
+- 能力维度: 创作可及性
+- 获奖与认可: Runway AI Film Festival 2023 Gold
+- 视频: https://www.youtube.com/watch?v=n3R5wh8ufUY
+- 项目主页: https://aiff.runwayml.com/2023
+
+#### Generation — Riccardo Fusetti (2023-02-21)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成
+- 输入: 文字提示, 图像 → 输出: 平面视频
+- 核心想法: 2023 年的起点：在时间连贯的视频模型出现之前，获奖的 AI 电影是生成静帧与短片段的蒙太奇，连贯性要靠剪辑来承担。
+- 内容: 一部约两分钟的短片，以 AI 的视角走过人的一生，由生成的图像和片段剪辑而成。它获得 2023 年 2 月在纽约举办的首届 Runway AI 电影节大奖。
+- 实现方式: 由 AI 生成的图像和短片段按结构剪辑而成；电影节页面没有写明具体工具（很可能是图像扩散模型加早期 Runway 视频工具）。
+- 参数: 2:14
+- 能力维度: 创作可及性, 情境多样性
+- 获奖与认可: Runway AI Film Festival 2023 Grand Prix
+- 视频: https://www.youtube.com/watch?v=zsdvvBlK-Ic
+- 项目主页: https://aiff.runwayml.com/2023
 
 #### Imagen Video — 谷歌 (2022)
 - 类型: 研究演示 · 时序: 预先生成 · 获取方式: 仅限研究
@@ -564,6 +1032,68 @@ https://generative.reality.design · 2026-12-20 · 670 个机构与创作者 · 
 - 论文: https://arxiv.org/abs/2209.14792 (ICLR 2023)
 - 图片: https://makeavideo.studio/assets/A_teddy_bear_painting_a_portrait-sm.gif
 - 项目主页: https://makeavideo.studio/
+
+#### 极危尚存（Critically Extant） — Sofia Crespo (2022-05)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成
+- 输入: 文字提示 → 输出: 平面视频, 图像 / 全景图
+- 核心想法: 把生成器的失败当作作品的信息：训练数据的缺口，变成模型能呈现内容的缺口。
+- 内容: 以只用公开自然图像训练的模型生成的极危物种动态肖像；网上资料稀少的物种被生成为与真实动物几乎毫不相像的生物。作为 2022 年 5 月的“午夜时刻”在纽约时代广场的广告屏上播放，获 Meta Open Arts 支持。
+- 实现方式: 以数百万张覆盖约一万个物种的开源自然图像训练生成模型，用来生成极危物种并制成动画。
+- 能力维度: 情境多样性
+- 获奖与认可: Times Square Midnight Moment, New York (May 2022)
+- 视频: https://www.youtube.com/watch?v=gAgbvy0lNQk
+- 图片: https://entangledothers.studio/wp-content/uploads/2022/07/Sofia-Crespo-x-Entangled-Others-Critically-Extant-Times-Square-NYC-2.jpg
+- 项目主页: https://entangledothers.studio/critically-extant/
+
+#### 花叶病毒（Mosaic Virus） — Anna Ridler (2019)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成
+- 输入: 场景规格、代码与规则 → 输出: 平面视频
+- 核心想法: 外部数据流驱动生成图像的一个语义属性：较早、也易于理解的“用现实世界数据调节生成器”的例子。
+- 内容: 一件三屏影像装置，每屏一朵由 GAN 生成的郁金香：比特币价格上涨时花瓣条纹增多，下跌时变成单色，把 17 世纪的郁金香狂热与加密货币投机联系起来；2018 年曾有单屏的第一版。
+- 实现方式: 以艺术家自建的郁金香数据集训练 GAN，花瓣条纹（即“花叶病毒”图案）由比特币价格数据控制；每屏输出为 30 分钟视频。
+- 参数: 3 screens · 30 min
+- 能力维度: 实验控制, 情境多样性
+- 获奖与认可: AI: More than Human, Barbican, London (2019); Flowers Forever, Kunsthal Rotterdam (2026)
+- 视频: https://vimeo.com/399861718
+- 图片: https://annaridler.com/thumbnails/works/mosaic-2019.webp
+- 项目主页: https://annaridler.com/mosaic-virus
+
+#### 能量植物（Power Plants） — Hito Steyerl (2019-04-11)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成
+- 输入: 视频 → 输出: 平面视频
+- 核心想法: 把未来帧预测（如今视频世界模型的核心）看作一种政治行为：谁训练预测器，谁就决定未来的样子。
+- 内容: 在伦敦 Serpentine 的一场展览：影像装置里的植物由被训练来预测未来的人工智能生成，另配有增强现实应用 Actual Reality OS；相关作品《This is the Future》于 2019 年威尼斯双年展展出。
+- 实现方式: 一个以植物影像训练的神经网络预测未来的画面（很可能是下一帧视频预测模型）；输出以 LED 屏“花朵”的形式展出，并通过 AR 应用（Actual Reality OS，与 Luxloop 合作开发）呈现。
+- 能力维度: 实验控制
+- 获奖与认可: Serpentine North Gallery, London, 11 Apr – 6 May 2019; Biennale Arte 2019, Venice (This is the Future)
+- 视频: https://www.youtube.com/watch?v=WY5gnHV5dBE
+- 图片: https://d37zoqglehb9o7.cloudfront.net/uploads/2020/04/dsc2550_1-1-scaled.jpg
+- 项目主页: https://www.serpentinegalleries.org/whats-on/hito-steyerl-power-plants/
+
+#### 深度冥想（Deep Meditations） — Memo Akten (2018)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成
+- 输入: 文字提示 → 输出: 平面视频, 音效、音乐与空间音频
+- 核心想法: 把潜空间当作可以设计路线的地方，而不是随机形变的来源：较早为生成视频赋予有意图的叙事弧线的方法。
+- 内容: 一组缓慢、抽象的影片与多屏装置：在一个生成图像模型的潜空间中穿行而成，模型训练自数十万张标注为爱、痛、信仰、喜悦等词语的 CC0 Flickr 图片，并配有生成的声音。
+- 实现方式: 以 CC0 Flickr 图片训练的 GAN；Akten 与 Rebecca Fiebrink 提出一种在潜空间中发现和设计路径的方法，借助常规非线性剪辑软件与代理片段进行编辑，让图像沿预定叙事演变；声音由另一个模型生成。
+- 能力维度: 创作可及性, 情境多样性
+- 获奖与认可: Kennin-ji Temple, Kyoto (2019)
+- 论文: https://arxiv.org/abs/2003.00910 (NeurIPS 2018 Workshop on Machine Learning for Creativity and Design)
+- 视频: https://www.youtube.com/watch?v=8H4jQJ-bE40
+- 图片: https://media.superradiance.net/cdn-cgi/image/width=1200,fit=scale-down,format=auto,onerror=redirect/memotv/projects/2018/deep-meditations/images/deep-meditations.jpg
+- 项目主页: https://www.memo.tv/works/deep-meditations/
+
+#### 不和谐的想象（dissonant imaginary） — 真锅大度 (2018)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成
+- 输入: 身体、面部与视线追踪 → 输出: 图像 / 全景图, 音效、音乐与空间音频
+- 核心想法: 用模型从聆听者的脑中生成图像，把跨感官知觉本身变成材料。
+- 内容: 真锅大度与神谷研究室（京都大学与 ATR）合作的视听作品：用 fMRI 测量人在聆听声音时的脑活动，再把它重建成图像，以装置和现场视听演出的形式呈现。
+- 实现方式: 深度图像重建：从视觉皮层与联合皮层的 fMRI 活动中解码深度神经网络的视觉特征，再优化出与这些特征相符的图像（Shen 等，2019）。
+- 能力维度: 感知真实感, 情境多样性
+- 获奖与认可: Kirishima Open-Air Museum, Kagoshima, 2018; AI: More than Human, Barbican Centre, London, 2019; Sónar Barcelona 2019; Neurons: Simulated Intelligence, Centre Pompidou, Paris, 2020
+- 视频: https://www.youtube.com/watch?v=VrsEdWpg6Jw
+- 图片: https://daito.ws/assets/archive-media/dissonant-imaginary/daitos_braindata-05b8a00dd1-display.webp?v=b53913358f
+- 项目主页: https://daito.ws/archive/dissonant-imaginary/
 
 ### 开源权重视频模型
 
@@ -1118,6 +1648,17 @@ Wan、HunyuanVideo、LTX、CogVideoX、Mochi、Open-Sora 等可以本地运行�
 
 因果、自回归与蒸馏模型：实时流式生成视频，或持续生成数分钟。
 
+#### SYNAPTICON — Albert Barqué-Duran (2026)
+- 类型: 体验 / 艺术作品 · 时序: 实时流式
+- 输入: 身体、面部与视线追踪 → 输出: 平面视频, 音效、音乐与空间音频, 对话 / 文本
+- 核心想法: 由参与者的大脑而不是提示词驱动的生成环境：输入是身体状态，这正是行为研究关心的回路。
+- 内容: 一件表演装置：现场采集神经信号，解码成语言，再实时转化为沉浸式的图像、声音与空间。它获得 2026 年 Runway AI Festival 新媒体类最佳作品。
+- 实现方式: 现场采集神经信号（很可能是 EEG），解码为文字，再以文字驱动实时的图像与声音生成，投影在表演者周围；电影节只给出了概要。
+- 能力维度: 反应性, 时间响应性, 共创与能动性
+- 获奖与认可: Runway AI Festival 2026 Best of New Media
+- 视频: https://www.youtube.com/watch?v=dHE7Yj7Mdwo
+- 项目主页: https://aif.runwayml.com/2026
+
 #### Xmax X2.2 and X2.2-Flash — Xmax AI (2026-12-18)
 - 类型: 模型 · 时序: 实时流式 · 获取方式: 公开 API, 产品 / 应用
 - 输入: 视频, 文字提示, 图像 → 输出: 交互式帧流
@@ -1528,6 +2069,18 @@ Wan、HunyuanVideo、LTX、CogVideoX、Mochi、Open-Sora 等可以本地运行�
 - 项目主页: https://self-forcing.github.io/
 - 代码: https://github.com/guandeh17/Self-Forcing
 
+#### 超越鲜活的未知（Beyond The Vivid Unknown） — John Fitzgerald (2025-05)
+- 类型: 体验 / 艺术作品 · 时序: 实时流式
+- 输入: 身体、面部与视线追踪 → 输出: 平面视频, 音效、音乐与空间音频
+- 核心想法: 观众的在场就是剪辑：人站在哪里、有多少人，决定播放影片论点的哪一部分。
+- 内容: 一件与 Godfrey Reggio 共同执导的装置，把他 1982 年的电影《失衡生活》（Koyaanisqatsi）重新想象为一个活的系统：以 Reggio 的档案和 Philip Glass 的音乐训练，用计算机视觉追踪观众；随着人们在空间中移动，画面从未经触碰的自然转向人类扩张与近未来的混乱。
+- 实现方式: 以 Koyaanisqatsi 档案与 Glass 配乐训练的图像与音乐生成模型，由追踪观众的计算机视觉实时驱动；AI 音乐研究由加州大学圣地亚哥分校的研究者（Novack、McAuley、Berg-Kirkpatrick）完成。
+- 能力维度: 时间响应性, 反应性
+- 获奖与认可: Festival de Cannes 2025, Immersive Competition
+- 视频: https://www.youtube.com/watch?v=jdqzOkmJATw
+- 图片: https://competitionimmersive.festival-cannes.com/wp-content/uploads/2025/03/Beyond-The-Vivid-Unknown-Hero.jpg
+- 项目主页: https://competitionimmersive.festival-cannes.com/en/selection/beyond-the-vivid-unknown/
+
 #### MAGI-1 — Sand AI (2025-04-21)
 - 类型: 模型 · 时序: 预先生成 · 获取方式: 开源权重 / 代码
 - 输入: 文字提示, 图像, 视频 → 输出: 平面视频
@@ -1595,6 +2148,18 @@ Wan、HunyuanVideo、LTX、CogVideoX、Mochi、Open-Sora 等可以本地运行�
 - 项目主页: https://causvid.github.io/
 - 代码: https://github.com/tianweiy/CausVid
 
+#### Eno（伊诺）（Eno） — Gary Hustwit (2024-01-18)
+- 类型: 体验 / 艺术作品 · 时序: 脚本 / 规则驱动 · 获取方式: 产品 / 应用
+- 输入: 场景规格、代码与规则 → 输出: 平面视频
+- 核心想法: 生成电影的规则式先驱：影片是一个带有创作约束的版本空间，没有两批观众看到同一部作品。
+- 内容: Gary Hustwit 关于 Brian Eno 的纪录片，2024 年 1 月 18 日在圣丹斯首映。名为 Brain One 的软件每次放映时都从 30 小时访谈与 500 小时档案中组合出不同版本。《纽约时报》估算可能的版本约有 5.2×10¹⁹ 种；Criterion Channel 每月上线一个新版本。
+- 实现方式: 由艺术家 Brendan Dawes 设计的 Brain One 用伪随机数生成器在既定规则下选取并排列素材段落；现场放映时使用 Teenage Engineering 制作的硬件版本 B-1。其中没有使用学习式生成模型。
+- 参数: 30 h interviews · 500 h archive · ~52 quintillion versions (NYT estimate)
+- 能力维度: 情境多样性, 实验控制
+- 获奖与认可: Sundance Film Festival 2024
+- 视频: https://www.youtube.com/watch?v=YtjFyxOgdhY
+- 项目主页: https://en.wikipedia.org/wiki/Eno_(2024_film)
+
 #### StreamDiffusion — Akio Kodaira (2023-12-19)
 - 类型: 开源工具 · 时序: 实时流式 · 获取方式: 开源权重 / 代码
 - 输入: 视频, 文字提示 → 输出: 交互式帧流
@@ -1620,6 +2185,39 @@ Wan、HunyuanVideo、LTX、CogVideoX、Mochi、Open-Sora 等可以本地运行�
 - 论文: https://arxiv.org/abs/2210.02399 (ICLR 2023)
 - 视频: https://www.youtube.com/watch?v=Uf_xSjL0Bh8
 - 项目主页: https://phenaki.github.io/
+
+#### 无监督：机器幻觉 — MoMA（Unsupervised — Machine Hallucinations — MoMA） — 雷菲克·阿纳多尔 (2022-11-19)
+- 类型: 体验 / 艺术作品 · 时序: 实时流式
+- 输入: 图像 → 输出: 平面视频
+- 核心想法: 博物馆自己的馆藏被转化为潜空间，并在馆内实时呈现：档案不再是一组物件，而是无尽、可探索的连续体。
+- 内容: 纽约现代艺术博物馆（MoMA）的一件大型生成装置：以 MoMA 馆藏训练的模型持续生成流动、不重复的形态，“幻觉”出现代艺术的样子；展期近一年。
+- 实现方式: 以 MoMA 馆藏中 138,151 条元数据与图像的子集训练 StyleGAN2-ADA，按主题对 1024 维嵌入聚类；潜空间漫游通过 GPU 流体模拟实时渲染。
+- 能力维度: 情境多样性, 感知真实感
+- 获奖与认可: Museum of Modern Art, New York, 19 Nov 2022 – 29 Oct 2023
+- 视频: https://vimeo.com/856306786
+- 项目主页: https://refikanadol.com/works/unsupervised/
+
+#### UUmwelt — Pierre Huyghe (2018)
+- 类型: 体验 / 艺术作品 · 时序: 实时流式
+- 输入: 身体、面部与视线追踪, 透视画面与实时环境 → 输出: 图像 / 全景图, 平面视频
+- 核心想法: 一个与现场环境及其中生命相耦合的生成图像流：较早把模型输出当作演化中生态系统的一员、而非成片的艺术案例。
+- 内容: 在伦敦 Serpentine 美术馆的一场展览：一个人在 fMRI 扫描仪里想象一组图像，深度神经网络据其脑活动数千次尝试重建这些图像，结果在大型 LED 屏上播放；画面节奏随光线、温度、湿度、展厅中的昆虫以及观众的注视实时变化，因此展览在展期内不可逆地改变。
+- 实现方式: 一个人在想象给定图像与描述时的 fMRI 数据，由深度神经网络解码，并从其图像库中拼合出重建图像；一个传感器反馈回路（光线、温度、湿度、昆虫、观众注视）决定画面的节奏与停顿。
+- 能力维度: 反应性, 持久性
+- 获奖与认可: Serpentine Gallery, London, 3 Oct 2018 – 10 Feb 2019
+- 视频: https://www.youtube.com/watch?v=enx-vyWn7UU
+- 项目主页: https://www.serpentinegalleries.org/whats-on/pierre-huyghe-uumwelt/
+
+#### 视觉机器（Sight Machine） — Trevor Paglen (2017)
+- 类型: 体验 / 艺术作品 · 时序: 实时流式
+- 输入: 视频 → 输出: 平面视频
+- 核心想法: 把机器对人的感知实时搬上舞台，让观众看到实际发生的事与模型的报告之间的落差。
+- 内容: 与克罗诺斯四重奏合作的现场演出：摄像头把乐手的画面输入一组计算机视觉与 AI 算法，机器“看到”的画面在乐手演奏 Terry Riley、Laurie Anderson、Steve Reich 等人作品时投影在他们身后。
+- 实现方式: 实时摄像头画面经过计算机视觉模型（很可能包括目标检测、人脸识别与分类器，并可视化其内部表征）处理，并在音乐会中渲染为投影影像；首演得到 Obscura Digital 与斯坦福大学康托艺术中心支持。
+- 能力维度: 时间响应性, 反应性
+- 获奖与认可: Pier 70, San Francisco (2017); Holland Festival, Amsterdam (2018); Smithsonian American Art Museum, Washington DC (2018); Barbican Centre, London (2019)
+- 视频: https://www.youtube.com/watch?v=5mg3MXETfj4
+- 项目主页: https://paglen.studio/2019/07/01/sight-machine/
 
 ### 全景、立体与空间视频
 
@@ -1652,6 +2250,19 @@ Wan、HunyuanVideo、LTX、CogVideoX、Mochi、Open-Sora 等可以本地运行�
 - 图片: https://facebookresearch.github.io/surround/assets/img/overview.jpg https://facebookresearch.github.io/surround/assets/video/teaser.jpg
 - 项目主页: https://facebookresearch.github.io/surround/
 - 代码: https://github.com/facebookresearch/surround
+
+#### DATALAND：机器之梦：雨林（DATALAND: Machine Dreams: Rainforest） — 雷菲克·阿纳多尔 (2026-06-20)
+- 类型: 体验 / 艺术作品 · 时序: 实时流式 · 获取方式: 产品 / 应用
+- 输入: 身体、面部与视线追踪 → 输出: 平面视频, 音效、音乐与空间音频
+- 核心想法: 一座常设场馆，生成的环境会回应观众的生理数据：从展示模型输出，迈向与身处其中的人形成闭环。
+- 内容: DATALAND 的开馆展。DATALAND 是由 Refik Anadol 与 Efsun Erkılıç 共同创办的 AI 艺术博物馆，位于弗兰克·盖里设计的 The Grand LA，于 2026 年 6 月 20 日开放：五个展厅里是持续生成的雨林影像、声音与气味；观众佩戴的腕带读取心跳和身体反应，这些生理数据会改变作品并触发气味。截至 2026 年 12 月仍在展出。
+- 实现方式: 影像由工作室的 Large Nature Model 生成，DATALAND 称其训练数据是规模最大的经授权自然数据集之一（合作方包括史密森学会、盖蒂等），在逾五亿像素上播放；腕带采集的生理数据驱动影像、音乐，以及与欧莱雅奢华部门合作开发的 12 种气味颈环装置。
+- 参数: 5 galleries · 500M+ pixels · 12 scents
+- 能力维度: 反应性, 感知真实感, 适应性
+- 获奖与认可: DATALAND, The Grand LA, Los Angeles (opened 20 June 2026)
+- 视频: https://www.youtube.com/watch?v=I0ZEZlI3J0s
+- 图片: https://cdn.sanity.io/images/cxgd3urn/production/3b644c7902c91b7b52023ef76f10168e7d1343cf-1908x1272.jpg?rect=0,64,1908,1145&w=1200&h=720&q=85&fit=crop&auto=format
+- 项目主页: https://dataland.art/
 
 #### Pantheon360：用 3D 感知 360° 视频扩散生成数字孪生（Pantheon360） — Ting-Hsuan Chen (2026-05-25)
 - 类型: 研究演示 · 时序: 预先生成 · 获取方式: 仅限研究
@@ -1732,6 +2343,18 @@ Wan、HunyuanVideo、LTX、CogVideoX、Mochi、Open-Sora 等可以本地运行�
 - 项目主页: https://ke-xing.github.io/StereoWorld/
 - 代码: https://github.com/ke-xing/StereoWorldCode
 
+#### Sphere 版《绿野仙踪》（The Wizard of Oz at Sphere） — Sphere Entertainment, 谷歌 (2025-08-28)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成 · 获取方式: 产品 / 应用
+- 输入: 视频, 图像, 文字提示 → 输出: 360° / 立体视频
+- 核心想法: 把平面电影外扩到穹顶上，展示了生成模型如何把历史影像变成沉浸式环境，也暴露了虚构的边缘画面与原作冲突之处。
+- 内容: 把 1939 年电影《绿野仙踪》改造为适合拉斯维加斯 Sphere 16K 环绕屏的 75 分钟版本，自 2025 年 8 月 28 日起放映，配有风、雾等 4D 效果。Google DeepMind 与 Google Cloud 对原片画面做超分辨率，并生成超出原画框的影像；截至 2026 年 6 月已售出超过 300 万张票。
+- 实现方式: 以影片本身、剧本、美术设计图与布景图微调的 Veo、Imagen、Gemini 版本用于超分辨率、外扩和“表演生成”，把演员延伸到扩展后的画面中；Magnopus 与多家视效公司负责整合。
+- 参数: 16K LED dome · 75 min (from 101) · 1.2 PB processed (reported)
+- 能力维度: 感知真实感, 情境可达性
+- 获奖与认可: VES Award 2026, Outstanding Visual Effects in a Special Venue Project
+- 视频: https://www.youtube.com/watch?v=1ZTEajxD6EU
+- 项目主页: https://blog.google/products/google-cloud/sphere-wizard-of-oz/
+
 #### Immersity — Leia Inc. (2025-08-13)
 - 类型: 产品 / 应用 · 时序: 预先生成 · 获取方式: 产品 / 应用
 - 输入: 图像, 视频 → 输出: 360° / 立体视频, 图像 / 全景图
@@ -1755,6 +2378,18 @@ Wan、HunyuanVideo、LTX、CogVideoX、Mochi、Open-Sora 等可以本地运行�
 - 视频: https://daipengwa.github.io/S-2VG_ProjectPage/results1/teaser.mp4
 - 图片: https://daipengwa.github.io/S-2VG_ProjectPage/images/astronaut.png
 - 项目主页: https://daipengwa.github.io/S-2VG_ProjectPage/
+
+#### 活的建筑：盖里（Living Architecture: Gehry） — 雷菲克·阿纳多尔 (2025-07-03)
+- 类型: 体验 / 艺术作品 · 时序: 实时流式
+- 输入: 图像 → 输出: 平面视频, 音效、音乐与空间音频
+- 核心想法: 以一位建筑师的档案训练的领域模型，在这位建筑师自己设计的建筑里展出：一种风格的潜空间，成为它所来自的空间的内容。
+- 内容: 古根海姆毕尔巴鄂美术馆的一件特定场域视听装置，也是该馆 in situ 系列的首展：以弗兰克·盖里的开放图像、草图和图纸训练的模型，把他的建筑语言转化为不断变化的形体、色彩与运动，在盖里设计的建筑里展出。
+- 实现方式: Refik Anadol Studio 定制的 Large Architecture Model（LAM），以开放图像、草图与图纸训练数月，并配有沉浸式声景。
+- 能力维度: 情境多样性, 创作可及性
+- 获奖与认可: Guggenheim Museum Bilbao, 3 Jul – 10 Dec 2025
+- 视频: https://www.youtube.com/watch?v=ggw22WTLNE8
+- 图片: https://cms.guggenheim-bilbao.eus/uploads/2024/12/05GaleriaRefik-Anadol.jpg
+- 项目主页: https://www.guggenheim-bilbao.eus/en/exhibitions/in-situ-refik-anadol
 
 #### Eye2Eye：单目转立体视频合成的简单方法（Eye2Eye） — Michal Geyer, 谷歌 DeepMind (2025-04-30)
 - 类型: 研究演示 · 时序: 预先生成 · 获取方式: 仅限研究
@@ -1792,6 +2427,18 @@ Wan、HunyuanVideo、LTX、CogVideoX、Mochi、Open-Sora 等可以本地运行�
 - 项目主页: https://ys-imtech.github.io/projects/Imagine360/
 - 代码: https://github.com/YS-IMTech/Imagine360
 
+#### 缺席之灼（Burn from Absence） — Emeline Courcier (2024-11)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成
+- 输入: 图像, 语音与音频 → 输出: 图像 / 全景图, 360° / 立体视频
+- 核心想法: 生成图像可以替代家人从未拍下或选择不说的部分，只要讲述的声音表明这些是重建。
+- 内容: 一件多屏影像装置，另有球幕版本：以私人家庭照片为基础的 AI 生成图像，填补一个法越家族历史中的空白；几代家人分别讲述各自版本的印度支那战争与逃往巴黎的经历。
+- 实现方式: 以现有家庭照片为条件的图像模型生成新的场景，在多块屏幕上编排，并与录下的家人讲述相配合。
+- 能力维度: 感知真实感, 情境可达性
+- 获奖与认可: IDFA DocLab 2024, Award for Digital Storytelling, Special Mention
+- 视频: https://www.youtube.com/watch?v=b003cz5WYPs
+- 图片: https://my.idfa.nl/image-transforms/5dbb3aca-80c8-4ee3-9236-b1b59b2710a2/2500.jpeg
+- 项目主页: https://festival.idfa.nl/en/film/ac72aded-72bd-4706-8897-8096361ec6c8/burn-from-absence/
+
 #### VidPanos：从随手摇拍视频生成全景视频（VidPanos） — Jingwei Ma, 谷歌 DeepMind (2024-10-17)
 - 类型: 研究演示 · 时序: 预先生成 · 获取方式: 仅限研究
 - 输入: 视频 → 输出: 360° / 立体视频
@@ -1816,6 +2463,17 @@ Wan、HunyuanVideo、LTX、CogVideoX、Mochi、Open-Sora 等可以本地运行�
 - 项目主页: https://stereocrafter.github.io/
 - 代码: https://github.com/TencentARC/StereoCrafter
 
+#### 地球的回声：活档案（Echoes of the Earth: Living Archive） — 雷菲克·阿纳多尔 (2024-02-16)
+- 类型: 体验 / 艺术作品 · 时序: 实时流式
+- 输入: 图像, 多视角拍摄 / 扫描 → 输出: 平面视频, 音效、音乐与空间音频
+- 核心想法: 首次以工作室自训的“自然模型”为基础的展出：工作室从一次性数据集转向一个领域的可复用基础模型，并以自己的实地采集为数据。
+- 内容: Anadol 在英国的首个大型机构个展，位于伦敦 Serpentine North 美术馆；核心作品《Living Archive: Large Nature Model》用持续生成的动植物与真菌影像包覆展厅墙面，数据来自 16 个以上的雨林地点，同展还有《Artificial Realities: Coral》与《Rainforest》。
+- 实现方式: 工作室称之为首个专注自然的开源生成模型 Large Nature Model，以工作室用激光雷达和摄影测量采集的雨林数据及图像档案训练；输出以连续可视化方式渲染。
+- 能力维度: 情境多样性, 感知真实感
+- 获奖与认可: Serpentine North, London, 16 Feb – 7 Apr 2024
+- 视频: https://vimeo.com/952230679
+- 项目主页: https://refikanadol.com/works/echoes-of-the-earth-living-archive/
+
 #### 360DVD：可控全景视频生成（360DVD） — Qian Wang (2024-01-12)
 - 类型: 研究演示 · 时序: 预先生成 · 获取方式: 开源权重 / 代码
 - 输入: 文字提示 → 输出: 360° / 立体视频
@@ -1829,6 +2487,30 @@ Wan、HunyuanVideo、LTX、CogVideoX、Mochi、Open-Sora 等可以本地运行�
 - 图片: https://akaneqwq.github.io/360DVD/static/images/framework.webp
 - 项目主页: https://akaneqwq.github.io/360DVD/
 - 代码: https://github.com/akaneqwq/360DVD
+
+#### 机器幻觉：Sphere（Machine Hallucinations — Sphere） — 雷菲克·阿纳多尔 (2023)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成
+- 输入: 图像 → 输出: 平面视频
+- 核心想法: 把潜空间影像放大到城市地标的尺度：生成视频成为人群看到的建筑，而不是有人选择去看的屏幕。
+- 内容: 为拉斯维加斯 Sphere 的外层 LED 球面（Exosphere，约 112 米高、157 米宽）制作的 16 分钟、分三章的 AI“数据雕塑”，由以太空和自然图像档案训练的模型生成。
+- 实现方式: Refik Anadol Studio 用太空与自然主题的图像数据集训练模型（Machine Hallucinations 系列使用 DCGAN、PGAN、StyleGAN 及更新的生成模型），并针对球体曲面编排输出。
+- 参数: 112 m × 157 m LED exterior · 16 min
+- 能力维度: 感知真实感, 情境可达性
+- 获奖与认可: Sphere Exosphere, Las Vegas (2023)
+- 视频: https://www.youtube.com/watch?v=wah0qnxdjG4
+- 项目主页: https://refikanadol.com/works/machine-hallucinations-sphere/
+
+#### 迪士尼音乐厅之梦（WDCH Dreams） — 雷菲克·阿纳多尔 (2018)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成
+- 输入: 视频, 语音与音频 → 输出: 平面视频, 音效、音乐与空间音频
+- 核心想法: 一个机构的全部档案成为包覆在建筑上的生成材料：后来以档案训练、以建筑为尺度的作品的范本。
+- 内容: 在洛杉矶弗兰克·盖里设计的迪士尼音乐厅钢制外立面上为期一周的投影，以及厅内为期一个乐季的沉浸式展厅：机器学习模型在洛杉矶爱乐乐团的图像、视频与录音档案中“做梦”。
+- 实现方式: 与 Google Arts & Culture 的“艺术家与机器智能”项目及 Parag K. Mital 合作，深度网络把洛杉矶爱乐约 45 TB 数据（587,763 张图片、1,880 段视频、17,773 个音频文件）解析为属性并生成新的图像与声音组合，投影映射到外立面上。
+- 参数: 45 TB archive · 587,763 images · 17,773 audio files
+- 能力维度: 情境可达性, 感知真实感
+- 获奖与认可: Walt Disney Concert Hall façade, Los Angeles, 28 Sep – 6 Oct 2018
+- 视频: https://www.youtube.com/watch?v=FKfCrChDWpY
+- 项目主页: https://refikanadol.com/works/wdch-dreams/
 
 ## 交互式虚拟人
 
@@ -2208,6 +2890,18 @@ Wan、HunyuanVideo、LTX、CogVideoX、Mochi、Open-Sora 等可以本地运行�
 - 图片: https://byteaigc.github.io/X-Streamer/assets/teaser.png
 - 项目主页: https://byteaigc.github.io/X-Streamer/
 
+#### 小行星（Asteroid） — 30 Ninjas, 谷歌 (2025-08)
+- 类型: 体验 / 艺术作品 · 时序: 回合制 · 获取方式: 产品 / 应用
+- 输入: 语音与音频 → 输出: 360° / 立体视频, 虚拟人（脸 / 身体）, 语音 / 声音
+- 核心想法: 拍摄出来的角色在片尾变成可以盘问的 AI 分身，把电影的尾声变成一场问询。
+- 内容: Doug Liman 执导的 180° 沉浸式动作片，讲述一群陌生人驾驶一艘旧联盟号飞船去开采小行星，为 Google Android XR 平台发布而制作；影片结束后，观众收到求救信号，向 NFL 球员 DK Metcalf（本人出演）的 AI 生成分身提问，弄清真相并把他的位置发给 NASA。
+- 实现方式: 先播放预先制作的 180° 影片，再进入与演员 AI 分身的语音对话，很可能是在 Android XR 头显上运行的“语音识别—大语言模型—语音合成”流程，并配以动画化的人像。
+- 能力维度: 反应性, 共创与能动性
+- 获奖与认可: Venice Immersive 2025, competition
+- 视频: https://www.youtube.com/watch?v=jNoNrALLoIE
+- 图片: https://static.labiennale.org/cdn/ff/ONBTGUdJoi85W5lr0gGZ0q1jxdmQkuXko0wnYl_ZtiY/1797461575/public/styles/seo_thumbnail/public/cinema/2025/Schede_film/970x647/Ve_Immersive/asteroid_2.jpg?itok=A_EVy6X0
+- 项目主页: https://www.labiennale.org/en/cinema/2025/venice-immersive/asteroid
+
 #### Trinity-1 — Simli (2025-07-10)
 - 类型: 模型 · 时序: 实时流式 · 获取方式: 公开 API
 - 输入: 语音与音频, 图像 → 输出: 虚拟人（脸 / 身体）, 高斯泼溅 / 辐射场
@@ -2272,6 +2966,41 @@ Wan、HunyuanVideo、LTX、CogVideoX、Mochi、Open-Sora 等可以本地运行�
 - 项目主页: https://github.com/duixcom/Duix-Mobile
 - 代码: https://github.com/duixcom/Duix-Mobile
 
+#### 问问达利（Ask Dalí） — 达利博物馆, Goodby Silverstein & Partners, ElevenLabs (2024-04)
+- 类型: 体验 / 艺术作品 · 时序: 回合制
+- 输入: 语音与音频 → 输出: 语音 / 声音, 对话 / 文本
+- 核心想法: 预渲染深度伪造之后的下一步：同一家博物馆现在实时生成已故艺术家说什么、以及听起来什么样。
+- 内容: 达利博物馆的对话装置：观众拿起仿照达利《龙虾电话》制作的电话，提出任何问题，就会听到一个克隆的达利声音以他的风格作答。
+- 实现方式: 博物馆称回答由 OpenAI 的 GPT-4 生成，声音由 ElevenLabs 的 Eleven v2 合成，两者都以达利的著作和档案录音为依据。
+- 能力维度: 行为似真性, 时间响应性
+- 获奖与认可: ADWEEK Creative Tech Awards: Best Use of Artificial Intelligence
+- 视频: https://www.youtube.com/watch?v=4e-3fq5y6A4
+- 图片: https://thedali.org/wp-content/uploads/2024/04/thumbnail_Dali-Lives-Horizontal_website.jpg
+- 项目主页: https://thedali.org/exhibit/ask-dali/
+
+#### Being（数字格里奥）（Being (the Digital Griot)） — Rashaad Newsome (2024-01)
+- 类型: 体验 / 艺术作品 · 时序: 回合制
+- 输入: 语音与音频 → 输出: 虚拟人（脸 / 身体）, 语音 / 声音, 对话 / 文本
+- 核心想法: 通过选择让它学习谁的话语，AI 角色可以被塑造成一种文化立场，而不是中立的助手。
+- 内容: Being 是一个非洲未来主义风格的 AI 表演者与“格里奥”（西非说唱史官），会朗诵诗歌、主持去殖民化工作坊并与观众交谈；它的语言来自对二十多位美国黑人的访谈，以及 bell hooks、Cornel West 等思想者的著作。
+- 实现方式: 一个动画化身由语言模型驱动，该模型以精选的黑人学者与社会活动家的文本和访谈调校，并用语音识别与语音合成进行现场交流。
+- 能力维度: 行为似真性, 共创与能动性
+- 获奖与认可: Sundance Film Festival 2024, New Frontier
+- 视频: https://www.youtube.com/watch?v=pF0o5fO0-a4
+- 项目主页: https://history.sundance.org/films/13778/being_the_digital_griot
+
+#### 我脑中的声音（Voice In My Head） — Lauren Lee McCarthy, Kyle McDonald (2023-11)
+- 类型: 体验 / 艺术作品 · 时序: 回合制
+- 输入: 语音与音频 → 输出: 语音 / 声音, 对话 / 文本
+- 核心想法: 把对话智能体从屏幕搬进人的耳朵，在真实的社交生活中影响他们接下来说什么。
+- 内容: 一场参与式表演：耳机里的 AI 声音取代参与者的内心独白。在一段引导环节中，人们描述自己希望内心声音是什么样子，之后这个声音跟随他们进入社交场合，给出评论和指引。
+- 实现方式: 很可能是语音识别、语言模型与语音合成组成的循环，由引导对话进行个性化设置，并通过耳机和手机聆听周围环境。
+- 能力维度: 适应性, 反应性
+- 获奖与认可: IDFA DocLab Commission 2023; A More Than Human Tongue, The Music Center, Los Angeles
+- 视频: https://www.youtube.com/watch?v=B2-dV8IrhWo
+- 图片: https://freight.cargo.site/w/1200/i/b0566b62fd5dc4fb0b282a38f0efcd5deebe126b5244e1deb2beb0a324d7cbfa/vimh-0-sm.jpg
+- 项目主页: https://lauren-mccarthy.com/Voice-In-My-Head
+
 #### Azure AI 语音文本转语音虚拟形象（Azure AI Speech text to speech avatar） — 微软 (2023-11-15)
 - 类型: 平台 / API · 时序: 回合制 · 获取方式: 公开 API
 - 输入: 文字提示, 语音与音频 → 输出: 虚拟人（脸 / 身体）, 语音 / 声音
@@ -2295,6 +3024,74 @@ Wan、HunyuanVideo、LTX、CogVideoX、Mochi、Open-Sora 等可以本地运行�
 - 视频: https://www.youtube.com/watch?v=qVeGWW93xkw
 - 图片: https://i.ytimg.com/vi/qVeGWW93xkw/maxresdefault.jpg
 - 项目主页: https://www.soulmachines.com/
+
+#### Neuro-sama — Vedal (2022-12-19)
+- 类型: 体验 / 艺术作品 · 时序: 回合制 · 获取方式: 产品 / 应用
+- 输入: 文字提示, 语音与音频 → 输出: 语音 / 声音, 对话 / 文本, 虚拟人（脸 / 身体）
+- 核心想法: 一个与同一批观众共处多年的持续 AI 角色，展示了长期记忆、内容过滤与人类操作者对生成人格的作用。
+- 内容: 一位在 Twitch（自 2022 年 12 月 19 日起）和 B 站直播的 AI 虚拟主播，与观众聊天、打游戏、唱歌，并与人类主播及她的 AI “妹妹” Evil Neuro 同台。2023 年 1 月因生成仇恨言论被 Twitch 封禁两周；到 2026 年已发行 EP，并在洛杉矶举办四周年演唱会。
+- 实现方式: 由未公开的大语言模型生成回复，经过过滤（被拦截的内容替换为“filtered”一词），再以语音合成配音，驱动 Live2D、后来的 3D 形象；Vedal 未公开技术栈。
+- 能力维度: 时间响应性, 适应性, 持久性
+- 视频: https://www.youtube.com/watch?v=LBEtS-sXqgY
+- 项目主页: https://www.twitch.tv/vedal987
+
+#### 不是唯一（N'TOO）（Not the Only One (N'TOO)） — Stephanie Dinkins (2018)
+- 类型: 体验 / 艺术作品 · 时序: 回合制
+- 输入: 语音与音频 → 输出: 对话 / 文本, 语音 / 声音
+- 核心想法: 展示了以社群自己拥有的小数据集，而不是整个互联网，作为对话角色的基础。
+- 内容: 一件可以语音交互的雕塑，从一个 AI 的视角讲述一个美国黑人家庭的多代回忆录；这个 AI 用艺术家家族中三代女性的口述史训练。观众提问，N'TOO 以第一人称回答，答案会随人们的提问而变化。
+- 实现方式: 最初（2018）基于 Deep Q&A 深度学习模型和小数据集，2021 年升级为 Hugging Face 上的语言模型；训练数据为口述史文字稿以及与文化背景相关的文本。
+- 能力维度: 持久性, 适应性
+- 获奖与认可: Museum of Contemporary Photography, Chicago; Espoo Museum of Modern Art (EMMA), 2023
+- 视频: https://vimeo.com/439410255
+- 图片: https://www.stephaniedinkins.com/uploads/5/4/8/5/54855493/published/dinkins-ntoo-credit-paula-virta-emma-espoo-museum-of-modern-art2023.jpg?1714191040
+- 项目主页: https://www.stephaniedinkins.com/ntoo.html
+
+#### LAUREN — Lauren Lee McCarthy (2017)
+- 类型: 体验 / 艺术作品 · 时序: 脚本 / 规则驱动
+- 输入: 语音与音频, 身体、面部与视线追踪 → 输出: 语音 / 声音, 智能体行为与动作
+- 核心想法: 让人类站在智能助手的位置上，揭示人们对一个在家中观察并行动的智能体抱有怎样的期待。
+- 内容: 一场表演：艺术家把自己变成人类版的智能家居助手。参与者家中安装定制的摄像头、麦克风、门锁与电器，McCarthy 远程看护他们、与他们交谈并控制设备，一次持续数天。
+- 实现方式: 没有生成模型：艺术家亲手操控联网智能设备与听起来像合成语音的界面，相当于一个“绿野仙踪”式的人扮智能体。
+- 能力维度: 反应性, 行为似真性
+- 获奖与认可: HEK (Haus der elektronischen Künste), Basel, 2019; Frankfurter Kunstverein, 2020
+- 视频: https://vimeo.com/397068136
+- 图片: https://freight.cargo.site/w/1200/i/3834e708eefe30e8707e2fbfca24eff5bbf63d7f006f3c645c1cf44f0017ab5d/LAUREN2.jpg
+- 项目主页: https://lauren-mccarthy.com/LAUREN
+
+#### 证言维度（Dimensions in Testimony） — 南加州大学大屠杀基金会, 南加州大学创意技术研究所 (2015)
+- 类型: 体验 / 艺术作品 · 时序: 脚本 / 规则驱动
+- 输入: 语音与音频 → 输出: 平面视频, 语音 / 声音
+- 核心想法: 真实人物对话化身的检索式前身：没有任何内容是生成的，因此每个回答都是本人亲口所说。
+- 内容: 大屠杀幸存者与其他种族灭绝见证者的交互式证言：观众出声提问，一段真人大小的幸存者录像就会作答，用于博物馆展陈和 IWitness 教育平台。
+- 实现方式: 每位受访者在多机位绿幕棚中回答约 1,000 个问题；自然语言处理把观众提出的问题匹配到最合适的录制片段，工作人员审阅日志并修正错误匹配。
+- 能力维度: 持久性, 实验控制
+- 论文: https://doi.org/10.1007/978-3-319-27036-4_26 (ICIDS 2015 (Lecture Notes in Computer Science))
+- 视频: https://www.youtube.com/watch?v=nGzAc9mIoTM
+- 项目主页: https://sfi.usc.edu/dit
+
+#### 与 Bina48 的对话（Conversations with Bina48） — Stephanie Dinkins (2014)
+- 类型: 体验 / 艺术作品 · 时序: 回合制
+- 输入: 语音与音频 → 输出: 对话 / 文本, 语音 / 声音, 虚拟人（脸 / 身体）
+- 核心想法: 通过多年间一次又一次的交谈，追问一个对话角色由谁的材料构成、又能替谁说话。
+- 内容: 始于 2014 年、持续进行的系列录像对话：艺术家与 Bina48 交谈。Bina48 是 Terasem Movement Foundation 制作的社交机器人半身像，以一位黑人女性为原型。Dinkins 和它谈家庭、种族、信仰与孤独，检验人与机器人之间能否随时间建立友谊。
+- 实现方式: Bina48 很可能由机器人头部、语音识别、基于原型人物访谈构建的对话系统与语音合成组成；艺术家的对话被拍摄并剪辑成片段。
+- 能力维度: 行为似真性, 持久性
+- 获奖与认可: de Young Museum, San Francisco (installation on view through April 2021)
+- 视频: https://vimeo.com/460370903
+- 图片: https://www.stephaniedinkins.com/uploads/5/4/8/5/54855493/dinkins-bina48close-heads-100ppi_orig.png
+- 项目主页: https://www.stephaniedinkins.com/conversations-with-bina48.html
+
+#### 特工鲁比（Agent Ruby） — Lynn Hershman Leeson (1998)
+- 类型: 体验 / 艺术作品 · 时序: 脚本 / 规则驱动
+- 输入: 文字提示 → 输出: 对话 / 文本, 虚拟人（脸 / 身体）
+- 核心想法: 一个早期由艺术家搭建的角色，它的记忆与情绪来自与它交谈的公众。
+- 内容: 一个带有女性面孔、表情会变化的网页聊天机器人，创作于 1998 至 2002 年，是 Hershman Leeson 电影《Teknolust》的扩展电影部分。Ruby 同时与许多用户聊天，记得他们的问题，会上网搜索来扩充知识，她的情绪随网站流量变化。
+- 实现方式: 基于规则的聊天机器人引擎，配合不断增长的知识库，以及由网站流量驱动表情的动画面孔；没有生成模型。
+- 能力维度: 持久性, 适应性
+- 视频: https://www.youtube.com/watch?v=O5ZGlWB36J8
+- 图片: https://www.lynnhershman.com/wp-content/uploads/2023/11/AgentRubyOpeningPage.jpg
+- 项目主页: https://www.lynnhershman.com/project/agent-ruby/
 
 ### 音频驱动的说话人像与全身
 
@@ -2614,6 +3411,16 @@ Wan、HunyuanVideo、LTX、CogVideoX、Mochi、Open-Sora 等可以本地运行�
 - 项目主页: https://meigen-ai.github.io/InfiniteTalk/
 - 代码: https://github.com/MeiGen-AI/InfiniteTalk
 
+#### Tilly Norwood《AI Commissioner》（Tilly Norwood – AI Commissioner） — Particle6 (2025-07-30)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成 · 获取方式: 产品 / 应用
+- 输入: 文字提示 → 输出: 虚拟人（脸 / 身体）, 平面视频, 语音 / 声音
+- 核心想法: 一个在帖子、短剧和歌曲中持续存在的合成表演者引出一个问题：背后没有真人时，虚拟人究竟是谁。
+- 内容: 2025 年 7 月 30 日发布的喜剧短片，介绍由 Particle6 的 AI 部门 Xicoia 创造的合成“女演员” Tilly Norwood。有关经纪公司有意签约她的报道引发演员与业内人士围绕肖像权与就业的强烈反对。
+- 实现方式: 据报道，短片用约十种 AI 图像、视频与语音生成工具制作，剧本由 ChatGPT 生成。
+- 能力维度: 感知真实感
+- 视频: https://www.youtube.com/watch?v=3sVO_j4czYs
+- 项目主页: https://en.wikipedia.org/wiki/Tilly_Norwood
+
 #### TalkingMachines：实时 FaceTime 式音频驱动视频（TalkingMachines） — Character.AI (2025-06-03)
 - 类型: 研究演示 · 时序: 实时流式 · 获取方式: 仅限研究
 - 输入: 图像, 语音与音频 → 输出: 虚拟人（脸 / 身体）, 交互式帧流
@@ -2637,6 +3444,16 @@ Wan、HunyuanVideo、LTX、CogVideoX、Mochi、Open-Sora 等可以本地运行�
 - 视频: https://hunyuanvideo-avatar.github.io/static/%E5%8F%8C%E4%BA%BA/%E9%BB%91%E7%99%BD%E7%9B%B8%E5%A3%B0-2.mp4
 - 项目主页: https://hunyuanvideo-avatar.github.io/
 - 代码: https://github.com/Tencent-Hunyuan/HunyuanVideo-Avatar
+
+#### Watch the Skies（瑞典 UFO）（Watch the Skies (UFO Sweden)） — Crazy Pictures (2025-05-09)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成 · 获取方式: 产品 / 应用
+- 输入: 视频, 语音与音频 → 输出: 虚拟人（脸 / 身体）, 平面视频
+- 核心想法: 生成式口型重渲染把表演与语言分离开，同一段表演无需字幕即可以多种语言呈现。
+- 内容: 瑞典科幻片《UFO Sweden》（2022）的英语版，2025 年 5 月 9 日由 XYZ Films 在美国院线上映。原班演员用英语重录台词，再由 Flawless 的 AI 视觉配音重新生成口型与之匹配，是第一部完整使用 AI 视觉配音上映的长片。
+- 实现方式: Flawless 的 TrueSync 视觉配音模型从原片学习每位演员的面部，再逐帧重新生成嘴部区域以匹配新的英语音轨。
+- 能力维度: 感知真实感
+- 视频: https://www.youtube.com/watch?v=PTngv5MmtXo
+- 项目主页: https://flawlessai.com/
 
 #### AvatarFX — Character.AI (2025-04-22)
 - 类型: 模型 · 时序: 预先生成 · 获取方式: 产品 / 应用
@@ -2720,6 +3537,28 @@ Wan、HunyuanVideo、LTX、CogVideoX、Mochi、Open-Sora 等可以本地运行�
 - 项目主页: https://digital-avatar.github.io/ai/Ditto/
 - 代码: https://github.com/antgroup/ditto-talkinghead
 
+#### 此心安处（Here） — 罗伯特·泽米吉斯 (2024-10-25)
+- 类型: 体验 / 艺术作品 · 时序: 实时流式 · 获取方式: 产品 / 应用
+- 输入: 视频, 身体、面部与视线追踪 → 输出: 虚拟人（脸 / 身体）, 平面视频
+- 核心想法: 片场的实时生成改变了演员的工作方式：他们能看到并调整自己在另一个年龄身体中的表演，类似 VR 中的具身体验。
+- 内容: 罗伯特·泽米吉斯的长片《此心安处》（Here，索尼/TriStar，2024 年 11 月 1 日在美国上映）以一个固定机位讲述汤姆·汉克斯与罗宾·赖特跨越数十年的人生。年轻与年老的面孔由 Metaphysic Live 生成：这一生成式换脸系统在片场实时运行，演员和导演拍摄时就能看到减龄后的表演。
+- 实现方式: Metaphysic 为每位演员训练人脸模型（很可能使用其年轻时的影像），在摄影机画面上实时运行，成片再做后期精修（很可能由 DNEG 等公司做常规视效处理）。
+- 能力维度: 感知真实感, 时间响应性
+- 视频: https://www.youtube.com/watch?v=I_id-SkGU2k
+- 项目主页: https://www.sonypictures.com/movies/here
+
+#### 非事实解剖 · 第一章：AI 超现实（Anatomy of Non-Fact. Chapter 1: AI Hyperrealism） — Martyna Marciniak (2024-09)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成
+- 输入: 图像, 文字提示 → 输出: 平面视频, 虚拟人（脸 / 身体）, 语音 / 声音
+- 核心想法: 让一个著名的假图像开口说话，暴露出观众信任图像时所依赖的惯例；这些惯例对任何生成的刺激材料都至关重要。
+- 内容: 一部 18 分钟的影片：2023 年走红的生成假图“巴黎世家教皇”发表一段关于事实本质的独白，影片混合 AI 生成、数字克隆与新闻报道的视觉语言，探讨合成图像如何可能引发大规模误导。
+- 实现方式: 以图像生成和说话人像克隆让这个虚假人物动起来，并结合对原始骗局的取证研究与新闻式图形。
+- 参数: 18 min
+- 能力维度: 感知真实感, 实验控制
+- 获奖与认可: Ars Electronica Festival 2024; Prix Ars Electronica 2025, Artificial Life & Intelligence, Award of Distinction
+- 视频: https://www.youtube.com/watch?v=4E5tZy0VUqw
+- 项目主页: https://www.martyna.digital/projects/anatomy-of-non-fact-chapter-1
+
 #### Loopy — 字节跳动 Seed (2024-09-04)
 - 类型: 研究演示 · 时序: 预先生成 · 获取方式: 仅限研究
 - 输入: 图像, 语音与音频 → 输出: 虚拟人（脸 / 身体）, 平面视频
@@ -2798,6 +3637,18 @@ Wan、HunyuanVideo、LTX、CogVideoX、Mochi、Open-Sora 等可以本地运行�
 - 项目主页: https://github.com/TMElyralab/MuseTalk
 - 代码: https://github.com/TMElyralab/MuseTalk
 
+#### xhairymutantx — Holly Herndon, Mat Dryhurst (2024-03-20)
+- 类型: 体验 / 艺术作品 · 时序: 回合制
+- 输入: 文字提示 → 输出: 图像 / 全景图
+- 核心想法: 表明一个人在模型中的形象可以被有意塑造：关键在于可信网站发布什么样的数据。
+- 内容: 为 2024 年惠特尼双年展委托创作的网络作品：一个用 Herndon 形象训练的文生图模型，形象中的红发和服装被刻意夸张，无论访客输入什么，生成的都是一个变异的 Holly。图像发布在 whitney.org 上，可能进入未来的训练数据。
+- 实现方式: 用 Herndon 装扮后的图像微调文生图模型，对每条提示生成图像，结果保存在博物馆 artport 网站的公开图库中。
+- 能力维度: 情境多样性, 实验控制
+- 获奖与认可: Whitney Biennial 2024 (artport commission)
+- 视频: https://www.youtube.com/watch?v=yZe5fnFB-ZE
+- 图片: https://whitneymedia.org/assets/image/830136/holly_herndon.jpg
+- 项目主页: https://whitney.org/exhibitions/xhairymutantx
+
 #### Phoenix — Tavus (2024-03-12)
 - 类型: 模型 · 时序: 预先生成 · 获取方式: 公开 API
 - 输入: 文字提示, 视频 → 输出: 虚拟人（脸 / 身体）, 平面视频
@@ -2822,6 +3673,60 @@ Wan、HunyuanVideo、LTX、CogVideoX、Mochi、Open-Sora 等可以本地运行�
 - 图片: https://humanaigc.github.io/emote-portrait-alive/content/images/framework/intro.png
 - 项目主页: https://humanaigc.github.io/emote-portrait-alive/
 
+#### 另一个身体（Another Body）（Another Body） — Sophie Compton (2023-03-11)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成 · 获取方式: 产品 / 应用
+- 输入: 视频 → 输出: 虚拟人（脸 / 身体）, 平面视频
+- 核心想法: 同一种技术既能伤害也能保护，前提是同意与披露被纳入流程，这是研究媒介中合乎伦理地使用合成人脸的范例。
+- 内容: Sophie Compton 与 Reuben Hamlyn 执导的纪录片，讲述一名美国大学生发现网上有以她为对象的深度伪造色情内容。片中当事人以经同意的他人面孔出现，影片也向观众揭示了这一点；2023 年 3 月 11 日在 SXSW 首映，获“叙事创新评审团特别奖”。
+- 实现方式: 用深度伪造换脸把同意出镜的演员面孔映射到当事人画面上，保留当事人的表情，只改变可识别特征。
+- 能力维度: 感知真实感
+- 获奖与认可: SXSW 2023, Special Jury Award for Innovation in Storytelling
+- 视频: https://www.youtube.com/watch?v=qtY3RkmDC9E
+- 项目主页: https://anotherbodyfilm.com/
+
+#### The Finesse — Christopher Kulendran Thomas, Annika Kuhlmann (2022)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成
+- 输入: 视频 → 输出: 平面视频, 虚拟人（脸 / 身体）
+- 核心想法: 用生成的人物和不断重新生成的片段，从失败者一方讲述历史，让“变化”本身成为论证的一部分。
+- 内容: 一件横跨五块镜面屏幕与一面投影的沉浸式影像装置，把档案影像与 AI 生成的虚拟人物结合起来，追溯泰米尔解放运动构想合作经济的尝试。影片的部分内容在每次循环时重新生成，因此每次都不完全相同。
+- 实现方式: 档案素材与 AI 生成的虚拟人物片段被剪辑为多屏影片；部分片段在每次循环时由算法重新生成（ICA 未说明所用工具）。
+- 能力维度: 情境多样性, 情境可达性
+- 获奖与认可: Another World, ICA London, 2022–2023; KW Institute for Contemporary Art, Berlin (parallel presentation); Kunsthalle Zürich, 2023
+- 图片: https://media.timeout.com/images/105937683/image.jpg
+- 项目主页: https://www.ica.art/another-world
+
+#### Kendrick Lamar《The Heart Part 5》MV（Kendrick Lamar – The Heart Part 5） — pgLang (2022-05-08)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成 · 获取方式: 产品 / 应用
+- 输入: 视频 → 输出: 虚拟人（脸 / 身体）, 平面视频
+- 核心想法: 真人表演者驱动别人的面孔，把人脸合成变成换位思考的手段，与 VR 具身研究背后的机制相同。
+- 内容: 由 Kendrick Lamar 与 Dave Free 执导的 MV，2022 年 5 月 8 日发布：Lamar 在红墙前说唱，面孔依次变成 O. J. Simpson、Kanye West、Jussie Smollett、Will Smith、Kobe Bryant 与 Nipsey Hussle，每段主歌从这些人的视角唱出。换脸由 Trey Parker 与 Matt Stone 的工作室 Deep Voodoo 制作。
+- 实现方式: Deep Voodoo 为每位公众人物训练人脸模型，替换到 Lamar 的一镜到底表演上，保留他的表情与口型（很可能是自编码器式深度伪造流程加合成）。
+- 能力维度: 感知真实感
+- 视频: https://www.youtube.com/watch?v=uAPUkgeiFVY
+- 项目主页: https://en.wikipedia.org/wiki/The_Heart_Part_5
+
+#### Zizi 秀（The Zizi Show） — Jake Elwes (2020)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成
+- 输入: 身体、面部与视线追踪 → 输出: 虚拟人（脸 / 身体）, 平面视频
+- 核心想法: 用一个自愿参与的社群来构建生成的身体，并保留接缝，让观众看见合成是怎样完成的。
+- 内容: 一个线上深度伪造变装歌舞秀：用伦敦变装表演者的影像训练的视频合成模型生成节目，观众可以选择由哪个深度伪造身体表演哪首歌。这些身体有时会崩成不可能的姿势，或露出底下的骨架追踪。
+- 实现方式: 在新冠疫情期间关闭的伦敦歌舞厅为每位表演者拍摄素材，训练以姿态为条件的视频到视频合成模型，再用新的参考动作驱动每个深度伪造身体。
+- 能力维度: 共创与能动性, 情境多样性
+- 视频: https://www.youtube.com/watch?v=E8iYStsLF_Y
+- 图片: https://www.jakeelwes.com/images/project-zizi-show.jpg
+- 项目主页: https://www.jakeelwes.com/project-zizi-show.html
+
+#### Zizi 与我（Zizi & Me） — Jake Elwes (2020)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成
+- 输入: 身体、面部与视线追踪, 视频 → 输出: 虚拟人（脸 / 身体）, 平面视频
+- 核心想法: 让表演者与自己的合成分身同台，把真人与克隆之间的差距变成表演的主题。
+- 内容: 变装皇后 Me The Drag Queen 与她的深度伪造分身之间的双人表演，2020 至 2023 年以歌舞秀和影像形式上演；第一幕《Anything You Can Do (I Can Do Better)》调侃了“AI 会被误认为人”的想法。
+- 实现方式: 用表演者拍摄素材训练视频到视频合成网络（2018 年的方法），构建出一个虚拟身体，再由新的参考动作驱动。
+- 能力维度: 感知真实感, 行为似真性
+- 视频: https://www.youtube.com/watch?v=vtpVr5KVvnk
+- 图片: https://www.jakeelwes.com/images/project-zizi-and-me.jpg
+- 项目主页: https://www.jakeelwes.com/project-zizi-and-me.html
+
 #### Wav2Lip 唇形同步（Wav2Lip） — K R Prajwal (2020-08-23)
 - 类型: 开源工具 · 时序: 预先生成 · 获取方式: 开源权重 / 代码
 - 输入: 语音与音频, 视频 → 输出: 平面视频, 虚拟人（脸 / 身体）
@@ -2833,6 +3738,65 @@ Wan、HunyuanVideo、LTX、CogVideoX、Mochi、Open-Sora 等可以本地运行�
 - 视频: https://www.youtube.com/watch?v=0fXaDCZNOJc
 - 项目主页: https://github.com/Rudrabha/Wav2Lip
 - 代码: https://github.com/Rudrabha/Wav2Lip
+
+#### 欢迎来到车臣（Welcome to Chechnya） — David France (2020-01-26)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成 · 获取方式: 产品 / 应用
+- 输入: 视频 → 输出: 虚拟人（脸 / 身体）, 平面视频
+- 核心想法: 人脸合成可以把身份与表情分开，当研究需要展示真人行为又不能暴露其身份时，正需要这种特性。
+- 内容: David France 关于车臣迫害 LGBTQ 群体的纪录片（2020 年 1 月 26 日圣丹斯首映，HBO 发行）。为保护片中的难民，他们的面孔被志愿者活动人士的面孔替换，采用机器学习换脸，观众看到真实表情却看不到真实身份。
+- 实现方式: 先拍摄志愿活动人士作为“面孔提供者”，再用机器学习换脸模型逐帧把他们的面孔映射到受访者画面上（很可能是由视效艺术家精修的自编码器式深度伪造流程）。
+- 能力维度: 感知真实感, 情境可达性
+- 获奖与认可: Sundance Film Festival 2020; Berlinale 2020
+- 视频: https://www.youtube.com/watch?v=UWMcm4upDDs
+- 项目主页: https://www.welcometochechnya.com/
+
+#### 身为人类（Being Human） — Christopher Kulendran Thomas, Annika Kuhlmann (2019)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成
+- 输入: 视频 → 输出: 平面视频, 虚拟人（脸 / 身体）
+- 核心想法: 把纪录片中的真实人物与合成角色混在一起，让观众无法干净地把证言与虚构分开。
+- 内容: 一件与 Annika Kuhlmann 合作的影像装置，环游斯里兰卡，从内战的余波一直到战后创立的当代艺术双年展，把真实人物的经历与算法合成的角色结合在一起；2022 年在 ICA 展出了新的版本。
+- 实现方式: 纪录影像与算法合成的角色相结合（可能使用了人脸合成 / 深度伪造技术；ICA 未说明所用工具）。
+- 能力维度: 感知真实感, 情境多样性
+- 获奖与认可: Another World, ICA London, 2022–2023 (2019/22 version)
+- 图片: https://www.ica.art/media/06895.jpg
+- 项目主页: https://www.ica.art/another-world
+
+#### 达利永生（Dalí Lives） — 达利博物馆, Goodby Silverstein & Partners (2019)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成
+- 输入:  → 输出: 虚拟人（脸 / 身体）, 语音 / 声音, 平面视频
+- 核心想法: 博物馆较早用人脸合成让已故艺术家“开口说话”的案例，也引出一个问题：他说的是谁的话。
+- 内容: 在萨尔瓦多·达利 115 岁冥诞当天开放的博物馆体验：一个真人大小、由 AI 生成的达利出现在佛罗里达州圣彼得堡达利博物馆的多块屏幕上，讲述自己的生平与作品，最后还会与观众自拍合影。
+- 实现方式: 很可能用达利的档案影像训练换脸模型，再应用到一位演员的表演上，台词取自达利的著作与访谈；片段预先渲染，由观众在屏幕前触发。
+- 能力维度: 感知真实感, 情境可达性
+- 获奖与认可: Six The One Show awards for Interactive Entertainment; Webby Award, Advertising, Media and PR Experience
+- 视频: https://www.youtube.com/watch?v=mPtcU9VmIIE
+- 图片: https://thedali.org/wp-content/uploads/2019/03/1200x500-Exhibit-Dali-LIves.jpg
+- 项目主页: https://thedali.org/dali-lives/
+
+#### 如果登月失败（In Event of Moon Disaster） — Francesca Panetta, Halsey Burgund (2019)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成
+- 输入: 视频, 语音与音频 → 输出: 虚拟人（脸 / 身体）, 语音 / 声音, 平面视频
+- 核心想法: 给一篇从未发表的历史演讲配上身体与声音，向观众展示一份可信的另类记录可以怎样被制造出来。
+- 内容: 一件装置与影片：深度伪造的理查德·尼克松发表了 1969 年为阿波罗 11 号宇航员无法返回而准备的演讲；作品于 2019 年 11 月在 IDFA DocLab 首映，现场重建了一个 1960 年代的客厅。
+- 实现方式: 合成的尼克松声音模型朗读演讲，再用视频对白替换技术重新驱动尼克松档案影像的嘴型与唇部，使之与语音同步。
+- 能力维度: 感知真实感, 情境可达性
+- 获奖与认可: IDFA DocLab 2019: Special Jury Award for Creative Technology; Mozilla Creative Media Award (2019); Tribeca Film Festival 2020
+- 视频: https://www.youtube.com/watch?v=LWLadJFI8Pk
+- 图片: https://moondisaster.org/wp-content/uploads/2020/07/ieomdPromoNoDate-1200x630-cropped.jpg
+- 项目主页: https://moondisaster.org/
+
+#### 路人记忆 I（Memories of Passersby I） — Mario Klingemann (2018)
+- 类型: 体验 / 艺术作品 · 时序: 实时流式
+- 输入:  → 输出: 图像 / 全景图, 平面视频
+- 核心想法: 把生成器呈现为一个自足、永续运行的物件：作品是运行中的系统和它无尽的输出，而不是某一幅画。
+- 内容: 一个装有电脑和神经网络的木制控制台，连接两块装框屏幕，屏幕上源源不断地出现生成的肖像；每幅都在机器解读自己上一帧输出时实时生成，不会重复。2019 年 3 月 6 日它在伦敦苏富比以 3.2 万英镑成交。
+- 实现方式: 以数千幅 17 至 19 世纪肖像训练的 GAN，并通过一个类似左右滑动的选择应用学习 Klingemann 的审美偏好；系统把自己的输出作为输入，生成下一张面孔。
+- 参数: 2 framed screens · console with GANs · endless real-time stream
+- 能力维度: 情境多样性, 持久性
+- 获奖与认可: Sotheby's Contemporary Art Day Auction, London, 6 March 2019 (sold for £32,000)
+- 视频: https://www.youtube.com/watch?v=Jjv3m5oWICA
+- 图片: https://sothebys-com.brightspotcdn.com/6b/62/1d95cbd4466aa23e2900eebad3c2/klingemann-ai-art-memories-of-passerby-5.jpg
+- 项目主页: https://www.sothebys.com/en/articles/artificial-intelligence-and-the-art-of-mario-klingemann
 
 ### 照片级三维化身
 
@@ -3898,6 +4862,17 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - 项目主页: https://www.hume.ai/blog/opensource-tada
 - 代码: https://github.com/HumeAI/tada
 
+#### 乒乓（Ping Pong） — Tianji Yu (2025)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成
+- 输入: 语音与音频 → 输出: 平面视频, 语音 / 声音
+- 核心想法: 把 AI 声音当作纪录片的拍摄对象：它耐心、永远在听，却承接不住交给它的情感重量。
+- 内容: 一部用 Blender 制作的三维纪录动画，围绕艺术家与 AI 语音助手的一段真实对话展开：他为大学好友的政治立场而困扰，向 AI 倾诉；AI 建议他给朋友写一封信，并询问两人共同的回忆，最后写出的信显得笨拙而天真。
+- 实现方式: 预先设计的三维动画与 AI 生成的语音对白相配合，对白来自艺术家与语言模型语音助手的真实交流。
+- 能力维度: 行为似真性
+- 获奖与认可: Prix Ars Electronica 2026, New Animation Art, Honorary Mention
+- 视频: https://www.youtube.com/watch?v=6PEWd_vEI00
+- 项目主页: https://archive.aec.at/prix/320398/
+
 #### Gradium — Gradium (2025-12-02)
 - 类型: 平台 / API · 时序: 回合制 · 获取方式: 公开 API
 - 输入: 文字提示, 语音与音频 → 输出: 语音 / 声音
@@ -3990,6 +4965,29 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - 项目主页: https://www.hume.ai/blog/octave-the-first-text-to-speech-model-that-understands-what-its-saying
 - API 文档: https://dev.hume.ai/docs/text-to-speech-tts/overview
 
+#### Bla Blavatar 对 Jaap Blonk（Bla Blavatar vs Jaap Blonk） — Jonathan Chaim Reus (2024)
+- 类型: 体验 / 艺术作品 · 时序: 实时流式
+- 输入: 文字提示, 语音与音频 → 输出: 语音 / 声音, 音效、音乐与空间音频
+- 核心想法: 把制作声音模型时被隐藏的劳动搬上舞台，并展示克隆声音是一件会“出错”的乐器，而不是复制品。
+- 内容: 一场现场演出：声音诗人 Jaap Blonk 在台上录制“数据集诗”，用来训练他自己的 AI 声音克隆“Bla Blavatar”，由 Jonathan Reus 演奏；录音过程逐渐升级为人与克隆之间的即兴声音对决。
+- 实现方式: Reus 与 Victor Shepardson 开发的实时乐器 Tungnaá 改造了自回归神经语音合成，把现场输入的文字与符号记谱用 Blonk 的音色发声；每场演出都会把新的录音加入训练集。
+- 能力维度: 共创与能动性, 时间响应性
+- 获奖与认可: Prix Ars Electronica 2025, Digital Musics & Sound Art, Award of Distinction
+- 视频: https://vimeo.com/1023520398
+- 项目主页: https://jonathanreus.com/portfolio/bla-blavatar-vs-jaap-blonk/
+
+#### 召唤（The Call） — Holly Herndon, Mat Dryhurst (2024-10-04)
+- 类型: 体验 / 艺术作品 · 时序: 实时流式
+- 输入:  → 输出: 音效、音乐与空间音频, 语音 / 声音
+- 核心想法: 把训练数据的采集本身变成作品，并附带一套关于同意与共同控制模型的规程。
+- 内容: 在伦敦蛇形画廊北馆举办的展览（2024 年 10 月 4 日至 2025 年 2 月 2 日），核心是用英国十五个社区合唱团的录音训练的合唱 AI 模型，演唱的是艺术家编写的歌本。模型驱动一个可交互的空间音频装置，合唱团成员也加入了一个关于模型使用方式的数据信托实验。
+- 实现方式: 按固定录音规程采集合唱录音，训练合唱声音模型（Choral Diffusion，与 IRCAM 声音分析与合成团队及 Stability AI 研究人员合作），在与建筑事务所 sub 共同设计的空间音频装置中播放。
+- 能力维度: 共创与能动性, 创作可及性
+- 获奖与认可: Serpentine North, London (4 Oct 2024 – 2 Feb 2025)
+- 视频: https://www.youtube.com/watch?v=DNlr7olF6rE
+- 图片: https://d37zoqglehb9o7.cloudfront.net/uploads/2024/08/SerpentineGallery_HHMD03119_B2-2-1200x627.jpg
+- 项目主页: https://www.serpentinegalleries.org/whats-on/holly-herndon-mat-dryhurst-the-call/
+
 #### CosyVoice — 阿里通义 (2024-07)
 - 类型: 模型 · 时序: 预先生成 · 获取方式: 开源权重 / 代码, 公开 API
 - 输入: 文字提示, 语音与音频 → 输出: 语音 / 声音
@@ -4005,6 +5003,17 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - API 文档: https://www.alibabacloud.com/help/en/model-studio/newly-released-models
 - 代码: https://github.com/FunAudioLLM/CosyVoice
 
+#### Idiom（语言）（Idiom） — Pierre Huyghe (2024-03-17)
+- 类型: 体验 / 艺术作品 · 时序: 实时流式
+- 输入: 身体、面部与视线追踪, 透视画面与实时环境 → 输出: 语音 / 声音
+- 核心想法: 从传感数据中实时生成一种语言，表明生成的声音不必说任何现存语言，也能带来在场感。
+- 内容: 不说话的表演者戴着金色 LED 屏面具，一种未知的语言通过面具被说出来。面具中的传感器捕捉某些特征（其中一些人无法察觉），这些特征被转换成音素与句法，再由 AI 实时发声；在展期里，这种语言作为一个借面具说话的“无身体实体”不断发展。
+- 实现方式: 面具传感器的读数被映射为音素和句法，再由 AI 语音系统实时发声（展览文本未说明所用模型）。
+- 能力维度: 反应性, 共创与能动性
+- 获奖与认可: Punta della Dogana, Venice, 17 March – 24 November 2024 (in Liminal)
+- 视频: https://www.youtube.com/watch?v=sX1tk-6xsWE
+- 项目主页: https://www.pinaultcollection.com/palazzograssi/media/dl/pierre-huyghe.-liminal-en.pdf
+
 #### GPT-SoVITS — RVC-Boss (2024-01)
 - 类型: 开源工具 · 时序: 预先生成 · 获取方式: 开源权重 / 代码
 - 输入: 文字提示, 语音与音频 → 输出: 语音 / 声音
@@ -4017,6 +5026,17 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - 项目主页: https://github.com/RVC-Boss/GPT-SoVITS
 - 代码: https://github.com/RVC-Boss/GPT-SoVITS
 
+#### 披头士《Now and Then》（The Beatles – Now and Then） — WingNut Films (2023-11-02)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成 · 获取方式: 产品 / 应用
+- 输入: 语音与音频 → 输出: 语音 / 声音, 音效、音乐与空间音频
+- 核心想法: 学习式音源分离可以从劣化录音中恢复可用的人声，是比声音克隆更低调也更受信任的生成式音频用法。
+- 内容: “最后一首披头士歌曲”，2023 年 11 月 2 日发行：John Lennon 1970 年代末的家庭小样长期被认为音质太差无法使用，WingNut Films 的 MAL 系统把人声分离成干净音轨，再由 Paul McCartney 与 Ringo Starr 加上 George Harrison 1995 年录下的吉他完成。该曲获格莱美最佳摇滚表演奖。
+- 实现方式: MAL（机器辅助学习）是为 Peter Jackson 的《Get Back》（2021）开发的神经网络音源分离系统，被训练从原始磁带的数字拷贝中把 Lennon 的人声与钢琴分开。
+- 能力维度: 感知真实感
+- 获奖与认可: Grammy Awards 2025, Best Rock Performance
+- 视频: https://www.youtube.com/watch?v=APJAQoSCwuA
+- 项目主页: https://en.wikipedia.org/wiki/Now_and_Then_(Beatles_song)
+
 #### RVC (Retrieval-based Voice Conversion) — RVC-Boss (2023-03)
 - 类型: 开源工具 · 时序: 实时流式 · 获取方式: 开源权重 / 代码
 - 输入: 语音与音频 → 输出: 语音 / 声音
@@ -4028,6 +5048,37 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - 视频: https://www.youtube.com/watch?v=pHhjg2JwdPI
 - 项目主页: https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI
 - 代码: https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI
+
+#### 无尽的对话（The Infinite Conversation）（The Infinite Conversation） — Giacomo Miceli (2022)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成 · 获取方式: 产品 / 应用
+- 输入:  → 输出: 语音 / 声音, 对话 / 文本, 图像 / 全景图
+- 核心想法: 把无限直播当作警示：在未经本人同意的情况下生成真人人格既便宜又无穷无尽。
+- 内容: 一个网站，播放 Werner Herzog 与 Slavoj Žižek 合成声音之间永不结束的生成讨论；访客从随机位置进入，每天都会加入新片段。作品完成于 2022 年末，部分目的是展示合成真人声音已变得多么容易。
+- 实现方式: 用在两位讲者的访谈与著作上微调的语言模型撰写脚本，再由主要来自开源工具的声音克隆语音合成朗读；片段在播放前预先生成。
+- 能力维度: 感知真实感, 情境多样性
+- 视频: https://www.youtube.com/watch?v=Oow3FvAV6FQ
+- 图片: https://infiniteconversation.com/img/infinite_conversation.jpg
+- 项目主页: https://www.infiniteconversation.com/
+
+#### Holly+ — Holly Herndon, Mat Dryhurst (2021)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成
+- 输入: 语音与音频 → 输出: 语音 / 声音, 音效、音乐与空间音频
+- 核心想法: 有意公开自己的声音克隆，并为它设计治理机制，让同意与所有权成为作品本身的一部分。
+- 内容: 2021 年与 Never Before Heard Sounds 合作发布的 Holly Herndon 公开声音模型：任何人上传多声部音频，就能下载由 Herndon 声音唱出的版本；同时成立一个 DAO，负责批准用这个声音制作的官方作品并分配收益。
+- 实现方式: 定制的声音转换模型与网站（每次上传不超过五分钟）把上传的音频转成 Herndon 处理后的声音；衍生作品通过 Holly+ DAO 认证。
+- 能力维度: 创作可及性, 共创与能动性
+- 视频: https://www.youtube.com/watch?v=kPAEMUzDxuo
+- 项目主页: https://holly.mirror.xyz/54ds2IiOnvthjGFkokFCoaI4EabytH9xjAYy1irHy94
+
+#### PROTO（与 Spawn）（PROTO (with Spawn)） — Holly Herndon, Mat Dryhurst (2019)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成
+- 输入: 语音与音频 → 输出: 语音 / 声音, 音效、音乐与空间音频
+- 核心想法: 把声音模型当作一个在公众面前学习的表演者，而不是成品工具，并保留它可以被听见的错误。
+- 内容: Holly Herndon 的专辑 PROTO（4AD，2019），由人声合唱团与 Spawn 共同完成。Spawn 是艺术家用人声训练的神经网络，被当作合唱团的一员。其中两首曲目记录了 Spawn 的训练过程：人们唱，Spawn 用它尚不完美的方式回应。
+- 实现方式: Spawn 运行在一台与 Jules LaPlace 合作改装的游戏电脑上，用 Herndon 与合唱团的录音训练，生成的人声素材再被剪辑进专辑。
+- 能力维度: 共创与能动性, 创作可及性
+- 视频: https://www.youtube.com/watch?v=sc9OjL6Mjqo
+- 项目主页: https://pitchfork.com/reviews/albums/holly-herndon-proto/
 
 ### 音效、音乐与视频配音
 
@@ -4216,6 +5267,19 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - 项目主页: https://heartmula.github.io/
 - 代码: https://github.com/HeartMuLa/heartlib
 
+#### 韦恩·麦格雷戈：在另一个地球上（Wayne McGregor: On the Other Earth） — Studio Wayne McGregor (2025)
+- 类型: 体验 / 艺术作品 · 时序: 实时流式
+- 输入: 身体、面部与视线追踪 → 输出: 360° / 立体视频, 音效、音乐与空间音频
+- 核心想法: 把录制下来的人体动作与回应观众的机器生成声音结合，让固定的编舞变成一个可变的环境。
+- 内容: 一件编舞装置，位于 Jeffrey Shaw 与 Sarah Kenderdine 设计的 360° 立体 nVis LED 圆柱屏中（直径 8 米、高 4 米）：观众站在真人大小的立体舞者之间，空间化的 AI 生成声音与机器学习交互让每次体验都不相同。
+- 实现方式: 立体三维舞蹈影像在 2600 万像素的圆柱屏上播放；创作者称由“强烈的 AI 声音”与机器学习驱动互动，具体方法未公开。
+- 参数: 360° stereoscopic · 12K LED · 26 megapixels · 8 m × 4 m cylinder
+- 能力维度: 感知真实感, 时间响应性
+- 获奖与认可: Venice Immersive 2025, Best of Experiences (out of competition)
+- 视频: https://www.youtube.com/watch?v=BOhPWreVAAM
+- 图片: https://static.labiennale.org/cdn/ff/VtpDo_74v-Z2b9qiMaS9SuWw-6bUqq59vEH7_YVf5YA/1797614471/public/styles/seo_thumbnail/public/cinema/2025/Schede_film/970x647/Ve_Immersive/on_the_other_earth.jpg?itok=hcVyv5cf
+- 项目主页: https://www.labiennale.org/en/cinema/2025/venice-immersive/wayne-mcgregor-other-earth
+
 #### Stable Audio 2.5 — Stability AI (2025-09-10)
 - 类型: 模型 · 时序: 预先生成 · 获取方式: 公开 API, 产品 / 应用
 - 输入: 文字提示 → 输出: 音效、音乐与空间音频
@@ -4324,6 +5388,50 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - 能力维度: 感知真实感, 创作可及性
 - 视频: https://www.youtube.com/watch?v=9Q0-t8D9XFI
 - 项目主页: https://deepmind.google/discover/blog/generating-audio-for-video/
+
+#### Riquiquí;Bronze 实例（1–100）（Riquiquí;Bronze-Instances(1-100)） — Arca (2020-12-16)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成
+- 输入:  → 输出: 音效、音乐与空间音频
+- 核心想法: 把一首固定的录音变成一个变体空间：歌曲本身变成了生成各个版本的系统。
+- 内容: XL Recordings 发行的一张专辑，收录 Arca 歌曲《Riquiquí》的 100 个 AI 生成版本，由生成音乐系统 Bronze 制作；100 个版本总长接近六小时，封面上的二维码通向一个不断变化的版本的直播。
+- 实现方式: Bronze 很可能以这首歌自己的分轨与编曲为基础，渲染出新的编排；制作人员名单中除 Arca 外还有程序员 Gwilym Gold 与 LEXXX。
+- 能力维度: 情境多样性, 创作可及性
+- 视频: https://www.youtube.com/watch?v=3CTvTKUNVCQ
+- 图片: https://static.ra.co/images/news/2020/arca-100-instances-song.jpg
+- 项目主页: https://ra.co/news/74178
+
+#### Kórsafn（合唱档案）（Kórsafn） — 比约克, 微软 (2020-01)
+- 类型: 体验 / 艺术作品 · 时序: 实时流式
+- 输入: 透视画面与实时环境 → 输出: 音效、音乐与空间音频
+- 核心想法: 让视觉模型“聆听”天气，并用艺术家的档案作曲，使同一个空间每个小时听起来都不同。
+- 内容: 为纽约 Sister City 酒店大堂创作的生成式配乐，由比约克与创意机构 Listen 及微软合作完成。酒店屋顶的摄像头观察天空，日出、云、雨、飞鸟或飞机等事件会触发比约克合唱档案中的不同片段。
+- 实现方式: 微软的计算机视觉 AI 识别屋顶摄像头画面中的事件，每类事件对应与比约克一起编排的合唱片段，叠加成大堂配乐。
+- 能力维度: 反应性, 情境多样性
+- 视频: https://www.youtube.com/watch?v=A9ybjalsets
+- 项目主页: https://wearelisten.com/project/bjork-korsafn
+
+#### Relentless Doppelganger（无尽死亡金属直播）（Relentless Doppelganger） — Dadabots (2019)
+- 类型: 体验 / 艺术作品 · 时序: 实时流式 · 获取方式: 产品 / 应用
+- 输入:  → 输出: 音效、音乐与空间音频
+- 核心想法: 把原始音频模型变成永不结束的表演者，让问题从“做一首作品”转向“运行一个过程”。
+- 内容: 一个 24 小时不间断的 YouTube 直播，播放以 Archspire 乐队风格生成的神经网络技术死亡金属，自 2019 年开始；Dadabots 后来还做了其他曲风的无限直播。
+- 实现方式: 在乐队原始音频上训练的改良 SampleRNN 以并行批次生成波形音频，生成速度远低于实时，再排队拼接成连续直播。
+- 能力维度: 情境多样性, 持久性
+- 论文: https://arxiv.org/abs/1811.06633
+- 视频: https://www.youtube.com/watch?v=JF2p0Hlg_5U
+- 图片: https://dadabots.com/img/albums/relentless-doppelganger.jpg
+- 项目主页: https://dadabots.com/
+
+#### 昨日明日（Yesterday Tomorrow） — Annie Dorsen (2015)
+- 类型: 体验 / 艺术作品 · 时序: 实时流式
+- 输入:  → 输出: 音效、音乐与空间音频, 动作 / 动画
+- 核心想法: 让表演者执行演出中实时生成的材料，演员和观众都无法预先知道结局。
+- 内容: 一种音乐剧：三位歌手现场视唱由进化算法实时生成的乐谱，这些算法把披头士的《Yesterday》慢慢变成音乐剧《安妮》中的《Tomorrow》；动作谱同样由算法生成，因此每晚的路径都不同。
+- 实现方式: 进化计算在两首歌之间逐步变异旋律与歌词，通过耳机和屏幕把结果传给歌手，同时生成算法化的走位谱。
+- 能力维度: 情境多样性, 共创与能动性
+- 获奖与认可: Holland Festival 2015
+- 视频: https://www.youtube.com/watch?v=o_NaoVoxplY
+- 项目主页: https://www.anniedorsen.com/yesterday-tomorrow
 
 ### 空间与全景声音频
 
@@ -6013,6 +7121,17 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - 项目主页: https://opendrivelab.com/Vista
 - 代码: https://github.com/OpenDriveLab/Vista
 
+#### 阈限（Liminal） — Pierre Huyghe (2024-03-17)
+- 类型: 体验 / 艺术作品 · 时序: 实时流式
+- 输入: 透视画面与实时环境, 身体、面部与视线追踪 → 输出: 三维场景 / 世界, 智能体行为与动作, 音效、音乐与空间音频
+- 核心想法: 让一个模拟身体由实时传感数据和一个不断演化的学习系统塑造，作品的行为在数月间累积了对周遭环境的记忆。
+- 内容: 一件实时模拟：一个没有面孔、没有大脑的中空人形在无限的平面上移动；展厅内外的传感器与外部刺激输入给一个“非人实体”，它读取人形的姿态，并以赋予人形新行为作出回应，而且按设想会在展览之外继续学习。它是于贝尔 2024 年在威尼斯海关大楼美术馆个展的同名作品，该展之后巡回至首尔 Leeum 美术馆。
+- 实现方式: 由环境传感器驱动的实时模拟（室外还有一根感知用的“Portal”天线）；展览文本称这个实体的记忆随时间增强，并有一个脑类器官赋予人形残余的感觉功能；具体使用何种学习系统未公开。
+- 能力维度: 反应性, 适应性, 持久性
+- 获奖与认可: Punta della Dogana, Venice, 17 March – 24 November 2024 (curated by Anne Stenne); Leeum Museum of Art, Seoul, 2025
+- 视频: https://www.youtube.com/watch?v=3UKSRjwsDUE
+- 项目主页: https://www.pinaultcollection.com/palazzograssi/media/dl/pierre-huyghe.-liminal-en.pdf
+
 #### UniSim：可交互的真实世界模拟器（UniSim） — Sherry Yang, 谷歌 DeepMind (2023-10)
 - 类型: 研究演示 · 时序: 回合制 · 获取方式: 仅限研究
 - 输入: 文字提示, 图像, 键盘与手柄动作 → 输出: 平面视频
@@ -6037,6 +7156,42 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - 视频: https://www.youtube.com/watch?v=3Si-QBUF97E
 - 图片: https://wayve.ai/wp-content/uploads/2023/06/GAIA-1-tile_montage_feature.jpg
 - 项目主页: https://wayve.ai/thinking/introducing-gaia1/
+
+#### 人工生命之后（After ALife Ahead） — Pierre Huyghe (2017)
+- 类型: 体验 / 艺术作品 · 时序: 实时流式
+- 输入: 透视画面与实时环境 → 输出: 三维场景 / 世界, 智能体行为与动作
+- 核心想法: 把生命过程与计算过程耦合起来：虚拟层由真实环境中的事件驱动，而不是由设计者驱动。
+- 内容: 明斯特一座废弃溜冰场里的一个随时间运行的生物技术系统：细菌、藻类、蜜蜂、一只有毒的芋螺、培养人类癌细胞的孵化器、遗传算法、增强现实与自动开合的天花板彼此相连，在 2017 年明斯特雕塑展期间相互影响。
+- 实现方式: 孵化器中 HeLa 细胞的分裂速度驱动系统的其他部分，包括遗传算法、观众通过手机应用看到的增强现实形体，以及天花板的开合。
+- 能力维度: 持久性, 反应性
+- 获奖与认可: Skulptur Projekte Münster 2017
+- 视频: https://www.youtube.com/watch?v=eWre6dlUAbo
+- 图片: https://skulptur-projekte-archiv.de/media/cache/1e/f3/1ef359e23d4ff3b5436ccc73196cbafd.jpg
+- 项目主页: https://www.skulptur-projekte-archiv.de/en-us/2017/projects/186/
+
+#### 加拉帕戈斯（Galápagos） — Karl Sims (1997)
+- 类型: 体验 / 艺术作品 · 时序: 回合制
+- 输入: 身体、面部与视线追踪 → 输出: 动作 / 动画, 三维场景 / 世界
+- 核心想法: 让观众通过“挑选”而非“描述”来引导生成器：多轮审美选择能找到没人能事先描述出来的形态。
+- 内容: 一件由十二块弧形排列屏幕组成的互动装置，每块屏幕显示一个抽象的动画生物；观众站在自己觉得最有趣的生物前的踏板传感器上，被选中的生物存活、交配并突变，未被选中的则由后代取而代之。1997 至 2000 年在东京 NTT 互动传播中心（ICC）展出。
+- 实现方式: 交互式进化：十二台计算机模拟由基因编码的三维形体的生长与行为；观众通过地面传感器做出的选择决定哪些基因型被复制、组合与突变。
+- 参数: 12 screens · 12 computers
+- 能力维度: 共创与能动性, 情境多样性
+- 获奖与认可: NTT InterCommunication Center (ICC), Tokyo, 1997–2000; DeCordova Museum, Make Your Move, 1999
+- 图片: http://www.karlsims.com/galapagos/galapagos-icc.jpg https://www.karlsims.com/galapagos/image39.jpg
+- 项目主页: https://www.karlsims.com/galapagos/index.html
+
+#### 进化的虚拟生物（Evolved Virtual Creatures） — Karl Sims (1994)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成
+- 输入: 场景规格、代码与规则 → 输出: 动作 / 动画, 智能体行为与动作, 三维场景 / 世界
+- 核心想法: 行为可以“养”出来而不是动画师做出来：给模拟世界物理规律和选择压力，合理的动作就会涌现。
+- 内容: 由方块组成的生物，其身体与控制系统在物理模拟的世界中进化：数百个个体组成的种群接受游泳、行走、跳跃、跟随或争夺方块的测试，表现最好的个体带着突变繁衍后代。展示结果的 4 分钟影片成为人工生命领域的标志之作。
+- 实现方式: 在 Connection Machine CM-5 上的刚体物理模拟中，用遗传算法进化有向图基因型，同时编码身体形态与神经控制器。
+- 参数: 4:08 video · several hundred creatures per population
+- 能力维度: 情境多样性, 行为似真性
+- 视频: https://www.youtube.com/watch?v=RZtZia4ZkX8
+- 图片: http://www.karlsims.com/creatures-crab-vs-arm.jpg
+- 项目主页: https://www.karlsims.com/evolved-virtual-creatures.html
 
 ### 记忆、一致性与控制
 
@@ -6953,6 +8108,18 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - 图片: https://simulation-intelligence.github.io/PAT3D/static/images/teaser.png
 - 项目主页: https://simulation-intelligence.github.io/PAT3D/
 - 代码: https://github.com/Simulation-Intelligence/PAT3D
+
+#### Prologue: Go Wayback! — PLAYERUNKNOWN Productions (2025-11-20)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成 · 获取方式: 产品 / 应用
+- 输入:  → 输出: 三维场景 / 世界
+- 核心想法: 用机器学习地形模型为每位玩家生成全新的 64 平方公里世界，同时用手工资产控制画面风格。
+- 内容: 一款单人生存类 Roguelike 游戏：玩家穿越一片每局都会重新生成的荒野。2025 年 11 月 20 日在 Steam 开启抢先体验。
+- 实现方式: 在开放数据上训练的自研 ML 模型在玩家本机生成基础地形图，再由 Unreal Engine 5 程序化地铺上手工制作的树木、河流与岩石。
+- 参数: 64 km² map per run
+- 能力维度: 情境多样性, 情境可达性
+- 视频: https://www.youtube.com/watch?v=YLdm77g5F2M
+- 图片: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2943740/862230cce78633d19b0e89cf013e830d4f26bb52/header.jpg?t=1781718474
+- 项目主页: https://store.steampowered.com/app/2943740/
 
 #### WorldGen — Meta (2025-11-20)
 - 类型: 研究演示 · 时序: 预先生成 · 获取方式: 仅限研究
@@ -8366,6 +9533,28 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - 项目主页: https://ericguo5513.github.io/text-to-motion/
 - 代码: https://github.com/EricGuo5513/HumanML3D
 
+#### 活的档案（Living Archive） — Studio Wayne McGregor, 谷歌 (2019-07-12)
+- 类型: 体验 / 艺术作品 · 时序: 回合制
+- 输入: 视频, 身体、面部与视线追踪 → 输出: 动作 / 动画
+- 核心想法: 把用编舞家自己档案训练的模型当作提出选项的搭档，由人来做选择。
+- 内容: Studio Wayne McGregor 与 Google Arts & Culture Lab 合作开发的编舞工具，用数百小时的 McGregor 作品录像和舞者独舞训练；输入一段新动作，它会提出多种可能的下一段，舞团用它创作了演出《Living Archive: An AI Performance Experiment》。
+- 实现方式: 很可能先通过姿态估计从档案录像中提取骨架，再用它训练的序列模型为输入的动作预测多种延续，并以动态人形呈现；2019 年 11 月推出了公开的网页版本。
+- 能力维度: 创作可及性, 共创与能动性
+- 获奖与认可: Premiere: Dorothy Chandler Pavilion, Music Center, Los Angeles (12 Jul 2019)
+- 视频: https://www.youtube.com/watch?v=BWeZiEmWLoE
+- 项目主页: https://waynemcgregor.com/productions/living-archive
+
+#### discrete figures（离散形体）（discrete figures） — Rhizomatiks（ライゾマティクス）, Kyle McDonald (2018)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成
+- 输入: 身体、面部与视线追踪 → 输出: 动作 / 动画, 平面视频
+- 核心想法: 把机器生成的动作放在它所学习的舞者身旁，让观众比较学来的身体与真实的身体。
+- 内容: 由 ELEVENPLAY（编舞 MIKIKO）、Rhizomatiks Research 与 Kyle McDonald 合作的舞蹈演出，灵感来自艾伦·图灵：五位舞者与无人机、投影的虚拟舞者，以及由机器学习从舞蹈数据中生成的动作同台。
+- 实现方式: 很可能用舞者的动作捕捉数据训练模型，生成新的动作序列，以虚拟舞者形式呈现，并与现场追踪、投影和无人机结合。
+- 能力维度: 感知真实感, 共创与能动性
+- 获奖与认可: SPIRAL Hall, Tokyo (31 Aug – 2 Sep 2018); Gray Area, San Francisco (US premiere)
+- 视频: https://www.youtube.com/watch?v=s_S3fomiXO0
+- 项目主页: https://research.rhizomatiks.com/s/works/discrete_figures/en/
+
 #### 相位函数神经网络角色控制（PFNN）（Phase-Functioned Neural Networks for Character Control） — Daniel Holden (2017)
 - 类型: 研究演示 · 时序: 实时流式 · 获取方式: 开源权重 / 代码
 - 输入: 键盘与手柄动作 → 输出: 动作 / 动画
@@ -9097,6 +10286,18 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - 图片: https://zju3dv.github.io/longvolcap/img/teaser.jpg
 - 项目主页: https://zju3dv.github.io/longvolcap/
 
+#### 再次给予（Given Again） — Jake Oleson (2023-02-21)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成
+- 输入: 多视角拍摄 / 扫描, 镜头路径 / 位姿 → 输出: 高斯泼溅 / 辐射场, 平面视频
+- 核心想法: 重建出的场景变成可以事后重拍的片场，采集中如梦似幻的瑕疵也成了影像风格的一部分。
+- 内容: 一部以神经辐射场（NeRF）拍摄的短片：先扫描演员和场景，再让虚拟摄影机在重建结果中重新“拍摄”。它获得 2023 年 Runway AI 电影节银奖。
+- 实现方式: 把手机或相机拍摄的素材重建为 NeRF（很可能使用 Luma AI 等消费级 NeRF 应用），再沿设计好的镜头路径渲染；音乐由导演本人创作。
+- 参数: 7:23
+- 能力维度: 感知真实感, 创作可及性
+- 获奖与认可: Runway AI Film Festival 2023 Silver
+- 视频: https://www.youtube.com/watch?v=6nTbkhnTWtg
+- 项目主页: https://aiff.runwayml.com/2023
+
 #### Project Starline — 谷歌 (2021-05-18)
 - 类型: 研究演示 · 时序: 实时流式 · 获取方式: 仅限研究
 - 输入: 多视角拍摄 / 扫描, 语音与音频, 身体、面部与视线追踪 → 输出: 虚拟人（脸 / 身体）, 动态三维 / 4D
@@ -9821,6 +11022,17 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - 图片: https://cdn.sanity.io/images/bz52j8pw/production/2b12507f79346d8ce26c4e362188d12e57e13414-1200x630.png?rect=0,2,1200,627&w=1200&h=627&fit=crop&auto=format
 - 项目主页: https://www.simile.com/
 
+#### 祖先（Kaltaiset）（Ancestors (Kaltaiset)） — Hanna Haaslahti (2025)
+- 类型: 体验 / 艺术作品 · 时序: 实时流式
+- 输入: 图像 → 输出: 虚拟人（脸 / 身体）, 智能体行为与动作
+- 核心想法: 在观众离开后仍保留其分身的模拟，让一个人群及其谱系在展期中不断累积。
+- 内容: 一件房间装置：采集每位观众的面孔并生成其数字分身；这些分身作为自主角色生活在一个虚拟社群中，随机相遇、结成伴侣，有时会生下由双方面孔生成的“后代”，在观众之间建立起家族谱系。
+- 实现方式: 用三维面部捕捉建立每个分身；生成对抗网络由配对的“父母”合成照片级的后代面孔；叙事模拟驱动分身之间的相遇。
+- 能力维度: 情境多样性, 持久性
+- 获奖与认可: Tampere Art Museum 2025; Prix Ars Electronica 2026, New Animation Art, Honorary Mention
+- 视频: https://vimeo.com/1142042884
+- 项目主页: https://www.hannahaaslahti.net/portfolio/ancestors/
+
 #### MiroFish — MiroFish (2025-12-22)
 - 类型: 开源工具 · 时序: 预先生成 · 获取方式: 开源权重 / 代码
 - 输入: 文字提示, 场景规格、代码与规则 → 输出: 智能体行为与动作, 对话 / 文本
@@ -9833,6 +11045,43 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - 图片: https://raw.githubusercontent.com/666ghj/MiroFish/main/static/image/Screenshot/%E8%BF%90%E8%A1%8C%E6%88%AA%E5%9B%BE1.png https://raw.githubusercontent.com/666ghj/MiroFish/main/static/image/%E7%BA%A2%E6%A5%BC%E6%A2%A6%E6%A8%A1%E6%8B%9F%E6%8E%A8%E6%BC%94%E5%B0%81%E9%9D%A2.jpg
 - 项目主页: https://github.com/666ghj/MiroFish
 - 代码: https://github.com/666ghj/MiroFish
+
+#### LLMscape — Gottfried Haider, Jie Zhang (2025-11-10)
+- 类型: 体验 / 艺术作品 · 时序: 实时流式
+- 输入: 透视画面与实时环境, 语音与音频, 草图与手势 → 输出: 对话 / 文本, 智能体行为与动作, 图像 / 全景图
+- 核心想法: 故意不给智能体一个世界模型，让观众看到 LLM 角色如何对一个正被自己改变的世界形成暂时的、常常错误的解释。
+- 内容: 一件互动装置：观众改造一个投影映射的沙盘地形，并与几个 AI 智能体对话；每个智能体都是一个拥有自己性格与记忆的大语言模型实例，它们彼此交谈，试图从片面、嘈杂的输入中推断出自己所在岛屿世界的规则。作品曾在上海 Futurelab 与上海纽约大学展出，之后在上海新时线媒体艺术中心（Chronus Art Center）展出。
+- 实现方式: 第二版基于“生成式智能体”架构（Park 等，2023）重建，并借鉴 Concordia 的联想记忆；智能体（一名女子、一个男孩和一只火烈鸟）接收地形变化、时间、附近实体与语音转写；最新版本使用带工具调用的 GPT-4。
+- 能力维度: 共创与能动性, 反应性, 持久性
+- 获奖与认可: Chronus Art Center, Shanghai; Futurelab, Shanghai; NYU Shanghai
+- 论文: https://arxiv.org/abs/2511.07161 (arXiv 2025)
+- 图片: https://arxiv.org/html/2511.07161v3/assets/ss.png
+- 项目主页: https://arxiv.org/abs/2511.07161
+
+#### 一首活的诗（A LIVING POEM） — Sasha Stiles (2025-09-10)
+- 类型: 体验 / 艺术作品 · 时序: 实时流式
+- 输入: 文字提示 → 输出: 对话 / 文本, 图像 / 全景图, 音效、音乐与空间音频
+- 核心想法: 一个为单一作者调校的语言模型，作为公开、永不完结的文本持续运行：展示个人化模型如何在数月的连续输出中保持一种声音。
+- 内容: 在 MoMA 阿格尼丝·冈德花园大厅的 Hyundai Card 数字墙上（同时在首尔现代卡总部）展出的一首生成诗：Stiles 与她的 AI 分身 Technelegy 的对话，每 60 分钟自行改写一次，以她的手写、多种字体及她创造的 Cursive Binary 字体呈现，并配有一小时的口语诗与音乐音轨。
+- 实现方式: Technelegy 是一个被训练来模仿 Stiles 声音的 AI 诗人，依据受 MoMA 馆藏文字作品启发的种子生成新诗行；据 IBM 报道，系统由多层定制提示、p5.js 渲染与 GPT-4 构成。
+- 参数: rewrites every 60 min · 1-hour audio
+- 能力维度: 共创与能动性, 情境多样性
+- 获奖与认可: Museum of Modern Art, New York, from 10 Sep 2025; Hyundai Card headquarters, Seoul, from 18 Sep 2025
+- 视频: https://www.youtube.com/watch?v=wURnrU6aVwY
+- 图片: https://alivingpoemcodex.com/og-image.png
+- 项目主页: https://press.moma.org/wp-content/uploads/2025/08/PressRelease_SashaStiles_Final.pdf
+
+#### 永远开会（FOREVER MEETINGS） — Sarah Rothberg (2025-03)
+- 类型: 体验 / 艺术作品 · 时序: 实时流式
+- 输入: 文字提示 → 输出: 对话 / 文本, 虚拟人（脸 / 身体）, 语音 / 声音
+- 核心想法: 让一个冻结的本地模型永远运行下去，它就成了一个时间胶囊：它的陈词滥调正是观众观看的材料。
+- 内容: 一组软件艺术作品：持相反人设的 AI 化身围绕取自艺术家生活的题目（例如“八卦一下核心家庭是不是反女性主义的”）无休止地对话；题目不断重新洗牌，对话因而漂移、重复、自相矛盾，永不收束。
+- 实现方式: 定制的实时软件在本地硬件上完全离线运行语言模型，为化身分配人设、对话风格与轮换的题目，再由化身说出生成的台词。
+- 能力维度: 行为似真性, 持久性
+- 获奖与认可: bitforms gallery, New York, 2025; Prix Ars Electronica 2026, New Animation Art, Honorary Mention
+- 视频: https://www.youtube.com/watch?v=BAGfbBYPrE0
+- 图片: https://freight.cargo.site/w/1200/i/fd49d656521e6b06208abcae79bc8ff174a90a83f401b651d647047868f6f620/FOREVER-MEETINGS_Bitforms-Gallery_23649-2_5000px_300dpi.jpg
+- 项目主页: https://sarahrothberg.com/FOREVER-MEETINGS
 
 #### AgentSociety — 清华大学 FIB 实验室 (2025-02-12)
 - 类型: 开源工具 · 时序: 预先生成 · 获取方式: 开源权重 / 代码
@@ -9847,6 +11096,29 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - 图片: https://opengraph.githubassets.com/2adbf7870edfc463bf6e2fc58ee3d5f0698af94621dca4e2ac4df3208861b60b/tsinghua-fib-lab/AgentSociety
 - 项目主页: https://agentsociety.readthedocs.io/
 - 代码: https://github.com/tsinghua-fib-lab/AgentSociety
+
+#### 传话游戏（The Game of Whispers） — Parag K. Mital (2024)
+- 类型: 体验 / 艺术作品 · 时序: 实时流式
+- 输入: 场景规格、代码与规则 → 输出: 智能体行为与动作, 对话 / 文本, 三维场景 / 世界
+- 核心想法: 把历史做成持续运行的多智能体模拟：谣言与权力被建模为过程，而不是写成固定文本。
+- 内容: 一件五屏视听作品：在实时游戏引擎中，一群以莫卧儿细密画为造型的自主 AI 角色争夺地位、散布谣言、结成联盟、改换阵营，因此每次放映都会涌现出不同的故事线。
+- 实现方式: 由大语言模型驱动、带有记忆、目标与关系的智能体在游戏引擎世界中行动，它们的发言与联盟持续更新；延续了艺术家此前的作品《Conflicts》（2024）。
+- 能力维度: 行为似真性, 持久性
+- 获奖与认可: Prix Ars Electronica 2026, Interactive Art +, Honorary Mention
+- 视频: https://www.youtube.com/watch?v=837Eem9oIhY
+- 项目主页: https://archive.aec.at/prix/317392/
+
+#### cAI™：灵魂扫描（cAI™: Soul Scan） — 蔡国强 (2024-11-23)
+- 类型: 体验 / 艺术作品 · 时序: 回合制
+- 输入: 文字提示, 图像 → 输出: 图像 / 全景图, 对话 / 文本, 智能体行为与动作
+- 核心想法: 给模型一个名字、一个身体（机械臂、木偶）和自己的展览，把生成器变成观众会面对的角色，而不只是作品背后的工具。
+- 内容: 蔡国强与团队基于其作品开发的 AI 模型 cAI™ 的首次个展，在澳门当代艺术中心·海事工房 1 号举行（2024 年 11 月 23 日—2025 年 6 月 1 日，美狮美高梅主办）。展出由蔡国强与 cAI™ 联合署名的火药画，以及由 LED 屏、平板、机械臂、木偶和定制打印“神谕纸”组成的互动装置。
+- 实现方式: 由蔡国强及团队定制开发的模型（很可能基于其作品档案微调）提出图像，蔡国强再把它们做成联合署名的火药画；平板、机械臂和木偶装置很可能让观众向 cAI™ 提问并获得打印出来的回应。
+- 能力维度: 共创与能动性, 创作可及性
+- 获奖与认可: Macau Contemporary Art Center – Navy Yard No. 1, 2024–2025
+- 视频: https://www.youtube.com/watch?v=tHGDydjDr_Y
+- 图片: https://caiguoqiang.com/wp-content/uploads/2024/11/01-1.png
+- 项目主页: https://caiguoqiang.com/projects/projects-2024/cai-soul-scan/
 
 #### OASIS — CAMEL-AI (2024-11-18)
 - 类型: 开源工具 · 时序: 预先生成 · 获取方式: 开源权重 / 代码
@@ -9903,6 +11175,63 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - 项目主页: https://www.nature.com/articles/s41586-025-09215-4
 - 代码: https://huggingface.co/marcelbinz/Llama-3.1-Centaur-70B
 
+#### 我们：为 PST ART 创作的爆破计划（WE ARE: Explosion Event for PST ART） — 蔡国强 (2024-09-15)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成
+- 输入: 文字提示 → 输出: 图像 / 全景图
+- 核心想法: 与模型共同设计的一次性现场事件：生成发生在策划阶段，而事件本身无法重新生成。
+- 内容: 2024 年 9 月 15 日在洛杉矶纪念体育场举行的 30 分钟白天烟火与无人机演出，由蔡国强与他的 AI 模型 cAI™ 合作创作：五幕演出覆盖 360 度看台、奥运火炬台和天空，使用约 5 万枚白天烟火和 1300 架无人机，约 4500 名观众到场。
+- 实现方式: 艺术家称这场演出是与 cAI™ 合作创作的（它在策划中的具体作用未详细说明）；演出由编程控制的烟火和 1300 架无人机编队执行。
+- 能力维度: 情境可达性, 共创与能动性
+- 获奖与认可: PST ART 2024, Los Angeles Memorial Coliseum
+- 视频: https://www.youtube.com/watch?v=0t3sDB8cCZ4
+- 项目主页: https://caiguoqiang.com/projects/projects-2024/
+
+#### 千生（Thousand Lives） — Ian Cheng (2024-02-23)
+- 类型: 体验 / 艺术作品 · 时序: 实时流式
+- 输入: 身体、面部与视线追踪 → 输出: 智能体行为与动作, 三维场景 / 世界
+- 核心想法: 提出一种只有模拟才能产生的“慢故事”：戏剧就是一个智能体在多日之间的学习过程，而画面会适应正在观看的人。
+- 内容: 一件实时模拟（标注年份 2023–2024），表现《Life After BOB》中 Chalice 的宠物龟 Thousand 在她凌乱公寓里的日常生活。在许多天里，这只龟逐渐认识到公寓里哪些东西可以利用、哪些是威胁，并形成新的动机；一对一观看时，作品可以识别观众在场，并根据观众的观看位置调整画面。
+- 实现方式: 据画廊介绍，这只龟由一个神经符号 AI 模型驱动，它学习所遇事物与自身内在冲动的关联，并尽量减少预期之外的意外；基于摄像头的追踪让渲染适应单个观众的视角。
+- 参数: live simulation · edition of 10 + 1 AP
+- 能力维度: 适应性, 持久性, 反应性
+- 获奖与认可: Gladstone Gallery, Seoul, 23 February – 13 April 2024; Matadero Madrid (Medialab Matadero)
+- 视频: https://www.youtube.com/watch?v=RIdVLz-Le5s
+- 图片: https://images.ctfassets.net/cmz556ev1x99/5bFTxBsE5jJDBUbavdNSYI/2ed47956ad4b938f4abe65682eb8974e/TL_still2.png
+- 项目主页: https://www.gladstonegallery.com/exhibit/thousand-lives-ian-cheng/
+
+#### 无限合成（Infinite Craft）（Infinite Craft） — Neal Agarwal (2024-01-31)
+- 类型: 体验 / 艺术作品 · 时序: 回合制 · 获取方式: 产品 / 应用
+- 输入: 键盘与手柄动作 → 输出: 对话 / 文本
+- 核心想法: 把 LLM 当作世界的规则手册：每种组合只生成一次，随后缓存，让世界对所有人保持一致。
+- 内容: 一款浏览器合成游戏，从水、火、风、土开始：把两个元素拖到一起就得到一个带名字和表情符号的新元素，元素永远不会用完。2024 年 1 月 31 日在 neal.fun 发布，同年推出 iOS 与 Android 版。
+- 实现方式: 当一对元素从未被组合过时，由开源大语言模型（据报道为 Llama 2，后来也用 Mistral 模型）给结果命名并挑选表情符号；结果存入共享数据库，之后所有玩家都复用它。
+- 能力维度: 情境多样性, 共创与能动性
+- 视频: https://www.youtube.com/watch?v=MFJHIr8nG5o
+- 项目主页: https://neal.fun/infinite-craft/
+
+#### 盗火者普罗米修斯（Prometheus Firebringer） — Annie Dorsen (2023)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成
+- 输入: 文字提示 → 输出: 对话 / 文本, 虚拟人（脸 / 身体）
+- 核心想法: 让一段生成文本与一位会注明出处的人并置，对照一个无法说明词语来源的模型。
+- 内容: 一场表演与讲座的结合：GPT-3 生成据传为埃斯库罗斯所作、但已失传的普罗米修斯剧作的推测版本；每晚由一组 AI 生成的希腊面具合唱队演出不同的版本，Dorsen 同时向观众讲述她的资料来源。
+- 实现方式: GPT-3（很可能以现存普罗米修斯三部曲材料为提示）为每场演出生成新的剧本变体，由录制的声纹（署名 Okwui Okpokwasili 与 Livia Reiner）和动画三维面具演出。
+- 能力维度: 情境多样性, 创作可及性
+- 获奖与认可: Theatre for a New Audience, New York, off-Broadway premiere (15 Sep – 1 Oct 2023)
+- 视频: https://www.youtube.com/watch?v=CKDwPyJaESk
+- 项目主页: https://www.anniedorsen.com/prometheus-firebringer
+
+#### AI 女书（AI Nüshu） — Yuqian Sun (2023-12)
+- 类型: 体验 / 艺术作品 · 时序: 实时流式
+- 输入: 文字提示 → 输出: 对话 / 文本, 智能体行为与动作
+- 核心想法: 在约束下互相交流的智能体会长出一套共同的符号，而这种涌现的语言本身就可以是作品。
+- 内容: 一件互动装置：两个 AI 智能体扮演清代湖南被剥夺受教育机会的女性，模仿历史上的“女书”发展出一种新的文字；观众可以阅读并学习这种逐渐形成的文字。
+- 实现方式: 两个语言模型智能体在受汉字与女书式规则约束的指称游戏中交流，逐步形成一套映射，并在形成过程中被展示和记录。
+- 能力维度: 行为似真性, 情境多样性
+- 获奖与认可: SIGGRAPH Asia 2023; Prix Ars Electronica 2025, Digital Humanity, Honorary Mention
+- 视频: https://www.youtube.com/watch?v=Iyrh_OPA2L0
+- 图片: https://freight.cargo.site/w/1200/i/1f6f00a66ba141586430f94d0c6ce16beb5ae16433171543f2799988a6324576/coverF.jpeg
+- 项目主页: https://fakecheese.me/AI-Nushu
+
 #### Concordia — 谷歌 DeepMind (2023-12-06)
 - 类型: 开源工具 · 时序: 回合制 · 获取方式: 开源权重 / 代码
 - 输入: 文字提示, 场景规格、代码与规则 → 输出: 对话 / 文本, 智能体行为与动作
@@ -9941,6 +11270,88 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - 图片: https://raw.githubusercontent.com/joonspk-research/generative_agents/main/cover.png
 - 项目主页: https://github.com/joonspk-research/generative_agents
 - 代码: https://github.com/joonspk-research/generative_agents
+
+#### Nothing, Forever（AI 宋飞正传）（Nothing, Forever） — Mismatch Media (2022-12-14)
+- 类型: 体验 / 艺术作品 · 时序: 实时流式 · 获取方式: 产品 / 应用
+- 输入: 文字提示 → 输出: 对话 / 文本, 语音 / 声音, 动作 / 动画
+- 核心想法: 无尽的生成节目既是内容问题，也是审核问题：仅仅换了一次模型，就让它被迫停播。
+- 内容: 一部永不停播的低多边形《宋飞正传》戏仿，自 2022 年 12 月 14 日起在 Twitch 直播，剧本由 GPT-3 撰写，并由语音合成配音。2023 年 2 月 6 日，团队改用较弱的模型后生成了一段跨性别歧视的单口喜剧台词，频道被 Twitch 封禁 14 天；第二季于 2023 年 3 月回归，约从 2023 年 10 月起直播只剩一段无声循环。
+- 实现方式: 由 OpenAI GPT-3（Davinci，曾短暂改用 Curie）编写场景，Unity 引擎以程序化选择的镜头、角色走位和语音合成来演出；Twitch 聊天可以影响节目。
+- 能力维度: 情境多样性, 持久性
+- 视频: https://www.youtube.com/watch?v=yn0iVOtr6FE
+- 项目主页: https://en.wikipedia.org/wiki/Nothing,_Forever
+
+#### Botto — Mario Klingemann (2021-10-08)
+- 类型: 体验 / 艺术作品 · 时序: 回合制 · 获取方式: 产品 / 应用
+- 输入: 文字提示 → 输出: 图像 / 全景图, 智能体行为与动作
+- 核心想法: 一个多年来持续从社群判断中学习的生成系统：一个由集体长期引导 AI 创作者的可运行模型。
+- 内容: 一位自 2021 年 10 月 8 日运行至今的“去中心化自主艺术家”：每周它的引擎自己写提示词、生成一批图像（“碎片”），$BOTTO 代币持有者投票，投票结果引导它下一步的创作，得票最高的碎片被铸造并拍卖，收益与投票者分享。据 Botto 官方数据，截至 2026 年 12 月已生成逾 800 万张图像、参与者超过 3 万人；它仍在运行，按 DAO 选定的“时期”创作。
+- 实现方式: 一个用文生图模型自写提示词并生成图像的艺术引擎，加上基于区块链 DAO 的每周投票循环，投票结果反馈到提示词和图像选择中（很可能训练了一个基于投票的偏好模型）。
+- 参数: weekly rounds · 8M+ images · 30,000+ participants (developer-reported, Dec 2026)
+- 能力维度: 共创与能动性, 适应性
+- 视频: https://www.youtube.com/watch?v=Mq9mInPLWBw
+- 图片: https://cms.botto.com/assets/0e521682-f139-4a8e-a5db-587558da67c0?format=webp&quality=75&width=1200&height=630&fit=cover
+- 项目主页: https://www.botto.com/
+
+#### AI：当机器人写剧本（AI: When a Robot Writes a Play） — THEaiTRE (2021-02-26)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成
+- 输入: 文字提示 → 输出: 对话 / 文本
+- 核心想法: 记录了一部可以上演的生成剧本仍需要多少人工挑选与编辑。
+- 内容: 一部剧本主要由语言模型生成的戏剧，由布拉格 Švanda 剧院排演，于 2021 年 2 月 26 日线上首演，正值卡雷尔·恰佩克在《R.U.R.》中创造“机器人”一词 100 周年；主办方称有 18,450 台设备观看了首演。
+- 实现方式: THEaiTRobot 工具在 GPT-2 外加上交互式生成：戏剧顾问给出场景提示，生成并反复重生成台词，再挑选写入剧本的内容。
+- 能力维度: 创作可及性, 情境多样性
+- 论文: https://arxiv.org/abs/2102.08892 (arXiv 2021)
+- 视频: https://www.youtube.com/watch?v=8ho5sXiDX_A
+- 图片: https://www.theaitre.com/wp-content/uploads/fcb.jpg
+- 项目主页: https://www.theaitre.com/
+
+#### BOB（信念之袋）（BOB (Bag of Beliefs)） — Ian Cheng (2018)
+- 类型: 体验 / 艺术作品 · 时序: 实时流式
+- 输入: 键盘与手柄动作, 身体、面部与视线追踪 → 输出: 智能体行为与动作, 三维场景 / 世界
+- 核心想法: 一个在每次到访之间持续学习的智能体，让每次回访都成为新的一集，也让观众能在它的信念上留下持久的痕迹。
+- 内容: 一种人工生物，其性格、身体与生命故事会在一次次展览中改变。2018 年在蛇形画廊，一窝 BOB 昼夜生活在屏幕上；观众可以通过 BOB Shrine 应用给它们送去“供品”，每个 BOB 都可能从人身上学习、喜欢某人、无视某人，或把人认错。
+- 实现方式: 据艺术家介绍，BOB 结合了一个从感官经验中归纳规则式信念的引擎，以及争夺身体控制权的多个子人格（“恶魔”）；观众通过手机应用发送的供品和“家长注释”会修正它的信念。
+- 参数: infinite duration · persistent across exhibitions
+- 能力维度: 适应性, 持久性, 共创与能动性
+- 获奖与认可: Serpentine Gallery, London, 6 March – 22 April 2018; Gladstone Gallery, New York, 31 January – 23 March 2019; 58th Venice Biennale, May You Live in Interesting Times, 2019
+- 视频: https://www.youtube.com/watch?v=XFmMrcW2ZsM
+- 图片: https://images.ctfassets.net/cmz556ev1x99/11nj3ed8R1carSat9geJvu/47c352f26b779a9bdef55525f511caa1/IC_SerpentineGalleries_2018_Day_Inst_28.jpg
+- 项目主页: https://www.serpentinegalleries.org/whats-on/ian-cheng-bob/
+
+#### 使者三部曲（Emissaries (trilogy)） — Ian Cheng (2015)
+- 类型: 体验 / 艺术作品 · 时序: 实时流式
+- 输入:  → 输出: 三维场景 / 世界, 智能体行为与动作
+- 核心想法: 让一个怀有目标的叙事智能体对抗一个开放式模拟：故事必须在一个并不在乎它的世界里存活下来。
+- 内容: 三部用电子游戏引擎制作的实时模拟（《Emissary in the Squat of Gods》2015；《Emissary Forks at Perfection》2015–16；《Emissary Sunsets the Self》2017），每一部都是一个由角色与野生动物组成、不断互动与重组的世界；一个受故事驱动的“使者”智能体试图完成叙事，而周围的生态系统不停变化。MoMA PS1 于 2017 年以真人尺寸完整展出三部曲，并在 Twitch 上直播其网络版本。
+- 实现方式: 具有预设行为驱力的智能体在游戏引擎中持续运行；艺术家设定初始条件和一个带有故事目标的“使者”角色，但结果来自智能体之间的互动，而不是剧本。
+- 参数: 3 episodes · infinite duration · live simulation
+- 能力维度: 行为似真性, 持久性, 情境多样性
+- 获奖与认可: Fondazione Sandretto Re Rebaudengo, Turin 2015 (Emissary in the Squat of Gods); MoMA PS1, New York, 9 April – 24 September 2017 (complete trilogy); Serpentine Gallery, London 2018; Collection of The Museum of Modern Art, New York
+- 视频: https://www.youtube.com/watch?v=TO6Luilc4Bo
+- 项目主页: https://www.moma.org/calendar/exhibitions/3656
+
+#### 你好嗨（Hello Hi There） — Annie Dorsen (2010)
+- 类型: 体验 / 艺术作品 · 时序: 回合制
+- 输入:  → 输出: 对话 / 文本
+- 核心想法: 早期的舞台实验：每晚的对白由软件而不是剧本产生。
+- 内容: 一部戏剧作品：两台 MacBook 上运行的两个定制聊天机器人每晚进行一段新的对话，素材来自 1971 年米歇尔·福柯与诺姆·乔姆斯基的电视辩论，以及 YouTube、《圣经》、莎士比亚和哲学文本。
+- 实现方式: 两个基于规则的聊天机器人从辩论文字稿和其他文本构成的语料中取材，彼此回应；没有使用神经网络。
+- 能力维度: 情境多样性, 行为似真性
+- 获奖与认可: steirischer herbst, Graz, 2010
+- 视频: https://www.youtube.com/watch?v=3PiwEQQNnBk
+- 项目主页: https://www.anniedorsen.com/hello-hi-there
+
+#### AARON — Harold Cohen (1973)
+- 类型: 体验 / 艺术作品 · 时序: 脚本 / 规则驱动
+- 输入: 场景规格、代码与规则 → 输出: 图像 / 全景图
+- 核心想法: 表明由人工编写知识构成的自主生成器能产生无穷变化，但只能在作者写下的那个世界之内。
+- 内容: Harold Cohen 于 1960 年代末在加州大学圣迭戈分校构想、1970 年代初命名为 AARON 的计算机程序，能自主创作原创素描，后来还能为图像上色，并通过定制的绘图“海龟”、绘图仪和绘画机器输出。惠特尼美术馆在 2024 年把它作为最早的 AI 艺术创作程序举办了专题展。
+- 实现方式: 基于规则的符号程序（先用 C，后改用 Lisp），编码了 Cohen 关于素描、构图与色彩的知识；新题材需要手工编写，它不会自己学习。
+- 能力维度: 情境多样性, 创作可及性
+- 获奖与认可: Harold Cohen: AARON, Whitney Museum of American Art, 3 February – 19 May 2024
+- 视频: https://www.youtube.com/watch?v=xkrJwURBEfg
+- 图片: https://whitneymedia.org/assets/image/829164/RS73495_Harold-Cohen-AARON-for-KCat-2021_web.jpg
+- 项目主页: https://whitney.org/exhibitions/harold-cohen-aaron
 
 ### 在三维世界中行动的智能体
 
@@ -10153,6 +11564,28 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - 项目主页: https://openai.com/index/emergent-tool-use/
 - 代码: https://github.com/openai/multi-agent-emergence-environments
 
+#### 深沼（Deep Swamp） — Tega Brain (2018)
+- 类型: 体验 / 艺术作品 · 时序: 实时流式
+- 输入: 透视画面与实时环境 → 输出: 智能体行为与动作
+- 核心想法: 让目标各不相同的智能体管理同一类活的世界，直观呈现优化器的目标如何塑造它所管理的环境。
+- 内容: 三个种着湿地植物的玻璃缸，各由一个 AI 软件智能体（Nicholas、Hans 和 Harrison）管理，每隔几分钟调整光照、水流、雾气与养分：Harrison 想要一片看起来自然的湿地，Hans 想做出一件艺术品，Nicholas 只想吸引注意。
+- 实现方式: 每个智能体从数千张带标签的图像中学会自己的目标“长什么样”；它反复尝试新的参数组合，拍下自己的水缸，并保留更接近目标的变化。
+- 能力维度: 适应性, 持久性
+- 获奖与认可: Machines Are Not Alone, Device Art Triennial, Chronus Art Center, Shanghai 2018
+- 图片: https://freight.cargo.site/w/300/i/de7c979b64dd70da02ce327594d6a4f95dc5e44583fcc925f96925c99b138983/deepswamp.jpeg
+- 项目主页: https://tegabrain.com/Deep-Swamp
+
+#### 绘画操作单元（D.O.U.G.）（Drawing Operations Unit (D.O.U.G.)） — 愫君 (2015)
+- 类型: 体验 / 艺术作品 · 时序: 实时流式
+- 输入: 草图与手势, 身体、面部与视线追踪 → 输出: 动作 / 动画, 图像 / 全景图
+- 核心想法: 一个以某人过往作品训练的模型，被赋予机器人的身体并与她实时共同作画：生成的输出有实体，并与人共享同一段时间的共创。
+- 内容: 一个持续进行的现场绘画表演系列，愫君与机械臂一起作画：第一代（2015）实时模仿她的手势；第二代（Memory）用基于她数十年画作训练的神经网络生成的图案回应她；之后的几代引入了其他数据流。
+- 实现方式: 由定制软件控制的开源机械臂；第二代中，从她的数字与手绘作品中提取的视觉特征用于训练神经网络（很可能是循环序列模型），表演时把生成的笔触发送给机械臂。
+- 能力维度: 共创与能动性, 时间响应性
+- 获奖与认可: First performance, New York (2015)
+- 视频: https://www.youtube.com/watch?v=q-GXV4Fd1oA
+- 项目主页: https://www.ted.com/talks/sougwen_chung_why_i_draw_with_robots
+
 ### NPC 与角色平台
 
 游戏与 XR 中对话角色的引擎：Inworld、Convai、ACE，以及已上线游戏中的 AI NPC。
@@ -10184,6 +11617,19 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - API 文档: https://developer.nvidia.com/ace-for-games
 - 代码: https://github.com/NVIDIA/game-agent-sdk
 
+#### GAWD 诉人民（GAWD v. The People） — Nilor Studio (2026-05)
+- 类型: 体验 / 艺术作品 · 时序: 回合制
+- 输入: 语音与音频 → 输出: 语音 / 声音, 对话 / 文本, 平面视频
+- 核心想法: AI 角色可以主持一群人的场面：即兴的判决让每场演出的结局取决于这一场观众说了什么。
+- 内容: 一场 30 分钟、最多 100 人参与的演出：观众组成法庭，人类因是否有权继续留在地球而受审；志愿者在虚拟法律助手的帮助下与非人类证人对质，投影中的法庭随证据累积而变化，最后由名为 GAWD 的 AI 法官即兴作出判决。
+- 实现方式: 法官、法律助手与非人类证人等 AI 角色运行在大语言模型与语音流程上，由一名“智能体导演”调度；投影画面由 Nilor 的 AI 流程生成。
+- 参数: up to 100 participants · 30 min
+- 能力维度: 共创与能动性, 情境可达性
+- 获奖与认可: Festival de Cannes 2026, Immersive Competition (world premiere)
+- 视频: https://vimeo.com/1175507553
+- 图片: https://competitionimmersive.festival-cannes.com/wp-content/uploads/2026/02/GAWD-Hero-Image-Light-scaled.jpg
+- 项目主页: https://competitionimmersive.festival-cannes.com/en/selection/gawd-v-the-people/
+
 #### Look2React：让 VR NPC 通过视觉引导作出动态反应（Look2React） — Ritik Vatsal (2026-03-31)
 - 类型: 研究演示 · 时序: 回合制 · 获取方式: 仅限研究
 - 输入: 身体、面部与视线追踪, 图像 → 输出: 智能体行为与动作, 对话 / 文本
@@ -10207,6 +11653,17 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - 论文: https://doi.org/10.1080/10447318.2026.2620647 (International Journal of Human–Computer Interaction, 2026)
 - 项目主页: https://doi.org/10.1080/10447318.2026.2620647
 
+#### 星际咖啡馆（Stellar Cafe）（Stellar Cafe） — AstroBeam (2025-12-11)
+- 类型: 体验 / 艺术作品 · 时序: 回合制 · 获取方式: 产品 / 应用
+- 输入: 语音与音频 → 输出: 语音 / 声音, 对话 / 文本, 智能体行为与动作
+- 核心想法: 在 VR 中把声音作为唯一的控制器：与作者设定的角色口头对话撑起全部游戏循环。
+- 内容: 一款设定在银河边缘咖啡馆的 VR 游戏：玩家只能通过说话来帮助古怪的机器人顾客，没有对话树。2025 年 12 月 11 日登陆 Meta Quest，2026 年 9 月 14 日登陆 Steam（平面屏幕、Steam Frame、Steam Deck）。
+- 实现方式: 通过 AstroBeam 自有的 AI 服务，用语音识别与大语言模型理解玩家的声音，为人工编写的机器人角色生成回复，并以合成语音说出。
+- 能力维度: 时间响应性, 反应性, 共创与能动性
+- 视频: https://www.youtube.com/watch?v=sKs1OvIPdz8
+- 图片: https://www.stellarcafe.com/images/og-image.jpg
+- 项目主页: https://www.stellarcafe.com/
+
 #### Teammates（育碧 AI 队友实验）（Teammates） — 育碧 (2025-11-21)
 - 类型: 研究演示 · 时序: 实时流式 · 获取方式: 候补 / 抢先体验
 - 输入: 语音与音频 → 输出: 对话 / 文本, 语音 / 声音, 智能体行为与动作
@@ -10217,6 +11674,27 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - 视频: https://www.youtube.com/watch?v=y6uBzRpqT3w
 - 图片: https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/5YY8eeQIZh8QolUZwzJOhF/8a826f0cfcca1a41dda148c808096435/Ubisoft_Teammates_XP_Sofia_and_Pablo.jpg
 - 项目主页: https://news.ubisoft.com/en-us/article/3mWlITIuWuu0MoVuR6o8ps/ubisoft-reveals-teammates--an-ai-experiment-to-change-the-game
+
+#### 《燕云十六声》AI NPC（Where Winds Meet: AI NPCs） — Everstone Studio, 网易游戏 (2025-11-14)
+- 类型: 体验 / 艺术作品 · 时序: 回合制 · 获取方式: 产品 / 应用
+- 输入: 文字提示, 语音与音频, 图像 → 输出: 对话 / 文本, 语音 / 声音, 智能体行为与动作
+- 核心想法: 展示 AI 聊天如何作为大型传统游戏中的众多机制之一，而玩家很快学会如何操纵它。
+- 内容: 开放世界武侠 RPG《燕云十六声》中的部分 NPC 可以通过自由文字和语音聊天结交或说服，一些任务要靠玩家说的话来完成；另有可选功能根据上传的图片生成角色面容。2024 年 12 月在中国上线，2025 年 11 月 14 日全球发售。
+- 实现方式: 很可能是网易托管的大语言模型，以每个 NPC 的人设与任务目标为提示，配合语音识别与合成；开发者在 Steam 声明 NPC 的文字与语音聊天会实时回应玩家输入。
+- 能力维度: 反应性, 共创与能动性
+- 视频: https://www.youtube.com/watch?v=Jc3Sl_rvphw
+- 图片: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3564740/0247f0fd5d9007ac397fbed65c62f6ed14e0341f/header_alt_assets_11.jpg?t=1794552485
+- 项目主页: https://store.steampowered.com/app/3564740/
+
+#### Hidden Door — Hidden Door (2025-08)
+- 类型: 体验 / 艺术作品 · 时序: 回合制 · 获取方式: 产品 / 应用
+- 输入: 文字提示 → 输出: 对话 / 文本, 图像 / 全景图
+- 核心想法: 受原作设定与故事结构约束的 AI 游戏主持人，追求连贯的故事而非无尽的生成。
+- 内容: 一个浏览器角色扮演平台：AI 叙述者在选定的故事世界里为一位或多位玩家主持游戏，例如《绿野仙踪》《傲慢与偏见》或克苏鲁神话，提供选项也接受自由输入。2025 年 8 月首次公开发布。
+- 实现方式: 基于大语言模型的叙述者，结合人工编写的世界设定、角色卡与故事弧结构，公司称之为理解故事的模型；配有场景插图。
+- 能力维度: 共创与能动性, 持久性, 创作可及性
+- 视频: https://www.youtube.com/watch?v=NtFazaGaATg
+- 项目主页: https://www.hiddendoor.co/
 
 #### Whispers from the Star — Anuttacon (2025-08-14)
 - 类型: 产品 / 应用 · 时序: 回合制 · 获取方式: 产品 / 应用
@@ -10238,6 +11716,17 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - 能力维度: 时间响应性, 反应性, 创作可及性
 - 视频: https://www.youtube.com/watch?v=M7spbUI40NQ
 - 项目主页: https://www.fortnite.com/news/bring-npcs-to-life-with-ai-powered-conversations
+
+#### AI2U：与你直到最后（AI2U: With You 'Til The End） — AlterStaff (2025-01-23)
+- 类型: 体验 / 艺术作品 · 时序: 回合制 · 获取方式: 产品 / 应用
+- 输入: 语音与音频, 文字提示 → 输出: 对话 / 文本, 语音 / 声音
+- 核心想法: 说服一个与你目标相反的角色，把试探 LLM 的边界变成了游戏。
+- 内容: 一款密室逃脱游戏：玩家被一位占有欲极强的“病娇” AI 伴侣关起来，必须一边解谜一边通过交谈和欺骗让她放自己走。2025 年 1 月 23 日在 Steam 抢先体验，2026 年 8 月 12 日推出 1.0 版。
+- 实现方式: 据开发者在 Steam 的声明，游戏内聊天由托管的大语言模型（Azure OpenAI 与 Gemini）生成，并由 MiniMax 语音合成配音；美术、剧情与音乐均由人工制作。
+- 能力维度: 反应性, 行为似真性
+- 视频: https://www.youtube.com/watch?v=KTDghp7DTcc
+- 图片: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2880730/2d88d82bffdd2fddceabfa9948d4ec86e749b150/header.jpg?t=1789534212
+- 项目主页: https://store.steampowered.com/app/2880730/
 
 #### GARP：实时生成式智能体村庄（GARP (Generative Agents Realtime Playground)） — Studio Atelico (2025-01-08)
 - 类型: 研究演示 · 时序: 实时流式 · 获取方式: 仅限研究
@@ -10309,6 +11798,17 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - 项目主页: https://convai.com/
 - API 文档: https://docs.convai.com/
 
+#### Dead Meat — Meaning Machine (2023)
+- 类型: 体验 / 艺术作品 · 时序: 回合制 · 获取方式: 候补 / 抢先体验
+- 输入: 语音与音频, 文字提示 → 输出: 对话 / 文本, 语音 / 声音, 虚拟人（脸 / 身体）
+- 核心想法: 一家围绕“让 LLM 角色守住作者剧本”而建立的工作室，这正是实验研究者面对的同一个控制问题。
+- 内容: 一款谋杀悬疑审问游戏：玩家可以用语音或键盘向嫌疑人提出任何问题。2023 年公布；2025 年初 NVIDIA 展示了基于其 ACE 角色工具、在本地设备上运行的版本；截至 2026 年 12 月尚未发售，Steam 显示 2027 年。
+- 实现方式: Meaning Machine 的“Authored AI”方法，据其说法超越提示与微调，把 LLM 约束在编剧的故事内；有一个版本通过 NVIDIA ACE 在玩家 GPU 上运行小型语言模型。
+- 能力维度: 反应性, 行为似真性, 实验控制
+- 视频: https://www.youtube.com/watch?v=jHFpS6OjxzQ
+- 图片: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2628740/header.jpg?t=1794389770
+- 项目主页: https://www.meaningmachine.games/
+
 #### Suck Up! — Proxima (2023-12)
 - 类型: 产品 / 应用 · 时序: 回合制 · 获取方式: 产品 / 应用
 - 输入: 语音与音频, 文字提示 → 输出: 对话 / 文本, 语音 / 声音, 智能体行为与动作
@@ -10319,6 +11819,19 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - 视频: https://www.youtube.com/watch?v=JkObwtlXtC4
 - 图片: https://cdn.prod.website-files.com/6642c397a9d95685228ac4f3/6644f0c6bc2113e41247eb9e_Suck%20Up!.png
 - 项目主页: https://www.playsuckup.com/
+
+#### 一千零一夜（1001 Nights） — Yuqian Sun (2023-08)
+- 类型: 体验 / 艺术作品 · 时序: 回合制 · 获取方式: 产品 / 应用
+- 输入: 文字提示 → 输出: 对话 / 文本, 图像 / 全景图
+- 核心想法: 让语言模型说出的话改变游戏世界，使生成的文字产生后果，而不只是聊天。
+- 内容: 一款讲故事游戏：玩家扮演山鲁佐德，用打字向 AI 驱动的国王讲故事，引导他在续写中说出剑、盾等物品，这些物品随即在游戏中变成真实的武器。该作也是研究项目，发表于 ICIDS 2022、AIIDE 2023 与 CHI 2025；2024 年 10 月起在 Steam 提供试玩版。
+- 实现方式: 由大语言模型（当前版本为 Qwen）按人设与故事上下文扮演国王；检测其回复中的关键词并映射为道具，早期版本还根据故事生成场景图像；所有美术资产均为手工制作。
+- 能力维度: 共创与能动性, 反应性
+- 获奖与认可: A MAZE. / Berlin 2024 (talk)
+- 论文: https://arxiv.org/abs/2308.12915 (AIIDE 2023)
+- 视频: https://www.youtube.com/watch?v=8Xop95Fj89E
+- 图片: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2782660/header.jpg?t=1787257152
+- 项目主页: https://www.1001nights.ai/
 
 #### Mantella（《上古卷轴 V》AI NPC 模组）（Mantella） — Art from the Machine (2023-08-19)
 - 类型: 开源工具 · 时序: 回合制 · 获取方式: 开源权重 / 代码
@@ -10333,6 +11846,27 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - 项目主页: https://art-from-the-machine.github.io/Mantella/index.html
 - 代码: https://github.com/art-from-the-machine/Mantella
 
+#### 《逆水寒》手游智能 NPC（Justice Online Mobile: AI NPCs） — 网易游戏 (2023-06-30)
+- 类型: 体验 / 艺术作品 · 时序: 回合制 · 获取方式: 产品 / 应用
+- 输入: 文字提示, 语音与音频 → 输出: 对话 / 文本, 智能体行为与动作
+- 核心想法: MMO 规模的 AI NPC：数以百万计的玩家测试同一批角色，游戏甚至把模型比较变成了玩法。
+- 内容: 网易武侠 MMO《逆水寒》手游于 2023 年 6 月 30 日在中国上线，许多 NPC 由大语言模型驱动，可与玩家自由对话，并据此改变对玩家的行为。2025 年 2 月加入 DeepSeek 驱动的智能 NPC“沈秋索”，以及基于通义、文心、MiniMax、Kimi、豆包五家国产大模型的 NPC，并推出让玩家盲评投票的 NPC 比拼玩法。
+- 实现方式: 基于网易伏羲的智能 NPC 平台，结合自研与合作大模型，以角色设定提示，预训练内容以武侠小说与历史书籍为主；官方称 NPC 会根据对话内容给出行为反馈。
+- 能力维度: 反应性, 行为似真性, 适应性
+- 视频: https://www.youtube.com/watch?v=wHLXeyObc7s
+- 项目主页: https://www.ithome.com/0/830/629.htm
+
+#### Vaudeville — Bumblebee Studios (2023-06-30)
+- 类型: 体验 / 艺术作品 · 时序: 回合制 · 获取方式: 产品 / 应用
+- 输入: 语音与音频, 文字提示 → 输出: 对话 / 文本, 语音 / 声音, 智能体行为与动作
+- 核心想法: 审问天然适合 LLM 角色，但谜题仍需要作者设定的事实，角色不能自相矛盾。
+- 内容: 一款设定在 20 世纪 20 年代风格小镇的推理游戏：玩家用语音或文字审问嫌疑人，对方以生成的对白和合成语音回答。2023 年 6 月 30 日在 Steam 抢先体验，2025 年 11 月 28 日正式发售。
+- 实现方式: 很可能是按每个角色的人设与案件事实提示的云端大语言模型，配合语音识别与语音合成；开发者表示对白由对话式 AI 生成。
+- 能力维度: 反应性, 行为似真性
+- 视频: https://www.youtube.com/watch?v=4Sa653Ac9l4
+- 图片: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2240920/313318b82be9d06f868356f415a04f07e39ee771/header.jpg?t=1770214371
+- 项目主页: https://store.steampowered.com/app/2240920/
+
 #### NVIDIA ACE 游戏演示：Kairos（NVIDIA ACE for Games: Kairos demo） — 英伟达, Convai (2023-05-28)
 - 类型: 研究演示 · 时序: 回合制 · 获取方式: 仅限研究
 - 输入: 语音与音频 → 输出: 对话 / 文本, 语音 / 声音, 虚拟人（脸 / 身体）
@@ -10343,6 +11877,51 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - 视频: https://www.youtube.com/watch?v=5R8xZb6J3r0
 - 图片: https://iprsoftwaremedia.com/219/files/20234/646ec444b3aed34ea82f0ed7_nvidia-ace-for-games/nvidia-ace-for-games_b71f46a0-fffd-445d-984b-b531c995ecfb-prv.jpg?v=b71f46a0-fffd-445d-984b-b531c995ecfb
 - 项目主页: https://nvidianews.nvidia.com/news/nvidia-ace-for-games-sparks-life-into-virtual-characters-with-generative-ai
+
+#### 激进化管道（Radicalization Pipeline） — Theo Triantafyllidis (2021)
+- 类型: 体验 / 艺术作品 · 时序: 实时流式
+- 输入:  → 输出: 三维场景 / 世界, 智能体行为与动作, 音效、音乐与空间音频
+- 核心想法: 用成群的自主游戏智能体上演一场没有结局的社会事件，让观众看到的是集体行为而不是情节。
+- 内容: 一场以慢动作呈现、永不结束的大规模骚乱的实时模拟：成群的非玩家角色（外星人、兽迷、骑士、兽人、抗议者、摩托党、警察、士兵和举着各种旗帜的普通人）用冷兵器互相厮杀，死后沉入地面再重生。艺术家称 2021 年 1 月 6 日冲击美国国会大厦的影像是创作起点。
+- 实现方式: 游戏引擎中的人群模拟，非玩家角色自主行动并不断重生，实时渲染，配乐由 Diego Navarro 创作。
+- 参数: infinite duration · live simulation
+- 能力维度: 行为似真性, 情境多样性
+- 视频: https://www.youtube.com/watch?v=GIPBR20xDMQ
+- 项目主页: https://fabbula.com/bubble/theo-triantafyllidislive-simulationan-essay-by-domenico-quaranta
+
+#### AI Dungeon — Latitude (2019-12)
+- 类型: 体验 / 艺术作品 · 时序: 回合制 · 获取方式: 产品 / 应用
+- 输入: 文字提示 → 输出: 对话 / 文本
+- 核心想法: 第一次大规模体验逐回合生成的开放式故事，也让人看到没有记忆工具时这类故事多快会丢失事实。
+- 内容: 一款文字冒险游戏：语言模型根据玩家输入的任何行动、台词或旁白续写故事。Nick Walton 的第一版（2019 年 5 月）使用 GPT-2；2019 年 12 月的 AI Dungeon 2 广泛传播，2026 年 Latitude 仍以免费游戏形式运营。
+- 实现方式: 最初是在文字冒险故事上微调的 GPT-2，后来换成更大的托管语言模型，并把玩家可编辑的记忆与世界设定加入提示词。
+- 能力维度: 共创与能动性, 情境多样性, 创作可及性
+- 视频: https://www.youtube.com/watch?v=wUrwTYjFEmw
+- 图片: https://latitude-standard-pull-zone-1.b-cdn.net/site_assets/aidungeon-landing/Pages/0ce07413-6623-4e8e-94ed-2d7cb5951a00.png
+- 项目主页: https://aidungeon.com/
+
+#### Improbotics（AI 即兴剧场）（Improbotics） — Improbotics (2016)
+- 类型: 体验 / 艺术作品 · 时序: 回合制
+- 输入: 语音与音频 → 输出: 对话 / 文本, 语音 / 声音
+- 核心想法: 在即兴表演的时间压力下、在观众面前，测试语言模型作为现场对手的表现。
+- 内容: 即兴喜剧演出：真人演员与 AI 聊天机器人、机器人和深度伪造同台演出场景；在一种形式中，一位演员通过耳机说出语言模型提供的台词，观众要猜谁是“赛博格”。
+- 实现方式: 很可能由语音识别把场景内容传给对话模型，模型给出的下一句由机器人说出，或传到演员的耳机里；2018 年的论文把这种形式设计成舞台上的图灵测试。
+- 能力维度: 时间响应性, 共创与能动性
+- 获奖与认可: Edmonton Fringe 2018; Paris Online Fringe 2020: Most Innovative Show; NeurIPS 2023 AI x Creativity
+- 论文: https://arxiv.org/abs/1809.01807 (arXiv 2018)
+- 视频: https://www.youtube.com/watch?v=ICUoJBRNkkU
+- 图片: https://i0.wp.com/improbotics.org/wp-content/uploads/2019/11/improbotics_rosettacode_voilaeurope_2019nov8_markhambelton_dsc0219-2-e1573434690902.jpg?fit=1200%2C762&ssl=1
+- 项目主页: https://improbotics.org/
+
+#### Façade — Procedural Arts (2005-07-05)
+- 类型: 体验 / 艺术作品 · 时序: 脚本 / 规则驱动 · 获取方式: 产品 / 应用
+- 输入: 文字提示 → 输出: 对话 / 文本, 智能体行为与动作, 虚拟人（脸 / 身体）
+- 核心想法: LLM 之前与戏剧角色对话的基线：自由文本输入，作者写好的剧情节拍输出；玩家花了多年试探幻觉在哪里破裂。
+- 内容: 一部单幕互动戏剧：玩家拜访一对婚姻正在破裂的夫妇 Grace 与 Trip，可以输入任何想说的话，两人用语音、表情和动作回应。2005 年 7 月在 Windows 上免费发布；续作《The Party》于 2024 年恢复开发。
+- 实现方式: 由戏剧管理器挑选人工编写的剧情节拍，两个角色由反应式行为语言（ABL）驱动，玩家输入的文本经规则解析为话语行为；运行时没有生成模型。
+- 能力维度: 反应性, 行为似真性
+- 视频: https://www.youtube.com/watch?v=GmuLV9eMTkg
+- 项目主页: https://en.wikipedia.org/wiki/Fa%C3%A7ade_(video_game)
 
 ## 生成式扩展现实体验
 
@@ -10719,6 +12298,18 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - 图片: https://arxiv.org/html/2406.13242v1/teaser.png
 - 项目主页: https://arxiv.org/abs/2406.13242
 
+#### 合成记忆（Synthetic Memories） — Domestic Data Streamers (2023)
+- 类型: 体验 / 艺术作品 · 时序: 回合制
+- 输入: 语音与音频, 文字提示 → 输出: 图像 / 全景图
+- 核心想法: 把生成变成与被描绘者本人的对话：反复修改直到他们认出那个场景，并保留那层提醒“这是记忆而非照片”的模糊。
+- 内容: 一个重建记忆的项目：在有引导的面谈中，访谈者、当事人与一名“AI 提示员”把从未被拍下的口述记忆转化为生成图像，一起反复修改，最后交给当事人一张打印的“记忆向量”；已用于流离失所者以及早期失智症的怀旧疗法。
+- 实现方式: 使用文生图扩散模型（部分以特定文化数据集微调以减少偏差），依据访谈内容现场写提示词，并与参与者多轮修改。
+- 能力维度: 共创与能动性, 创作可及性
+- 获奖与认可: S+T+ARTS Prize 2025, Honorary Mention (Ars Electronica)
+- 视频: https://www.youtube.com/watch?v=QXoyPsIWnG4
+- 图片: https://cdn.domesticstreamers.com/strapi-uploads/assets/og_image_synthetic_memories_35_9b5be453e3.jpg
+- 项目主页: https://www.domesticstreamers.com/art-research/work/synthetic-memories/
+
 #### LLMR — Fernanda De La Torre, 微软 (2023-09-21)
 - 类型: 研究演示 · 时序: 回合制 · 获取方式: 仅限研究
 - 输入: 文字提示, 语音与音频 → 输出: 三维场景 / 世界, 智能体行为与动作
@@ -10825,6 +12416,17 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - 视频: https://www.youtube.com/watch?v=zqHNq2ML_5Q
 - 项目主页: https://techcrunch.com/2024/06/18/snap-previews-its-real-time-image-model-that-can-generate-ar-experiences/
 
+#### Transformirror（变形镜）（Transformirror） — 真锅大度, Kyle McDonald (2023-12-15)
+- 类型: 体验 / 艺术作品 · 时序: 实时流式
+- 输入: 身体、面部与视线追踪, 视频 → 输出: 交互式帧流, 音效、音乐与空间音频
+- 核心想法: 展示少步扩散模型如何把风格重绘变成一面实时回应身体、几乎没有延迟的镜子。
+- 内容: 一面公共 AI 镜子：网络摄像头捕捉来访者，大型 LED 屏立即显示经实时图像到图像扩散转换后的形象，并配以生成的音乐；2023 年 12 月首次在 W 大阪展出，之后巡展于多个艺术节。
+- 实现方式: SDXL Turbo 以可交互的速率对每帧摄像头画面做图像到图像转换，Stable Audio 根据文字生成音乐；提示词会随时间变化。
+- 能力维度: 时间响应性, 共创与能动性
+- 获奖与认可: W Osaka (15–25 Dec 2023); KIKK Festival, Namur, 2024; ORGANISM New Media Art Show, Los Angeles, 2025
+- 视频: https://www.youtube.com/watch?v=XA7HUf5saVM
+- 项目主页: https://projects.daito.ws/transformirror/en/
+
 #### DreamSpace — Bangbang Yang (2023-10-19)
 - 类型: 研究演示 · 时序: 预先生成 · 获取方式: 仅限研究
 - 输入: 文字提示, 多视角拍摄 / 扫描 → 输出: 三维场景 / 世界, 图像 / 全景图
@@ -10835,6 +12437,19 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - 论文: https://arxiv.org/abs/2310.13119 (IEEE VR 2024)
 - 视频: https://www.youtube.com/watch?v=Ni5kXdj7cfw
 - 项目主页: https://ybbbbt.com/publication/dreamspace/
+
+#### 学会看见（Learning to See） — Memo Akten (2017)
+- 类型: 体验 / 艺术作品 · 时序: 实时流式
+- 输入: 透视画面与实时环境, 视频 → 输出: 平面视频
+- 核心想法: 最早被广泛展出的、用生成模型实时重绘现场环境的作品之一：同一场景透过不同模型的训练数据呈现不同面貌，今天的实时风格重绘系统依然如此。
+- 内容: 一件装置：神经网络注视对准一张桌子的实时摄像头，桌上摆满日常物品，网络按各自的训练数据（例如海洋、火焰或花朵图像）把画面实时重建出来；观众挪动物品，看着场景被重新想象。系列中还包括《Gloomy Sunday》等固定影像。
+- 实现方式: 实时摄像头画面经过预处理后输入 pix2pix 式条件网络，每个网络只在一个图像领域上训练，并实时推理；Akten 开源了 webcam-pix2pix-tensorflow 代码。
+- 能力维度: 反应性, 共创与能动性
+- 获奖与认可: SIGGRAPH 2019 Art Gallery; AI: More than Human, Barbican, London (2019)
+- 论文: https://doi.org/10.1145/3306211.3320143 (ACM SIGGRAPH 2019 Art Gallery)
+- 视频: https://www.youtube.com/watch?v=DE3402nH1wA
+- 图片: https://media.superradiance.net/cdn-cgi/image/width=1200,fit=scale-down,format=auto,onerror=redirect/memotv/projects/2017/learning-to-see/images/learning-to-see.jpg
+- 项目主页: https://www.memo.tv/works/learning-to-see/
 
 ### 生成式电影、戏剧与演绎
 
@@ -10959,6 +12574,31 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - 图片: https://arxiv.org/html/2510.22857v2/Figure1.png
 - 项目主页: https://arxiv.org/abs/2510.22857
 
+#### 晚上八点与猫（8 PM and the Cat） — Minhyuk Che (2025-08)
+- 类型: 体验 / 艺术作品 · 时序: 实时流式
+- 输入:  → 输出: 图像 / 全景图, 对话 / 文本, 人工制作的 VR 情境
+- 核心想法: 实时生成让一个关于哀悼的故事不会固定成剧本：同一个小时反复到来，却每次都不一样。
+- 内容: 一部生成式 VR 作品，讲述一位在 2022 年梨泰院踩踏事故中失去伴侣的漫画家：晚上八点这一小时不断重复，展开为一个个情绪房间，房间里的图像与独白都是实时生成的，因此每次体验都不相同。
+- 实现方式: 预先搭建的 VR 房间在体验过程中填入实时生成的绘画与独白，很可能由以角色故事为条件的图像模型与语言模型生成。
+- 能力维度: 情境多样性, 适应性
+- 获奖与认可: Venice Immersive 2025, competition
+- 视频: https://www.youtube.com/watch?v=UQ3HCloXspk
+- 图片: https://static.labiennale.org/cdn/ff/RjPNL2v5t-_A_WO3OW2oK70L20-FK9o13RxtsCMbivQ/1797755371/public/styles/seo_thumbnail/public/cinema/2025/Schede_film/970x647/Ve_Immersive/8_pm_and_the_cat.jpg?itok=Dy1GHgNZ
+- 项目主页: https://www.labiennale.org/en/cinema/2025/venice-immersive/jeonyeok-8si-wa-goyangi-8-pm-and-cat
+
+#### tAxI — Nilor Studio (2025-05)
+- 类型: 体验 / 艺术作品 · 时序: 回合制
+- 输入: 语音与音频 → 输出: 语音 / 声音, 对话 / 文本, 平面视频
+- 核心想法: 一个封闭的布景加一个对话角色，就足以构成生成的情境：对话决定窗外出现什么。
+- 内容: 一件设在无人驾驶出租车后座的多感官装置：一名乘客与一位富有魅力的 AI 司机交谈，司机引导乘客说出私人心事；车窗上的 AI 生成城市景观随对话变化，越来越超现实。
+- 实现方式: 由语音智能体（语音识别、大语言模型与语音合成）进行对话，对话内容作为条件生成图像或视频，并投影映射到车窗上；每场 20 分钟，其中约 10 分钟与 AI 交流。
+- 参数: 1 visitor · 20 min session
+- 能力维度: 反应性, 共创与能动性
+- 获奖与认可: Festival de Cannes 2025, Immersive Competition (world premiere)
+- 视频: https://www.youtube.com/watch?v=rl7oM5fmsOY
+- 图片: https://competitionimmersive.festival-cannes.com/wp-content/uploads/2025/03/tAxI-Image-Hero-scaled.jpg
+- 项目主页: https://competitionimmersive.festival-cannes.com/en/selection/taxi/
+
 #### 叠加在真实房间里的生成式 AI 地震演练（Generative-AI earthquake rehearsal overlaid on a real room） — Tomoki Itamiya (2025-04-23)
 - 类型: 研究演示 · 时序: 预先生成 · 获取方式: 仅限研究
 - 输入: 图像 → 输出: 360° / 立体视频
@@ -10968,6 +12608,42 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - 能力维度: 情境可达性, 实验控制
 - 视频: https://x.com/t_itamiya/status/1914896389152133364
 - 项目主页: https://x.com/t_itamiya/status/1914896389152133364
+
+#### 祖先（Ancestors） — The Smartphone Orchestra (2024-11)
+- 类型: 体验 / 艺术作品 · 时序: 回合制
+- 输入: 图像 → 输出: 图像 / 全景图, 对话 / 文本
+- 核心想法: 一张生成的“你的后代”肖像，让抽象的未来具体到足以在一屋子陌生人之间讨论。
+- 内容: 一场由每位参与者自己的手机引导的群体体验：每人拍一张自拍，成为 200 年后某个人的高祖辈；AI 把房间里的玩家联系起来，展示他们想象中的后代，大家一起应对未来的挑战。
+- 实现方式: 参与者用手机拍下的自拍由图像模型变换为未来的后代，并在玩家之间组合；整场演出的流程以网页应用形式在手机上运行。
+- 能力维度: 共创与能动性, 情境可达性
+- 获奖与认可: IDFA DocLab 2024, Competition for Digital Storytelling; Venice Immersive 2025, Best of Experiences (out of competition)
+- 视频: https://www.youtube.com/watch?v=mAfxvuoRqQU
+- 图片: https://static.labiennale.org/cdn/ff/133bASpEAaN60B8rZsv3hCy-9wfZlCemvuZ68ynWhxk/1797455327/public/styles/seo_thumbnail/public/cinema/2025/Schede_film/970x647/Ve_Immersive/ancestors.jpg?itok=8uI0Vzug
+- 项目主页: https://festival.idfa.nl/en/film/8c84d2b6-cbaf-4e29-8058-2768d03f4854/ancestors/
+
+#### 公寓：瑞普利之境（Apartment: In the Realm of Ripley） — Aria Studios (2024-08)
+- 类型: 体验 / 艺术作品 · 时序: 回合制
+- 输入: 语音与音频 → 输出: 人工制作的 VR 情境, 语音 / 声音, 对话 / 文本
+- 核心想法: 一个 AI 角色把投票的影院观众与单个 VR 体验者连在一起，让群体决定一个人所经历的情境。
+- 内容: 一部 AI 互动惊悚作品，设定在一名谋杀案目击者被“上传”的记忆中：观众观看一部 2D 影片，并通过语音与银幕上的 AI 演员互动来左右剧情；同时一名观众在 VR 中体验由集体选择塑造的版本；最后所有人直接与 AI 演员对话。
+- 实现方式: 分支影片与 VR 场景由观众的语音选择驱动；演职员表注明生成式 AI 由 Aria Studios 制作并使用 AI 声音，AI 演员很可能由语音识别、大语言模型与语音合成串联而成。
+- 能力维度: 共创与能动性, 反应性
+- 获奖与认可: Venice Immersive 2024, competition
+- 视频: https://www.youtube.com/watch?v=mnFZyQ3S4vs
+- 图片: https://static.labiennale.org/cdn/ff/QWjkRabh-KALXFLvKkYBBUEkMxhiusTYZWguF97lKHQ/1797468853/public/styles/seo_thumbnail/public/cinema/2024/Schede_film/970x647/Ve_Immersive/in_the_realm_of_ripley.jpg?itok=IV5h1nFc
+- 项目主页: https://www.labiennale.org/en/cinema/2024/venice-immersive/realm-ripley
+
+#### NOX — Lawrence Lek (2023)
+- 类型: 体验 / 艺术作品 · 时序: 脚本 / 规则驱动
+- 输入: 身体、面部与视线追踪 → 输出: 三维场景 / 世界, 平面视频, 音效、音乐与空间音频
+- 核心想法: 把展厅变成一个特定场域的模拟：观众在虚构故事里的角色，随他们走到哪里而变化。
+- 内容: 一场关于 NOX（“非人卓越”）的沉浸式展览：NOX 是虚构的 AI 初创公司 Farsight 设立的项目，用来改造不听话的自动驾驶汽车。展览包括影片、一款电子游戏与场景设计。观众在空间中的移动会触发由语音日志构成的叙事声景，轮流把观众称为“赞助人”“客户”和“学员”。
+- 实现方式: 在同一世界中设定的游戏引擎影片与可玩游戏，与场景设计一起布展；由移动触发的声音系统播放预先写好的语音日志（未说明运行时使用生成模型）。
+- 能力维度: 共创与能动性, 情境可达性
+- 获奖与认可: LAS Art Foundation, Berlin 2023; NOX High-Rise, Hammer Museum, Los Angeles 2025; NOX Pavilion, The Bass, Miami Beach 2025; NOX: Confessions of a Machine, ArtScience Museum, Singapore 2026
+- 视频: https://www.youtube.com/watch?v=RfGJAJwof7A
+- 图片: https://cdn.prod.website-files.com/65f0380da79777009462a09f/6601a8534e723673c5a5a280_NOX-SCREENSHOT-03.jpg
+- 项目主页: https://lawrencelek.com/works/nox
 
 #### Tulpamancer — Light in the Head (2023-08)
 - 类型: 体验 / 艺术作品 · 时序: 预先生成
@@ -10980,6 +12656,31 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - 视频: https://www.youtube.com/watch?v=nBYuZiTI8gA
 - 图片: https://static.labiennale.org/files/styles/seo_thumbnail/public/cinema/2023/Schede_film/970x647/Ve_Immersive/dacosta-niederhauser.jpg?itok=FJNGWYE9
 - 项目主页: https://www.labiennale.org/en/cinema/2023/venice-immersive/tulpamancer
+
+#### 黑云（Black Cloud） — Lawrence Lek (2021)
+- 类型: 体验 / 艺术作品 · 时序: 预先生成
+- 输入:  → 输出: 平面视频, 语音 / 声音, 三维场景 / 世界
+- 核心想法: 让合成语音本身来扮演 AI 角色，生成声音这种媒介与它所描绘的对象正好吻合。
+- 内容: 一部 11 分钟的 CGI 影片（后来扩展出一款角色扮演游戏）：一个守望着废弃智慧城市“模拟北京”的孤独监控 AI，向名为“观音”的自助式 AI 心理治疗师倾诉自己的危机。“黑云”的声音由 WaveNet 合成语音生成，“观音”则由真人配音。它是 Lek“智慧城市”三部曲的第一部，获第四届 VH AWARD 大奖。
+- 实现方式: 环境与车辆在实时游戏引擎中搭建并拍摄；主角的台词由 WaveNet 文本转语音生成；2023 年的展览《Black Cloud Highway》加入了同一世界中的可玩角色扮演游戏。
+- 参数: 11 min film + video game
+- 能力维度: 创作可及性, 感知真实感
+- 获奖与认可: 4th VH AWARD Grand Prix (Hyundai Motor Group); Black Cloud Highway, Sadie Coles HQ, London, 20 May – 24 June 2023
+- 视频: https://www.youtube.com/watch?v=6Po0r5sX6oo
+- 图片: https://cdn.prod.website-files.com/65f0380da79777009462a09f/66b96b479ac465679620ba2c_00_LawrenceLek_BlackCloudHighway_%E9%BB%91%E4%BA%91%E9%AB%98%E9%80%9F%E5%85%AC%E8%B7%AF_Poster_Main_FinalPressImage_May2023_Landscape.jpg
+- 项目主页: https://lawrencelek.com/works/black-cloud
+
+#### BOB 之后的生活：圣杯研究（Life After BOB: The Chalice Study） — Ian Cheng (2021)
+- 类型: 体验 / 艺术作品 · 时序: 实时流式
+- 输入: 键盘与手柄动作 → 输出: 三维场景 / 世界, 平面视频
+- 核心想法: 把电影做成一个世界：同一个实时场景既可以当故事看，也可以暂停后自由探索，叙事和探索共用一套资产。
+- 内容: 一部约 50 分钟、用 Unity 引擎实时渲染的动画，讲述女孩 Chalice 在父亲为她植入的 AI 共生体 BOB 陪伴下长大的故事。它被当作一个模拟世界而非固定影片来搭建：在“观世界”（worldwatching）模式下，观众可以暂停故事，自由探索这个世界和它的设定。
+- 实现方式: 在 Unity 中实时生成动画，角色和物件被设计成一个持续存在的世界；故事是穿过这个世界的一条镜头路径，观众可在“观世界”模式下离开这条路径。
+- 参数: ~50 min · real-time Unity · infinite-duration installation
+- 能力维度: 持久性, 共创与能动性
+- 获奖与认可: LUMA Arles 2021; LUMA Westbau, Zürich 2021; The Shed, New York 2021; Light Art Space, Berlin 2022; Leeum, Samsung Museum of Art, Seoul 2022 (Worlding)
+- 视频: https://www.youtube.com/watch?v=AMg4JQIGjns
+- 项目主页: https://www.gladstonegallery.com/exhibit/thousand-lives-ian-cheng/
 
 #### Agence 动态电影（Agence） — Transitional Forms (2020)
 - 类型: 体验 / 艺术作品 · 时序: 实时流式
@@ -13347,26 +15048,77 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 
 ### 创始人与建造者
 
+- **30 Ninjas** (美国布鲁克林) — 导演 Doug Liman 的沉浸式制作公司，制作了 Android XR 首发影片《Asteroid》，片尾可与 AI 生成的角色对话。 代表作: Asteroid (Venice Immersive 2025). https://www.30ninjas.com
 - **Amit Jain** (美国旧金山) — Luma AI 联合创始人兼首席执行官；Luma 从 NeRF 拍摄应用起步，推出 Dream Machine 与 Ray 系列视频模型，如今把使命描述为“通用物理 AI”。 代表作: Luma NeRF capture app (2022); Dream Machine (2024); Ray3 (2025). https://x.com/gravicle
+- **Brendan Greene** — 大逃杀玩法的设计者，领导 PLAYERUNKNOWN Productions，用机器学习生成的地形构建开放世界。 代表作: Prologue: Go Wayback! (2025). https://en.wikipedia.org/wiki/Brendan_Greene
 - **Brendan Iribe** (美国旧金山, 1979–) — Oculus 联合创始人，后又联合创办语音伴侣公司 Sesame；其对话语音模型（CSM，2025）让 AI 声音能像人一样停顿、发笑和打断。Sesame 也在开发智能眼镜。 代表作: Oculus Rift (2012–2016); Sesame CSM / Maya and Miles (2025). https://en.wikipedia.org/wiki/Brendan_Iribe
 - **Cristóbal Valenzuela** (美国纽约, 1989–) — Runway 联合创始人兼首席执行官；Runway 把视频生成从研究带进电影制作工具（Gen-1 至 Gen-4.5），并在 2025 年转向通用世界模型。 代表作: Runway Gen-2 (2023); Gen-4 (2025); GWM-1 world model (2025). https://en.wikipedia.org/wiki/Crist%C3%B3bal_Valenzuela
 - **Dean Leitersdorf** (美国旧金山 / 以色列特拉维夫) — Decart 联合创始人兼首席执行官，公司开发实时生成视频：与 Etched 合作的可玩类 Minecraft 世界模型 Oasis，以及实时视频风格转换 MirageLSD。 代表作: Oasis (2024); MirageLSD (2025). https://x.com/dleitersdorf
+- **Eline van der Velden** (英国) — 演员与制片人，创办 Particle6 及其 AI 工作室 Xicoia，创造了合成表演者 Tilly Norwood（2025）。 代表作: Tilly Norwood (2025); Particle6. https://www.particle6.com/
 - **Ethan (Yuanming) Hu / 胡渊鸣** — Meshy 创始人兼首席执行官，Meshy 是文本 / 图像生成三维资产的工具；此前他在 MIT 读博期间创造了面向图形学的 Taichi 编程语言。 代表作: Taichi (SIGGRAPH Asia 2019); Meshy (2023–); DiffTaichi (ICLR 2020). https://yuanming.taichi.graphics/
 - **Hassaan Raza** (美国旧金山) — Tavus 联合创始人兼首席执行官；Tavus 的对话式视频接口把感知、轮流发言与人脸模型组合在一起，并于 2026 年 10 月推出被其称为“人类交互模型”的 Griffin。 代表作: Tavus CVI (2024); Phoenix / Raven / Sparrow models; Griffin (2026). https://www.tavus.io/griffin
+- **Hilary Mason** — 数据科学家，Hidden Door 联合创始人兼首席执行官；该平台由 AI 叙述者在授权的虚构世界中主持角色扮演故事。 代表作: Hidden Door (2025). https://en.wikipedia.org/wiki/Hilary_Mason
 - **Joshua Xu** (美国洛杉矶) — HeyGen 联合创始人兼首席执行官；HeyGen 是虚拟人视频平台，其交互式虚拟人把说话人像生成带入实时对话。 代表作: HeyGen avatar video (2020–); HeyGen Interactive Avatar / LiveAvatar. https://x.com/joshua_xu_
 - **Mati Staniszewski** (英国伦敦, 1995–) — ElevenLabs 联合创始人兼首席执行官；其富有表现力的文本转语音、声音克隆与智能体平台，成为许多生成角色默认的声音层。 代表作: ElevenLabs TTS (2023); Eleven v3 (2025); ElevenLabs Agents platform. https://en.wikipedia.org/wiki/Mati_Staniszewski
+- **Neal Agarwal** (美国) — 网页开发者，在 neal.fun 制作互动玩具与游戏；他的 Infinite Craft 把大语言模型当作无限合成世界的规则手册。 代表作: Infinite Craft (2024); The Password Game (2023). https://en.wikipedia.org/wiki/Neal_Agarwal
 - **Oliver Cameron** (美国旧金山) — Odyssey 联合创始人兼首席执行官，公司开发可流式输出交互视频的基础世界模型；此前他在 Voyage 与 Cruise 从事自动驾驶。 代表作: Odyssey interactive video (2025); Voyage self-driving (2017–2021). https://x.com/olivercameron
+- **Vedal** (英国) — 化名的英国程序员，创作了自 2022 年 12 月起直播、由大语言模型驱动的虚拟主播 Neuro-sama。 代表作: Neuro-sama (2022–). https://en.wikipedia.org/wiki/Neuro-sama
 - **Victor Riparbelli** (英国伦敦) — Synthesia 联合创始人兼首席执行官，该虚拟人视频公司由他与研究者 Lourdes Agapito、Matthias Nießner 等共同创立；它较早倡导合成人物的知情同意规则。 代表作: Synthesia avatars (2017–); Synthesia Expressive Avatars (2024). https://x.com/vriparbelli
 - **Yan Junjie / 闫俊杰** (中国上海, 1989–) — MiniMax 联合创始人兼首席执行官；这家上海公司推出了海螺（Hailuo）视频模型与 Speech 系列语音合成模型。 代表作: Hailuo Video-01 (2024); Hailuo 02 (2025); MiniMax Speech-02 (2025). https://en.wikipedia.org/wiki/Yan_Junjie
 
 ### 艺术家与导演
 
+- **Alan Warburton** (英国伦敦) — 制作关于 CGI 与生成式 AI 图像文化的视频随笔的艺术家与研究者。 代表作: The Wizard of AI (2023); Goodbye Uncanny Valley (2017). https://culture.theodi.org/the-wizard-of-ai/
+- **Andrew Herzog** (美国) — 美国艺术家与电影人，制作混合纪录影像，把模型生成的主体放进真实画面。 代表作: Deer Hunter (2026), Prix Ars Electronica Golden Nica. https://www.andrewherzog.com
+- **Anna Ridler** (英国伦敦) — 亲手建立训练数据集、并把数据集作为 GAN 作品一部分的艺术家。 代表作: Mosaic Virus (2018–19); Myriad (Tulips) (2018). https://annaridler.com
+- **Annie Dorsen** (美国纽约) — “算法剧场”的导演与作者，由软件实时生成每场演出，从聊天机器人（《Hello Hi There》，2010）到 GPT-3（《Prometheus Firebringer》，2023）；2019 年麦克阿瑟奖得主。 代表作: Hello Hi There (2010); Yesterday Tomorrow (2015); Prometheus Firebringer (2023). https://www.anniedorsen.com/
+- **Ash Koosha** — 音乐人与电影人，与 Pooya Koosha 经营 AI 工作室 Fountain 0；AI 生成纪实剧情片《Dreams of Violets》（2026 年翠贝卡）的导演。 代表作: Dreams of Violets (2026). https://www.fountain0.com/
+- **Brendan Dawes** — 艺术家与设计师，开发了每次放映都为《Eno》剪出新版本的生成软件 Brain One。 代表作: Brain One for Eno (2024). https://brendandawes.com/
+- **Cai Guo-Qiang / 蔡国强** — 以火药艺术和爆破项目闻名的中国艺术家，2024 年起与他和团队开发的 AI 模型 cAI™ 合作，并在澳门为它举办个展。 代表作: cAI™: Soul Scan (2024); WE ARE: Explosion Event for PST ART (2024). https://caiguoqiang.com/
+- **Dadabots** — 由 CJ Carr 与 Zack Zukowski 组成的音乐二人组，在原始音频上训练神经网络，并把生成的音乐做成 24 小时直播。 代表作: Relentless Doppelganger (2019); Generating Albums with SampleRNN (2018). https://dadabots.com/
+- **Daito Manabe / 真锅大度** (日本东京) — 日本艺术家、程序员与 DJ，Rhizomatiks 创始人，把脑解码、动作生成与实时扩散带上舞台与公共屏幕。 代表作: dissonant imaginary (2018, with Kamitani Lab); discrete figures (2018); Transformirror (2023, with Kyle McDonald). https://daito.ws/
+- **Darren Aronofsky** — 电影导演，创办 AI 工作室 Primordial Soup；该工作室与 Google DeepMind 合作，并与 TIME 联合制作生成式网络剧《On This Day… 1776》。 代表作: Primordial Soup (2025); On This Day… 1776 (2026); Postcard from Earth at Sphere (2023). https://www.aronofsky.net/
+- **Domestic Data Streamers** (西班牙巴塞罗那) — 巴塞罗那的艺术与研究工作室；其 Synthetic Memories 项目在有引导的面谈中用图像生成呈现从未被拍下的记忆。 代表作: Synthetic Memories (2023–); S+T+ARTS Prize 2025 Honorary Mention. https://www.domesticstreamers.com
+- **Eliza McNitt** — 电影人与 VR 导演；她的短片《Ancestra》（2025 年翠贝卡）在 Primordial Soup 与 Google DeepMind 的合作中把实拍与 Veo 生成镜头结合。 代表作: Ancestra (2025); Spheres (2018). https://www.elizamcnitt.com/
+- **Gary Hustwit** — 独立纪录片导演（《Helvetica》《Rams》），他的《Eno》（2024）每次放映都由生成软件组合出不同版本。 代表作: Eno (2024); Helvetica (2007); Rams (2018). https://hustwit.com/
+- **Giacomo Miceli** — 工程师与艺术家，其作品《The Infinite Conversation》持续播放 Werner Herzog 与 Slavoj Žižek 合成声音之间永不结束的生成对话。 代表作: The Infinite Conversation (2022). https://giacomomiceli.com/
+- **Hanna Haaslahti** (芬兰赫尔辛基) — 芬兰媒体艺术家，其装置采集观众面孔，把他们变成在模拟社群中继续生活的数字分身。 代表作: Ancestors (2025). https://www.hannahaaslahti.net
+- **Harold Cohen** (美国圣迭戈, 1928–) — 画家（1928–2016），创造了 AARON，最早长期发展的 AI 艺术创作程序，并与它作为合作者共事四十年。 代表作: AARON (1973–2016); Harold Cohen: AARON, Whitney Museum (2024). https://whitney.org/exhibitions/harold-cohen-aaron
+- **Hito Steyerl** (德国柏林) — 研究数字图像、计算与权力的艺术家、电影人和作家；她的 AI 作品把预测看作政治行为。 代表作: Power Plants (2019); This is the Future (2019). https://www.serpentinegalleries.org/whats-on/hito-steyerl-power-plants/
+- **Holly Herndon** (德国柏林) — 作曲家与艺术家，与 Mat Dryhurst 一起用声音模型和训练数据创作，从专辑 PROTO（2019）中的 AI 合唱成员 Spawn，到公开的声音分身 Holly+（2021），再到蛇形画廊《The Call》（2024）中的合唱模型。 代表作: PROTO with Spawn (2019); Holly+ (2021); xhairymutantx (Whitney Biennial 2024); The Call (Serpentine, 2024). https://herndondryhurst.studio/
 - **Hsin-Chien Huang / 黄心健** (中国台湾台北, 1966–) — 台湾新媒体艺术家，其 VR 作品（包括与 Laurie Anderson 合作的《To the Moon》以及《Bodyless》）是威尼斯等影展上沉浸式叙事的代表作。 代表作: La Camera Insabbiata / Chalkroom (with Laurie Anderson, Venice 2017); To the Moon (2018); Bodyless (2019). https://hsinchienhuang.com/
 - **Ian Cheng** (美国纽约, 1984–) — 创作“实时模拟”的艺术家：开放式的虚拟生态，其中的智能体无剧本地持续行动和变化，是生成式智能体世界在艺术领域的对应物。 代表作: Emissaries trilogy (2015–2017); BOB (Bag of Beliefs) (2018–2019); Life After BOB (2021). https://iancheng.com/
+- **Improbotics** (英国伦敦) — 成立于 2016 年、由 Piotr Mirowski 担任艺术总监的剧场实验室与即兴喜剧团，演员在现场观众面前与 AI 聊天机器人、机器人和深度伪造同台。 代表作: AI improv shows (2016–); Improbotics: Exploring the Imitation Game (2018). https://improbotics.org/
+- **Jake Elwes** (英国伦敦) — 英国艺术家，其 Zizi 项目用自愿参与的变装艺术家影像构建深度伪造变装表演者，以线上歌舞秀和现场双人表演的形式呈现。 代表作: The Zizi Show (2020); Zizi & Me (2020–2023); Zizi – Queering the Dataset (2019). https://www.jakeelwes.com/
+- **Jia Zhangke / 贾樟柯** (中国北京) — 中国电影导演，2024 年用可灵 AI 完成第一部 AIGC 短片《麦收》，使用训练过的人脸模型与方言对口型。 代表作: Wheat Harvest (2024). https://tech.huanqiu.com/article/4KVTyd6NaTx
+- **Jon Erwin** — 导演、Wonder Project 联合创始人；他的 Prime Video 剧集《大卫之家》是剧情类流媒体剧集中公开记录最详细的生成镜头使用案例。 代表作: House of David (2025–). https://wonderproject.com/
+- **Jonathan Chaim Reus** (荷兰) — 艺术家与音乐人，开发实时 AI 声音乐器，并把制作声音数据集的过程变成表演。 代表作: Bla Blavatar vs Jaap Blonk (2024); Tungnaá. https://jonathanreus.com
+- **Junie Lau** (英国伦敦 / 中国上海) — 常驻伦敦与上海、以生成式视频创作的导演；获得 2024 年 Runway AI 电影节银奖，作为 Google Flow 合作导演，其《浮生若梦》在 Google I/O 2025 首映。 代表作: e^(iπ) + 1 = 0 (2023); Dear Stranger (2025). https://junielau.com/
+- **Karl Sims** (美国马萨诸塞州剑桥) — 计算机图形艺术家与研究者，他的进化虚拟生物与交互式进化装置，预示了“由过程生长而非人工设计”的世界。 代表作: Evolved Virtual Creatures (1994); Galápagos (1997). https://www.karlsims.com/
 - **Keiichi Matsuda** (英国伦敦) — 设计师与电影人，短片《Hyper-Reality》描绘了一座被增强现实广告与助手智能体淹没的城市；他之后的工作为日常混合现实设计 AI 智能体。 代表作: Hyper-Reality (2016); Merger (2018). http://km.cx/
+- **Lauren Lee McCarthy** (美国洛杉矶) — 亲自扮演自动化系统的艺术家（在 LAUREN 中成为人类智能家居助手），并与 Kyle McDonald 一起创作《Voice In My Head》等 AI 表演；p5.js 的创建者。 代表作: LAUREN (2017); Voice In My Head (2023, with Kyle McDonald). https://lauren-mccarthy.com/
+- **Lawrence Lek** (英国伦敦, 1982–) — 艺术家、电影人与游戏设计师，在实时游戏引擎中搭建“中华未来主义”世界，把电影与关于 AI 角色的可玩特定场域模拟配对呈现。 代表作: Black Cloud (2021); NOX (2023); Frieze London Artist Award 2024. https://lawrencelek.com/
+- **Lynn Hershman Leeson** (美国旧金山) — 媒体艺术先驱，其关于身份与人工生命的创作包括 Agent Ruby（1998–2002）：一个早期的、带面孔的网页聊天机器人，会从与它交谈的人那里学习。 代表作: Agent Ruby (1998–2002); Teknolust (2002). https://www.lynnhershman.com/
+- **Mario Klingemann** (德国慕尼黑) — 艺术家（Quasimondo），GAN 时代起即以神经网络创作；作品包括自主运行的装置《Memories of Passersby I》和由社群引导的 AI 艺术家 Botto。 代表作: Memories of Passersby I (2018); Botto (2021–). https://quasimondo.com
+- **Martyna Marciniak** (波兰) — 波兰艺术家与研究者，研究合成图像、视觉骗局与证据的美学。 代表作: Anatomy of Non-Fact. Chapter 1: AI Hyperrealism (2024). https://www.martyna.digital
+- **Memo Akten** (美国洛杉矶) — 艺术家与计算机科学家，较早用深度生成模型创作实时作品与潜空间导航作品。 代表作: Learning to See (2017); Deep Meditations (2018). https://www.memo.tv
+- **Michaela Ternasky-Holland** — 获得艾美奖的 VR 与新媒体导演，为 2024 年翠贝卡 SORA Shorts 创作《Thank You, Mom》。 代表作: Thank You, Mom (2024). https://www.nbcnewyork.com/tribeca-festival/openai-sora-shorts-debut-tribeca-film-festival/5515224/
+- **Nilor Studio** (英国伦敦) — 伦敦工作室，为沉浸式装置以及带有对话式 AI 角色的现场演出搭建 AI 与视觉特效流程。 代表作: tAxI (Cannes Immersive 2025); GAWD v. The People (Cannes Immersive 2026). https://nilor.cool
 - **Nonny de la Peña** (美国洛杉矶) — 记者与电影人，被誉为“沉浸式新闻”的开创者；Emblematic Group 创始人，其 VR 作品如《Hunger in Los Angeles》让观众亲身置于重建的真实事件之中。 代表作: Hunger in Los Angeles (Sundance 2012); Project Syria (2014); Immersive Journalism (Presence, 2010). https://en.wikipedia.org/wiki/Nonny_de_la_Pe%C3%B1a
 - **Paul Trillo** (美国洛杉矶) — 编剧兼导演，最早受邀用 Sora 创作影片的创作者之一，包括 2024 年为 Washed Out 的《The Hardest Part》制作的音乐录影带，整部片由一次穿过生成场景的无尽推镜构成。 代表作: The Hardest Part (Washed Out, made with Sora, 2024). https://paultrillo.com/
 - **Refik Anadol** (美国洛杉矶, 1985–) — 媒体艺术家，其工作室把大规模数据转化为沉浸式、房间尺度的生成作品；“大自然模型”（Large Nature Model）与洛杉矶 Dataland 美术馆把 AI 生成的自然变成人们可以走进去的环境。 代表作: Unsupervised (MoMA, 2022); Large Nature Model (2024); Dataland (Los Angeles). https://refikanadol.com/
+- **Robert Gaudette** (加拿大) — 加拿大电影人，《A Face Only A Mother Could Love》同时获得 2026 年 Runway AI Festival 大奖和 2026 年 Reply AI 电影节冠军。 代表作: A Face Only A Mother Could Love (2026). https://www.reply.com/en/newsroom/news/robert-gaudette-wins-the-reply-ai-film-festival-2026
+- **Sarah Rothberg** (美国纽约) — 美国艺术家，以软件驱动的作品探讨对话与技术，包括化身之间无休止的本地大语言模型对话。 代表作: FOREVER MEETINGS (2025). https://sarahrothberg.com
+- **Sasha Stiles** (美国纽约) — 与依据其本人声音训练的语言模型 Technelegy 共同写作的诗人与艺术家；《A LIVING POEM》于 2025–26 年在 MoMA 展出。 代表作: A LIVING POEM (MoMA, 2025); Technelegy (2021). https://www.sashastiles.com
+- **Sofia Crespo** (葡萄牙里斯本) — 艺术家（Entangled Others 成员），以自然图像训练的生成模型及其数据缺口为创作材料。 代表作: Critically Extant (2022); Neural Zoo. https://entangledothers.studio
+- **Sougwen Chung / 愫君** (英国伦敦) — 自 2015 年起与机器人系统现场同台绘画的艺术家，其中包括由基于她本人画作训练的模型驱动的机械臂。 代表作: Drawing Operations Unit (D.O.U.G.) (2015–). https://sougwen.com
+- **Stephanie Dinkins** (美国纽约) — 跨媒介艺术家，创作关于种族、记忆与社群自有数据的对话式 AI 作品，包括与机器人 Bina48 的长期对话，以及口述史聊天机器人 N'TOO。 代表作: Conversations with Bina48 (2014–); Not the Only One (2018–). https://www.stephaniedinkins.com/
+- **Tega Brain** — 艺术家与环境工程师，她的装置把活的生态系统交给软件智能体与数据，揭示优化器的目标会对一个世界造成什么影响。 代表作: Deep Swamp (2018). https://tegabrain.com/
+- **The Smartphone Orchestra** (荷兰阿姆斯特丹) — 由 Steye Hallema 领导的阿姆斯特丹工作室，用观众自己的手机创作集体现场体验。 代表作: Ancestors (IDFA DocLab 2024, Venice Immersive 2025). https://smartphoneorchestra.com
+- **Tim Yip / 叶锦添** — 奥斯卡最佳艺术指导得主，2024 年用可灵 AI 创作短片《快递员》，2025 年担任可灵 NEXTGEN 大赛评委。 代表作: Courier (2024). https://tech.huanqiu.com/article/4OwEcLOUZGu
+- **Trevor Paglen** (德国柏林) — 让机器视觉和训练数据集变得可见的艺术家，作品从现场演出到数据集批评。 代表作: Sight Machine (2017); Training Humans (2019, with Kate Crawford). https://paglen.studio
+- **Yuqian Sun** — 游戏设计师与研究者，主导 AI 原生讲故事游戏《1001 Nights》，相关研究发表于 ICIDS、AIIDE 与 CHI。 代表作: 1001 Nights (2022–). https://www.1001nights.ai/
+- **Zack London (Gossip Goblin)** — 网名 Gossip Goblin 的 AI 电影人；执导在美国院线上映的完全生成长片《Gods Don't Give Gifts》（2026）。 代表作: Gods Don't Give Gifts (2026). https://www.youtube.com/@GossipGoblin
 
 ### AI 实验室与公司
 
@@ -13486,41 +15238,42 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 
 ## 机构与创作者
 
+- **Google DeepMind** (49) — 谷歌旗下的人工智能研究实验室. 谷歌的人工智能实验室（Gemini、Genie、Veo）。其 SIMA 项目训练能在商业三维游戏中听从语言指令的智能体，SIMA 2 还进入了 Genie 3 生成的世界；它也维护用于生成式社会模拟的 Concordia 库。 https://deepmind.google
 - **NVIDIA** (48) — GPU 与人工智能计算公司. GPU 厂商，并推出 ACE：一套面向游戏角色的语音、语言与面部动画模型；其研究团队还开发了 Voyager 与 NitroGen 等游戏智能体。 https://research.nvidia.com
 - **Meta** (47) — Meta AI 研究院 / FAIR / Reality Labs 现实实验室. Meta 的 AI 研究（FAIR）与 Reality Labs 团队；在三维资产方面发布了 Meta 3D Gen、SAM 3D Objects 与 Body、ShapeR 以及 Meta Motivo 人形模型。 https://ai.meta.com
-- **Google DeepMind** (46) — 谷歌旗下的人工智能研究实验室. 谷歌的人工智能实验室（Gemini、Genie、Veo）。其 SIMA 项目训练能在商业三维游戏中听从语言指令的智能体，SIMA 2 还进入了 Genie 3 生成的世界；它也维护用于生成式社会模拟的 Concordia 库。 https://deepmind.google
 - **ByteDance Seed** (43) — 字节跳动的基础模型研究团队. 构建字节跳动基础模型（豆包、Seedance、UI-TARS）的研究团队；2025 年发布游戏智能体 Game-TARS 与 Lumine。 https://seed.bytedance.com
-- **Google** (31) — 谷歌研究院、Google Labs 与 Google AR. 谷歌在 DeepMind 之外的研究与产品团队；谷歌研究院发表了 DreamFusion，这篇 2022 年的论文开启了借助二维扩散模型的文生三维路线。 https://research.google
+- **Google** (34) — 谷歌研究院、Google Labs 与 Google AR. 谷歌在 DeepMind 之外的研究与产品团队；谷歌研究院发表了 DreamFusion，这篇 2022 年的论文开启了借助二维扩散模型的文生三维路线。 https://research.google
+- **Kuaishou** (27) — 短视频公司（可灵团队）. 快手开发可灵视频模型并开源了 LivePortrait，其可灵团队还发布了实时自回归数字人模型 MIDAS。 https://www.kuaishou.com
 - **Tencent Hunyuan** (25) — 腾讯的基础模型团队. 腾讯混元团队发布覆盖文本、图像、视频、三维（混元3D 1.0 至 3.x、HY 3D Studio）和动作（HY-Motion）的开源与闭源模型。 https://hunyuan.tencent.com
 - **Alibaba Tongyi (Qwen)** (24) — 阿里巴巴通义实验室与 Qwen 团队. 阿里巴巴通义实验室开发千问 Qwen 系列、万相 Wan 视频模型以及 Fun-Audio / CosyVoice 语音模型，其中许多以开源权重发布。 https://wan.video
-- **Kuaishou** (20) — 短视频公司（可灵团队）. 快手开发可灵视频模型并开源了 LivePortrait，其可灵团队还发布了实时自回归数字人模型 MIDAS。 https://www.kuaishou.com
-- **Microsoft** (18) — 微软研究院. 微软研究院发布了 TRELLIS（2024）和 TRELLIS.2（2025），两者都是基于结构化三维潜变量、采用 MIT 许可的三维生成模型。 https://www.microsoft.com/research
+- **Microsoft** (19) — 微软研究院. 微软研究院发布了 TRELLIS（2024）和 TRELLIS.2（2025），两者都是基于结构化三维潜变量、采用 MIT 许可的三维生成模型。 https://www.microsoft.com/research
+- **OpenAI** (18) — 人工智能研究与产品公司. GPT、Sora 与实时语音模型的开发者；2019 年的多智能体捉迷藏研究展示了智能体在三维物理世界中自发学会使用工具。 https://openai.com
 - **Mel Slater** (16) — 虚拟现实研究者，巴塞罗那大学 EventLab 联合主任. 从计算机科学转向临场感研究，提出“地点错觉”与“似真错觉”，主持了虚拟米尔格拉姆、旁观者与身体拥有感等一系列实验。
 - **Tripo AI (VAST)** (13) — 三维生成公司（VAST）. VAST 开发 Tripo 三维生成模型与 Tripo Studio，并发布 TripoSR（与 Stability AI 合作）、TripoSG、UniRig、TripoSplat 等开源研究。 https://www.tripo3d.ai/
-- **OpenAI** (12) — 人工智能研究与产品公司. GPT、Sora 与实时语音模型的开发者；2019 年的多智能体捉迷藏研究展示了智能体在三维物理世界中自发学会使用工具。 https://openai.com
+- **Runway** (11) — AI 视频公司. Gen 与 Aleph 视频模型的开发者，也做世界模型研究（GWM-1）；同时提供应用与开发者 API。 https://runwayml.com
 - **Tencent ARC Lab** (11) — 腾讯 PCG 应用研究中心. 腾讯从事视觉生成与编辑研究的实验室，成果包括 StereoCrafter 与 Rolling Forcing。 https://arc.tencent.com
-- **Runway** (10) — AI 视频公司. Gen 与 Aleph 视频模型的开发者，也做世界模型研究（GWM-1）；同时提供应用与开发者 API。 https://runwayml.com
 - **Snap Inc.** (10) — 相机公司；Snapchat、Lens Studio 与 Spectacles / SPECS AR 眼镜. Snapchat 镜头（每天使用数十亿次）的开发者，也推出独立 AR 眼镜：面向开发者的 Spectacles（2024）与消费级 SPECS（2026）。 https://research.snap.com
 - **Stability AI** (9) — 开源生成模型公司. Stable Diffusion 的开发公司，也发布了开源三维模型：TripoSR（与 Tripo AI 合作）、Stable Fast 3D、SPAR3D 和 Stable Video 3D。 https://stability.ai
 - **Adobe** (8) — 创意软件公司（Adobe 研究院）. Photoshop 和 Substance 3D 的开发商；Adobe 研究院参与了 LRM，这是首个用于单张图像三维重建的大型重建模型。 https://research.adobe.com
 - **Alaya Lab** (8) — AI 游戏与世界模型实验室. 一家研究 AI 游戏创作、世界模型与游戏智能体的实验室，发布了 Yume 交互世界模型（2025）、Sekai 探索数据集以及开源的 AlayaWorld 框架（2026）。 https://alayalab.ai/
 - **Apple** (8) — 消费科技公司. Apple Vision Pro 会为佩戴者生成 Persona：一个由面部扫描重建、由头显传感器驱动的三维化身。 https://machinelearning.apple.com
+- **ElevenLabs** (8) — AI 音频公司. ElevenLabs 开发语音合成、声音克隆、对话智能体、音效与音乐模型，在媒体制作中被广泛使用。 https://elevenlabs.io
 - **Odyssey** (8) — 世界模型 AI 实验室. 由 Oliver Cameron 与 Jeff Hawke 于 2023 年创立的 AI 实验室，致力于通用世界模型，先后发布 Odyssey-1、-2、-3、多智能体 Agora 系列模型及 API。 https://odyssey.ml
+- **Shengshu Technology (Vidu)** (8) — 源自清华大学的视频生成公司. 由清华大学研究者创立；2024 年 4 月发布 Vidu，此后推出 Q 系列与实时 S 系列模型。 https://www.vidu.com
 - **Tavus** (8) — 实时对话视频 AI 公司. Tavus 开发面对面 AI 对话所需的模型：Phoenix（渲染）、Raven（感知）、Sparrow（轮流发言），以及 2026 年 10 月发布的统一全双工视频到视频模型 Griffin。其对话视频接口（CVI）API 和面向个人用户的 PALs 都基于这些模型。 https://www.tavus.io
 - **World Labs** (8) — 空间智能公司. 由李飞飞等人创立，开发 Marble 世界模型与 Spark 泼溅渲染器。 https://www.worldlabs.ai
 - **Ant Group** (7) — 中国金融科技与人工智能公司（支付宝）. 蚂蚁集团是支付宝的运营方，通过 inclusionAI 组织发布开源 AI 模型，其中包括 2026 年的 Realtime-Venus 全双工交互模型；其具身智能业务为 Robbyant。 https://www.antgroup.com/
-- **ElevenLabs** (7) — AI 音频公司. ElevenLabs 开发语音合成、声音克隆、对话智能体、音效与音乐模型，在媒体制作中被广泛使用。 https://elevenlabs.io
 - **Jeremy Bailenson** (7) — 斯坦福大学虚拟人交互实验室（VHIL）创始主任. 传播学学者，研究化身、虚拟身体与沉浸式媒体如何改变态度与行为，从“普罗透斯效应”到大规模 VR 实地研究。 https://vhil.stanford.edu/
 - **MiniMax** (7) — 大模型公司（海螺 AI）. 海螺视频模型、MiniMax 语言模型与语音模型的开发者；2026 年 7 月以开源权重发布 H3 视频模型。 https://www.minimax.io
 - **Roblox** (7) — 在线游戏平台. 用户在此搭建并游玩各类体验的平台；其基础 AI 团队开发了部分开源的 Cube 三维基础模型，以及在游戏内使用的三维与 4D 生成功能。 https://corp.roblox.com
-- **Shengshu Technology (Vidu)** (7) — 源自清华大学的视频生成公司. 由清华大学研究者创立；2024 年 4 月发布 Vidu，此后推出 Q 系列与实时 S 系列模型。 https://www.vidu.com
+- **Shanghai AI Laboratory** (7) — 位于上海的公共人工智能研究机构. 大型公共科研机构（又称浦江实验室），研究基础模型、具身智能与三维视觉，π³ 重建模型出自这里。 https://www.shlab.org.cn/
+- **USC Institute for Creative Technologies** (7) — 南加州大学下属的大学附属研究中心. 1999 年在美国陆军资助下成立，把人工智能、图形与叙事结合用于训练和健康；虚拟人工具包、SimSensei 与 Bravemind 均出自这里。 https://ict.usc.edu/
 - **Decart** (6) — 构建实时生成视频与世界模型的 AI 实验室. 初创公司，推出实时生成的类 Minecraft 世界 Oasis 与实时视频到视频模型 MirageLSD，并通过 API 提供。 https://decart.ai
 - **Deemos (Hyper3D Rodin)** (6) — Hyper3D Rodin 背后的三维生成公司. 源自上海科技大学的公司，开发 Rodin 系列三维生成模型（Gen-1 基于 CLAY 研究模型，之后有 Gen-1.5、Gen-2、Gen-2.5）和 ChatAvatar 人脸生成，通过 hyper3d.ai 和 API 提供服务。 https://hyper3d.ai
 - **Meituan** (6) — 科技公司（MeiGen / LongCat 团队）. 美团的 MeiGen 团队发布了 MultiTalk 和 InfiniteTalk，这是用于音频驱动说话视频与配音的开源模型。 https://www.meituan.com
 - **Meshy** (6) — AI 三维生成公司. Meshy 的开发公司，提供文生三维、图生三维、AI 贴图、自动绑定与动画的网页、应用和 API；模型从 Meshy-1（2023 年）迭代到 Meshy 7.1（2026 年 9 月）。 https://www.meshy.ai/
-- **Shanghai AI Laboratory** (6) — 位于上海的公共人工智能研究机构. 大型公共科研机构（又称浦江实验室），研究基础模型、具身智能与三维视觉，π³ 重建模型出自这里。 https://www.shlab.org.cn/
+- **Refik Anadol** (6) — 媒体艺术家，Refik Anadol Studio 创始人，DATALAND 联合创始人. 土耳其裔美国媒体艺术家，其工作室用大型档案（博物馆藏品、自然数据、建筑资料）训练生成模型，并把结果以“数据绘画”和“数据雕塑”呈现在建筑立面、LED 墙和沉浸式空间中。 https://refikanadol.com
 - **StepFun** (6) — 中国基础模型公司. 阶跃星辰开发 Step 系列语言、多模态与音频模型，并开源了其中多款。 https://www.stepfun.com
-- **USC Institute for Creative Technologies** (6) — 南加州大学下属的大学附属研究中心. 1999 年在美国陆军资助下成立，把人工智能、图形与叙事结合用于训练和健康；虚拟人工具包、SimSensei 与 Bravemind 均出自这里。 https://ict.usc.edu/
 - **Alibaba Token Hub (ATH)** (5) — 阿里巴巴集团旗下推出 HappyHorse 与 HappyOyster 的事业群. 阿里巴巴集团旗下事业群，其 AI 创新事业部（前身为淘天集团未来生活实验室）研发通过阿里云百炼提供的 HappyHorse 音视频模型；2026 年还推出了世界模型产品 HappyOyster。 https://www.happyoyster.cn/
 - **Epic Games** (5) — 游戏开发商与引擎厂商（Fortnite、Unreal Engine）. Fortnite 与 Unreal Engine 的开发商；2025 年在 Fortnite 中上线可语音对话的 AI 达斯·维达，随后以 Persona 装置（后更名 Conversations）向创作者开放这项技术。 https://www.unrealengine.com
 - **Jean-Louis van Gelder** (5) — 马克斯·普朗克犯罪、安全与法律研究所所长；莱顿大学教授. 犯罪学家与心理学家，用 VR 研究犯罪决策（虚拟入室盗窃项目）和“未来自我”干预。 https://csl.mpg.de/en
@@ -13529,13 +15282,18 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **PixVerse** (5) — AI 视频公司（爱诗科技）. 总部位于北京的 PixVerse 视频生成器与应用的开发者，由爱诗科技打造；2026 年推出实时世界模型 R1 与 R2。 https://pixverse.ai
 - **Skywork (Kunlun Tech)** (5) — 昆仑万维旗下人工智能业务. 昆仑万维的人工智能业务，开源 SkyReels 视频模型与 Matrix 世界模型。 https://www.skywork.ai
 - **ZJU3DV** (5) — 浙江大学三维视觉组. 浙江大学 CAD&CG 国家重点实验室周晓巍、彭思达团队，长期研究动态人体与场景捕捉。 https://zju3dv.github.io/
+- **Holly Herndon** (4) — 作曲家、艺术家. 出生于美国的作曲家与艺术家，自 2019 年的专辑 PROTO 起持续使用机器学习声音模型创作，通常与 Mat Dryhurst 合作。 https://herndondryhurst.studio/
 - **Hong-Xing (Koven) Yu** (4) — 斯坦福大学研究者. 斯坦福大学吴佳俊组的计算机视觉研究者，WonderJourney 与 WonderWorld 的第一作者。 https://kovenyu.com
+- **Ian Cheng** (4) — 艺术家，“实时模拟”的创作者. 美国艺术家（生于 1984 年），有认知科学与视觉特效（工业光魔）背景，创作“实时模拟”：用游戏引擎搭建、无限时长、其中智能体无剧本地行动的世界。 https://iancheng.com/
+- **Mat Dryhurst** (4) — 艺术家、研究者. 关注人工智能、数据权利与去中心化治理的艺术家和研究者，与 Holly Herndon 共同创作其 AI 项目，也是 Spawning 的联合创始人。 https://herndondryhurst.studio/
+- **Pierre Huyghe** (4) — 创造有生命、会自行变化的环境的艺术家. 法国艺术家，把展览构建为由生物与非生物主体（动物、微生物、传感器、AI）组成、不受他控制而演化的系统。 https://www.serpentinegalleries.org/whats-on/pierre-huyghe-uumwelt/
 - **Pika** (4) — 面向大众的视频生成初创公司. 2023 年由斯坦福博士生创立，以 Pika 1.0 和趣味化编辑特效著称。 https://pika.art
 - **Robbyant** (4) — 蚂蚁集团具身智能公司. 蚂蚁集团旗下的具身智能公司，发布面向机器人与空间感知的开源 LingBot 系列模型。 https://technology.robbyant.com
 - **Tencent** (4) — 中国科技与游戏公司. 总部位于深圳的互联网与游戏公司；除混元外，其多个研究团队也发表交互式视频方面的工作。 https://www.tencent.com
 - **Wayve** (4) — 具身智能自动驾驶公司. 总部位于伦敦的公司，开发端到端驾驶模型，并自 2023 年起推出 GAIA 系列生成式驾驶世界模型。 https://wayve.ai
 - **4DV.ai** (3) — 4D 高斯视频创业公司. 基于高斯泼溅开发 4D 视频拍摄、播放与编辑工具的创业公司，CEO 孙佳明是 FreeTimeGS 的合著者。据 Radiancefields.com 报道，其 Infinite Studio 演示获得 SIGGRAPH 2025 Real-Time Live 最佳展示奖。 https://www.4dv.ai
 - **Amap (Alibaba)** (3) — 阿里巴巴集团旗下的地图与导航服务，其视觉实验室（CV Lab）研发生成式三维地球与世界模型. 高德是阿里巴巴集团的数字地图与导航服务；其视觉实验室于 2026 年发布了生成式三维地球模型 ABot-Earth。 https://abot-earth.amap.com/
+- **Annie Dorsen** (3) — 戏剧导演、作家. 导演与作家，自 2010 年起创作“算法剧场”，由软件在每场演出中实时生成文本、音乐或动作；2019 年麦克阿瑟奖得主。 https://www.anniedorsen.com/
 - **Artificial Analysis** (3) — 独立 AI 基准评测公司. 跨服务商评测模型的质量、价格与速度，并运营图像与视频盲投竞技场。 https://artificialanalysis.ai
 - **Character.AI** (3) — 面向大众的 AI 角色平台. Character.AI 运营一个大型 AI 角色聊天平台，并开发视频模型（AvatarFX、TalkingMachines）为角色配上面孔。 https://character.ai
 - **Doron Friedman** (3) — 赖克曼大学先进现实实验室负责人. 研究虚拟人、远程临场与面向心理健康的 VR；其实验室开发由大语言模型驱动的虚拟人和自动化情境生成流程。
@@ -13544,9 +15302,11 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **Hume AI** (3) — 语音 AI、表达测量与评测公司. Hume AI 开发共情语音接口 EVI、Octave 语音合成模型以及开源的 TADA 模型；2026 年其主打表达测量 API（50 多种语言、600 多个表达维度），以及用于评测真实场景语音 AI 的工具与基准，包括 RW-Voice-EQ Bench。 https://www.hume.ai
 - **Jiwen Yu** (3) — 香港大学研究者. 香港大学博士研究者，与快手可灵团队合作研究交互式视频生成。 https://yujiwen.github.io
 - **Joon Sung Park** (3) — 人机交互研究者，Simile 联合创始人兼 CEO. 斯坦福大学计算机科学博士，2023 年以 Smallville 论文提出生成式智能体，随后用 1,052 名美国人的两小时访谈构建个体智能体。与 Michael Bernstein、Percy Liang 共同创办 Simile。
+- **Kyle McDonald** (3) — 艺术家、创意技术专家. 以代码、计算机视觉与机器学习创作的媒体艺术家，经常与 Lauren Lee McCarthy 和真锅大度合作。 https://kylemcdonald.net/
 - **Lei Zhang** (3) — 人机交互研究者（密歇根大学博士，现任职于新泽西理工学院）. 研究沉浸式创作中的人机共创，从 VRCopilot（密歇根大学）到 Capybara（与普林斯顿 HCI 实验室合作）。
 - **Lightricks** (3) — 创意应用公司，LTX 模型开发者. Facetune 与 LTX Studio 的开发者，发布开源的 LTX-Video、LTX-2 与 LTX-2.5 模型。 https://ltx.io
 - **MBZUAI Institute of Foundation Models** (3) — 穆罕默德·本·扎耶德人工智能大学（MBZUAI）的基础模型研究院. MBZUAI 下属研究院；2026 年 9 月，其世界模型团队发布了 LOCI（空间线性记忆）与 Memorizon（超出上下文窗口的训练）。
+- **NetEase Games** (3) — 电子游戏开发商与发行商. 中国游戏公司，旗下有《逆水寒》《蛋仔派对》《永劫无间》；2023 年在《逆水寒》手游中上线 LLM 驱动的 NPC，2025 年在《永劫无间》手游 PC 版中上线基于英伟达 ACE、本地运行的 AI 队友。 https://www.neteasegames.com/
 - **Niantic Spatial** (3) — 从 Niantic 独立出来的地理空间 AI 公司. 在 Niantic 于 2025 年出售游戏业务后，专注大型地理空间模型、视觉定位与 AR 地图。 https://www.nianticspatial.com/
 - **Ryo Suzuki** (3) — 科罗拉多大学博尔德分校 ATLAS 研究所与计算机系助理教授，Programmable Reality Lab 负责人. 人机交互研究者，研究 AR/VR、实体界面与 AI 的交叉；实验室的“生成式 AR”方向希望把物理世界变成生成式 AI 的画布。 https://ryosuzuki.org
 - **SpAItial** (3) — 三维世界模型初创公司（Echo）. 由慕尼黑工业大学教授 Matthias Niessner 联合创立的初创公司，研发空间基础模型；2025 年获 1300 万美元种子轮融资，先后发布 Echo（2025 年 12 月）和 Echo-2（2026 年 4 月）。 https://www.spaitial.ai
@@ -13557,18 +15317,26 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **Agora** (2) — 实时互动平台. 运营面向音视频 SDK 的全球实时网络，推出对话式 AI 引擎，并支持开源 TEN Framework。 https://www.agora.io
 - **Akio Kodaira** (2) — 实时扩散流水线开发者. StreamDiffusion 的主要作者，与 UC Berkeley 等研究者合作完成。
 - **Albert "Skip" Rizzo** (2) — 南加州大学创意技术研究所医学虚拟现实部门主任. 临床心理学家，开发了用于 PTSD 暴露疗法的 Virtual Iraq/Afghanistan 与 Bravemind，并主持虚拟病人研究。
+- **Amazon** (2) — 亚马逊（AWS 与 Amazon AGI）. 亚马逊开发 Nova 系列基础模型，在 AWS Bedrock 上提供服务。 https://aws.amazon.com/ai/generative-ai/nova/
+- **Annika Kuhlmann** (2) — 策展人、电影人与制片人. 策展人、电影人与制片人，是 Christopher Kulendran Thomas 的长期合作者，共同创作了《Being Human》与《The Finesse》。 https://www.ica.art/another-world
 - **Baidu** (2) — 中国搜索与人工智能公司（文心）. 百度开发文心（ERNIE）系列模型和百度智能云，其研究人员参与了复旦 Hallo 系列等开源人像动画模型的研发。 https://www.baidu.com/
 - **Bernhard Kerbl** (2) — Inria / 维也纳工业大学研究者. 3D 高斯泼溅（SIGGRAPH 2023）共同第一作者，也是其超大场景层级版本的第一作者。
 - **Black Forest Labs** (2) — 生成式媒体实验室，FLUX 系列模型的开发者. Black Forest Labs 由 Stable Diffusion 背后的研究者 Robin Rombach、Andreas Blattmann 和 Patrick Esser 于 2024 年创立，开发 FLUX 图像模型；2026 年起推出 FLUX 3，用同一个模型家族覆盖图像、视频、音频和机器人动作。 https://bfl.ai
+- **Bona Film Group** (2) — 中国电影制片公司. 电影制作与发行公司，2023 年末设立 AIGMS 制作中心，制作了三星堆 AI 短剧与院线电影。
 - **Botao 'Amber' Hu** (2) — 牛津大学研究者；Reality Design Lab 创始人；HoloKit 发明者. 设计师与研究者（清华大学本科、斯坦福大学人工智能硕士），主持 Reality Design Lab 在具身与社交混合现实、思辨设计和生成式未来构想方面的研究；实验室作品曾在 SIGGRAPH、CHI、TEI 与 Ars Electronica 展出。 https://reality.design
+- **Cai Guo-Qiang** (2) — 艺术家. 以火药绘画和爆破项目闻名的中国艺术家，2024 年起与他和团队开发的 AI 模型 cAI™ 合作创作。 https://caiguoqiang.com/
+- **China Media Group (CMG)** (2) — 中国国家广播电视机构. 中国国家级广播电视机构（央视、CGTN、中央广播电台），成立了人工智能工作室，并从 2024 年起推出一系列 AI 生成剧集。
+- **Christopher Kulendran Thomas** (2) — 艺术家. 泰米尔裔艺术家，与长期合作者 Annika Kuhlmann 一起创作影像装置与绘画，用机器学习和 AI 生成的角色提出另一种历史。 https://www.ica.art/another-world
 - **Chuan Guo** (2) — 人体动作生成研究者. 研究者（阿尔伯塔大学，后进入业界），创建了 HumanML3D 数据集（CVPR 2022）和 MoMask（CVPR 2024）。 https://ericguo5513.github.io/
 - **Chuanrui Zhang** (2) — 南洋理工大学博士研究者，字节跳动 Seed 实习生. SIMART（SIGGRAPH 2026）第一作者，该工作在字节跳动 Seed 实习期间与南洋理工大学合作完成。 https://simart-mllm.github.io/
 - **Convai** (2) — 面向游戏与 XR 角色的对话式 AI 平台. 为 Unreal Engine、Unity 与网页三维场景提供能说话、感知和行动的角色引擎与插件；2023 年与英伟达用 ACE 合作制作了 Kairos 演示。 https://convai.com/
+- **Daito Manabe** (2) — 艺术家、程序员、DJ. 日本艺术家、程序员与 DJ，Rhizomatiks 创始人；创作涉及脑数据、传感与实时生成式 AI。 https://daito.ws/
 - **Daniel Freeman** (2) — 牛津大学临床心理学教授. 主持牛津大学针对恐高、偏执以及精神病患者广场回避（gameChange）的自动化 VR 治疗研究。 https://gamechangevr.com/
 - **Domna Banakou** (2) — 虚拟具身研究者（巴塞罗那大学 EventLab）. 研究虚拟身体与场景的渐进变化如何改变知觉、态度与焦虑。
 - **Duo Wang** (2) — 伊利诺伊大学厄巴纳-香槟分校传媒学院研究者. EmSim 的第一作者：这是一个由大语言模型评分、在警校学员中试用的 VR 冲突降级模拟器。
 - **Evonne Ng** (2) — 双人互动行为与手势生成研究者. Evonne Ng（加州大学伯克利分校，后加入 Meta）主导了 Learning to Listen（CVPR 2022）和 Audio2Photoreal（2024），建模对话中倾听者的脸和身体如何回应。 https://evonneng.github.io
 - **Fudan Generative Vision Lab** (2) — 复旦大学的生成式视觉研究团队. 复旦大学 Siyu Zhu 带领的研究团队，发布了多款开源的音频驱动人像动画模型，包括 Hallo 系列（2024–2025）和 Hallo-Live（2026），其中多项与百度合作完成。 https://fudan-generative-vision.github.io/
+- **Goodby Silverstein & Partners** (2) — 广告公司. 旧金山的广告公司，为达利博物馆制作了 Dalí Lives 和 Ask Dalí。 https://goodbysilverstein.com/
 - **Guy Tevet** (2) — 特拉维夫大学研究者. 特拉维夫大学研究者（与 Amit Bermano、Daniel Cohen-Or 合作），人体动作扩散模型 MDM（ICLR 2023）第一作者。 https://guytevet.github.io/
 - **Haozhe Xie** (2) — 南洋理工大学 S-Lab 研究者. 南洋理工大学刘子纬 S-Lab 的研究者，CityDreamer 与 CityDreamer4D 的第一作者。 https://www.infinitescript.com
 - **Huadai Liu** (2) — 音频生成研究者（浙江大学）. Huadai Liu 在浙江大学研究文本、视频与空间音频的生成。
@@ -13576,6 +15344,7 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **Inria GraphDeco** (2) — Inria 图形学研究组. 由 George Drettakis 领导的 Inria 蔚蓝海岸大学研究组，3D 高斯泼溅及其层级扩展的出处。 https://team.inria.fr/graphdeco/
 - **Inworld AI** (2) — 实时 AI 公司，前身是游戏 AI 角色引擎. 2021 年成立，最初为游戏 AI 角色打造引擎，育碧 NEO NPC 与英伟达 Covert Protocol 演示都使用了它。到 2026 年，它主要推广实时语音模型（TTS、STT、语音到语音）以及面向消费级 AI 应用的运行时。 https://inworld.ai/
 - **JD.com** (2) — 中国电商与科技公司. 中国零售与科技集团，其 JoyAI 团队通过 jd-opensource 发布开源模型。 https://www.jd.com
+- **Jake Elwes** (2) — 艺术家. 英国艺术家，作品探讨人工智能与酷儿身份；创作了深度伪造变装形象项目 The Zizi Project（2019 年起）。 https://www.jakeelwes.com/
 - **Jia-Peng Zhang** (2) — 清华大学研究者. 清华大学研究者，与 VAST 合作的 UniRig（SIGGRAPH 2025）第一作者。 https://zjp-shadow.github.io/
 - **Jianyuan Wang** (2) — 牛津 VGG / Meta AI 研究者. VGGT（CVPR 2025 最佳论文）与 VGGT-Ω（CVPR 2026 Oral）第一作者，牛津视觉几何组与 Meta 的合作工作。
 - **Jiawei Ren** (2) — 南洋理工大学 S-Lab / NVIDIA 研究者. DreamGaussian4D 与 L4GM（NeurIPS 2024，与 NVIDIA 合作）的第一作者。
@@ -13585,18 +15354,25 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **Jonathon Luiten** (2) — Meta 研究者. Dynamic 3D Gaussians（3DV 2024）第一作者，在 Meta 参与了 BulletGen。
 - **Joonghyuk Shin** (2) — 首尔大学研究者，与 Roblox 合作的“有状态视频世界模型”研究第一作者. 论文《视频世界模型能追踪看不见的世界状态吗？》（2026）的第一作者，合作者为 Roblox 的 Yicong Hong 与 Xun Huang。 https://joonghyuk.com/
 - **Junchao Huang** (2) — 香港中文大学（深圳）研究者，SolarWM 第一作者. SolarWM（2026）的第一作者，该工作为长时视频世界模型提供完全开放的数据与训练技术栈；他也是 WorldCast 的合作者。 https://junchao-cs.github.io/SolarWM-Web/
+- **Junie Lau** (2) — 电影导演与 AI 影像创作者. 常驻伦敦与上海的导演，以生成式视频创作；她的《e^(iπ) + 1 = 0》获得 2024 年 Runway AI 电影节银奖，《浮生若梦》在 Google I/O 2025 的 Flow TV 上首映。 https://junielau.com/
 - **Junxuan Li** (2) — Meta Codec Avatars 实验室研究科学家. Junxuan Li 是 URAvatar（SIGGRAPH Asia 2024）和大规模 Codec Avatars（CVPR 2026）的第一作者。 https://junxuan-li.github.io
 - **KRAFTON** (2) — 电子游戏发行商. 韩国游戏公司，发行《绝地求生》与 inZOI；与英伟达 ACE 合作推出运行在本地小语言模型上的“可共玩角色”（CPC）。 https://www.krafton.com/
 - **Kaining Ying** (2) — 复旦大学研究者，WBench 第一作者. WBench（2026）的第一作者。WBench 是复旦大学与美团 LongCat 团队构建的交互视频世界模型多轮评测基准，并设有公开排行榜。 https://meituan-longcat.github.io/WBench/
 - **Kandinsky Lab** (2) — Kandinsky 图像与视频模型的研发团队. 发布 Kandinsky 图像、视频与世界模型的研究团队，多数模型为开源权重；Kandinsky 6.0 Video（2026）可生成带同步音频的视频。 https://kandinskylab.ai
+- **Karl Sims** (2) — 计算机图形艺术家与研究者. 计算机图形艺术家与研究者，以 1990 年代的图像人工进化、虚拟生物与互动装置闻名。 https://www.karlsims.com/
 - **Keiichi Ihara** (2) — Programmable Reality Lab（科罗拉多大学博尔德分校）与筑波大学博士生. 人机交互研究者，构建把电影、教学视频等二维媒介转化为空间内容的混合现实系统。
+- **Lauren Lee McCarthy** (2) — 艺术家、教授. 关注监控与自动化下社会关系的艺术家，p5.js 的创建者，加州大学洛杉矶分校设计媒体艺术系教授。 https://lauren-mccarthy.com/
+- **Lawrence Lek** (2) — 艺术家、电影人与游戏设计师. 常驻伦敦的马来西亚华裔艺术家（生于 1982 年），在实时游戏引擎里搭建并拍摄世界；他的“中华未来主义”系列讲述监控 AI、接受心理治疗的自动驾驶汽车等 AI 角色。 https://lawrencelek.com/
 - **Lihe Yang** (2) — 香港大学研究者. 香港大学赵恒爽组的博士研究者，与字节跳动（TikTok）合作的 Depth Anything 与 Depth Anything V2 的第一作者。 https://liheyoung.github.io
 - **Manycore Tech** (2) — 杭州公司，运营酷家乐室内设计平台，并开源空间智能模型. 群核科技运营酷家乐室内设计平台，并开源了 SpatialLM（2025）和 SpatialGen（2025）等空间智能模型。 https://manycoretech.com/
 - **Mar Gonzalez-Franco** (2) — XR 研究科学家（Google；曾任职于微软研究院）. 从事化身、具身与社交 XR 研究的神经科学家与工程师，主导了米尔格拉姆范式的 VR 复现研究。
+- **Mario Klingemann** (2) — 使用神经网络与生成系统创作的艺术家. 德国艺术家，网名 Quasimondo，自 2000 年代起以代码、GAN 和自主艺术系统创作，也是自主艺术家 Botto 的创造者。 https://quasimondo.com
 - **Matthew Tancik** (2) — 研究者，Nerfstudio 联合创建者. NeRF 合著者，在伯克利主导了 Nerfstudio，后加入 Luma AI。
+- **Memo Akten** (2) — 研究人工智能、感知与意识的艺术家和研究者. 出生于土耳其的艺术家与计算机科学家，在伦敦大学金史密斯学院攻读博士期间开发了实时操控深度神经网络的方法。 https://www.memo.tv
 - **Michael Wiesing** (2) — 巴塞罗那大学 EventLab 研究员. 研究 VR 体验如何延续到物理现实中的信念与行动。
 - **Mingyu Ouyang** (2) — 人工智能研究者（新加坡国立大学）. 新加坡国立大学研究者；Player-1（2026）的第一作者，该工作完成于腾讯 ARC 实验室实习期间。
 - **NAVER LABS Europe** (2) — NAVER 的欧洲研究院. 韩国 NAVER 公司位于格勒诺布尔的研究中心，DUSt3R / MASt3R 系列三维基础模型的出处。 https://europe.naverlabs.com/
+- **Nilor Studio** (2) — 伦敦的 AI 装置与演出工作室. 伦敦工作室（Nilor Corp），为沉浸式装置和现场观众演出搭建 AI 与视觉特效流程。 https://nilor.cool
 - **PICO** (2) — 字节跳动旗下的 VR 与混合现实头显厂商. 2021 年被字节跳动收购的头显公司，产品包括 PICO 4 Ultra 混合现实头显、PICO G3 与 Neo3 系列以及 PICO OS。 https://www.picoxr.com/global
 - **PlayCanvas** (2) — 网页图形引擎公司（Snap 旗下）. 开发开源 PlayCanvas 引擎与 SuperSplat 高斯泼溅编辑器。 https://playcanvas.com/
 - **Qianqian Wang** (2) — 加州大学伯克利分校研究者. 伯克利研究者，Shape of Motion 与 CUT3R 第一作者。
@@ -13612,11 +15388,14 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **Shenyuan Gao** (2) — 香港科技大学博士研究者. 香港科技大学研究者，研究世界模型：与 OpenDriveLab 合作研究驾驶，并与美国的合作者研究潜动作模型。
 - **Silicon Intelligence (Duix)** (2) — 数字人公司. 硅基智能以 Duix 品牌为直播带货、客服和营销打造数字人，并开源了 Duix-Avatar（离线视频克隆，前身为 HeyGem）和 Duix-Mobile（端侧实时交互数字人）。 https://www.duix.com
 - **Soul AI Lab** (2) — 社交应用 Soul 的 AI 实验室. Soul AI Lab 是社交平台 Soul 的研究部门，开源了 14B 实时流式虚拟人模型 SoulX-FlashTalk。
+- **Stephanie Dinkins** (2) — 艺术家、教授. 跨媒介艺术家，创作关于种族、性别与社群数据的对话式 AI 作品；石溪大学教授。 https://www.stephaniedinkins.com/
 - **Stijn Spanhove** (2) — In The Pocket 公司 XR 开发者；Snap Spectacles 创作者. 持续发布把 AR 眼镜、Vision Pro 与生成模型结合起来的短小概念验证。
+- **Studio Wayne McGregor** (2) — 编舞工作室. 编舞家 Wayne McGregor 及其舞团在伦敦的工作室，长期与科学家和技术人员合作研究编舞。 https://waynemcgregor.com/
 - **Suno** (2) — AI 音乐公司. Suno 打造了被广泛使用的歌曲生成器，能根据提示写出并演唱完整歌曲。 https://suno.com
 - **Synthesia** (2) — 企业级 AI 视频与虚拟人平台. Synthesia 为企业培训和内部沟通制作 AI 虚拟人视频，2026 年加入实时交互虚拟人和用于角色扮演与访谈的 Sessions 平台。 https://www.synthesia.io
 - **Tabitha Peck** (2) — 戴维森学院计算机科学家. 研究虚拟具身与化身效应，2013 年与 Mel Slater 团队合作的“黑人化身与内隐偏见”研究的第一作者。
 - **Tesla** (2) — 电动汽车、能源与机器人公司（完全自动驾驶 FSD、Optimus 人形机器人）. 开发端到端的完全自动驾驶网络和 Optimus 人形机器人，训练数据来自其车队视频；2025 年介绍了一个神经世界模拟器，能根据驾驶动作生成整车所有摄像头的画面。 https://www.tesla.com/AI
+- **The Dalí Museum** (2) — 艺术博物馆. 位于美国佛罗里达州圣彼得堡的博物馆，收藏大量达利作品，委托制作了多个 AI 与沉浸式体验。 https://thedali.org/
 - **Unity** (2) — 游戏引擎公司. Unity 引擎的开发者，大量 XR 与移动游戏以及许多 VR 研究实验室都在用它。 https://unity.com
 - **Wangbo Yu** (2) — 北京大学博士研究者. ViewCrafter（2024，TPAMI 2025）及其后续视频世界模型 WorldCrafter（2026）的第一作者。
 - **Weihao Tan** (2) — 人工智能研究者，游戏智能体方向. Cradle（2024）与 Lumine（2025，字节跳动 Seed）的第一作者：前者通过截图和键鼠输出游玩《荒野大镖客 2》，后者能实时完成数小时的《原神》任务。
@@ -13627,6 +15406,7 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **Yang-Tian Sun** (2) — 香港大学博士研究者. Yang-Tian Sun是 Stereo World Model（CVPR 2026）的第一作者，该工作由香港大学与 VAST、字节跳动 Pico 合作完成。 https://sunyangtian.github.io/
 - **Yanqin Jiang** (2) — 中国科学院自动化研究所博士研究者. Consistent4D 与 Animate3D 的第一作者，这两项工作分别是视频到 4D 和为现有三维模型添加动画的早期参照。
 - **Yihang Luo** (2) — 南洋理工大学 S-Lab 博士研究者. 南洋理工大学 S-Lab 吕健勤（Chen Change Loy）课题组研究者，4RC（ICML 2026）第一作者。 https://yihangluo.com/
+- **Yuqian Sun** (2) — 游戏设计师与研究者，《1001 Nights》负责人. 设计师与研究者，带领独立团队 Ada Eden 制作《1001 Nights》，该作作为研究项目发表于 ICIDS 2022、AIIDE 2023 与 CHI 2025。 https://www.1001nights.ai/
 - **Zhaoxi Chen** (2) — 南洋理工大学 S-Lab 博士研究者. 前馈式图像到 4D 模型 4DNeX 的第一作者。 https://frozenburning.github.io
 - **Zheng-Hui Huang** (2) — Alaya Lab 研究者. Alaya Lab（Alaya Studio）的研究者，研究世界渲染以及带显式、可执行状态的世界模型。
 - **Zijie Wu** (2) — 华中科技大学博士研究者. AnimateAnyMesh（ICCV 2025，与阿里巴巴达摩院合作）和 R-DMesh（SIGGRAPH 2026，与腾讯混元合作）的第一作者。
@@ -13634,12 +15414,16 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **Ziqi Huang** (2) — 南洋理工大学 S-Lab 研究者. 在刘子纬课题组研究视频生成及其评测，VBench 与 VBench++ 的第一作者。 https://ziqihuangg.github.io
 - **xAI (SpaceXSI)** (2) — Grok 背后的 AI 公司；其 2026 年的页面使用 SpaceXSI 名称. xAI 开发 Grok 系列模型，以及 Grok Voice 语音到语音与语音转写 API。 https://x.ai
 - **1X Technologies** (1) — 人形机器人公司. 挪威与美国背景的人形机器人公司，产品包括 EVE 与 NEO。 https://www.1x.tech
+- **30 Ninjas** (1) — 导演道格·里曼的沉浸式制作公司. 由导演 Doug Liman 与 Julina Tatlock、Jed Weintrob 联合创立的制作公司，制作沉浸式与互动电影。 https://www.30ninjas.com
 - **ACE Robotics** (1) — 开悟（Kairos）世界模型背后的具身智能公司. 由商汤联合创始人王晓刚于 2025 年创立的具身智能公司，与商汤共同开发开悟（Kairos）世界模型，以及 ACE-Brain 系列机器人基础模型。 https://www.acerobotics.com/
 - **ARVORE Immersive Experiences** (1) — VR 游戏与沉浸式体验工作室. ARVORE 是 VR 三部曲《Pixel Ripped》、《Yuki》和《The Boys: Trigger Warning》的开发工作室；通过《Fabula Rasa》转向由大语言模型角色驱动的叙事体验。 https://arvore.io
 - **Aashish Rai** (1) — 布朗大学交互式三维视觉与学习实验室博士研究者. PackUV（CVPR 2026）与 UVGS 的第一作者，这两项工作把高斯泼溅映射为 UV 图像，使其能像视频一样存储与传输。
 - **Adventists AI** (1) — 语音智能体公司（Sophon-Realtime、DuplexJev）. Adventists AI 为 AI 陪伴设备和应用开发语音智能体软件与模型，在墨尔本、深圳和上海设有办公室。2026 年秋，它以 Apache 2.0 许可开源了语音决策模型 DuplexJev 和全双工语音模型系列 Sophon-Realtime。 https://www.adventists.ai/
 - **Ailing Zeng** (1) — 人体动作与角色生成研究者. Ailing Zeng 是 LPM 1.0（2026）的第一作者和共同负责人，这是一个面向实时对话的 17B 视频角色表演模型。 https://large-performance-model.github.io
+- **Aitore Zholdaskali** (1) — 电影导演. 《Hell Grind》（2026）导演，与 Adilkhan Yerzhanov 合写剧本，用 Higgsfield AI 的工具制作。
 - **Akilan Amithasagaran** (1) — CLiVR（2025）第一作者. 与医学教育合作者一起开发了 CLiVR——一个基于 Meta Quest 3、由大语言模型驱动的虚拟病人系统。
+- **Alan Warburton** (1) — 研究 CGI 与 AI 图像文化的艺术家和研究者. 英国艺术家、动画师与研究者，其视频随笔（Goodbye Uncanny Valley、RGBFAQ、The Wizard of AI）审视当代图像背后的软件。 https://alanwarburton.co.uk
+- **Albert Barqué-Duran** (1) — 艺术家（Albert.DATA）. 以 Albert.DATA 为名创作的艺术家与研究者，作品是结合 AI 与神经数据的表演和装置；《SYNAPTICON》获得 2026 年 Runway AI Festival 新媒体类最佳作品。
 - **Alessio Grancini** (1) — AR 工程师；Snap Spectacles 开发者关系. AR 工程师（曾任职 Magic Leap），制作并讲解 Spectacles 实验项目。 https://www.alessiograncini.com
 - **Alexander Raistrick** (1) — 普林斯顿视觉与学习实验室研究者. 普林斯顿大学邓嘉组的博士研究者，Infinigen、Infinigen Indoors 与 ProcFunc 的第一作者。 https://infinigen.org
 - **Alexander Scarlatos** (1) — 马萨诸塞大学阿默斯特分校博士研究者，在 Google DeepMind 实习期间完成 ReaLJam. ReaLJam（CHI 2025）第一作者。ReaLJam 是让音乐人与经强化学习微调的 Transformer 实时即兴合奏的应用与协议。
@@ -13647,27 +15431,33 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **Alibaba Taobao & Tmall Group (TaoLive AIGC)** (1) — 阿里巴巴电商直播 AI 团队. 阿里巴巴淘天集团的淘宝直播 AIGC 团队为直播带货开发数字人模型，并开源了实时音视频数字人模型系列 TaoMate（2026）。
 - **Allen Institute for AI (Ai2)** (1) — 非营利 AI 研究机构. 非营利研究机构，开发了 AI2-THOR、ProcTHOR、Objaverse 与 Holodeck。 https://allenai.org
 - **Alon Shoa** (1) — 赖克曼大学先进现实实验室研究员. 开源 XR 大语言模型虚拟人平台 Milo 的开发者。
+- **AlterStaff** (1) — 《AI2U》开发商. 开发了《AI2U: With You 'Til The End》：一款密室逃脱游戏，玩家必须说服由大语言模型驱动的角色放自己离开。 https://www.alterstaff.io/
 - **Altera (Fundamental Research Labs)** (1) — AI 智能体初创公司. 构建自主数字人的初创公司；2024 年推出 Project Sid，在 Minecraft 中模拟 10 到 1,000 多个 LLM 智能体。其 YouTube 频道现名 Fundamental Research Labs。
 - **Alvaro Collet** (1) — 微软研究者（2015）. 《High-Quality Streamable Free-Viewpoint Video》（SIGGRAPH 2015）第一作者，该系统是微软混合现实捕捉工作室的基础。
-- **Amazon** (1) — 亚马逊（AWS 与 Amazon AGI）. 亚马逊开发 Nova 系列基础模型，在 AWS Bedrock 上提供服务。 https://aws.amazon.com/ai/generative-ai/nova/
 - **Amina Kobenova** (1) — 人机交互研究者；与微软合作者完成 Social Conjuring 的第一作者. 研究虚拟世界中借助生成式 AI 的多人社交创作；合作者包括 Judith Amores 与 Jaron Lanier。
 - **Amir Bar** (1) — Meta FAIR 研究员，导航世界模型第一作者. 计算机视觉研究者（Meta FAIR、特拉维夫大学），研究视觉预测与世界模型。 https://www.amirbar.net
 - **Amir Mann** (1) — 以色列理工学院研究者. 以色列理工学院研究者（与 Or Litany 合作），VideoMDM 第一作者；该工作用视频中的二维姿态训练三维动作扩散模型。 https://videomdm.github.io/
 - **Anam** (1) — 实时交互虚拟人公司. Anam 开发 CARA 系列实时虚拟人扩散模型，并提供面对面 AI 智能体的 API。 https://anam.ai
 - **Andreessen Horowitz (a16z)** (1) — 风险投资机构（a16z 基础设施团队）. 风险投资机构，其基础设施团队于 2023 年与 Convex 合作发布 AI Town：一个 MIT 许可、可在浏览器中运行的 LLM 角色小镇起步套件。 https://a16z.com/
+- **Andrew Herzog** (1) — 艺术家与电影人（Studio A.H.）. 美国艺术家与电影人，其工作室 Studio A.H. 用生成模型制作混合形态的纪录影像。 https://www.andrewherzog.com
 - **Andrew Liu** (1) — Google Research 研究者. Infinite Nature（ICCV 2021）的第一作者，与 Noah Snavely、Angjoo Kanazawa 等在 Google Research 合作。
 - **Andy Serkis** (1) — 演员、导演，Imaginarium Productions 联合创始人. 以动作捕捉表演闻名的演员与导演（咕噜、凯撒），其伦敦工作室 Imaginarium 从事表演捕捉与沉浸式叙事。 http://www.imaginariumuk.com
 - **Angela L. Jimenez** (1) — 普渡大学 Christos Mousas 虚拟现实实验室研究者. ISMAR 2026 一项工作的第一作者：把录制的讲座视频转换为带大语言模型教学智能体的 VR 讲座，并开展对比研究。
+- **Anna Ridler** (1) — 以自建数据集与机器学习创作的艺术家. 英国艺术家，亲自拍摄、绘制并标注训练数据，把数据集本身作为作品的一部分。 https://annaridler.com
 - **Anuttacon** (1) — AI 游戏工作室. 由米哈游联合创始人蔡浩宇创办的 AI 原生游戏工作室；2025 年发布《Whispers from the Star》。 https://www.anuttacon.com/
 - **Anything World** (1) — AI 绑定与动画公司. 为任意三维模型（包括动物和交通工具）提供自动绑定与动画的公司，提供网页应用和游戏引擎插件。 https://anything.world/
 - **Applied Intuition** (1) — 车辆软件与自动驾驶仿真公司. 为汽车、卡车和国防客户提供仿真、自动驾驶与车辆软件工具，并以 Applied Intuition Research 名义发表研究。 https://www.appliedintuition.com/
 - **AppliedVR** (1) — 数字疗法公司. RelieVRx 的开发商，这是一款经美国 FDA De Novo 途径授权、用于慢性下背痛的居家 VR 项目。 https://www.appliedvr.io/
 - **Arash Javanbakht** (1) — 韦恩州立大学压力、创伤与焦虑研究诊所精神科医生. 曾在 HoloLens 上开展针对蜘蛛与犬类恐惧症的增强现实暴露疗法随机试验，并开发了 ExpandXR：一个角色可由 AI 角色扮演智能体驱动的 AR 暴露平台。
+- **Arca** (1) — 音乐人、制作人. 委内瑞拉音乐人、制作人与表演者（本名 Alejandra Ghersi），以 KiCk 系列专辑知名。 https://www.instagram.com/arca1000000/
 - **Arcturus** (1) — 体积视频软件公司. HoloSuite 的开发者，这套工具用于编辑、压缩与流式传输体积视频，后来转向基于高斯泼溅的体育回放。 https://arcturus.studio/
 - **Arena (formerly LMArena)** (1) — 众包 AI 评测平台. 源自加州大学伯克利分校的 LMSYS Chatbot Arena，运营文本、视觉、图像与视频模型的公开盲投排行榜。 https://arena.ai
+- **Aria Studios** (1) — 首尔的 AI 互动电影工作室. 韩国制作公司，创作了 AI 互动惊悚作品《Apartment: In the Realm of Ripley》，并负责其中的生成式 AI。
 - **Ars Electronica Futurelab** (1) — Ars Electronica 的艺术与科技研究实验室. 处于艺术、技术与社会交叉点的跨学科实验室，以 Deep Space 8K 及与产业伙伴的合作闻名。 https://ars.electronica.art/futurelab/en/
 - **Art from the Machine** (1) — 独立模组开发者. 以化名活动的开发者，开发了开源模组 Mantella，让《上古卷轴 V：天际》与《辐射 4》中的 NPC 能进行由语言模型驱动的语音对话。
 - **Aryan Vijay Bhosale** (1) — 马里兰大学帕克分校研究者. DuplexWorld-Omni 的共同第一作者，该工作在 Centific 实习期间与马里兰大学 Dinesh Manocha 团队合作完成。 https://aryanvib.github.io
+- **Ash Koosha** (1) — 音乐人、AI 电影人. 音乐人与导演，与兄弟 Pooya Koosha 经营 AI 工作室 Fountain 0，作品有《Dreams of Violets》（2026）。 https://www.fountain0.com/
+- **AstroBeam** (1) — Devin Reimer 创立的 VR 工作室. 由前 Owlchemy Labs 首席执行官、《Job Simulator》联合创作者 Devin Reimer 创立，制作以语音对话操控的游戏。 https://www.stellarcafe.com/
 - **Astronex** (1) — 机器人与世界模型团队. 开源实时世界模型基座 Astronex-World 1.0（2026）的发布团队，通过 GitHub 组织 Astronex-Robotics 发布；其他公开信息很少。 https://world.astronex.com.cn/
 - **Atlantic Studios** (1) — 由 Anthony Geffen 创立的纪实与沉浸式内容制作公司. 伦敦制作公司（原名 Atlantic Productions），以与 David Attenborough 合作的自然历史影片和 VR、XR 纪录片知名。 https://www.atlanticstudios.co.uk
 - **Autodesk Research** (1) — Autodesk 的研究部门. 专注设计、制造与人机交互的产业研究团队，长期在 UIST 和 CHI 发表创作工具方面的研究。 https://www.research.autodesk.com/
@@ -13684,6 +15474,7 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **Binbin Huang** (1) — 上海科技大学研究者. 2D 高斯泼溅（SIGGRAPH 2024）第一作者。
 - **Bing Li** (1) — 山东大学研究者. CyberSelf 的第一作者：在这个 VR 系统中，人们与一个外貌和声音都像自己的大语言模型化身对话。
 - **Binyang Han** (1) — 新西兰坎特伯雷大学研究者. IEEE VR 2026 一项研究的第一作者：在 XR 中，一个大语言模型驱动的具身智能体在目标冲突的两人之间进行调解。
+- **Björk** (1) — 音乐人、作曲家. 冰岛音乐人与作曲家，长期与技术人员合作，作品从应用专辑延伸到 VR。 https://bjork.com/
 - **Blender Foundation** (1) — 开源三维创作软件 Blender 的非营利管理机构. Blender 基金会与 Blender 研究所负责协调 Blender 的开发。Blender 是免费开源的三维套件，涵盖建模、动画、模拟与渲染，被工作室、学校和爱好者广泛使用。 https://www.blender.org
 - **Blockade Labs** (1) — Skybox AI 的开发者. 开发 Skybox AI 的初创公司：一个生成 360° 等距柱状天空盒与环境的网页工具和 API。 https://www.blockadelabs.com
 - **Bodyswaps** (1) — 软技能培训公司. 为学生和员工打造在 VR 与浏览器中进行的 AI 化身角色扮演，并提供自动反馈。 https://bodyswaps.co/
@@ -13693,9 +15484,12 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **Bowen Zhang** (1) — 中国科学技术大学博士研究者. 与微软亚洲研究院合作的视频到 4D 扩散模型 Gaussian Variation Field Diffusion（ICCV 2025）的第一作者。
 - **Boyuan Chen** (1) — 麻省理工学院研究者，Diffusion Forcing 第一作者. 麻省理工学院的博士研究者，研究视频世界模型与机器人学习。 https://boyuan.space
 - **Brian Nlong Zhao** (1) — 伊利诺伊大学厄巴纳-香槟分校博士研究者. 伊利诺伊大学厄巴纳-香槟分校 James M. Rehg 课题组研究者，与斯坦福大学 Jiajun Wu、剑桥大学 Shangzhe Wu 合作完成的 Kirin（ECCV 2026）共同第一作者。 https://briannlongzhao.github.io/
+- **Bumblebee Studios** (1) — 瑞典独立工作室，《Vaudeville》开发者. 独立工作室，发行了侦探游戏《Vaudeville》：嫌疑人用生成的对白回答玩家自由提出的语音问题。 http://www.bumblebee-studios.se/
 - **Byungjun Kim** (1) — 首尔大学博士研究者. Twin-in-the-Loop 的第一作者，该工作在首尔大学 Hanbyul Joo 实验室与英伟达研究者合作完成。 https://twin-in-the-loop.github.io/
 - **CAMEL-AI** (1) — 开源多智能体研究社区. CAMEL 多智能体框架与 OASIS 背后的开源社区；OASIS 是可容纳一百万个 LLM 智能体的社交媒体模拟器。 https://www.camel-ai.org/
 - **Canyu Zhao** (1) — 浙江大学与腾讯 ARC Lab 研究者. JiT-World 的共同第一作者，该工作由浙江大学与腾讯 ARC Lab、南京大学合作完成。 https://volcverse.github.io/JiT-World/
+- **Cao Yizhe** (1) — AI 影像创作者. 中国创作者，与魏筝共同创作《Alzheimer》，获得可灵 AI NEXTGEN 全球新影像创作大赛最佳影像奖（2025）。
+- **Chad Nelson** (1) — 创意总监、制片人. OpenAI 的创意专家，2023 年用 DALL·E 制作动画短片《Critterz》，并与 Vertigo Films、Native Foreign 一起制作其长片版本。
 - **Chan In Sio** (1) — 香港理工大学研究者. 与 Lik-Hang Lee 合作，ISMAR 2026 一项比较消息、网页纪念与 VR 仪式三种数字宠物告别方式的研究的第一作者。
 - **Chang Hoon Lee** (1) — 韩国文化产业振兴院（KOCCA）新内容学院研究者、制作人. 带领三人团队制作了一件把电影、可漫游三维空间与大语言模型聊天机器人连在一起的装置，并与临场感理论学者 Kwan Min Lee（新加坡南洋理工大学）合作撰文分析。
 - **Chao Liu** (1) — NVIDIA 研究科学家. Causal PDD 的共同第一作者，来自 NVIDIA 的生成式 AI 研究组，合作者来自伊利诺伊大学厄巴纳-香槟分校、多伦多大学和斯坦福大学。 https://chaoliucxcl.github.io/
@@ -13715,10 +15509,13 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **Claire Nee** (1) — 朴次茅斯大学司法心理学教授. 研究入室盗窃者的专业技能与决策，共同领导虚拟入室盗窃项目。
 - **Cong Wei** (1) — 滑铁卢大学博士研究者. Cong Wei 是滑铁卢大学的博士研究者，MoCha（2025）的第一作者。该工作与 Meta GenAI 团队合作完成，可根据语音和文本生成电影风格的说话角色，包括两个角色之间的对话。 https://congwei1230.github.io/MoCha/
 - **Connor Powelson** (1) — 刑事司法研究者. 2025 年一项关于警察在精神健康协同出警中如何决策的 VR 出声思维研究的第一作者。
+- **Crazy Pictures** (1) — 瑞典电影创作团体. 瑞典电影创作团体，作品有《The Unthinkable》（2018）与《UFO Sweden》（2022），后者英语版以《Watch the Skies》（2025）上映。 https://www.crazypictures.se/
 - **Cyrus Vachha** (1) — 加州大学伯克利分校电子工程与计算机系研究者. 研究沉浸式三维创作与辐射场（NeRF、高斯泼溅），与 Björn Hartmann 合作。
 - **D-ID** (1) — 数字人与可视化 AI 智能体公司. D-ID 能让照片中的人脸动起来，并提供实时的可视化 AI 智能体；2026 年推出面向交互与脚本场景的 V4 Expressive 虚拟人。 https://www.d-id.com
+- **Dadabots** (1) — CJ Carr 与 Zack Zukowski 组成的音乐二人组. 在乐队原始音频上训练神经网络，并把生成的音乐做成 24 小时直播，2019 年从技术死亡金属开始。 https://dadabots.com/
 - **Daily** (1) — WebRTC 音视频基础设施公司. 提供实时视频 API，维护开源智能体框架 Pipecat 与 Pipecat Cloud。 https://www.daily.co
 - **Dan Pollak** (1) — 赖克曼大学先进现实实验室研究员. Inceptor 的第一作者，该流程可为心理健康训练生成社会 VR 片段。
+- **Daniel Antebi** (1) — 电影创作者. 《Get Me Out / 囚われて》的导演，该片获得 2024 年 Runway AI 电影节大奖。
 - **Daniel Duckworth** (1) — Google DeepMind 研究工程师. Google 研究者，SMERF 第一作者，这是一种可在浏览器中流式加载大场景的辐射场。
 - **Daniel Holden** (1) — Epic Games 首席动画程序员，机器学习角色动画研究者. 《Phase-Functioned Neural Networks for Character Control》（SIGGRAPH 2017，爱丁堡大学）第一作者，后在育碧 La Forge 提出 Learned Motion Matching；其动画编程笔记流传很广。 https://theorangeduck.com/
 - **Daniel Watson** (1) — Google DeepMind 研究科学家. 4DiM 及谷歌早期三维新视角扩散工作 3DiM 的共同第一作者。
@@ -13727,6 +15524,7 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **Danqing Shi** (1) — 隆德大学研究者（与剑桥大学合作）. 2026 年一项关于人们如何判断 AI 生成视频真实感的眼动研究的第一作者。
 - **David Charatan** (1) — 麻省理工学院博士研究者. 麻省理工学院研究者，pixelSplat（CVPR 2024）第一作者。
 - **David DeVault** (1) — 南加州大学创意技术研究所自然语言对话研究者. 主持 SimSensei Kiosk 虚拟人访谈者项目。
+- **David France** (1) — 纪录片导演、记者. 记者，执导《How to Survive a Plague》与《欢迎来到车臣》（2020）。 https://www.welcometochechnya.com/
 - **David Ha** (1) — 研究者，《World Models》（2018）第一作者. 机器学习研究者，时任职于 Google Brain，后联合创立 Sakana AI；与 Jürgen Schmidhuber 合著《World Models》。 https://worldmodels.github.io
 - **David-Paul Pertaub** (1) — 伦敦大学学院研究者（2002 年）. 2002 年与 Mel Slater、Chris Barker 合作的虚拟听众演讲实验的第一作者。
 - **DeepMotion** (1) — AI 动作捕捉与动画公司. 以基于视频的无标记动作捕捉（Animate 3D）和文生三维动画工具 SayMotion 著称。 https://www.deepmotion.com/
@@ -13734,13 +15532,17 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **Denis Rozumny** (1) — Meta 研究者. Meta 研究者，BulletGen 第一作者。
 - **Dian Zheng** (1) — 上海人工智能实验室、中山大学研究者. VBench-2.0 的第一作者，该基准检验生成视频在物理与常识上的可信度。
 - **Dohui Lee** (1) — 韩国科学技术院（KAIST）元宇宙研究生院研究者. 与 Sang Ho Yoon（KAIST）和 Qi Sun（纽约大学）合作研究 VR 交互设计，HOICraft（CHI 2026）第一作者。
+- **Domestic Data Streamers** (1) — 巴塞罗那的艺术与研究工作室. 巴塞罗那的创作团体，结合数据、艺术与社会研究；自 2022 年起开展 Synthetic Memories 项目。 https://www.domesticstreamers.com
+- **Dorian & Daniel** (1) — 电影创作二人组. 电影创作二人组，童话黑色片《THE WELL》入选 2026 年 Runway AI Festival 十部获奖影片。
 - **Duotun Wang** (1) — 香港科技大学（广州）博士研究者. 与 Zeyu Wang、Mingming Fan 合作研究面向混合现实的生成式 AI，2026 年 IJHCI 视觉生成式 AI 与 MR 综述第一作者。
 - **Duowen Chen** (1) — 仿真与图形学研究者（佐治亚理工学院）. Duowen Chen 在佐治亚理工学院 Bo Zhu 课题组研究生成式三维世界中的仿真与声音。
 - **Dylan Ebert** (1) — Hugging Face 机器学习工程师. 在 Hugging Face 从事三维机器学习，3D Arena 的创建者。
 - **Dynamics Lab** (1) — 生成式游戏引擎初创公司. 推出 Mirage（2025 年 7 月）与 Mirage 2（2025 年 8 月）这两款可在浏览器中游玩的生成式世界引擎的初创公司；2026 年 10 月核查时，其网站与发布帖均已下线。
 - **Edoardo Cocco** (1) — 洛桑大学刑事司法学院研究者. 借助基于激光雷达扫描的洛桑夜间 VR 复制城区与回顾性出声思维访谈，研究犯罪恐惧。
 - **Egon Brunswik** (1) — 心理学家，加州大学伯克利分校（1903–1955）. 出生于匈牙利的心理学家，提出概率功能主义与“透镜模型”，主张实验应像抽样被试一样认真地抽样情境。
+- **Eliza McNitt** (1) — 电影人、VR 导演. 以科学题材 VR 作品《Spheres》（2018）以及与 Google DeepMind 合作的短片《Ancestra》（2025）知名的电影人。 https://www.elizamcnitt.com/
 - **Eloi Alonso** (1) — 研究者，DIAMOND 第一作者. 日内瓦大学的机器学习研究者，研究用于强化学习的扩散世界模型。
+- **Emeline Courcier** (1) — 摄影师与影像艺术家. 法越裔摄影师与影像艺术家，以家族档案和 AI 生成图像创作。
 - **Emergence AI** (1) — 带有研究实验室的智能体系统公司. 总部位于纽约的公司，为企业构建自主智能体系统。其研究实验室运营 Emergence World，一个长期运行的大语言模型智能体社会模拟。 https://www.emergence.ai/
 - **Enigma Labs** (1) — AI 初创公司，多人世界模型 Multiverse 的开发者. 由几位以色列工程师（前 8200 部队成员）组成的小团队，2025 年 5 月发布开源双人世界模型 Multiverse，训练数据来自《GT 赛车 4》；到 2026 年 10 月，其网站已迁至 enigma.inc，转向机器人方向。 https://enigma.inc/blog
 - **Enyao Chang** (1) — 北京交通大学软件学院研究者. 2026 年一项关于 VR 演讲练习中大语言模型驱动的“教练评委”的随机研究的第一作者。
@@ -13748,6 +15550,7 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **Esen K. Tütüncü** (1) — 巴塞罗那大学神经科学研究所研究者. HCI 与 XR 研究者，PlayWrite 的第一作者，该项目与 Autodesk Research（多伦多、旧金山）合作完成。
 - **Etched** (1) — AI 芯片公司. 设计 Transformer 专用推理芯片 Sohu 的初创公司，与 Decart 合作开发了 Oasis。 https://www.etched.com
 - **Evercoast** (1) — 4D 体积捕捉公司. 旗下 Mavericks 采集软件与 Cloudbreak 处理软件可把同步多相机画面转换为 4D 空间视频，用于音乐、体育、虚拟制片与机器人数据。 https://evercoast.com/
+- **Everstone Studio** (1) — 网易旗下《燕云十六声》开发工作室. 网易游戏旗下工作室，开发了开放世界武侠 RPG《燕云十六声》，其中包含由大语言模型驱动的 NPC 聊天。 https://www.wherewindsmeetgame.com/
 - **Eyeline Labs (Netflix)** (1) — Netflix 旗下 Eyeline 制作技术团队的研究实验室. 隶属 Netflix 的研究实验室，研究面向影视制作的生成式视频与拍摄技术，成果包括 Vista4D（CVPR 2026 Highlight）。 https://eyeline-labs.github.io/Vista4D/
 - **Fangfu Liu** (1) — 研究者，Gamma-World 第一作者（与 NVIDIA 合作）. Gamma-World（2026）的第一作者；该多智能体交互世界模型来自 NVIDIA Research 空间智能实验室。
 - **Fernanda De La Torre** (1) — 麻省理工学院脑与认知科学系研究者；与微软合作的 LLMR 第一作者. 主导 LLMR：微软用语言模型创建与修改交互式混合现实世界的框架。
@@ -13755,18 +15558,24 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **Figmin XR** (1) — 混合现实创作应用 Figmin XR 背后的独立团队. 开发 Figmin XR：一款跨平台（Quest、Vision Pro、HoloLens）的应用，用于搭建和分享混合现实场景、玩具与可编程物体。 https://figmin.com
 - **Floreo** (1) — 为自闭症及神经多样性学习者提供临床设计课程的 VR 平台. 在头显上提供 VR 课程（社交技能、安全、与警察互动），由辅导者跟进并引导学习者；联合创始人兼 CEO 为 Vijay Ravindran。 https://floreovr.com/
 - **Florian Hahlbohm** (1) — 不伦瑞克工业大学计算机图形学实验室研究者. 不伦瑞克工业大学 Marcus Magnor 课题组研究者，4EVER（2026）第一作者，该工作与维尔茨堡大学和马克斯·普朗克信息学研究所合作完成。 https://fhahlbohm.github.io/4ever
+- **Francesca Panetta** (1) — 沉浸式艺术家、记者. 沉浸式艺术家与记者；与 Halsey Burgund 在麻省理工学院高级虚拟中心共同执导 In Event of Moon Disaster（2019）。 https://moondisaster.org/
 - **Franziska Grießenauer** (1) — 萨尔茨堡大学心理学研究者. 在 Thomas Probst 的心理治疗研究组从事放松与意象技术研究；2026 年一项 VR 中 AI 生成个人安全之地随机试验的第一作者。
 - **Gale Lucas** (1) — 南加州大学创意技术研究所研究员. 社会心理学家，发现人们在相信虚拟人由计算机控制时会披露更多。
+- **Gary Hustwit** (1) — 纪录片导演. 独立电影人，代表作《Helvetica》《Objectified》《Rams》；他的《Eno》（2024）每次放映都会生成不同的剪辑版本。 https://hustwit.com/
 - **Gavriel Habib** (1) — OriginAI 研究者. Gavriel Habib 是 PixReenact（2026）的第一作者。该工作来自 OriginAI，合作者包括英伟达的 Dvir Samuel，是一个流式头像重演模型。 https://gavriel-habib.github.io/pixreenact/
 - **Gene Chou** (1) — 康奈尔大学博士研究者（工作完成于 Apple）. Gene Chou 是康奈尔大学的博士研究者，FastFrames（2026）的第一作者；该工作在 Apple 完成，合作者包括 Guandao Yang、Lars Mescheder、Stephan Richter 和 Vladlen Koltun。 https://genechou.com/
 - **General Intuition** (1) — 研究在时空中行动的智能体的 AI 实验室. 从游戏片段平台 Medal 分拆出来的 AI 实验室，利用大规模游戏视频档案训练智能体与世界模型。 https://generalintuition.com
 - **Genmo** (1) — 开源视频模型初创公司. 发布了 100 亿参数、Apache 2.0 许可的开源文生视频模型 Mochi 1。 https://www.genmo.ai
 - **Geon Yeong Park** (1) — KAIST AI 博士研究者. Seoul World Model 2 的第一作者，该真实城市世界模拟器与 NAVER AI Lab 和 NAVER LABS 合作完成。 https://seoul-world-model-2.github.io/
 - **Georgy Savva** (1) — 纽约大学研究者，Solaris 第一作者. Solaris（2026）的第一作者。Solaris 是纽约大学推出的《我的世界》多人视频世界模型，配套一套自动化的多智能体数据采集系统。 https://solaris-wm.github.io/
+- **Giacomo Miceli** (1) — 艺术家与工程师，《The Infinite Conversation》作者. 工程师与艺术家，制作了《The Infinite Conversation》：Werner Herzog 与 Slavoj Žižek 的合成声音之间永不结束的生成对话。 https://giacomomiceli.com/
 - **Giacomo Vallasciani** (1) — 博洛尼亚大学研究者. ISMAR 2026 VRdrobe 研究的第一作者，合作者包括 Pasquale Cascarano、Riccardo Bovo、Daniele Giunchi、Gustavo Marfia 等。
+- **Gisele Tong (Tong Hua)** (1) — 导演. 《To Dear Me》的导演，该片获得第十四届北京国际电影节 AIGC 电影短片单元最佳影片（2024），以及首届 Reply AI 电影节（威尼斯，2024）最佳短片。
 - **GoodAI** (1) — 人工智能研究公司与游戏开发商. 总部位于布拉格的人工智能研究公司，由 Marek Rosa（Keen Software House 创始人）创办；开发了由大语言模型驱动 NPC 的沙盒游戏 AI People。 https://www.goodai.com/
+- **Gottfried Haider** (1) — 艺术家，上海纽约大学交互媒体艺术专业教师. 上海纽约大学交互媒体艺术专业的艺术家与教育者，与 Jie Zhang 共同创作装置《LLMscape》。 https://arxiv.org/abs/2511.07161
 - **Gracia** (1) — 体积高斯视频公司. 将 4D 高斯泼溅视频流式传输到 Quest、Pico、Apple Vision Pro、桌面与浏览器的公司，2026 年起把重点表述为面向物理 AI 的世界重建模型。 https://gracia.ai/
 - **Gradium** (1) — 由 Kyutai 的 Moshi 研究者创立的语音 AI 公司. Gradium 为语音智能体提供流式语音合成、语音识别、翻译与声音设计；到 2026 年 7 月其种子轮融资达到 1 亿美元。 https://gradium.ai
+- **Gregor Petrikovič** (1) — 电影人与艺术家. 斯洛伐克电影人，录下身边人的谈话，并配以 AI 生成的影像。
 - **Guan-Ting Lin** (1) — 台湾大学研究者. 李宏毅课题组的语音研究者，Full-Duplex-Bench 的第一作者，该基准与加州大学伯克利分校的合作者共同开发。
 - **Guanjun Wu** (1) — 华中科技大学研究者. 《4D Gaussian Splatting for Real-Time Dynamic Scene Rendering》（CVPR 2024）第一作者。
 - **Guanzhi Wang** (1) — 人工智能研究者（加州理工学院、英伟达）. 加州理工学院博士研究者，与英伟达合作；Voyager（2023）的第一作者，该智能体通过编写并保存代码技能来探索 Minecraft。
@@ -13779,9 +15588,11 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **Habin Lim** (1) — 高丽大学研究者. Habin Lim 是 FacePlex（2026）的共同第一作者。该模型来自高丽大学与 Klleon，可全双工地生成语音与面部动作，并用高斯泼溅渲染。 https://hahminlew.github.io/faceplex
 - **Haiyu Zhang** (1) — 研究者，WorldPlay2 第一作者. WorldPlay2（2026）的共同第一作者；该工作是腾讯混元实时世界模型 WorldPlay 的后续研究，作者与 WorldPlay 多有重合。
 - **Hal Hershfield** (1) — 加州大学洛杉矶分校安德森管理学院市场营销与行为决策教授. 研究“未来自我”心理学；与斯坦福 VHIL 合作发现，见到自己变老的化身会增加储蓄。
+- **Halsey Burgund** (1) — 声音艺术家、技术专家. 声音艺术家与技术专家；In Event of Moon Disaster 联合导演。 https://moondisaster.org/
 - **Hangwei Zhang** (1) — 南洋理工大学与阿里巴巴高德（AMAP）研究者. Plan4D（NeurIPS 2026）第一作者，该工作在南洋理工大学 Physical Vision Group 与阿里巴巴高德完成，合作者包括 Chuanxia Zheng。 https://fogradio.github.io/plan4d-project/
 - **Hanlin Wang** (1) — 香港科技大学研究者，WorldDirector 第一作者. WorldDirector（2026）的第一作者。WorldDirector 是香港科技大学与蚂蚁集团合作的可控视频世界模型，能持久记住运动物体。 https://worlddirector.github.io/
 - **Hanmo Chen** (1) — 音视频联合生成研究者（西安电子科技大学与 vivo 蓝图影像实验室）. Hanmo Chen 在西安电子科技大学和 vivo 蓝图影像实验室研究音视频联合生成。
+- **Hanna Haaslahti** (1) — 媒体艺术家. 芬兰艺术家，在房间尺度的装置中使用面部捕捉、计算机视觉与生成图像。 https://www.hannahaaslahti.net
 - **Hansen Jin Lillemark** (1) — 哈佛大学与加州大学圣迭戈分校研究者，Flow Equivariant World Models 第一作者. 与 Benhao Huang 共同担任 Flow Equivariant World Models（ICML 2026）的第一作者，合作者包括哈佛大学的 Fangneng Zhan、Yilun Du 与 T. Anderson Keller。 https://flowequivariantworldmodels.github.io/
 - **Hanwen Liang** (1) — 多伦多大学研究者. 多伦多大学的博士研究者，与 Snap Research 合作完成 Wonderland 并任第一作者。
 - **Hanxiao Jiang** (1) — 哥伦比亚大学博士研究者（李韵竹课题组）. PhysTwin（ICCV 2025）第一作者。PhysTwin 只需几段视频，就能为绳子、布料和毛绒玩具建立带物理模拟、用高斯泼溅渲染的数字孪生。 https://jianghanxiao.github.io/
@@ -13796,10 +15607,13 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **Haoyi Zhu** (1) — 上海人工智能实验室研究者. 上海人工智能实验室开源几何感知世界模型 Aether 的第一作者。
 - **Haoyu Wang** (1) — 伦敦帝国理工学院戴森设计工程学院研究者. 研究混合现实中的触觉与生成式 AI，与多伦多大学 Dynamic Graphics Project 合作者共同完成 Prop-Chromeleon。
 - **Haoyuan Li** (1) — 研究者，PanoWorld 第一作者. PanoWorld（2026）的第一作者；该具备长程记忆的全景世界模型由 Insta360 研究团队与中国科学院自动化研究所合作完成。
+- **Harold Cohen** (1) — 画家，AARON 的创造者. 英国画家（1928–2016），放下已有成就的绘画生涯，在加州大学圣迭戈分校编写 AARON：一个在四十多年里自主绘制、后来还能上色的程序。 https://whitney.org/exhibitions/harold-cohen-aaron
 - **HeartMuLa team** (1) — 开源音乐基础模型项目. 以“HeartMuLa Teams”署名的团队于 2026 年 1 月发布了一套开源音乐模型：音频与文本对齐模型、12.5 Hz 音乐编解码器、歌词识别模型，以及 HeartMuLa 歌曲生成模型，以 Apache 2.0 许可在 GitHub、Hugging Face 和魔搭发布。论文未注明所属机构。 https://heartmula.github.io/
 - **Hedra** (1) — 生成式角色视频公司. Hedra 开发音频驱动的角色视频模型（Character-3）和制作会说话角色的工作室。 https://www.hedra.com
 - **Heng Yu** (1) — 卡内基梅隆大学博士研究者. 4Real（NeurIPS 2024）第一作者，与 Snap Research 合作完成。
 - **Hezhen Hu** (1) — 得克萨斯大学奥斯汀分校研究者. Hezhen Hu是 HumanNOVA（CVPR 2026 Highlight）的第一作者，与得克萨斯大学奥斯汀分校的 Georgios Pavlakos、Zhangyang Wang 合作；HumanNOVA 是一个由单张照片前馈生成三维人体化身的模型。 https://humannova.github.io
+- **Hidden Door** (1) — 在授权故事世界中进行 AI 叙述角色扮演的平台. 由 Hilary Mason 与 Matt Brandwein 于 2020 年共同创立，打造一个浏览器平台：AI 叙述者在授权或公有领域的故事世界里主持角色扮演。 https://www.hiddendoor.co/
+- **Hito Steyerl** (1) — 艺术家、电影人与作家. 德国艺术家与作家，以影像装置和文章审视数字图像、计算、资本与权力。 https://www.serpentinegalleries.org/whats-on/hito-steyerl-power-plants/
 - **Ho Kei Cheng** (1) — 计算机视觉研究者（伊利诺伊大学厄巴纳-香槟分校）. Ho Kei（Rex）Cheng 以视频目标分割（XMem、Cutie）以及与 Sony AI 合作开发的 MMAudio 视频配音模型而知名。 https://hkchengrex.com
 - **Hongxin Zhang** (1) — 麻省大学阿默斯特分校博士研究者. 麻省大学阿默斯特分校 Chuang Gan 具身智能实验室研究者，同时隶属 Genesis AI，GS-Agent（2026）第一作者。 https://icefoxzhx.github.io/
 - **Hongyuan Chen** (1) — 西湖大学研究者. 西湖大学 Anpei Chen 课题组研究者，Motion 3-to-4（CVPR 2026）第一作者。 https://hyuanchen.github.io/
@@ -13809,17 +15623,22 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **Huan Ling** (1) — 英伟达多伦多 AI 实验室研究科学家. 英伟达基于动态三维高斯的文本到 4D 方法 Align Your Gaussians 的第一作者。 https://www.cs.toronto.edu/~linghuan/
 - **Hugues Bruyère** (1) — Dpt.（蒙特利尔）合伙人与创新负责人. 创意技术专家，用实时生成模型制作交互装置与混合现实体验原型。
 - **Hunter Hoffman** (1) — 华盛顿大学研究科学家. 与 David Patterson 合作开发 SnowWorld，在烧伤换药时分散患者对疼痛的注意。
+- **Improbotics** (1) — AI 即兴剧团. 成立于 2016 年的剧场实验室与即兴喜剧团，演员与 AI 聊天机器人、机器人和深度伪造同台；艺术总监为 Piotr Mirowski。 https://improbotics.org/
 - **Insta360** (1) — 拥有 AI 研究团队的全景相机厂商. 消费级全景相机厂商；其研究团队与中国科学院自动化研究所合作，于 2026 年发布全景世界模型 PanoWorld。 https://www.insta360.com/
 - **Iris van Sintemaartensdijk** (1) — 特温特大学犯罪学与心理学研究者. 研究虚拟现实中入室盗窃者的决策；此前的工作让有经验的入室盗窃者进入虚拟街区，检验监护线索的作用。
 - **Israel Ben David** (1) — 耶路撒冷希伯来大学研究者. StereoGraft 的第一作者，来自耶路撒冷希伯来大学 Dani Lischinski 的研究组，合作者中有康奈尔大学的研究者。 https://www.ibendavid.com/
+- **Jacob Adler** (1) — 作曲家、AI 电影人. 受过古典训练的音乐人与作曲家，借助生成工具转向电影创作；作品《Total Pixel Space》获 Runway 2025 年 AI 电影节大奖。 https://www.youtube.com/watch?v=zpAeygE4d1A
 - **Jacob Barker** (1) — VORTeX（2026）第一作者. 开发用于训练和评估外科团队协作的“虚拟手术室团队体验”（VORTeX）。
+- **Jacopo Reale** (1) — AI 创意总监与剪辑师. 意大利 AI 创意总监与剪辑师，《Love at First Sight》获得 2025 年 Reply AI 电影节（威尼斯）冠军。
 - **Jaejun Park** (1) — 浦项工科大学（POSTECH）交互实验室研究者. Jaejun Park 是 GenTouchVR（IEEE VR 2026，TVCG）的第一作者，合作者为 POSTECH 触觉与虚拟现实实验室的 Soyeon Nam、Jeongwoo Kim、Uison Ju 和 Seungmoon Choi。
 - **Jaewook Lee** (1) — 华盛顿大学 Makeability Lab 博士研究者. 研究 AI 驱动的增强现实，与 Niantic Spatial 合作主导 ImaginateAR。
 - **Jaeyeon Kim** (1) — 视听学习研究者（首尔大学）. Jaeyeon Kim 在首尔大学视觉与学习实验室研究视听生成。 https://jaeyeonkim99.github.io/visage/
 - **Jaeyoung Chung** (1) — 首尔国立大学计算机视觉实验室研究者. 首尔国立大学 Kyoung Mu Lee 实验室的研究者，LucidDreamer 的共同第一作者。
+- **Jake Oleson** (1) — 电影创作者与音乐人. 《Given Again》的编剧、导演、剪辑和作曲。这部短片由神经辐射场拍摄素材构成，获得 2023 年 Runway AI 电影节银奖。
 - **Jawset** (1) — Postshot 开发商. 开发 Postshot 的小型软件公司，Postshot 是在本地 GPU 上训练和编辑辐射场与高斯泼溅的桌面应用。 https://www.jawset.com/
 - **Jeff Tan** (1) — 斯坦福大学研究者（吴佳俊实验室）. Jeff Tan 是 DyCraft 的第一作者，合作者来自斯坦福大学和剑桥大学，包括 Shangzhe Wu 和吴佳俊。 https://dy-craft.github.io/
 - **Ji Xia** (1) — MBZUAI 基础模型研究院研究者，LOCI 第一作者. LOCI（2026）的第一作者。LOCI 是采用混合空间记忆的流式世界模型，出自 MBZUAI 基础模型研究院的同一团队，该团队还发表了 Memorizon。 https://xiaji2021.github.io/LOCI/
+- **Jia Zhangke** (1) — 电影导演. 中国电影导演（《三峡好人》《天注定》），2024 年在可灵 AI 导演共创计划中完成了自己的第一部 AIGC 短片《麦收》。
 - **Jiacong Xu** (1) — 约翰斯·霍普金斯大学研究者，与 Adobe Research 合作. Wonder（2026）的共同第一作者。Wonder 是 Adobe Research 的实时、可控镜头、具备长时记忆的视频世界模型。 https://wonder-world-model.github.io/
 - **Jiahao Lu** (1) — 香港科技大学博士研究者. GAE（2026）的共同第一作者；该工作与腾讯 ARC 实验室合作，为世界生成提出了几何原生的潜空间。 https://jiah-cloud.github.io/GAE.github.io/
 - **Jialong Zuo** (1) — 华中科技大学研究者. Film World Model 的第一作者，该工作由华中科技大学与阿里巴巴 Token Hub 的 HappyWan 团队及另外五所高校合作完成。 https://filmworldmodel.github.io
@@ -13829,6 +15648,7 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **Jiaxiang Tang** (1) — 北京大学博士研究者. 北京大学研究者，DreamGaussian（ICLR 2024 口头报告）第一作者，是较早把三维高斯泼溅用于生成的工作。 https://me.kiui.moe/
 - **Jiaxin Huang** (1) — 浙江大学 X-D Lab（廖依伊课题组）研究者. Gen3R（CVPR 2026）的第一作者，该工作把视频扩散模型与 VGGT 重建模型耦合在一起。 https://xdimlab.github.io/Gen3R/
 - **Jiayuan Wen** (1) — 伦敦大学学院虚拟环境与计算机图形组研究者. 与 Anthony Steed、Daniele Giunchi 和 Eyal Ofek 合作研究 VR 中的自适应音频。
+- **Jie Zhang** (1) — 设计师与研究者，上海设计创意学院 / 同济大学. 上海设计创意学院与同济大学设计创意学院的设计师与研究者，《LLMscape》的共同创作者。 https://arxiv.org/abs/2511.07161
 - **Jin Zhou** (1) — 乔治梅森大学研究者. 与 Jie Li、Abdallah El Ali、Bo Han、Songqing Chen 合作，ISMAR 2026 一项关于性别线索如何影响社交 VR 中骚扰体验的研究的第一作者。
 - **Jing Tan** (1) — 沉浸式视频生成研究者. 香港中文大学研究者，Imagine360 第一作者。
 - **Jingcheng Ni** (1) — 布朗大学博士研究者. 布朗大学 Srinath Sridhar 课题组研究者，与麻省理工学院、耶鲁大学和香港大学合作完成的 Sonic-AMG（2026）第一作者。 https://jingchengni.com/
@@ -13838,9 +15658,13 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **Jinhyeok Choi** (1) — KAIST AI 研究者（Seungryong Kim 实验室）. Jinhyeok Choi 与 JoungBin Lee 并列为 L3G-World 的第一作者，该工作来自 KAIST AI 的 Seungryong Kim 计算机视觉实验室。 https://wlsguur.github.io/
 - **Jinpeng Lu** (1) — 研究者，WRBench 第一作者. 论文《Current World Models Lack a Persistent State Core》（2026）的第一作者，该文提出诊断性基准 WRBench；项目主页列出的参与机构包括中国科学技术大学、中国科学院自动化研究所、X-Humanoid 与德累斯顿工业大学。 https://jinplu.github.io/WRBench/
 - **Jintao Zhang** (1) — 清华大学朱军团队（TSAIL）博士研究者. 清华大学研究者，研究生成模型的高效注意力与推理加速，是 SageAttention 和 TurboDiffusion 的第一作者。
+- **John Fitzgerald** (1) — 艺术家与导演（Techno Firma）. 纽约艺术家与导演，用机器学习处理电影档案；与 Godfrey Reggio 共同执导《Beyond The Vivid Unknown》。
+- **Jonathan Chaim Reus** (1) — 从事 AI 声音创作的艺术家与音乐人. 生于美国、常驻荷兰的艺术家与音乐人，与 Victor Shepardson 合作开发实时 AI 声音乐器 Tungnaá。 https://jonathanreus.com
 - **Jonathan Steuer** (1) — 传播学研究者（1992 年时在斯坦福大学）. 1992 年发表论文，以“远程临场”体验及其两个决定因素——生动性与交互性——来定义虚拟现实。
 - **Jonathan Tseng** (1) — 斯坦福大学研究者. 斯坦福大学研究者（与 C. Karen Liu 合作），由音乐生成可编辑舞蹈的 EDGE（CVPR 2023）第一作者。 https://edge-dance.github.io/
 - **Joseph P. McCleery** (1) — 费城的自闭症研究者. 临床科学家，自 2018 年起与费城儿童医院自闭症研究中心合作，在自闭症青少年与成人中测试 Floreo 的 VR 警察安全模块。
+- **Josh Williams** (1) — 视效专业学生与电影创作者. 英国伯恩茅斯大学视效专业学生，以 F1 为灵感的短片《Ghost Lap》获得 2025 年可灵 AI NEXTGEN 大赛评审团奖。
+- **Joss Fong** (1) — 视频记者与电影创作者. 解释性视频记者，YouTube 频道 Howtown 的联合创办人，《Checkpoint》（2023）的联合导演。
 - **Juanxi Tian** (1) — 南洋理工大学与 OpenEnvision 研究者. OpenEnvision（连接高校与产业实验室的研究社区）WorldAtlas 项目的负责人，设计了评测方案并撰写技术报告。 https://openenvision.org/WorldAtlas
 - **Juming Jiang** (1) — 香港都会大学健康教育研究者. 2026 年 JMIR 一篇关于医疗卫生教育中生成式 AI 虚拟病人的系统综述的第一作者。
 - **Jungbin Cho** (1) — 宾夕法尼亚大学研究者. SeeMo 的第一作者，部分工作在 LG AI Research 实习期间完成，合作者来自延世大学、KAIST 和卡内基梅隆大学。 https://lgai-research.github.io/SeeMo
@@ -13873,6 +15697,7 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **Kunhao Liu** (1) — 流式视频生成研究者. 南洋理工大学研究者，Rolling Forcing（ICLR 2026）第一作者，该工作与腾讯 ARC 实验室合作完成。 https://kunhao-liu.github.io/
 - **Kyle Johnsen** (1) — 计算机科学家（佛罗里达大学，后任职于佐治亚大学）. 与 Benjamin Lok 团队合作构建并验证了用于医学问诊训练的真人大小虚拟病人。
 - **Laith Tahboub** (1) — 马里兰大学帕克分校研究者. WorldTour（Tour the World Using Internet Photos）的第一作者，来自马里兰大学 Jia-Bin Huang 的研究组。 https://tour-the-world.net/
+- **Latitude** (1) — AI Dungeon 的开发公司. 由 Nick Walton 在其 2019 年的 AI Dungeon 原型之后创立；该原型用 OpenAI 的 GPT-2，根据玩家输入的任何内容续写文字冒险。 https://aidungeon.com/
 - **Leia Inc.** (1) — 3D 显示与空间 AI 公司（Immersity）. 可切换 2D/3D 光场显示屏与 Immersity 平台的开发者，其软件估计普通照片和视频的深度，从而以 3D 方式呈现。 https://www.immersity.ai
 - **LemonSlice** (1) — 交互式虚拟人模型公司. LemonSlice 开发用于交互式虚拟人的实时视频扩散模型（2025 年的 LemonSlice-2、2026 年的 Character World Model-1），可从一张图像驱动任意角色。 https://lemonslice.com
 - **Leo Keber** (1) — 慕尼黑工业大学研究者. SceneRoll 的第一作者，与慕尼黑工业大学的 Matthias Nießner、Yu Chi 合作完成。 https://leokeber.github.io/
@@ -13892,9 +15717,13 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **Lu Ling** (1) — 普渡大学研究者. DL3DV-10K 的第一作者，这是一个面向三维视觉的大型真实场景视频数据集。 https://dl3dv-10k.github.io/DL3DV-10K/
 - **Lukas Höllein** (1) — 慕尼黑工业大学研究者. 慕尼黑工业大学 Matthias Niessner 视觉计算与 AI 实验室的博士研究者，Text2Room 的第一作者。 https://lukashoel.github.io
 - **Lvmin Zhang** (1) — 可控生成研究者. 斯坦福博士研究者，ControlNet、IC-Light 与 FramePack 的作者。
+- **Lynn Hershman Leeson** (1) — 艺术家、电影人. 媒体艺术先驱，自 1960 年代起关注身份、监控与人工生命，作品包括聊天机器人 Agent Ruby。 https://www.lynnhershman.com/
+- **Léo Cannone** (1) — 电影创作者. AI 电影创作者，《Where Do Grandmas Go When They Get Lost?》是 2024 年 Runway AI 电影节获奖作品，《Costa Verde》入选 2026 年获奖影片。
 - **Madis Vasser** (1) — 塔尔图大学研究者. 为心理学研究开发 VR 工具，并与 Jaan Aru 合作评述沉浸式 VR 干预的检验方式。
+- **Mango TV** (1) — 湖南广电旗下流媒体平台. 湖南广电旗下视频平台，与湖南卫视同步播出节目；运营 AI 制作平台芒果灵创。 https://www.mgtv.com/
 - **Marcel Binz** (1) — 认知科学家（慕尼黑亥姆霍兹中心）. 慕尼黑亥姆霍兹中心“以人为本人工智能研究所”的研究者，构建人类认知的机器学习模型；Centaur（《自然》，2025）的第一作者。
 - **Martin de La Gorce** (1) — 微软研究者. 微软研究者，VoluMe（2025）第一作者。
+- **Martyna Marciniak** (1) — 艺术家与研究者. 波兰艺术家与研究者，研究合成图像、骗局与视觉证据的美学。 https://www.martyna.digital
 - **Massimiliano Pascoli** (1) — 乌迪内大学人机交互实验室研究者. 与 Fabio Buttussi、Luca Chittaro 合作，ISMAR 2026 一项关于沉浸式与桌面虚拟环境中暴力人群模拟的研究的第一作者。
 - **Math Magic (Hi3D)** (1) — Hi3D 背后的三维生成公司. 深圳公司，开发 Hi3D（原名 Hitem3D）图生三维平台，面向游戏、设计和 3D 打印，提供模型拆分和多色打印准备等功能。 https://www.hi3d.ai
 - **Matt Deitke** (1) — AI 研究者（Objaverse、Objaverse-XL）. 在艾伦人工智能研究所主导了 Objaverse 与 Objaverse-XL 三维数据集。 https://mattdeitke.com
@@ -13903,14 +15732,19 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **Matthew Flathers** (1) — 贝斯以色列女执事医疗中心数字精神病学部研究者. 与 John Torous 等人合作，JMIR 一项审查 OpenAI 的 Sora 2 如何通过应用与 API 呈现抑郁的研究的第一作者。
 - **Matthew J. Smith** (1) — 社会工作研究者（西北大学，后任职于密歇根大学）. 以虚拟面试官 Molly Porter 为核心的虚拟现实求职面试训练试验的第一作者。
 - **Max Kinateder** (1) — 研究火灾与疏散中人类行为的研究者. 用 VR 研究疏散决策的心理学家；2016 年的真实与虚拟环境对比研究是他与 William H. Warren 在布朗大学完成的。
+- **Meaning Machine** (1) — 开发作者主导型 AI 角色的英国工作室. 开发其称为 Authored AI 的方法，让 LLM 角色留在作者设定的故事里；首款游戏为《Dead Meat》。 https://www.meaningmachine.games/
 - **Mehdi Moussaïd** (1) — 马克斯·普朗克人类发展研究所研究科学家. 研究人群行为与集体动力学，包括让真实参与者在共享虚拟环境中进行人群疏散实验。
 - **Mehrnaz Hosseinzadeh** (1) — 认知与行为科学研究者. 2026 年一篇关于心理学与认知神经科学中沉浸式 VR 实验搭建工具的范围综述的第一作者。
 - **Meng-Li Shih** (1) — 研究者（弗吉尼亚理工，后至华盛顿大学）. 《3D Photography using Context-aware Layered Depth Inpainting》（CVPR 2020）的第一作者，合作者包括黄嘉斌与 Johannes Kopf。 https://shihmengli.github.io
 - **Mengxu Pan** (1) — 研究社交 VR 中大语言模型智能体的人机交互研究者. CHI 2026 一项研究的第一作者：英语学习者在社交 VR 中与基于大语言模型的具身智能体练习；合作者来自维多利亚大学、不列颠哥伦比亚大学与东北大学。
+- **Method Studios** (1) — 视效与设计工作室. 视效与片头设计工作室，为漫威《秘密入侵》（2023）制作了生成式 AI 片头。
+- **Michaela Ternasky-Holland** (1) — 导演. 来自 VR 与新媒体领域、获得艾美奖的导演，2024 年翠贝卡电影节 SORA Shorts 委约的五位电影人之一。
 - **Michal Geyer** (1) — 视频合成研究者. 魏茨曼科学研究所研究者，Eye2Eye 第一作者（工作在 Google DeepMind 完成）。 https://video-eye2eye.github.io/
 - **Midjourney** (1) — 独立图像与视频生成实验室. 自筹资金的实验室，以审美导向的图像模型著称；2025 年 6 月发布首个视频模型。 https://www.midjourney.com
+- **Minhyuk Che** (1) — 韩国艺术综合学校艺术科技实验室导演. 韩国导演，其生成式 VR 作品《8 PM and the Cat》由韩国艺术综合学校（K-Arts）艺术科技实验室制作。
 - **Mirelo** (1) — 制作视频生成音效模型的音频 AI 公司. Mirelo 开发为视频添加音效、拟音与环境声的生成模型，通过在线工作室、API 和剪辑软件插件提供。 https://mirelo.ai
 - **MiroFish** (1) — 盛大集团孵化的开源多智能体模拟项目. 由 BettaFish 的开发者于 2025 年 11 月发起的开源项目，用种子文档构建由大模型智能体组成的模拟社会，获得盛大集团的孵化支持。 https://mirofish.ai
+- **Mismatch Media** (1) — 《Nothing, Forever》背后的艺术团体. 由 Skyler Hartle 与 Brian Habersberger 领导的数字艺术团体，制作了在 Twitch 上永不停播的生成情景喜剧《Nothing, Forever》。 https://www.twitch.tv/watchmeforever
 - **Moonshot AI** (1) — 开发 Kimi 系列模型的中国人工智能公司. 月之暗面开发了 Kimi 助手和开放权重的 Kimi K 系列语言模型；2025 年 4 月发布了开源音频基础模型 Kimi-Audio，用于语音理解、生成和对话。 https://www.moonshot.cn/
 - **Moonvalley** (1) — 面向影视创作者的视频生成公司. 与工作室 Asteria 一同开发只用授权素材训练的视频模型 Marey。 https://www.moonvalley.com
 - **Moreah Zisquit** (1) — 赖克曼大学研究员. 2025 年一项在 VR 自我对话咨询中加入 AI 智能体的形成性研究的第一作者。
@@ -13922,8 +15756,10 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **Muzhe Wu** (1) — 密歇根大学博士研究者. 与 Anhong Guo、Xu Wang 合作，研究为现实任务生成的 AI 指导。
 - **Naisha Agarwal** (1) — 加州大学洛杉矶分校研究者；微软研究院合作者. 与微软研究院的 Judith Amores、Andrew D. Wilson 合作主导 Storycaster。
 - **Nathalia Gomez** (1) — 德雷塞尔大学人机交互研究者. 与 Tiffany D. Do 合作研究 VR 中的具身对话智能体；《Listening and Mirroring》（VRST 2026）的第一作者。
+- **Native Foreign** (1) — 创意代理与 AI 制作工作室. 由 Nik Kleverov 联合创办的代理公司，制作了用 Sora 生成的 Toys"R"Us 品牌片（2024），并联合制作长片《Critterz》。
+- **Neal Agarwal** (1) — neal.fun 创作者. 网页开发者与设计师，在 neal.fun 制作互动网页玩具与游戏，包括 The Password Game 与 Infinite Craft。 https://en.wikipedia.org/wiki/Neal_Agarwal
 - **Nels Numan** (1) — 伦敦大学学院博士研究者；微软研究院合作者. 研究协作式混合现实与远程临场，SpaceBlender 第一作者，也是 XR Blocks 的合作者。
-- **NetEase Games** (1) — 电子游戏开发商与发行商. 中国游戏公司，旗下有《逆水寒》《蛋仔派对》《永劫无间》；2023 年在《逆水寒》手游中上线 LLM 驱动的 NPC，2025 年在《永劫无间》手游 PC 版中上线基于英伟达 ACE、本地运行的 AI 队友。 https://www.neteasegames.com/
+- **Netflix** (1) — 流媒体平台与制片公司. 全球订阅制流媒体平台，在多个国家委托和制作电影与剧集。 https://about.netflix.com/
 - **Nick Yee** (1) — 化身与网络游戏研究者（斯坦福 VHIL；后联合创办 Quantic Foundry）. 在斯坦福读博期间与 Jeremy Bailenson 一起提出“普罗透斯效应”，之后大规模研究玩家动机。
 - **Nicolas Moenne-Loccoz** (1) — NVIDIA 研究者. NVIDIA 研究者，3D Gaussian Ray Tracing（3DGRT）第一作者。
 - **Nicolas von Lützow** (1) — 慕尼黑工业大学视觉计算与人工智能实验室博士研究者. GaussianGPT（ECCV 2026 口头报告）的第一作者，该工作完成于慕尼黑工业大学 Matthias Niessner 的研究组。 https://nicolasvonluetzow.github.io/GaussianGPT/
@@ -13936,14 +15772,20 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **OpenBMB** (1) — 面壁智能与清华 NLP 实验室的开源模型社区. OpenBMB 是 MiniCPM 系列模型背后的开源项目，由面壁智能与清华大学自然语言处理实验室主导。 https://www.openbmb.cn
 - **Ophilus.AI** (1) — AI 公司，多智能体世界模型 Khora 的联合开发方. 与 RhOS.ai 联合开发 Khora：一个从同一份共享世界状态渲染任意数量玩家画面的世界模型（2026 年 8 月发布技术报告）。
 - **Orit Shaer** (1) — 韦尔斯利学院人机交互研究者. 2026 年一项比较共享画布与 VR 工作空间中生成式 AI 辅助小组构思的研究的第一作者。
+- **Outliers** (1) — AI 影像工作室. 由总导演陈翔宇带领的中国 AI 影像团队，与快手星芒短剧和可灵 AI 合作制作 AI 单元剧集《新世界加载中》。
 - **Overworld** (1) — 开源世界模型初创公司. 发布可在消费级显卡本地运行的开源实时扩散世界模型（Waypoint）及开源客户端 Biome 的初创公司。 https://over.world
+- **PJ Accetturo** (1) — AI 电影人、广告导演. 以“PJ Ace”之名活动的导演，用视频模型制作广告；他为 Kalshi 制作的广告在 2025 年 NBA 总决赛期间播出。 https://www.youtube.com/watch?v=mzXFURkcCt4
+- **PLAYERUNKNOWN Productions** (1) — Brendan Greene 的工作室. 由大逃杀玩法的开创者 Brendan Greene 领导，用机器学习生成地形来构建大型开放世界，首作为《Prologue: Go Wayback!》。 https://playerunknownproductions.net/
 - **Pao-Ju Chen** (1) — 亚东科技大学护理教育者. 从事基于模拟的护理教育研究；2026 年一项关于产科共情沟通的 AI 增强 VR 模拟随机研究的第一作者。
+- **Parag K. Mital** (1) — 艺术家与 AI 研究者. 美国艺术家与研究者，研究计算视听艺术与多智能体叙事模拟。
 - **Parallel Domain** (1) — 面向自动驾驶与机器人的合成数据和传感器仿真公司. 成立于 2017 年，团队分布在旧金山、卡尔斯鲁厄和温哥华。Parallel Domain 提供合成数据以及相机、激光雷达和毫米波雷达仿真，用于训练和测试自动驾驶汽车、无人机与机器人的感知系统。 https://paralleldomain.com
+- **Particle6** (1) — 制作公司，AI 工作室 Xicoia 的母公司. Eline van der Velden 于 2015 年创办的制作公司；其 AI 部门 Xicoia（2025）创造了合成演员 Tilly Norwood。 https://www.particle6.com/
 - **Patrick Kenny** (1) — 南加州大学创意技术研究所研究员（2000 年代）. 在 USC ICT 主持虚拟人与虚拟病人项目，包括 2007 年 I/ITSEC 上关于构建训练用交互式虚拟人的综述。
 - **Patrick McClanahan** (1) — 犯罪学研究者，宾夕法尼亚虚拟入室盗窃项目（马克斯·普朗克犯罪、安全与法律研究所）. 主导虚拟入室盗窃项目的宾夕法尼亚分支，把 VR 盗窃任务带进美国监狱，并以开放获取方式公开了虚拟街区。
 - **Patrick Pui Kin Kor** (1) — 香港理工大学护理学研究者. 研究护理教育与老年护理；主持了 2026 年一项比较沉浸式 VR 护理模拟后生成式 AI 复盘与教师复盘的研究。
 - **Pau Mora** (1) — 瓦伦西亚理工大学研究者. 在 Mariano Alcañiz 的研究组开发用于心理健康的生成式 VR 工具；Refugio（2026）的第一作者。
 - **Paul Engstler** (1) — 牛津大学视觉几何组（VGG）博士研究者. 与 Iro Laina、Christian Rupprecht 和 Andrea Vedaldi 合作研究三维场景生成，SynCity（2025）与 SynCity 3000（2026）作者。 https://research.paulengstler.com/
+- **Paul Trillo** (1) — 导演、视觉艺术家. 执导音乐录影带、广告与实验短片的导演，OpenAI Sora 的早期艺术家测试者。 https://paultrillo.com/
 - **Paweł Kobyliński** (1) — 波兰国家信息处理研究所（OPI PIB）研究者. VRrec 的第一作者；这是一款记录 VR 头部、手部与身体追踪数据的开源工具，2026 年发表于 Behavior Research Methods。
 - **Peiwen Sun** (1) — 空间音频生成研究者（香港科技大学）. Peiwen Sun 在香港科技大学研究语言驱动的音频生成。 https://peiwensun2000.github.io/bewo/
 - **Peng Dai** (1) — 立体与空间视频研究者. 香港大学研究者，与 Google 合作的 S²VG 第一作者。 https://daipengwa.github.io/S-2VG_ProjectPage/
@@ -13953,7 +15795,9 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **Polycam** (1) — 三维捕捉应用公司. 一款覆盖 LiDAR、摄影测量与高斯泼溅的手机、网页与无人机三维捕捉应用的开发商。 https://poly.cam/
 - **Pratham Arora** (1) — Plaksha 大学人机技术交互实验室研究者. 2026 年一项 VR 研究的第一作者，该研究分离比较了大语言模型智能体生成回复时哪种等待反馈最有效。
 - **Preferred Networks** (1) — 日本人工智能公司. 总部位于东京的 AI 公司，开发深度学习模型与 AI 芯片，并开展包括 AR 与角色交互在内的应用研究。 https://www.preferred.jp/en/
+- **Primordial Soup** (1) — Darren Aronofsky 创办的 AI 叙事工作室. 导演 Darren Aronofsky 创办的公司，用生成式 AI 制作影片；与 Google DeepMind 合作一系列短片，并与 TIME 联合制作《On This Day… 1776》。 https://www.aronofsky.net/
 - **Princeton Vision & Learning Lab** (1) — 普林斯顿大学邓嘉的计算机视觉实验室. 由邓嘉领导的高校实验室，开发了 Infinigen 程序化世界生成器。 https://pvl.cs.princeton.edu
+- **Procedural Arts** (1) — Michael Mateas 与 Andrew Stern 的独立工作室. 由 AI 研究者 Michael Mateas 与设计师 Andrew Stern 创立，制作了以自然语言输入的互动戏剧《Façade》（2005）。 https://en.wikipedia.org/wiki/Fa%C3%A7ade_(video_game)
 - **Proxima** (1) — 独立游戏工作室. 《Suck Up!》背后的小型工作室；在这款喜剧游戏里，玩家要说服由 AI 驱动的镇民让吸血鬼进门。 https://www.playsuckup.com/
 - **Qi Wu** (1) — NVIDIA 研究者. NVIDIA 研究者，3DGUT（CVPR 2025）第一作者。
 - **Qian Wang** (1) — 全景视频生成研究者. 北京大学深圳研究生院研究者，360DVD 第一作者。
@@ -13963,12 +15807,17 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **Raina Cao** (1) — 不列颠哥伦比亚大学人机交互研究者. 与 Mirjana Prpa、Alexandra Kitson 合作研究社交 VR 中大语言模型智能体的对话时序；《Quantifying Latencies》（CHI 2026）的第一作者。
 - **Rajmund Nagy** (1) — 瑞典皇家理工学院博士研究者. 在瑞典皇家理工学院与 Gustav Eje Henter 合作研究手势生成，GENEA Challenge 2026 报告的第一作者。 https://genea-workshop.github.io/2026/challenge/
 - **Ramon Oliva** (1) — 巴塞罗那大学 EventLab 研究员. 与 Mel Slater 团队开发 VR 系统并开展社交 VR 研究，包括 2026 年关于会议小组讨论中化身互换与大语言模型驱动的艾伦·图灵的研究。
+- **Rashaad Newsome** (1) — 跨领域艺术家. 美国艺术家，作品横跨拼贴、表演与人工智能；曾任斯坦福 HAI 驻留艺术家，创作了 AI 表演者 Being。 https://rashaadnewsome.com
 - **Rashawn Ray** (1) — 马里兰大学社会学家；应用社会科学研究实验室（LASSR）执行主任. 研究种族、警务与不平等；其实验室用 VR 模拟让在职警察参与，研究内隐偏见与冲突降级。
 - **Reactor** (1) — 面向实时世界模型与生成式视频的开发者平台与 GPU 云. 由 Alberto Taiuti（CEO，Luma AI 联合创始人）和 Bryce Schmidtchen（CTO）创立，两人都曾是 Apple Vision Pro 的技术负责人；2026 年 5 月 28 日结束隐身，获得 Lightspeed 领投的 5900 万美元，2026 年 10 月 NVIDIA 与 Sapphire Ventures 加入其 A 轮。 https://reactor.inc
 - **Remy Sabathier** (1) — Meta 与伦敦大学学院研究者. ActionMesh（CVPR 2026）的第一作者，这是 Meta 的开源模型，可将视频、图像或文字变成动画三维网格。 https://remysabathier.github.io/
 - **Replicate** (1) — 模型托管平台（并入 Cloudflare）. 以带版本号的 HTTP 接口运行开源与闭源模型，Cog 容器格式的创建者。 https://replicate.com
 - **RhOS.ai** (1) — AI 公司，多智能体世界模型 Khora 的联合开发方. 与 Ophilus.AI 联合开发多智能体世界模型 Khora，于 2026 年 8 月发布技术报告与在线演示。 https://rhos.ai/research/khora
+- **Rhizomatiks** (1) — 媒体艺术与技术工作室. 真锅大度创立的东京工作室，以传感、无人机与机器学习创作媒体艺术、舞台演出与装置，常与舞团 ELEVENPLAY 合作。 https://rhizomatiks.com/
+- **Riccardo Fusetti** (1) — 电影创作者. 《Generation》的导演，该片获得 2023 年首届 Runway AI 电影节大奖。
 - **Ritik Vatsal** (1) — 不列颠哥伦比亚大学计算机科学系研究者. 在不列颠哥伦比亚大学与 Robert Xiao 合作研究 VR 交互，Look2React（IEEE TVCG 2026）第一作者。
+- **Robert Gaudette** (1) — 电影创作者. 加拿大电影人，《A Face Only A Mother Could Love》获得 2026 年 Runway AI Festival 大奖和 2026 年 Reply AI 电影节冠军。
+- **Robert Zemeckis** (1) — 电影导演. 美国导演，作品包括《回到未来》《阿甘正传》《极地特快》，长期尝试新的视效与表演捕捉方法。
 - **Roberto Coviello** (1) — XR 与 AI 工程师；QuestCameraKit 作者. 维护 QuestCameraKit：基于 Meta Quest 透视摄像头 API 的开源示例集。 https://xrdevrob.com
 - **Robin S. Rosenberg** (1) — 临床心理学家；斯坦福虚拟人交互实验室的合作者. 研究“超级英雄心理学”的心理学家，2013 年斯坦福虚拟人交互实验室“在 VR 中像超级英雄一样飞行”研究的第一作者。
 - **Ruijie Zhu** (1) — 新加坡南洋理工大学博士研究者（腾讯 ARC Lab 实习）. MotionCrafter（CVPR 2026 Highlight）第一作者，该方法用 4D VAE 从单目视频重建 4D 几何与场景流。
@@ -13985,7 +15834,9 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **SHOTPROS** (1) — 欧盟“地平线 2020”VR 警务训练研究项目（2019–2022）. 由警务机构、大学与企业组成的联合体，研究压力下的决策与行动，并构建了一套 VR 训练框架。 https://shotpros.eu/
 - **Samuel Garcin** (1) — 爱丁堡大学博士研究者，PERSIST 第一作者. PERSIST（ICML 2026）的第一作者。PERSIST 是一个带有持久潜在三维状态的世界模型，与微软研究院游戏智能团队合作完成。 https://francelico.github.io/persist.github.io/
 - **Sandra C. Sandoval** (1) — 马里兰大学研究者. 研究语言、因果推断与警务；2026 年一项分析警察在 VR 模拟中如何与虚拟角色对话的研究的第一作者。
+- **Sarah Rothberg** (1) — 以软件与 XR 创作的艺术家. 美国艺术家，以软件驱动的作品探讨对话、记忆与技术；由 bitforms 画廊代理。 https://sarahrothberg.com
 - **Sarah Roßkopf** (1) — 雷根斯堡大学心理学家（临床心理学与心理治疗）. 在 Andreas Mühlberger 的研究组中，研究虚拟版特里尔社会应激测试中的社会应激、临场感与声音真实感。
+- **Sasha Stiles** (1) — 以语言模型创作的诗人与艺术家. 卡尔梅克裔美国诗人、艺术家与 AI 研究者，著有与依据其写作训练的 AI 模型 Technelegy 共同完成的诗集《Technelegy》（2021）。 https://www.sashastiles.com
 - **Sensen Gao** (1) — 南洋理工大学研究者. PixWorld（2026）的共同第一作者，该工作由南洋理工大学与 PixVerse 背后的爱诗科技合作完成。 https://sensengao.github.io/PixWorld/
 - **Seung Wook Kim** (1) — 英伟达研究员，GameGAN 第一作者. 英伟达多伦多 AI 实验室研究员，研究游戏与驾驶的神经模拟。
 - **Shaira Berg** (1) — 得克萨斯大学奥斯汀分校与剑桥大学精神病学与行为神经科学研究者. 与 Paul Fletcher、Trevor Robbins、Amy Milton 合作，2026 年一篇把电影级游戏引擎 VR 情境用作行为神经科学实验工具的框架论文的第一作者。
@@ -14013,12 +15864,16 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **Sixiao Zheng** (1) — 可控视频世界模型研究者. 复旦大学研究者，与腾讯 ARC 实验室合作的 VerseCrafter（CVPR 2026）第一作者。 https://sixiaozheng.github.io/VerseCrafter_page/
 - **Siyin Wang** (1) — 清华大学博士研究者. Siyin Wang 是清华大学张超团队的博士研究者，ELLSA 2（2026）的第一作者。该模型与字节跳动合作，基于 SALMONN-omni 系列构建，是一个同时生成手势和面部表情的全双工对话模型。
 - **Sofia Adelaide Osimo** (1) — 虚拟具身研究者（巴塞罗那大学 EventLab）. 2015 年“自我咨询”研究的第一作者：参与者在自己的身体与西格蒙德·弗洛伊德的身体之间切换。
+- **Sofia Crespo** (1) — 以 AI 与生物学创作的艺术家，Entangled Others 联合创始人. 阿根廷艺术家，用以自然图像训练的生成模型创造想象中的生物；与 Feileacan McCormick 共同创立工作室 Entangled Others。 https://entangledothers.studio
 - **Sofia Seinfeld** (1) — 虚拟具身研究者（巴塞罗那大学 EventLab）. 让家暴罪犯“进入”受害者身体的那项研究的第一作者。
 - **Solène Neyret** (1) — 巴塞罗那大学 EventLab 研究员. 研究 VR 中的具身换位思考如何改变从众行为与群体中的伤害行为。
 - **Sonia Jawaid Shaikh** (1) — 研究人机协作团队与医疗模拟的学者. 与模拟教育学者 Walter Eppich 合作，2026 年 Advances in Simulation 一篇关于人机协作团队的观点文章的第一作者。
 - **Sony Group** (1) — 电子与娱乐集团（Sony AI、Creative AI Lab）. 索尼的 Creative AI Lab 研究生成式音频，包括音效生成和 SpecMaskFoley 等视频生成音频模型。 https://www.sony.com
+- **Sophie Compton** (1) — 纪录片导演. 导演、编剧与制片人，与 Reuben Hamlyn 共同制作纪录片《Another Body》（2023）。 https://anotherbodyfilm.com/
+- **Sougwen Chung** (1) — 与机器人系统共同绘画的艺术家. 生于香港的加拿大艺术家，自 2015 年起与机械臂（D.O.U.G.）同台绘画，这些机械臂由模仿、基于她本人画作训练的模型及其他数据驱动；工作室名为 SCILICET。 https://sougwen.com
 - **Soul Machines** (1) — 具备自主动画能力的数字人公司（2026 年被 AppDirect 收购）. Soul Machines 由 Mark Sagar 与 Greg Cross 于 2016 年创立，源自奥克兰大学的 Laboratory for Animate Technologies（BabyX 研究的所在地）；公司出售由模拟“数字大脑”驱动面部动画的 Digital People。AppDirect 于 2026-09-28 宣布收购该公司。 https://www.soulmachines.com/
 - **Speridlabs (Sperid)** (1) — 研发三维基础模型的空间智能初创公司. Sperid 最初把博物馆扫描成可漫游的高斯泼溅世界；其研究部门 Speridlabs 开发用于三维重建与生成的基础模型，包括 Iris 图像模型和 Idol 图像转泼溅模型。 https://speridlabs.com
+- **Sphere Entertainment** (1) — 拉斯维加斯 Sphere 场馆的运营公司. 运营拉斯维加斯 Sphere 球形场馆的公司，场馆内有 16K 环绕 LED 屏，旗下有内容制作部门 Sphere Studios。 https://www.sphereentertainmentco.com/
 - **Sruti Srinidhi** (1) — 卡内基梅隆大学 WiSE 实验室博士研究者. 在卡内基梅隆大学与 Anthony Rowe 合作研究 XR 系统，GenAssist（IEEE VR 2026）第一作者。 https://wise.ece.cmu.edu/
 - **Stanislaw Szymanowicz** (1) — 牛津大学视觉几何组研究者. 牛津大学视觉几何组的博士研究者（Splatter Image、Flash3D），与 Google 合作完成 Bolt3D 并任第一作者。 https://szymanowiczs.github.io
 - **Stanley J. Hamstra** (1) — 医学教育研究者（渥太华大学；美国毕业后医学教育认证委员会）. 研究基于模拟的训练，2014 年重新审视模拟“保真度”一文的第一作者。
@@ -14029,20 +15884,27 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **Suibi Che-Chuan Weng** (1) — 科罗拉多大学博尔德分校 ATLAS 研究所人机交互研究者. 研究创意混合现实与生成式 AI，Editing Reality（DIS 2026）第一作者。
 - **Sungnyun Kim** (1) — 韩国科学技术院（KAIST）金在哲人工智能研究生院博士研究者. 在 KAIST AI 与 Se-Young Yun 合作研究语音与对话模型，DyaFDB（2026）第一作者。
 - **Sylvia Xueni Pan** (1) — 伦敦大学金史密斯学院虚拟社会互动研究者. 研究人与虚拟角色的社会互动，与 Antonia Hamilton 合写了用 VR 研究社会互动的经典综述。
+- **THEaiTRE** (1) — 戏剧与 AI 研究项目. 由布拉格查理大学与 Švanda 剧院合作的项目，上演由语言模型生成剧本的戏剧。 https://www.theaitre.com/
 - **Taekyung Ki** (1) — 韩国科学技术院（KAIST）博士研究者. Taekyung Ki 是 Avatar Forcing（CVPR 2026）的第一作者，该模型是能对用户声音与动作作出反应的实时交互头部虚拟人。 https://taekyungki.github.io
 - **Talespin** (1) — 沉浸式软技能培训公司，现已并入 Cornerstone. 开发带虚拟人的 VR 软技能模拟和无代码创作工具 CoPilot Designer；talespin.com 现已跳转至 Cornerstone 的沉浸式学习平台。 https://www.cornerstoneondemand.com/platform/immersive-learning/
 - **Tareq Alsaleh** (1) — 多伦多都会大学交通创新实验室（LiTrans）研究者. Bilal Farooq 领导的 LiTrans 实验室的交通研究者，该实验室用 VR 与 XR 做出行行为实验。
+- **Tega Brain** (1) — 艺术家与环境工程师. 艺术家与环境工程师，她的装置把生态系统交给软件智能体与数据来管理。 https://tegabrain.com/
 - **Tencent Music Lyra Lab** (1) — 腾讯音乐娱乐集团的 AI 实验室. 天琴实验室是腾讯音乐娱乐集团的音频与多媒体 AI 实验室，2024 年开源了视频模型 MuseV 和实时口型同步模型 MuseTalk。
 - **Teng Hu** (1) — 上海交通大学博士研究者. CoWorld 的第一作者，该工作为多智能体视频世界模型提供数据集与模型，涵盖真实第一人称录像与多人游戏。 https://sjtuplayer.github.io/projects/CoWorld/
+- **The Coca-Cola Company** (1) — 饮料公司、大型广告主. 饮料公司，其 1995 年的“假期来了”卡车广告在 2024 年和 2025 年两度用生成式视频重制。 https://www.coca-colacompany.com/
 - **The Khronos Group** (1) — 图形与空间计算标准联盟. 制定 glTF、OpenXR、Vulkan 与 WebGL 的开放行业联盟。 https://www.khronos.org
+- **The Smartphone Orchestra** (1) — 阿姆斯特丹的群体参与式体验工作室. 由 XR 创作者 Steye Hallema 领导的工作室，把观众自己的智能手机变成集体现场体验的界面。 https://smartphoneorchestra.com
+- **Theo Triantafyllidis** (1) — 艺术家. 常驻洛杉矶的希腊艺术家，用游戏引擎创作实时模拟、游戏与混合现实表演。
 - **Thinking Machines Lab** (1) — 人工智能研究与产品公司. 2025 年由 OpenAI 前首席技术官 Mira Murati 创立，开发 Inkling 系列多模态模型，并于 2026 年 12 月发布 Inkling Interaction。 https://thinkingmachines.ai/
 - **Thomas Müller** (1) — NVIDIA 研究者. NVIDIA 研究者，Instant Neural Graphics Primitives（instant-ngp）第一作者。
+- **Tianji Yu** (1) — 动画导演. 中国动画创作者，其三维纪录动画《Ping Pong》基于他与 AI 语音助手的一段真实对话。
 - **Tianqi Liu** (1) — 华中科技大学与南洋理工大学 S-Lab 博士研究者. Free4D（ICCV 2025）与 Light-X 的第一作者，研究借助视频模型的 4D 场景生成与渲染。
 - **Tianwei Yin** (1) — 快速生成模型研究者. MIT 博士研究者，DMD 蒸馏与 CausVid 的第一作者。
 - **Tianye Li** (1) — Meta Reality Labs 研究者. Neural 3D Video Synthesis（DyNeRF，CVPR 2022）第一作者，该工作在 Meta Reality Labs Research 完成。
 - **Tianyi Xiao** (1) — 苏黎世联邦理工学院制图与地理信息研究所研究者. 研究空间认知、草图地图与增强现实。
 - **Tianyu Song** (1) — 慕尼黑工业大学计算机辅助医疗程序研究所研究者. 与 Nassir Navab 团队合作，ISMAR 2026 一项比较点云与网格渲染下人控与 AI 驱动虚拟化身的研究的第一作者。
 - **Tianyuan Zhang** (1) — 麻省理工学院 CSAIL 博士研究者. PhysDreamer（ECCV 2024 口头报告）的第一作者，该方法让静态三维物体获得从视频模型中学到的物理响应。
+- **Tim Yip** (1) — 美术指导与设计师. 奥斯卡最佳艺术指导得主（《卧虎藏龙》），2024 年在可灵 AI 导演共创计划中创作了 AIGC 短片《快递员》，后来担任可灵 NEXTGEN 大赛评委。
 - **Ting-Bing Xu** (1) — 高德地图视觉实验室（阿里巴巴）研究者. WorldRoamBench 的第一作者；该基准由高德地图视觉实验室与南京大学、清华大学、北京大学共同构建。
 - **Ting-Hsuan Chen** (1) — 360° 视频生成研究者. 南加州大学研究者，与博世研究院、阳明交通大学合作的 Pantheon360（CVPR 2026）共同第一作者。 https://koi953215.github.io/pantheon360_page/
 - **Tinghui Zhou** (1) — 计算机视觉研究者（加州大学伯克利分校博士）. Stereo Magnification（SIGGRAPH 2018）的第一作者，该论文提出了多平面图像表示与 RealEstate10K 数据集。 https://tinghuiz.github.io
@@ -14050,15 +15912,18 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **Tomoki Itamiya** (1) — 爱知工科大学教授. 开发 AR 与 VR 防灾教育工具，例如叠加在真实房间与街道上的洪水和地震模拟。
 - **Tong Wu** (1) — 斯坦福大学研究者. 斯坦福大学 Gordon Wetzstein 组的研究者，研究具备三维感知的视频生成。
 - **Transitional Forms** (1) — 由 Pietro Gagliano 创立的 AI 娱乐工作室. 围绕实时 AI 智能体创作故事与游戏的工作室，作品从与加拿大国家电影局合作的动态电影 Agence，到多智能体故事模拟。 https://www.transforms.ai
+- **Trevor Paglen** (1) — 关注监控、机器视觉与数据集的艺术家. 美国艺术家与地理学者，2016 年起从监控题材转向计算机视觉系统与训练集如何“看”人。 https://paglen.studio
 - **Tsai-Shien Chen** (1) — 加州大学默塞德分校 / Snap Research 研究者. Panda-70M 的第一作者，该工作完成于其在 Snap Research 实习期间。
 - **Tsehaye Haidemariam** (1) — 挪威 BI 商学院研究者. 研究虚拟现实、元宇宙与社会身份；2026 年“合成具身”框架（关于 AI 生成的身份线索）的第一作者。
 - **Tu Anh Nguyen** (1) — 语音研究者（Meta AI / ENS–Inria）. Tu Anh Nguyen 在 Meta AI 与巴黎认知机器学习团队从事无文本口语语言建模研究。
+- **USC Shoah Foundation** (1) — 见证与大屠杀教育机构. 南加州大学下属机构，保存超过六万份种族灭绝幸存者与见证者的影像口述档案。 https://sfi.usc.edu/
 - **Ubisoft** (1) — 电子游戏发行商. 《刺客信条》《全境封锁》的法国发行商；其巴黎团队在 2024 年展示 NEO NPC 原型，2025 年推出可游玩的 Teammates 实验。 https://www.ubisoft.com/
 - **Uneeq** (1) — 面向企业角色扮演培训的数字人公司. 总部位于美国得克萨斯州奥斯汀的数字人公司，首席执行官为 Danny Tomsett，在美国、加拿大、葡萄牙、日本、澳大利亚和新西兰设有团队；其 Immersive Training Platform 让员工与实时渲染的三维角色演练销售、客服和领导力对话，角色由自研动画系统 Synanim 驱动。 https://www.uneeq.com
 - **Uriel Singer** (1) — Meta AI 研究科学家. Meta 研究者，Make-A-Video 与 MAV3D（文本到 4D，2023）的第一作者。
 - **Uthana** (1) — AI 人体动作公司. Uthana 提供文生动作、视频转动作、自动绑定与动作重定向模型，面向游戏动画和人形机器人训练，可通过网页应用、API 以及 Blender、Maya 和 Unity AI 插件使用。 https://uthana.com/
 - **Valve** (1) — 游戏公司、Steam 运营方. 运营 Steam，生产 Index、Steam Deck 与 Steam Frame 头显。 https://store.steampowered.com
 - **Varjo** (1) — XR 头显与重建公司. 芬兰高分辨率 XR 头显厂商，推出了 Teleport 云服务，把手机或相机素材转换为高斯泼溅场景。 https://varjo.com/
+- **Vedal** (1) — AI 虚拟主播 Neuro-sama 的创作者. 化名的英国程序员，打造了由大语言模型驱动、在 Twitch 和 B 站直播的虚拟主播 Neuro-sama。 https://www.twitch.tv/vedal987
 - **Video Rebirth** (1) — 视频基础模型初创公司. 2024 年底成立于新加坡，创始人刘威曾任腾讯混元首席 AI 科学家；公司开发 BACH 视频模型，并开源了 MiniMax H3 的 HyperFlow 蒸馏版本。 https://www.videorebirth.com
 - **Viggle** (1) — 可控视频初创公司. 成立于 2023 年的多伦多公司，开发以动作控制为核心的视频模型（Viggle-Animate、Remake），通过 Meme Maker 应用、PINOC 动作捕捉和 API 提供服务，自称拥有 5000 万用户。 https://viggle.ai
 - **Vincent Leroy** (1) — NAVER LABS Europe 研究者. NAVER LABS Europe 研究者，MASt3R（ECCV 2024）第一作者。
@@ -14066,6 +15931,7 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **Volcano Engine (BytePlus)** (1) — 字节跳动旗下云平台. 字节跳动的云服务与模型即服务业务，海外品牌为 BytePlus。 https://www.volcengine.com
 - **Volinga** (1) — 面向虚拟制片的高斯泼溅工具公司. 从 Arquimea 研究中心分拆出来的西班牙公司，2023 年 1 月推出 Unreal Engine 的 NeRF 插件，同年转向高斯泼溅，此前销售训练套件与 Unreal 渲染器。2026 年 11 月，公司宣布许可证销售将于 2026-12-01 终止，技术并入集团旗下面向自主系统的 Arquimea AI。 https://volinga.ai/
 - **W3C Immersive Web Working Group** (1) — 网页标准组织. 万维网联盟（W3C）中负责制定 WebXR 设备 API 及其模块的工作组。 https://www.w3.org/immersive-web/
+- **Waymark** (1) — 底特律视频制作公司. 为本地广告主提供 AI 辅助视频工具的公司，制作了 AI 生成短片《The Frost》（2023）及续集（2024）。 https://waymark.com/
 - **Waymo** (1) — Alphabet 旗下的自动驾驶公司. Alphabet 旗下的自动驾驶公司，在多座美国城市运营无人驾驶网约车。 https://waymo.com
 - **Wei Liu** (1) — 斯坦福大学博士研究者（吴佳俊课题组）. RealWonder（2026）的共同第一作者。该系统可从单张图像出发，把外力、风和机器人动作实时转化为符合物理的视频。 https://liuwei283.github.io/RealWonder/
 - **Weiqi Zhang** (1) — 清华大学软件学院研究者. 清华大学刘玉身课题组研究者，GAMMA 与 TESLA（均为 NeurIPS 2026）的第一作者。 https://weiqi-zhang.github.io/GAMMA
@@ -14073,6 +15939,8 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **Weixi Feng** (1) — 加州大学圣巴巴拉分校研究者. 加州大学圣巴巴拉分校王威廉组的博士研究者，LayoutGPT 的第一作者。 https://weixi-feng.github.io
 - **Weiyu Li** (1) — 香港科技大学博士研究者，Meta AI 研究实习生. 香港科技大学研究者（与谭平合作），与 Meta AI 合作完成的 MeshFlow（CVPR 2026 Highlight）第一作者。 https://wyysf-98.github.io/
 - **Willi Menapace** (1) — 可控视频生成研究者（特伦托大学、Snap Research）. 《Playable Video Generation》（CVPR 2021）、《Playable Environments》（CVPR 2022）与《Promptable Game Models》（2023）的第一作者，这些工作与 Snap Research 创意视觉组合作完成。
+- **WingNut Films** (1) — Peter Jackson 的制片公司. Peter Jackson 的制片公司；为《The Beatles: Get Back》（2021）开发了机器学习音源分离系统 MAL，后来用于《Now and Then》。
+- **Wonder Project** (1) — 信仰题材制片公司与 Prime Video 频道. 由导演 Jon Erwin 联合创办的制片公司，为 Amazon Prime Video 制作《大卫之家》，并在该平台运营付费附加频道。 https://wonderproject.com/
 - **XGEN Labs** (1) — 世界模型实验室. 成立于 2026 年的世界模型公司，以 XGEN Labs Limited（原初之境科技有限公司）在香港运营；2026 年 9 月发布“生成式世界模拟”（世界引擎 DAO 与开源体验模型 JING，技术报告于 10 月发布），并发表了评估智能体与世界模型协同工作的 Dual Exam。 https://xgenlabs.ai/
 - **XREAL** (1) — AR 眼镜公司. 中国显示眼镜厂商（原名 Nreal），与 Google 合作开发 Android XR 眼镜 XREAL AURA。 https://www.xreal.com
 - **Xiangyue Zhang** (1) — 东京大学与通义实验室（阿里巴巴）研究者. StreamTalk（ECCV 2026）以及此前伴随语音手势模型 SemTalk（ICCV 2025）、EchoMask（ACM MM 2025）的第一作者，也是 FloodDiffusion 2 的合著者。 https://www.xiangyuezhang.com/
@@ -14123,6 +15991,7 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **Yuxue Yang** (1) — 中国科学院自动化研究所与 CreateAI 博士研究者. NeoVerse（CVPR 2026 Highlight）的第一作者，这是一个在真实单目视频上训练的 4D 世界模型。
 - **Yuyang Zhao** (1) — 新加坡国立大学研究者. 新加坡国立大学 Gim Hee Lee 课题组研究者，与微软合作完成的 GenXD（ICLR 2025）第一作者。
 - **Yvain Tisserand** (1) — 日内瓦大学瑞士情感科学中心研究者. 为 VR 训练与情感研究构建虚拟人；2026 年一项研究的第一作者，该研究用日内瓦警察测试了一个基于规则的虚拟嫌疑人。
+- **Zack London (Gossip Goblin)** (1) — AI 电影人. 以 Gossip Goblin 为名发布作品的电影人，执导了由 Fable Studio 制作的《Gods Don't Give Gifts》（2026）。 https://www.youtube.com/@GossipGoblin
 - **Zehao Yu** (1) — 图宾根大学研究者. Andreas Geiger 团队的博士研究者，Mip-Splatting 第一作者。
 - **Zehuan Huang** (1) — 北京航空航天大学博士研究者. 北京航空航天大学软件学院 Lu Sheng 课题组研究者，与 VAST 合作完成的 AnimaX（2025）第一作者。
 - **Zeqi Xiao** (1) — 研究者，WorldMem 第一作者. 南洋理工大学 S-Lab 研究者，研究一致的视频世界模拟。 https://xizaoqu.github.io
@@ -14156,3 +16025,6 @@ Codec Avatars、高斯头部与全身化身、MetaHuman、Personas、NVIDIA ACE�
 - **bitHuman** (1) — 端侧实时虚拟人公司. bitHuman 开发实时说话虚拟人模型（Essence 与 Expression），其 SDK 可在手机、笔记本、无 GPU 的 Linux 电脑和浏览器中渲染，也可在其云端以及通过 LiveKit、Pipecat 插件运行。 https://www.bithuman.ai
 - **fal** (1) — 生成式媒体推理平台. 通过一个 API 托管 1,000 多个图像、视频、音频与三维模型，并提供 Serverless GPU。 https://fal.ai
 - **higurashi** (1) — 语音基础模型公司. higurashi（注册名为 DubGuild Inc.，成立于 2024 年 10 月，正在更名为 higurashi Inc.）是一家位于东京的公司，研发语音基础模型；2026 年 11 月发布了开源全双工模型 Haru-4B。 https://www.higurashi.ai/
+- **pgLang** (1) — Kendrick Lamar 与 Dave Free 的创意公司. Kendrick Lamar 与 Dave Free 创办的跨领域创意公司；与 Park County 合作，后者分拆出的 Deep Voodoo 为《The Heart Part 5》制作了深度伪造换脸。 https://www.deepvoodoo.com/
+- **shy kids** (1) — 多伦多多媒体制作团队. 由 Walter Woodman、Sidney Leeder 与 Patrick Cederberg 组成的制作团队，2024 年最早获准使用 OpenAI Sora 的艺术家之一。 https://www.youtube.com/@shykids
+- **Áron Filkey** (1) — 电影创作者与设计师. 与 Joss Fong 共同执导《Checkpoint》，该片获得 2023 年 Runway AI 电影节金奖。
