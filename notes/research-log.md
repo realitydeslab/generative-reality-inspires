@@ -47,3 +47,12 @@ Amber's raw words about this project, verbatim, newest at the bottom. Notes belo
 - RA reading (not her words): add a "Highlight" section ("一长" likely a speech-to-text slip for "一栏"/"一张") to the Atlas, collecting the fun, surprising and newest finds, and give Highlight its own tab.
 - Action taken: see below in this session.
 
+
+## 2026-12-21 · Orca worker (task item 145), relayed by the coordinator
+
+> 我希望你把让他们把所有的 SEO 都全做一遍，谢谢。然后 GEO 也全做一遍。
+
+- Answering: nothing; a new request to the group of Reality Design Lab sites
+- Logged by: Claude Code (Opus 5.5), route: Orca coordinator dispatch (her words quoted verbatim in the task)
+- RA reading (not her words): run a full SEO pass (titles, canonical, Open Graph, share image, JSON-LD, sitemap, robots) and a full GEO pass (content in the served HTML without JavaScript, llms.txt / llms-full.txt, AI crawlers allowed, a citable about passage, stable anchors) on this site.
+- Action taken: SEO/GEO pass on this repo in a worktree; see the commits that follow.
