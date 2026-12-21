@@ -56,3 +56,13 @@ Amber's raw words about this project, verbatim, newest at the bottom. Notes belo
 - Logged by: Claude Code (Opus 5.5), route: Orca coordinator dispatch (her words quoted verbatim in the task)
 - RA reading (not her words): run a full SEO pass (titles, canonical, Open Graph, share image, JSON-LD, sitemap, robots) and a full GEO pass (content in the served HTML without JavaScript, llms.txt / llms-full.txt, AI crawlers allowed, a citable about passage, stable anchors) on this site.
 - Action taken: SEO/GEO pass on this repo in a worktree; see the commits that follow.
+
+## 2026-12-21 10:19 SAST · Claude Code session in repo
+
+> 其实我觉得这里面很重要的一个就是说：在生成这个世界中，我非常关注，你要不仅生成这个世界，还要生成这个世界的规则。
+
+- Answering: after the Highlight tab went live
+- Logged by: Claude Code (Opus 5.5), route: direct
+- RA reading (not her words): a core stance for the project: generating a world means generating its rules (physics, game mechanics, social norms, causal logic), not only its appearance. Candidate for a trend / lens / Highlight group.
+- Action taken: answered in chat with how the catalog covers rule generation; proposed how to surface it.
+
