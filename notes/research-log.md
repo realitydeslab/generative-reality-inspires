@@ -20,3 +20,12 @@ Amber's raw words about this project, verbatim, newest at the bottom. Notes belo
 - RA reading (not her words): most likely she means Ian Cheng (Emissaries, BOB, Life After BOB); Ian Curtis is Joy Division's singer and has no work in this area. Asked her to confirm.
 - Action taken: answered in chat with Ian Cheng's works and how they map to the catalog; no data changes yet.
 
+## 2026-12-21 09:41 SAST · Claude Code session in repo
+
+> 对，Ian Cheng。
+
+- Answering: my question whether "Ian Curtis" meant Ian Cheng
+- Logged by: Claude Code (Opus 5.5), route: direct
+- RA reading (not her words): confirms the artist is Ian Cheng (correction to the previous entry's name). She has not yet said whether to run add-work on him.
+- Action taken: none beyond logging; asked whether to start the add-work batch.
+
