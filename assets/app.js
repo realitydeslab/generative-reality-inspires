@@ -21,7 +21,9 @@
   const OTHEMES = TAX.org_themes || [];
   const TRENDS = COLS.filter((c) => c.type === "trend");
   const UPDATES = DATA.updates || [];
-  const VIEWS = ["atlas", ...(UPDATES.length ? ["new"] : []), "trends", ...FIELDS.map((f) => f.id), "collections", "orgs", "works", "papers", "creators", "starred"];
+  const HL = DATA.highlights || {};
+  const HL_ITEMS = (HL.items || []).filter((i) => DATA.works.some((w) => w.id === i.id));
+  const VIEWS = ["atlas", ...(HL_ITEMS.length ? ["highlight"] : []), ...(UPDATES.length ? ["new"] : []), "trends", ...FIELDS.map((f) => f.id), "collections", "orgs", "works", "papers", "creators", "starred"];
   const FILTERED = ["works", "papers", "creators"];
 
   const creatorsById = Object.fromEntries(DATA.creators.map((c) => [c.id, c]));
@@ -324,7 +326,10 @@
   }
   function renderAtlas() {
     currentList = [];
-    $("#atlas").innerHTML = `<p class="keys__lede">${esc(S().atlas_lede)}</p><div class="atlas">${FIELDS.map((f, i) => {
+    const hlBy = (HL.groups || []).map((g) => HL_ITEMS.filter((i) => i.group === g.id && worksById[i.id]));
+    const hlTop = Array.from({ length: Math.max(0, ...hlBy.map((a) => a.length)) }, (_, k) => hlBy.map((a) => a[k])).flat().filter(Boolean).slice(0, 12);  // interleave groups
+    $("#atlas").innerHTML = `${hlTop.length ? `<section class="cols hlatlas"><h2 class="scat__title">${esc(S().tab_highlight)}</h2><p class="scat__desc">${esc(S().highlight_lede)}
+      <button class="tour__start mono" data-go="highlight">${esc(S().highlight_all(HL_ITEMS.length))}</button></p><div class="strip" id="hlStrip"></div></section>` : ""}<p class="keys__lede">${esc(S().atlas_lede)}</p><div class="atlas">${FIELDS.map((f, i) => {
       const ws = DATA.works.filter((w) => w.field === f.id);
       const photoFirst = (w) => (w.kind === "paper" || w.kind === "publication" ? 1 : 0) + (w.kind === "film" ? 0.8 : 0) + (w.images?.length ? 0 : 0.5);
       const shots = sorted(ws.filter(poster)).sort((a, b) => photoFirst(a) - photoFirst(b)).slice(0, 3);
@@ -343,6 +348,8 @@
       <div class="cols__grid">${APPS.map(([k, en, zh_, dEn, dZh]) => { const n = DATA.works.filter((w) => (w.lenses || []).includes(k)).length; return n ? `<button class="colcard" data-app-go="${esc(k)}">
         <span class="colcard__n mono">${n}</span><span class="colcard__title">${esc(zh() ? zh_ : en)}</span><span class="colcard__desc">${esc(zh() ? dZh : dEn)}</span></button>` : ""; }).join("")}</div></section>` : ""}${COLS.length ? `<section class="cols"><h2 class="scat__title">${esc(S().collections)}</h2><p class="scat__desc">${esc(S().collections_lede)}</p>
       <div class="cols__grid">${COLS.filter((c) => c.type !== "trend").map(colCard).join("")}</div></section>` : ""}`;
+    if (hlTop.length) fillProgressive($("#hlStrip"), hlTop, hlCard, 12, 12);
+    currentList = hlTop.map((i) => worksById[i.id]);
     return FIELDS.length;
   }
   function renderTrends() {
@@ -366,6 +373,21 @@
     document.querySelectorAll("#trendList .strip[data-trend]").forEach((g) => fillProgressive(g, shown.find(([c]) => c.id === g.dataset.trend)[1], card, 8, 12));
     currentList = shown.flatMap(([, ws]) => ws);
     return shown.length;
+  }
+  const hlWhy = (i) => (zh() ? i.zh : i.en) || "";
+  const hlCard = (i) => `<div class="hl">${card(worksById[i.id])}<p class="hl__why">${esc(hlWhy(i))}</p></div>`;
+  function renderHighlight() {
+    const groups = (HL.groups || []).map((g) => [g, HL_ITEMS.filter((i) => i.group === g.id && worksById[i.id])]).filter(([, is]) => is.length);
+    const t = (g, k) => (zh() ? g[k === "name" ? "zh" : "desc_zh"] : g[k === "name" ? "en" : "desc_en"]) || "";
+    $("#highlightHead").innerHTML = `<div class="starred__head"><h2 class="starred__title">${esc(S().tab_highlight)}</h2><p class="starred__lede">${esc(S().highlight_lede)}</p></div>
+      <ol class="trendnav mono">${groups.map(([g, is]) => `<li><a href="#trend-hl-${esc(g.id)}" data-trend-jump="hl-${esc(g.id)}">${esc(t(g, "name"))} <small>${is.length}</small></a></li>`).join("")}</ol>`;
+    $("#highlightList").innerHTML = groups.map(([g, is]) => `<section class="trend" id="trend-hl-${esc(g.id)}">
+        <div class="trend__head"><span class="trend__num mono">${is.length}</span>
+          <div><h3 class="trend__title">${esc(t(g, "name"))}</h3><p class="trend__desc">${esc(t(g, "desc"))}</p></div></div>
+        <div class="grid hlgrid" data-hl="${esc(g.id)}"></div></section>`).join("");
+    document.querySelectorAll("#highlightList .grid[data-hl]").forEach((el) => fillProgressive(el, groups.find(([g]) => g.id === el.dataset.hl)[1], hlCard, 24, 24));
+    currentList = groups.flatMap(([, is]) => is.map((i) => worksById[i.id]));
+    return HL_ITEMS.length;
   }
   function renderNew() {
     const byDate = (ws) => [...ws].sort((a, b) => when(b).localeCompare(when(a)));
@@ -475,7 +497,7 @@
     $("#hasPaper").setAttribute("aria-pressed", state.paper);
     $("#starCount").textContent = stars.size ? stars.size : "";
     if (FILTERED.includes(state.view)) renderChips();
-    const n = f ? renderField(f) : { atlas: renderAtlas, new: renderNew, trends: renderTrends, collections: renderCollections, orgs: renderOrgs, works: renderWorks, papers: renderPapers, creators: renderCreators, starred: renderStarred }[state.view]();
+    const n = f ? renderField(f) : { atlas: renderAtlas, highlight: renderHighlight, new: renderNew, trends: renderTrends, collections: renderCollections, orgs: renderOrgs, works: renderWorks, papers: renderPapers, creators: renderCreators, starred: renderStarred }[state.view]();
     $("#empty").hidden = n > 0;
     lazyVideos();
     writeHash();

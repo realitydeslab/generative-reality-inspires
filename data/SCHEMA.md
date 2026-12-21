@@ -155,3 +155,12 @@ people names — stay in the original).
 English fields: description, idea_en, method, role, bio, why, based. Chinese fields: description_zh, idea_zh, method_zh, role_zh, bio_zh, why_zh, based_zh.
 `specs` is language-neutral (numbers and units).
 Run `python3 tools/validate.py data/raw/<file>.json` before building.
+
+## Highlight (`data/highlights.json`)
+The **Highlight** tab (and the strip at the top of Atlas): hand-picked works, newest, fun to try, surprising.
+```json
+{ "groups": [ { "id": "new", "en": "Newest", "zh": "最新", "desc_en": "…", "desc_zh": "…" } ],
+  "items":  [ { "id": "<work-id>", "group": "new", "added": "2026-12-21", "en": "One line: why it is worth a look.", "zh": "一句话：为什么值得看。" } ] }
+```
+Groups appear in file order; items in file order within a group. Items whose work id or group is unknown are dropped at build (with a warning).
+When adding works, consider adding the most striking one or two here.

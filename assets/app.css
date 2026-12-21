@@ -461,3 +461,10 @@ button.tag:hover { border-color: var(--accent); color: var(--accent-text); }
 .update__changes a { font: 12px var(--mono); color: var(--accent-text); white-space: nowrap; }
 @media (max-width: 640px) { .update .trend__head { grid-template-columns: 1fr; } }
 #newHead .trendnav span { white-space: nowrap; }
+
+/* Highlight: a card with a one-line reason under it */
+.hl { display: flex; flex-direction: column; gap: 6px; }
+.strip .hl { flex: 0 0 min(240px, 70vw); scroll-snap-align: start; }
+.hl__why { border-left: 2px solid currentColor; font-size: 14px; line-height: 1.45; margin: 0; opacity: .85; padding-left: 8px; }
+.hlatlas { margin-bottom: 28px; }
+.hlatlas .scat__desc .tour__start { margin-left: 8px; }

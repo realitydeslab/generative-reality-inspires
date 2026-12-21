@@ -30,6 +30,7 @@ ROOT = Path(__file__).resolve().parent.parent
 RAW = ROOT / "data" / "raw"
 OVERRIDES = ROOT / "data" / "overrides.json"
 TAXONOMY = ROOT / "data" / "taxonomy.json"
+HIGHLIGHTS = ROOT / "data" / "highlights.json"  # Highlight tab: {groups: [...], items: [{id, group, added, en, zh}]}
 UPDATES = ROOT / "data" / "updates.json"    # What's New tab: [{date, title_en/zh, summary_en/zh, changes, works}], newest first
 CACHE = ROOT / "data" / "media_cache.json"
 COLLECTIONS = ROOT / "data" / "collections"
@@ -332,9 +333,21 @@ def split_for_web(data: dict, stamp: str) -> tuple[dict, dict]:
             works_detail[w["id"]] = extra
     creators_core = [{k: c[k] for k in CREATOR_CORE if c.get(k)} for c in data["creators"]]
     core = {"generated": data["generated"], "v": stamp, "taxonomy": data["taxonomy"], "creators": creators_core, "works": works_core,
-            "updates": data.get("updates", [])}
+            "updates": data.get("updates", []), "highlights": data.get("highlights", {})}
     detail = {"works": works_detail, "creators": data["creators"], "orgs": data["orgs"]}
     return core, detail
+
+
+def load_highlights(work_ids: set) -> dict:
+    """The curated Highlight tab (data/highlights.json); items whose work id no longer exists are left out."""
+    if not HIGHLIGHTS.exists():
+        return {}
+    h = json.loads(HIGHLIGHTS.read_text())
+    groups = {g["id"] for g in h.get("groups", [])}
+    bad = [i["id"] for i in h.get("items", []) if i["id"] not in work_ids or i.get("group") not in groups]
+    if bad:
+        logger.warning("highlights: %d items with unknown work id or group: %s", len(bad), bad[:5])
+    return {"groups": h.get("groups", []), "items": [i for i in h.get("items", []) if i["id"] in work_ids and i.get("group") in groups]}
 
 
 def load_updates(work_ids: set) -> list:
@@ -445,8 +458,9 @@ def main() -> None:
     orgs = load_orgs(cache, {c["id"] for c in out_creators})
     CACHE.write_text(json.dumps(cache, indent=1, ensure_ascii=False))
     updates = load_updates({w["id"] for w in kept})
+    highlights = load_highlights({w["id"] for w in kept})
     data = {"generated": date.today().isoformat(), "taxonomy": tax, "creators": out_creators, "works": kept, "orgs": orgs,
-            "updates": updates}
+            "updates": updates, "highlights": highlights}
     d = ROOT / "data"
     # guard against works silently disappearing (e.g. two batches each deleting a shared work)
     prev = {w["id"]: w.get("title", "") for w in json.loads((d / "entries.json").read_text())["works"]} if (d / "entries.json").exists() else {}
