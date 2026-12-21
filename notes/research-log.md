@@ -29,3 +29,12 @@ Amber's raw words about this project, verbatim, newest at the bottom. Notes belo
 - RA reading (not her words): confirms the artist is Ian Cheng (correction to the previous entry's name). She has not yet said whether to run add-work on him.
 - Action taken: none beyond logging; asked whether to start the add-work batch.
 
+## 2026-12-21 09:42 SAST · Claude Code session in repo
+
+> 当然不止他，还有很多很多其他的工作、艺术作品。生成性的世界，这样子大量的作品 对，你包括你第一段回我的那些，我觉得都应该加进去。知道我们这个十个网站吗？应该把它加进去。
+
+- Answering: my offer to run add-work on Ian Cheng only
+- Logged by: Claude Code (Opus 5.5), route: direct
+- RA reading (not her words): go-ahead to add, to this website (Generative Reality Inspire), Ian Cheng plus all productions and artworks from my first answer, and many more works about generative worlds. "十个网站" is likely a speech-to-text slip for "这个网站".
+- Action taken: started add-work batches for productions and artworks.
+
