@@ -38,3 +38,12 @@ Amber's raw words about this project, verbatim, newest at the bottom. Notes belo
 - RA reading (not her words): go-ahead to add, to this website (Generative Reality Inspire), Ian Cheng plus all productions and artworks from my first answer, and many more works about generative worlds. "十个网站" is likely a speech-to-text slip for "这个网站".
 - Action taken: started add-work batches for productions and artworks.
 
+## 2026-12-21 10:14 SAST · Claude Code session in repo
+
+> 然后在 Atlas 里面加入一长叫 Highlight，把比较好玩的、发现的、比较新的东西都放到 Highlight 中。Highlight 可以专门单独做一个 tab。
+
+- Answering: after the productions/artworks update went live
+- Logged by: Claude Code (Opus 5.5), route: direct
+- RA reading (not her words): add a "Highlight" section ("一长" likely a speech-to-text slip for "一栏"/"一张") to the Atlas, collecting the fun, surprising and newest finds, and give Highlight its own tab.
+- Action taken: see below in this session.
+
