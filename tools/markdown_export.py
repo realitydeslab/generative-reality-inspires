@@ -122,24 +122,43 @@ def catalog_md(data: dict, lang: str) -> str:
 
 
 def llms_txt(data: dict) -> str:
-    fields = ", ".join(f"{f['en']} ({sum(w['field'] == f['id'] for w in data['works'])})" for f in data["taxonomy"]["fields"])
+    tax, works = data["taxonomy"], data["works"]
+    fields = ", ".join(f"{f['en']} ({sum(w['field'] == f['id'] for w in works)})" for f in tax["fields"])
     return "\n".join([
         "# Generative Reality Inspire",
         "",
         f"> {T['en']['intro']}",
         "",
-        f"{len(data['creators'])} labs & creators, {len(data['works'])} entries ({fields}), "
-        f"{sum(bool(w.get('paper')) for w in data['works'])} with papers, {len(data.get('orgs') or [])} people, institutions & websites, updated {data['generated']}. "
+        f"{len(data['creators'])} labs & creators, {len(works)} entries ({fields}), "
+        f"{sum(bool(w.get('paper')) for w in works)} with papers, {len(data.get('orgs') or [])} people, institutions & websites, updated {data['generated']}. "
         "Bilingual (English / Simplified Chinese).",
+        "",
+        "Made by Reality Design Lab (https://reality.design). Sibling sites: Reality Design Inspire (AR, https://augmented.reality.design), "
+        "Somatic Reality Inspire (https://somatic.reality.design) and Machinic Reality Inspire (https://machinic.reality.design).",
+        "",
+        f"How to cite: Reality Design Lab. Generative Reality Inspire: a bilingual survey of generative immersive technology. {SITE}/ (updated {data['generated']}).",
         "",
         "## Full catalog",
         "",
-        f"- [English catalog]({SITE}/catalog.md): every field and sub-category with all entries, then all labs & creators",
+        f"- [English catalog]({SITE}/catalog.md): every field and sub-category with all entries (idea, how it works, input, output, timing, access, video, paper and project links), then all labs & creators",
         f"- [Chinese catalog]({SITE}/catalog.zh.md): 中文版完整目录",
-        f"- [Raw data (JSON)]({SITE}/data/entries.json)",
+        f"- [llms-full.txt]({SITE}/llms-full.txt): the English catalog as one plain-text file",
+        f"- [Raw data (JSON)]({SITE}/data/entries.json): every entry, creator, taxonomy label, update and highlight",
+        "",
+        "## Fields",
+        "",
+        *[f"- [{f['en']}]({SITE}/field/{f['id']}/): {sum(w['field'] == f['id'] for w in works)} entries. {f['desc_en']}"
+          for f in tax["fields"] if any(w["field"] == f["id"] for w in works)],
         "",
         "## Website",
         "",
-        f"- [{SITE}]({SITE}): videos and images, paper links, trends, filters by field, input, output, timing, access, capability and type, starring and SKILL.md export",
+        f"- [{SITE}]({SITE}/): videos and images, paper links, trends, filters by field, input, output, timing, access, capability and type, starring and SKILL.md export. "
+        f"Deep link to one entry: {SITE}/#w=<entry-id>; static entry anchor: {SITE}/field/<field-id>/#<entry-id>",
+        "",
+        "## Optional",
+        "",
+        f"- [Taxonomy (JSON)]({SITE}/data/taxonomy.json): fields, sub-categories, inputs, outputs, timings, access, capability dimensions, collections and trends",
+        f"- [What's New (JSON)]({SITE}/data/updates.json): what each update added and changed",
+        f"- [Highlights (JSON)]({SITE}/data/highlights.json): hand-picked entries with a one-line reason each",
         "",
     ])

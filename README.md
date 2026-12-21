@@ -29,9 +29,14 @@ The capability dimensions (situational reach, perceptual realism, behavioral pla
 
 ## For AI assistants
 
-- [`llms.txt`](llms.txt): index
+- [`llms.txt`](llms.txt): index; [`llms-full.txt`](llms-full.txt): the English catalog as one file
 - [`catalog.md`](catalog.md) / [`catalog.zh.md`](catalog.zh.md): full catalog in English / Chinese
 - [`data/entries.json`](data/entries.json): raw data
+- `field/<field-id>/`: one static page per field with every entry in English and Chinese, e.g. [`field/world-models/`](https://generative.reality.design/field/world-models/)
+
+## Search engines and AI answer engines (SEO / GEO)
+
+The gallery is drawn by JavaScript, so `tools/seo_export.py` also writes plain HTML that crawlers (Googlebot, GPTBot, ClaudeBot, PerplexityBot…) can read without running it: an about passage, how to cite, the fields and a compact list of every entry in `index.html` (between `<!-- static:begin -->` and `<!-- static:end -->`, hidden once the app starts), JSON-LD (WebSite, CollectionPage, Dataset; an ItemList of entries on each field page), the `field/*/` pages, `sitemap.xml`, `robots.txt` (search and AI crawlers allowed) and `llms-full.txt`. `build_data.py` runs it on every build; to regenerate from the current `data/entries.json` without checking links, run `python3 tools/seo_export.py`. The share image is `assets/og-image.png` (1200×630).
 
 ## Maintain it with AI
 
@@ -51,6 +56,7 @@ Open this folder in [Claude Code](https://claude.com/claude-code) and run:
 | `python3 tools/validate.py data/raw/<file>.json` (or `--all`) | Check a batch: bilingual fields, taxonomy ids (field, sub, output, input, timing, access, capability), duplicates |
 | `python3 tools/validate_orgs.py --all` | Check the Resources & Links records |
 | `python3 tools/build_data.py [--recheck]` | Merge batches, verify every link, write `data/entries.*`, catalogs and `llms.txt` |
+| `python3 tools/seo_export.py` | Regenerate the static catalogue in `index.html`, `field/*/`, JSON-LD, `sitemap.xml`, `robots.txt`, `llms-full.txt` (no network) |
 | `python3 tools/audit_titles.py` | List same-title works across batches (possible duplicates) |
 | `tools/publish.sh "<message>"` | Validate all, rebuild, refuse on errors or unexpected removals, commit and push |
 

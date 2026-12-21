@@ -5,7 +5,8 @@
 - Dedupes works by id, then DOI, then video, unioning creator_ids.
 - Verifies videos, images, DOIs (Crossref) and arXiv ids (cached in data/media_cache.json);
   drops dead media, and drops works left with no video, image or paper.
-- Writes data/entries.json, data/entries.js (window.IRI), leads, creators index, Markdown catalogs, llms.txt.
+- Writes data/entries.json, data/entries.js (window.IRI), leads, creators index, Markdown catalogs, llms.txt,
+  and (tools/seo_export.py) the static catalogue in index.html, field/*/index.html, sitemap.xml, robots.txt, llms-full.txt.
 
 Usage: python3 tools/build_data.py [--recheck]
 """
@@ -485,6 +486,8 @@ def main() -> None:
     index = ROOT / "index.html"
     if index.exists():
         index.write_text(re.sub(r'(assets/(?:app|i18n|export)\.(?:js|css)|data/entries\.js)(\?v=\d+)?"', rf'\1?v={stamp}"', index.read_text()))
+    from seo_export import write_all  # noqa: PLC0415
+    write_all(data)  # static HTML, JSON-LD, field pages, sitemap.xml, robots.txt, llms-full.txt (SEO / GEO)
     by_field = {f: sum(w["field"] == f for w in kept) for f in subs}
     logger.info("organizations: %d (%d with image)", len(orgs), sum(bool(o.get("image")) for o in orgs))
     logger.info("chinese titles: %d/%d works", sum(bool(w.get("title_zh")) for w in kept), len(kept))
