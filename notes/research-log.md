@@ -66,3 +66,12 @@ Amber's raw words about this project, verbatim, newest at the bottom. Notes belo
 - RA reading (not her words): a core stance for the project: generating a world means generating its rules (physics, game mechanics, social norms, causal logic), not only its appearance. Candidate for a trend / lens / Highlight group.
 - Action taken: answered in chat with how the catalog covers rule generation; proposed how to surface it.
 
+## 2026-12-21 10:59 SAST · Claude Code session in repo
+
+> 发布了么
+
+- Answering: my proposal (trend + Highlight group + research batch on generated rules)
+- Logged by: Claude Code (Opus 5.5), route: direct
+- RA reading (not her words): asking whether the rules work is live; it was not yet, pending her choice.
+- Action taken: told her what is live and what is not.
+
