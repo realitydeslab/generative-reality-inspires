@@ -84,3 +84,11 @@ Amber's raw words about this project, verbatim, newest at the bottom. Notes belo
 - RA reading (not her words): go-ahead to build and publish the rules work now.
 - Action taken: added trend-generated-rules and a Highlight group on generated rules; published.
 
+## 2026-12-22 19:17 SAST · Claude Code session in repo
+
+> if I want to play genie , how?
+
+- Answering: unprompted, after the rules trend went live
+- Logged by: Claude Code (Opus 5.5), route: direct
+- Action taken: answered from the catalog entries on Project Genie / Genie 3 / Genie 4.
+
