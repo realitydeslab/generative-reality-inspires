@@ -136,3 +136,12 @@ Amber's raw words about this project, verbatim, newest at the bottom. Notes belo
 - RA reading (not her words): wants a top-20 of what is worth seeing on the site (generative.reality.design), probably weighted toward what is not just "walkable pictures".
 - Action taken: curated a top 20 in chat.
 
+## 2026-12-22 20:17 SAST · Claude Code session in repo
+
+> notion 里有 generative reality 的entry 么，我们来梳理一下 目前几个 generative enactments @ CHI 2027, scalable immersion @ Behavior Research Method, generative reality @ PRESENCE , ai-generated reality @ NBH Perspectives 这几个entry. 和这个数据库的关系
+
+- Answering: after my top 20
+- Logged by: Claude Code (Opus 5.5), route: direct
+- RA reading (not her words): find the Notion Entries for this project and four papers (Generative Enactments @ CHI 2027, Scalable Immersion @ Behavior Research Methods, Generative Reality @ PRESENCE, AI-Generated Reality @ NBH Perspectives) and map how each relates to this database/site.
+- Action taken: searched Notion; mapping in chat.
+
