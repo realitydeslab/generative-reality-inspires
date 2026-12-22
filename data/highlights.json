@@ -1,110 +1,314 @@
 {
  "groups": [
-  {"id": "new", "en": "Newest", "zh": "最新",
-   "desc_en": "Fresh releases worth opening first.", "desc_zh": "值得先点开的最新发布。"},
-  {"id": "fun", "en": "Fun to try", "zh": "好玩的",
-   "desc_en": "Things you can play with, talk to or watch for a while.", "desc_zh": "可以玩、可以对话、可以看上一阵的东西。"},
-  {"id": "surprising", "en": "Surprising finds", "zh": "意外的发现",
-   "desc_en": "Works that change how you think about generated worlds.", "desc_zh": "会改变你理解“生成世界”的作品。"}
+  {
+   "id": "new",
+   "en": "Newest",
+   "zh": "最新",
+   "desc_en": "Fresh releases worth opening first.",
+   "desc_zh": "值得先点开的最新发布。"
+  },
+  {
+   "id": "rules",
+   "en": "Generating the rules",
+   "zh": "生成规则",
+   "desc_en": "A world is more than how it looks: these works generate, change or let others negotiate what the world's rules are.",
+   "desc_zh": "世界不只是它的样子：这些作品生成、改写规则，或让参与者协商世界的规则。"
+  },
+  {
+   "id": "fun",
+   "en": "Fun to try",
+   "zh": "好玩的",
+   "desc_en": "Things you can play with, talk to or watch for a while.",
+   "desc_zh": "可以玩、可以对话、可以看上一阵的东西。"
+  },
+  {
+   "id": "surprising",
+   "en": "Surprising finds",
+   "zh": "意外的发现",
+   "desc_en": "Works that change how you think about generated worlds.",
+   "desc_zh": "会改变你理解“生成世界”的作品。"
+  }
  ],
  "items": [
-  {"id": "openai--gpt-live-1-2", "group": "new", "added": "2026-12-21",
+  {
+   "id": "openai--gpt-live-1-2",
+   "group": "new",
+   "added": "2026-12-21",
    "en": "A voice that keeps listening while it talks now also watches your camera or screen.",
-   "zh": "边说边听的语音模型，现在还能同时看着你的摄像头或屏幕。"},
-  {"id": "xmax-ai--x2-2", "group": "new", "added": "2026-12-21",
+   "zh": "边说边听的语音模型，现在还能同时看着你的摄像头或屏幕。"
+  },
+  {
+   "id": "xmax-ai--x2-2",
+   "group": "new",
+   "added": "2026-12-21",
    "en": "Rewrites a live camera feed as it streams: swap the person, the outfit or the room in about 200 ms.",
-   "zh": "直接改写正在播出的摄像头画面：换人、换衣服、换场景，延迟约 200 毫秒。"},
-  {"id": "bytedance-seed--seed-world-1", "group": "new", "added": "2026-12-21",
+   "zh": "直接改写正在播出的摄像头画面：换人、换衣服、换场景，延迟约 200 毫秒。"
+  },
+  {
+   "id": "bytedance-seed--seed-world-1",
+   "group": "new",
+   "added": "2026-12-21",
    "en": "Separates a World from each visit to it, so a session can be logged and replayed.",
-   "zh": "把“世界”和每一次“进入”分开，每次进入都能被记录、回放。"},
-  {"id": "google-deepmind--project-genie-genie-4", "group": "new", "added": "2026-12-21",
+   "zh": "把“世界”和每一次“进入”分开，每次进入都能被记录、回放。"
+  },
+  {
+   "id": "google-deepmind--project-genie-genie-4",
+   "group": "new",
+   "added": "2026-12-21",
    "en": "Change the weather by typing while you walk through a generated world, then publish it for others to enter.",
-   "zh": "走在生成世界里打字就能改天气，做好的世界还能发布给别人进入。"},
-  {"id": "pika--pika-enact", "group": "new", "added": "2026-12-21",
+   "zh": "走在生成世界里打字就能改天气，做好的世界还能发布给别人进入。"
+  },
+  {
+   "id": "pika--pika-enact",
+   "group": "new",
+   "added": "2026-12-21",
    "en": "Direct a scene live: drag actors around and give spoken notes while the video keeps generating.",
-   "zh": "现场导戏：视频持续生成的同时，拖动演员走位、口头给表演提示。"},
-  {"id": "world-labs--frameboy", "group": "new", "added": "2026-12-21",
+   "zh": "现场导戏：视频持续生成的同时，拖动演员走位、口头给表演提示。"
+  },
+  {
+   "id": "world-labs--frameboy",
+   "group": "new",
+   "added": "2026-12-21",
    "en": "Steer the camera through an imagined world at up to 15 fps, in the browser.",
-   "zh": "在浏览器里以最高 15 帧/秒的速度操控镜头，穿行在想象出来的世界里。"},
-  {"id": "tesla--reality-view", "group": "new", "added": "2026-12-21",
+   "zh": "在浏览器里以最高 15 帧/秒的速度操控镜头，穿行在想象出来的世界里。"
+  },
+  {
+   "id": "tesla--reality-view",
+   "group": "new",
+   "added": "2026-12-21",
    "en": "A generated live view of the street reaches a mass-market car screen.",
-   "zh": "生成式的实时街景画面，进入了量产汽车的屏幕。"},
-  {"id": "zack-london--gods-dont-give-gifts", "group": "new", "added": "2026-12-21",
+   "zh": "生成式的实时街景画面，进入了量产汽车的屏幕。"
+  },
+  {
+   "id": "zack-london--gods-dont-give-gifts",
+   "group": "new",
+   "added": "2026-12-21",
    "en": "A feature in which every image is generated opens in US cinemas.",
-   "zh": "一部所有画面都由模型生成的长片，在美国院线上映。"},
-  {"id": "refik-anadol--dataland-machine-dreams-rainforest", "group": "new", "added": "2026-12-21",
+   "zh": "一部所有画面都由模型生成的长片，在美国院线上映。"
+  },
+  {
+   "id": "refik-anadol--dataland-machine-dreams-rainforest",
+   "group": "new",
+   "added": "2026-12-21",
    "en": "A museum of AI art opens in Los Angeles with five galleries of rainforest that never stops generating.",
-   "zh": "一座 AI 艺术美术馆在洛杉矶开馆，五个展厅里的雨林影像一刻不停地生成。"},
-  {"id": "shuhong-zheng--dangerworld", "group": "new", "added": "2026-12-21",
+   "zh": "一座 AI 艺术美术馆在洛杉矶开馆，五个展厅里的雨林影像一刻不停地生成。"
+  },
+  {
+   "id": "shuhong-zheng--dangerworld",
+   "group": "new",
+   "added": "2026-12-21",
    "en": "A driving world model you can ask for the accident instead of the safe outcome.",
-   "zh": "可以直接要求它生成“出事”而不是“平安”结局的驾驶世界模型。"},
-
-  {"id": "neal-agarwal--infinite-craft", "group": "fun", "added": "2026-12-21",
+   "zh": "可以直接要求它生成“出事”而不是“平安”结局的驾驶世界模型。"
+  },
+  {
+   "id": "tencent--wizard",
+   "group": "rules",
+   "added": "2026-12-22",
+   "en": "Type a spell mid-play and the game's own mechanics change: ground splits, a boss fights by new rules.",
+   "zh": "边玩边输入“咒语”，游戏机制本身就变了：地面裂开，Boss 按新规则出招。"
+  },
+  {
+   "id": "google--playground-unity-spark",
+   "group": "rules",
+   "added": "2026-12-22",
+   "en": "Describe a game and play it at once; ask to change its physics or rules, then publish it.",
+   "zh": "描述一个游戏马上就能玩；要求改物理或规则，再发布出去。"
+  },
+  {
+   "id": "neal-agarwal--infinite-craft",
+   "group": "rules",
+   "added": "2026-12-22",
+   "en": "Every new combination rule is invented on the spot, then kept, so generated rules become the world's fixed law.",
+   "zh": "每条新的组合规则都是当场发明的，随后被固定下来，生成的规则成了这个世界的定律。"
+  },
+  {
+   "id": "google-deepmind--concordia",
+   "group": "rules",
+   "added": "2026-12-22",
+   "en": "A game master model decides what actually happened when characters act, like a tabletop referee.",
+   "zh": "由一个 game master 模型裁定角色行动后真正发生了什么，像桌游里的裁判。"
+  },
+  {
+   "id": "altera--project-sid",
+   "group": "rules",
+   "added": "2026-12-22",
+   "en": "Over 1,000 agents in one Minecraft server vote to change their own tax law.",
+   "zh": "上千个智能体在同一个 Minecraft 服务器里，投票修改自己的税法。"
+  },
+  {
+   "id": "yuqian-sun--ai-nushu",
+   "group": "rules",
+   "added": "2026-12-22",
+   "en": "Two agents grow a new written language, a rule system visitors can then learn.",
+   "zh": "两个智能体发展出一套新的文字，一套观众随后可以学会的规则系统。"
+  },
+  {
+   "id": "ian-cheng--emissaries",
+   "group": "rules",
+   "added": "2026-12-22",
+   "en": "A story-driven agent dropped into a world that has rules but no script.",
+   "zh": "一个想完成故事的角色，被放进只有规则、没有剧本的世界。"
+  },
+  {
+   "id": "google--gamengen",
+   "group": "rules",
+   "added": "2026-12-22",
+   "en": "The counter-example: DOOM's rules learned into pixels, playable but impossible to read or change.",
+   "zh": "反例：DOOM 的规则被学进像素里，能玩，却读不出也改不了。"
+  },
+  {
+   "id": "neal-agarwal--infinite-craft",
+   "group": "fun",
+   "added": "2026-12-21",
    "en": "Start with water, fire, wind and earth, and combine your way to things nobody has made before.",
-   "zh": "从水、火、风、土开始组合，一路合成出谁都没做出过的东西。"},
-  {"id": "vedal--neuro-sama", "group": "fun", "added": "2026-12-21",
+   "zh": "从水、火、风、土开始组合，一路合成出谁都没做出过的东西。"
+  },
+  {
+   "id": "vedal--neuro-sama",
+   "group": "fun",
+   "added": "2026-12-21",
    "en": "An AI VTuber who has streamed, sung and bickered with her AI sister since 2022.",
-   "zh": "2022 年起一直在直播、唱歌、和 AI 妹妹斗嘴的 AI 虚拟主播。"},
-  {"id": "mismatch-media--nothing-forever", "group": "fun", "added": "2026-12-21",
+   "zh": "2022 年起一直在直播、唱歌、和 AI 妹妹斗嘴的 AI 虚拟主播。"
+  },
+  {
+   "id": "mismatch-media--nothing-forever",
+   "group": "fun",
+   "added": "2026-12-21",
    "en": "A sitcom that never ends, written and voiced by models, until Twitch suspended it.",
-   "zh": "一部永不完结的情景喜剧，剧本和配音都由模型生成，直到被 Twitch 封禁。"},
-  {"id": "proxima--suck-up", "group": "fun", "added": "2026-12-21",
+   "zh": "一部永不完结的情景喜剧，剧本和配音都由模型生成，直到被 Twitch 封禁。"
+  },
+  {
+   "id": "proxima--suck-up",
+   "group": "fun",
+   "added": "2026-12-21",
    "en": "Play a vampire who has to talk AI townsfolk into opening their doors.",
-   "zh": "扮演吸血鬼，靠嘴皮子哄 AI 镇民给你开门。"},
-  {"id": "the-dali-museum--ask-dali", "group": "fun", "added": "2026-12-21",
+   "zh": "扮演吸血鬼，靠嘴皮子哄 AI 镇民给你开门。"
+  },
+  {
+   "id": "the-dali-museum--ask-dali",
+   "group": "fun",
+   "added": "2026-12-21",
    "en": "Pick up Dalí's lobster telephone and ask him anything.",
-   "zh": "拿起达利的龙虾电话，问他任何问题。"},
-  {"id": "holly-herndon--holly-plus", "group": "fun", "added": "2026-12-21",
+   "zh": "拿起达利的龙虾电话，问他任何问题。"
+  },
+  {
+   "id": "holly-herndon--holly-plus",
+   "group": "fun",
+   "added": "2026-12-21",
    "en": "Upload any audio and hear it sung back in Holly Herndon's voice.",
-   "zh": "上传任何一段音频，听它用 Holly Herndon 的声音唱回来。"},
-  {"id": "daito-manabe--transformirror", "group": "fun", "added": "2026-12-21",
+   "zh": "上传任何一段音频，听它用 Holly Herndon 的声音唱回来。"
+  },
+  {
+   "id": "daito-manabe--transformirror",
+   "group": "fun",
+   "added": "2026-12-21",
    "en": "A public mirror that turns passers-by into something else in real time.",
-   "zh": "一面公共镜子，实时把路人变成别的样子。"},
-  {"id": "giacomo-miceli--infinite-conversation", "group": "fun", "added": "2026-12-21",
+   "zh": "一面公共镜子，实时把路人变成别的样子。"
+  },
+  {
+   "id": "giacomo-miceli--infinite-conversation",
+   "group": "fun",
+   "added": "2026-12-21",
    "en": "Herzog and Žižek, synthesised, talking forever.",
-   "zh": "合成出来的 Herzog 和 Žižek，永远聊下去。"},
-  {"id": "decart--oasis", "group": "fun", "added": "2026-12-21",
+   "zh": "合成出来的 Herzog 和 Žižek，永远聊下去。"
+  },
+  {
+   "id": "decart--oasis",
+   "group": "fun",
+   "added": "2026-12-21",
    "en": "A Minecraft-like world with no game engine: every frame is generated from your keys.",
-   "zh": "没有游戏引擎的类 Minecraft 世界：每一帧都根据你的按键生成。"},
-  {"id": "sphere-entertainment--wizard-of-oz-at-sphere", "group": "fun", "added": "2026-12-21",
+   "zh": "没有游戏引擎的类 Minecraft 世界：每一帧都根据你的按键生成。"
+  },
+  {
+   "id": "sphere-entertainment--wizard-of-oz-at-sphere",
+   "group": "fun",
+   "added": "2026-12-21",
    "en": "A 1939 film extended by generative models to fill a 16K dome.",
-   "zh": "1939 年的老电影，被生成模型补全到铺满 16K 的球幕。"},
-
-  {"id": "ian-cheng--bob", "group": "surprising", "added": "2026-12-21",
+   "zh": "1939 年的老电影，被生成模型补全到铺满 16K 的球幕。"
+  },
+  {
+   "id": "ian-cheng--bob",
+   "group": "surprising",
+   "added": "2026-12-21",
    "en": "An artificial creature with beliefs that lives through a whole exhibition and remembers what visitors offered it.",
-   "zh": "一个有信念的人造生命，在整个展期里活着，并记得观众向它献过什么。"},
-  {"id": "ian-cheng--thousand-lives", "group": "surprising", "added": "2026-12-21",
+   "zh": "一个有信念的人造生命，在整个展期里活着，并记得观众向它献过什么。"
+  },
+  {
+   "id": "ian-cheng--thousand-lives",
+   "group": "surprising",
+   "added": "2026-12-21",
    "en": "A turtle that slowly learns its messy apartment over many days of live simulation.",
-   "zh": "一只乌龟在持续多天的实时模拟里，慢慢认识自己乱糟糟的公寓。"},
-  {"id": "pierre-huyghe--idiom", "group": "surprising", "added": "2026-12-21",
+   "zh": "一只乌龟在持续多天的实时模拟里，慢慢认识自己乱糟糟的公寓。"
+  },
+  {
+   "id": "pierre-huyghe--idiom",
+   "group": "surprising",
+   "added": "2026-12-21",
    "en": "Masked performers speak a language that does not exist, generated live from sensor readings.",
-   "zh": "戴面具的表演者说着一种不存在的语言，由传感器读数实时生成。"},
-  {"id": "gary-hustwit--eno", "group": "surprising", "added": "2026-12-21",
+   "zh": "戴面具的表演者说着一种不存在的语言，由传感器读数实时生成。"
+  },
+  {
+   "id": "gary-hustwit--eno",
+   "group": "surprising",
+   "added": "2026-12-21",
    "en": "A documentary that is cut differently at every screening.",
-   "zh": "一部每场放映都重新剪辑一遍的纪录片。"},
-  {"id": "david-france--welcome-to-chechnya", "group": "surprising", "added": "2026-12-21",
+   "zh": "一部每场放映都重新剪辑一遍的纪录片。"
+  },
+  {
+   "id": "david-france--welcome-to-chechnya",
+   "group": "surprising",
+   "added": "2026-12-21",
    "en": "Face replacement used as protection: refugees are hidden behind volunteers' faces.",
-   "zh": "把换脸当作保护：难民的面孔被志愿者的面孔遮住。"},
-  {"id": "robert-zemeckis--here", "group": "surprising", "added": "2026-12-21",
+   "zh": "把换脸当作保护：难民的面孔被志愿者的面孔遮住。"
+  },
+  {
+   "id": "robert-zemeckis--here",
+   "group": "surprising",
+   "added": "2026-12-21",
    "en": "Actors watched their younger faces live on set while they performed.",
-   "zh": "演员在片场表演时，能实时看到自己年轻时的脸。"},
-  {"id": "junhao-chen--csvr", "group": "surprising", "added": "2026-12-21",
+   "zh": "演员在片场表演时，能实时看到自己年轻时的脸。"
+  },
+  {
+   "id": "junhao-chen--csvr",
+   "group": "surprising",
+   "added": "2026-12-21",
    "en": "A world model does not have to remember: code keeps the world and the video model only draws it.",
-   "zh": "世界模型不一定要记住一切：代码保存世界，视频模型只负责画出来。"},
-  {"id": "zoooo--zoooo-wm", "group": "surprising", "added": "2026-12-21",
+   "zh": "世界模型不一定要记住一切：代码保存世界，视频模型只负责画出来。"
+  },
+  {
+   "id": "zoooo--zoooo-wm",
+   "group": "surprising",
+   "added": "2026-12-21",
    "en": "A world model whose state is a social history: who did what to whom, and why.",
-   "zh": "状态是一段社会关系史的世界模型：谁对谁做了什么，为什么。"},
-  {"id": "domestic-data-streamers--synthetic-memories", "group": "surprising", "added": "2026-12-21",
+   "zh": "状态是一段社会关系史的世界模型：谁对谁做了什么，为什么。"
+  },
+  {
+   "id": "domestic-data-streamers--synthetic-memories",
+   "group": "surprising",
+   "added": "2026-12-21",
    "en": "Memories that were never photographed are rebuilt as images, together with the person who remembers them.",
-   "zh": "从没被拍下来的记忆，和回忆者一起重建成图像。"},
-  {"id": "gottfried-haider--llmscape", "group": "surprising", "added": "2026-12-21",
+   "zh": "从没被拍下来的记忆，和回忆者一起重建成图像。"
+  },
+  {
+   "id": "gottfried-haider--llmscape",
+   "group": "surprising",
+   "added": "2026-12-21",
    "en": "Reshape a sand landscape while AI agents living in it argue about what is going on.",
-   "zh": "你动手改变沙盘地形，住在里面的 AI 智能体则争论这里发生了什么。"},
-  {"id": "karl-sims--evolved-virtual-creatures", "group": "surprising", "added": "2026-12-21",
+   "zh": "你动手改变沙盘地形，住在里面的 AI 智能体则争论这里发生了什么。"
+  },
+  {
+   "id": "karl-sims--evolved-virtual-creatures",
+   "group": "surprising",
+   "added": "2026-12-21",
    "en": "1994: bodies and brains evolved in a simulated world, still a reference point for generated life.",
-   "zh": "1994 年：身体和大脑在模拟世界里演化出来，至今仍是“生成生命”的参照。"},
-  {"id": "memo-akten--learning-to-see", "group": "surprising", "added": "2026-12-21",
+   "zh": "1994 年：身体和大脑在模拟世界里演化出来，至今仍是“生成生命”的参照。"
+  },
+  {
+   "id": "memo-akten--learning-to-see",
+   "group": "surprising",
+   "added": "2026-12-21",
    "en": "A camera on a table of clutter, reinterpreted live as ocean, fire or flowers.",
-   "zh": "对着一桌杂物的摄像头，实时被重新看成海浪、火焰或花朵。"}
+   "zh": "对着一桌杂物的摄像头，实时被重新看成海浪、火焰或花朵。"
+  }
  ]
 }

@@ -327,7 +327,7 @@
   function renderAtlas() {
     currentList = [];
     const hlBy = (HL.groups || []).map((g) => HL_ITEMS.filter((i) => i.group === g.id && worksById[i.id]));
-    const hlTop = Array.from({ length: Math.max(0, ...hlBy.map((a) => a.length)) }, (_, k) => hlBy.map((a) => a[k])).flat().filter(Boolean).slice(0, 12);  // interleave groups
+    const hlTop = Array.from({ length: Math.max(0, ...hlBy.map((a) => a.length)) }, (_, k) => hlBy.map((a) => a[k])).flat().filter((i, k, a) => i && a.findIndex((j) => j && j.id === i.id) === k).slice(0, 12);  // interleave groups, no repeats
     $("#atlas").innerHTML = `${hlTop.length ? `<section class="cols hlatlas"><h2 class="scat__title">${esc(S().tab_highlight)}</h2><p class="scat__desc">${esc(S().highlight_lede)}
       <button class="tour__start mono" data-go="highlight">${esc(S().highlight_all(HL_ITEMS.length))}</button></p><div class="strip" id="hlStrip"></div></section>` : ""}<p class="keys__lede">${esc(S().atlas_lede)}</p><div class="atlas">${FIELDS.map((f, i) => {
       const ws = DATA.works.filter((w) => w.field === f.id);

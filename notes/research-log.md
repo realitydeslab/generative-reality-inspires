@@ -75,3 +75,12 @@ Amber's raw words about this project, verbatim, newest at the bottom. Notes belo
 - RA reading (not her words): asking whether the rules work is live; it was not yet, pending her choice.
 - Action taken: told her what is live and what is not.
 
+## 2026-12-22 19:01 SAST · Claude Code session in repo
+
+> did you update a new version? if not please
+
+- Answering: my question whether to add the "generated rules" trend and Highlight group and publish
+- Logged by: Claude Code (Opus 5.5), route: direct
+- RA reading (not her words): go-ahead to build and publish the rules work now.
+- Action taken: added trend-generated-rules and a Highlight group on generated rules; published.
+

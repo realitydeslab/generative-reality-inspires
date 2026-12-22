@@ -851,6 +851,19 @@
    "next_zh": "Odyssey 的 Agora-1 面向多智能体共享世界；Cosmos 3 被定位为“世界动作模型”的基础模型；XGEN 的 DAO、Alaya Lab 的可编程世界模型与 Murea-Inworld 都把角色目标与故事状态保存在视频模型之外。"
   },
   {
+   "id": "trend-generated-rules",
+   "type": "trend",
+   "en": "From generated pictures to generated rules",
+   "zh": "从生成画面到生成规则",
+   "desc_en": "A generated world is more than its appearance: it needs rules (what objects do, what actions cause, what people may do to one another). Early neural game engines (GameGAN, GameNGen, Oasis) learned one game's rules implicitly in pixels, where nobody can read or change them. In 2026 most world-model systems hand state and rules to code and let a video model only draw the scene (CSVR, JiT-World, Zing, Mundo, Matrix-Game 4, Roblox Reality). A smaller set generates the rules themselves: WIZARD rewrites a game's mechanics from typed instructions mid-play, Playground Unity Spark writes a playable game from a prompt, Infinite Craft invents each new combination rule and then keeps it, Concordia's game master adjudicates what happened, and Project Sid's agents grow their own institutions.",
+   "desc_zh": "一个生成世界不只是它的样子，还需要规则：物体怎么运作、动作会带来什么后果、人与人之间可以怎样对待彼此。早期的神经游戏引擎（GameGAN、GameNGen、Oasis）把某一款游戏的规则隐式地学进像素里，没人能读，也没人能改。到 2026 年，多数世界模型系统把状态和规则交给代码，视频模型只负责把场景画出来（CSVR、JiT-World、Zing、Mundo、Matrix-Game 4、Roblox Reality）。真正生成规则本身的还很少：WIZARD 在游玩中按输入的指令改写游戏机制，Playground Unity Spark 从一句提示写出一个可玩的游戏，Infinite Craft 当场发明每一条新的组合规则并把它固定下来，Concordia 的 game master 裁定世界里发生了什么，Project Sid 的智能体则自己长出制度。",
+   "url": "",
+   "gap_en": "Rules are mostly authored, not generated: the code-plus-renderer systems make rules readable and replayable, but a person still writes them. Where rules are generated, nobody yet checks that they stay consistent over a session, that they can be stated and inspected, or that participants can learn them. For behavioral research the rules (norms, consequences, incentives) are often the manipulated variable, so generated rules would need to be logged and versioned like any experimental condition.",
+   "gap_zh": "规则大多是写出来的，而不是生成的：“代码加渲染器”的系统让规则可读、可回放，但写规则的仍然是人。在规则真正被生成的地方，还没有人检验它们在一次体验中是否保持一致、能否被明确陈述和检查、参与者能否学会。对行为研究来说，规则（规范、后果、激励）往往就是被操纵的变量，所以生成的规则也需要像任何实验条件一样被记录、被版本化。",
+   "next_en": "Watch for world models that output their rules as editable code or text alongside the frames, agents that negotiate rules with participants during play, and benchmarks (such as MBench's causal-rule track) that test whether a generated world keeps obeying the rules it set.",
+   "next_zh": "值得关注：在输出画面的同时把自身规则输出为可编辑代码或文本的世界模型；在游玩过程中与参与者协商规则的智能体；以及检验生成世界是否持续遵守自己所定规则的基准（例如 MBench 的因果规则部分）。"
+  },
+  {
    "id": "trend-in-situ-xr",
    "type": "trend",
    "en": "Generative features reach headsets and glasses",

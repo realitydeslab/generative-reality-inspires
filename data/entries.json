@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21",
+ "generated": "2026-12-22",
  "taxonomy": {
   "fields": [
    {
@@ -851,6 +851,19 @@
     "gap_zh": "没有一个生成世界能在一次体验中保持角色的身份、记忆以及与参与者的关系；角色反应是否符合人类常态也还没有被评估。在 XGEN 自己的 Dual Exam（2026 年 10 月）中，智能体与世界模型搭配（GPT-5.6 Sol 加 Seedance 2.5）在严格评分下 150 个任务一个也没有完成。",
     "next_en": "Odyssey's Agora-1 targets multi-agent shared worlds; Cosmos 3 is offered as a backbone for 'world action models'; XGEN's DAO, Alaya Lab's Programmable World Model and Murea-Inworld keep characters' goals and story state outside the video model.",
     "next_zh": "Odyssey 的 Agora-1 面向多智能体共享世界；Cosmos 3 被定位为“世界动作模型”的基础模型；XGEN 的 DAO、Alaya Lab 的可编程世界模型与 Murea-Inworld 都把角色目标与故事状态保存在视频模型之外。"
+   },
+   {
+    "id": "trend-generated-rules",
+    "type": "trend",
+    "en": "From generated pictures to generated rules",
+    "zh": "从生成画面到生成规则",
+    "desc_en": "A generated world is more than its appearance: it needs rules (what objects do, what actions cause, what people may do to one another). Early neural game engines (GameGAN, GameNGen, Oasis) learned one game's rules implicitly in pixels, where nobody can read or change them. In 2026 most world-model systems hand state and rules to code and let a video model only draw the scene (CSVR, JiT-World, Zing, Mundo, Matrix-Game 4, Roblox Reality). A smaller set generates the rules themselves: WIZARD rewrites a game's mechanics from typed instructions mid-play, Playground Unity Spark writes a playable game from a prompt, Infinite Craft invents each new combination rule and then keeps it, Concordia's game master adjudicates what happened, and Project Sid's agents grow their own institutions.",
+    "desc_zh": "一个生成世界不只是它的样子，还需要规则：物体怎么运作、动作会带来什么后果、人与人之间可以怎样对待彼此。早期的神经游戏引擎（GameGAN、GameNGen、Oasis）把某一款游戏的规则隐式地学进像素里，没人能读，也没人能改。到 2026 年，多数世界模型系统把状态和规则交给代码，视频模型只负责把场景画出来（CSVR、JiT-World、Zing、Mundo、Matrix-Game 4、Roblox Reality）。真正生成规则本身的还很少：WIZARD 在游玩中按输入的指令改写游戏机制，Playground Unity Spark 从一句提示写出一个可玩的游戏，Infinite Craft 当场发明每一条新的组合规则并把它固定下来，Concordia 的 game master 裁定世界里发生了什么，Project Sid 的智能体则自己长出制度。",
+    "url": "",
+    "gap_en": "Rules are mostly authored, not generated: the code-plus-renderer systems make rules readable and replayable, but a person still writes them. Where rules are generated, nobody yet checks that they stay consistent over a session, that they can be stated and inspected, or that participants can learn them. For behavioral research the rules (norms, consequences, incentives) are often the manipulated variable, so generated rules would need to be logged and versioned like any experimental condition.",
+    "gap_zh": "规则大多是写出来的，而不是生成的：“代码加渲染器”的系统让规则可读、可回放，但写规则的仍然是人。在规则真正被生成的地方，还没有人检验它们在一次体验中是否保持一致、能否被明确陈述和检查、参与者能否学会。对行为研究来说，规则（规范、后果、激励）往往就是被操纵的变量，所以生成的规则也需要像任何实验条件一样被记录、被版本化。",
+    "next_en": "Watch for world models that output their rules as editable code or text alongside the frames, agents that negotiate rules with participants during play, and benchmarks (such as MBench's causal-rule track) that test whether a generated world keeps obeying the rules it set.",
+    "next_zh": "值得关注：在输出画面的同时把自身规则输出为可编辑代码或文本的世界模型；在游玩过程中与参与者协商规则的智能体；以及检验生成世界是否持续遵守自己所定规则的基准（例如 MBench 的因果规则部分）。"
    },
    {
     "id": "trend-in-situ-xr",
@@ -21252,7 +21265,8 @@
    "collections": [
     "trend-world-simulators",
     "trend-realtime",
-    "trend-open-weights"
+    "trend-open-weights",
+    "trend-generated-rules"
    ],
    "title_zh": "CSVR：代码作世界模拟器，视频模型作实时渲染器",
    "disciplines": [
@@ -21676,7 +21690,8 @@
    "code_url": "https://github.com/TencentARC/JiT-World",
    "collections": [
     "trend-world-simulators",
-    "trend-agents-in-worlds"
+    "trend-agents-in-worlds",
+    "trend-generated-rules"
    ],
    "title_zh": "Just-in-Time Worlds：随你所到之处生长的智能体世界模型",
    "disciplines": [
@@ -22098,7 +22113,8 @@
    "code_url": "https://github.com/Enderfga/DONK",
    "collections": [
     "trend-world-simulators",
-    "trend-open-weights"
+    "trend-open-weights",
+    "trend-generated-rules"
    ],
    "also": [],
    "title_zh": "DONK：带有生成式世界状态的多人世界模型",
@@ -22675,7 +22691,8 @@
    "collections": [
     "trend-realtime",
     "trend-open-weights",
-    "trend-china-open"
+    "trend-china-open",
+    "trend-generated-rules"
    ],
    "disciplines": [
     "ml"
@@ -23709,7 +23726,8 @@
    "source_url": "https://mundo-world-model.github.io/",
    "collections": [
     "trend-explicit-3d",
-    "trend-world-simulators"
+    "trend-world-simulators",
+    "trend-generated-rules"
    ],
    "title_zh": "Mundo：迈向可定制的世界模型",
    "disciplines": [
@@ -23843,7 +23861,8 @@
    },
    "source_url": "https://research.zoooo.ai/Zoooo-WM",
    "collections": [
-    "trend-agents-in-worlds"
+    "trend-agents-in-worlds",
+    "trend-generated-rules"
    ],
    "title_zh": "Zoooo-WM：迈向社会世界模型",
    "disciplines": [
@@ -24243,7 +24262,8 @@
    "source_url": "https://zing.loopit.me/",
    "collections": [
     "trend-world-simulators",
-    "trend-realtime"
+    "trend-realtime",
+    "trend-generated-rules"
    ],
    "also": [],
    "disciplines": [
@@ -24740,7 +24760,8 @@
     "trend-world-simulators",
     "trend-open-weights",
     "trend-china-open",
-    "trend-realtime"
+    "trend-realtime",
+    "trend-generated-rules"
    ],
    "also": [],
    "disciplines": [
@@ -27262,7 +27283,8 @@
    "collections": [
     "trend-world-simulators",
     "trend-open-weights",
-    "trend-china-open"
+    "trend-china-open",
+    "trend-generated-rules"
    ],
    "disciplines": [
     "games",
@@ -28069,7 +28091,8 @@
    "collections": [
     "trend-realtime",
     "trend-open-weights",
-    "trend-china-open"
+    "trend-china-open",
+    "trend-generated-rules"
    ],
    "disciplines": [
     "graphics",
@@ -28590,7 +28613,8 @@
     "trend-open-weights",
     "trend-realtime",
     "trend-china-open",
-    "trend-cost"
+    "trend-cost",
+    "trend-generated-rules"
    ],
    "paper": {},
    "also": [],
@@ -29707,7 +29731,8 @@
    "collections": [
     "trend-world-simulators",
     "trend-realtime",
-    "trend-open-weights"
+    "trend-open-weights",
+    "trend-generated-rules"
    ],
    "paper": {},
    "also": [],
@@ -30634,6 +30659,9 @@
    "source_url": "https://blog.google/innovation-and-ai/technology/ai/playground-experimental-gaming-platform/",
    "api_url": "",
    "code_url": "",
+   "collections": [
+    "trend-generated-rules"
+   ],
    "paper": {},
    "also": [],
    "title_zh": "Playground（含 Unity Spark）",
@@ -33769,7 +33797,8 @@
     "trend-world-simulators",
     "trend-native-audio",
     "trend-agents-in-worlds",
-    "trend-open-weights"
+    "trend-open-weights",
+    "trend-generated-rules"
    ],
    "title_zh": "DAO 道与 JING 镜",
    "disciplines": [
@@ -34705,7 +34734,8 @@
    "code_url": "https://github.com/AlayaLab/pwm",
    "collections": [
     "trend-agents-in-worlds",
-    "trend-world-simulators"
+    "trend-world-simulators",
+    "trend-generated-rules"
    ],
    "images": [],
    "title_zh": "可编程世界模型（Programmable World Model）",
@@ -34896,7 +34926,8 @@
    "source_url": "https://mora.fun/",
    "collections": [
     "trend-world-simulators",
-    "trend-realtime"
+    "trend-realtime",
+    "trend-generated-rules"
    ],
    "video": {},
    "paper": {},
@@ -35397,7 +35428,8 @@
    "collections": [
     "trend-world-simulators",
     "trend-realtime",
-    "trend-native-audio"
+    "trend-native-audio",
+    "trend-generated-rules"
    ],
    "paper": {},
    "also": [],
@@ -39140,7 +39172,8 @@
    "source_url": "https://umass-embodied-agi.github.io/gs-agent/",
    "collections": [
     "trend-4d-generation",
-    "trend-physical-ai"
+    "trend-physical-ai",
+    "trend-generated-rules"
    ],
    "images": [],
    "title_zh": "GS-Agent 以生成式仿真构建 4D 物理世界",
@@ -43243,7 +43276,8 @@
    "api_url": "",
    "code_url": "https://github.com/study-overflow/MBench",
    "collections": [
-    "trend-world-simulators"
+    "trend-world-simulators",
+    "trend-generated-rules"
    ],
    "disciplines": [
     "games",
@@ -45635,7 +45669,8 @@
    "source_url": "https://about.roblox.com/newsroom/2026/04/roblox-reality-hybrid-architecture-democratizing-photorealistic-multiplayer-gaming",
    "collections": [
     "trend-world-simulators",
-    "trend-platform-risk"
+    "trend-platform-risk",
+    "trend-generated-rules"
    ],
    "paper": {},
    "disciplines": [
@@ -47428,7 +47463,8 @@
    "collections": [
     "trend-realtime",
     "trend-china-open",
-    "trend-world-simulators"
+    "trend-world-simulators",
+    "trend-generated-rules"
    ],
    "title_zh": "AlayaRenderer 生成式世界渲染器（含 Flash 实时版）",
    "disciplines": [
@@ -51480,7 +51516,8 @@
    "paper": {},
    "also": [],
    "collections": [
-    "trend-4d-generation"
+    "trend-4d-generation",
+    "trend-generated-rules"
    ],
    "title_zh": "Cube 4D 生成",
    "disciplines": [
@@ -62523,6 +62560,9 @@
     "https://greatx3.github.io/Yan/images/architecture/yan_sim.png"
    ],
    "source_url": "https://greatx3.github.io/Yan/",
+   "collections": [
+    "trend-generated-rules"
+   ],
    "paper": {
     "url": "https://arxiv.org/abs/2508.08601",
     "arxiv": "2508.08601",
@@ -75923,7 +75963,8 @@
    "source_url": "https://github.com/altera-al/project-sid",
    "code_url": "https://github.com/altera-al/project-sid",
    "collections": [
-    "trend-agents-in-worlds"
+    "trend-agents-in-worlds",
+    "trend-generated-rules"
    ],
    "also": [],
    "disciplines": [
@@ -77916,7 +77957,8 @@
    "source_url": "https://gamengen.github.io/",
    "collections": [
     "ml-conf",
-    "trend-realtime"
+    "trend-realtime",
+    "trend-generated-rules"
    ],
    "paper": {
     "url": "https://arxiv.org/abs/2408.14837",
@@ -83033,7 +83075,8 @@
    ],
    "paper": {},
    "collections": [
-    "made-with"
+    "made-with",
+    "trend-generated-rules"
    ],
    "kind": "experience",
    "id": "neal-agarwal--infinite-craft",
@@ -85097,7 +85140,8 @@
    "source_url": "https://github.com/google-deepmind/concordia",
    "code_url": "https://github.com/google-deepmind/concordia",
    "collections": [
-    "trend-genai-behavioral"
+    "trend-genai-behavioral",
+    "trend-generated-rules"
    ],
    "disciplines": [
     "ml"
@@ -92191,7 +92235,8 @@
    "source_url": "https://nv-tlabs.github.io/gameGAN/",
    "code_url": "https://github.com/nv-tlabs/GameGAN_code",
    "collections": [
-    "cvpr"
+    "cvpr",
+    "trend-generated-rules"
    ],
    "paper": {
     "url": "https://arxiv.org/abs/2005.12126",
@@ -102821,6 +102866,15 @@
  ],
  "updates": [
   {
+   "date": "2026-12-22",
+   "title_en": "New trend and Highlight group: generating a world's rules, not only its pictures",
+   "title_zh": "新增趋势与精选分组：不只生成世界的画面，还要生成世界的规则",
+   "summary_en": "A new trend, \"From generated pictures to generated rules\", gathers 28 entries in three layers: rules learned implicitly in pixels (GameGAN, GameNGen), rules handed to code while a video model draws (CSVR, Zing, Mundo, Roblox Reality), and rules that are themselves generated (WIZARD, Playground Unity Spark, Infinite Craft, Concordia, Project Sid). The Highlight tab gains a matching group, \"Generating the rules\", with eight picks including Ian Cheng's Emissaries and AI Nüshu.",
+   "summary_zh": "新增趋势“从生成画面到生成规则”，按三层收录 28 个条目：规则隐式地学进像素里（GameGAN、GameNGen）；规则交给代码、视频模型只负责画（CSVR、Zing、Mundo、Roblox Reality）；规则本身被生成（WIZARD、Playground Unity Spark、Infinite Craft、Concordia、Project Sid）。精选页同时新增“生成规则”一组，共 8 条，包括 Ian Cheng 的 Emissaries 和 AI Nüshu。",
+   "changes": [],
+   "works": []
+  },
+  {
    "date": "2026-12-21",
    "title_en": "Two new lectures: productions made with generative technology, and artworks built on generative worlds",
    "title_zh": "新增两讲：用生成技术制作的作品，以及以生成世界为媒介的艺术作品",
@@ -103760,6 +103814,13 @@
     "desc_zh": "值得先点开的最新发布。"
    },
    {
+    "id": "rules",
+    "en": "Generating the rules",
+    "zh": "生成规则",
+    "desc_en": "A world is more than how it looks: these works generate, change or let others negotiate what the world's rules are.",
+    "desc_zh": "世界不只是它的样子：这些作品生成、改写规则，或让参与者协商世界的规则。"
+   },
+   {
     "id": "fun",
     "en": "Fun to try",
     "zh": "好玩的",
@@ -103844,6 +103905,62 @@
     "added": "2026-12-21",
     "en": "A driving world model you can ask for the accident instead of the safe outcome.",
     "zh": "可以直接要求它生成“出事”而不是“平安”结局的驾驶世界模型。"
+   },
+   {
+    "id": "tencent--wizard",
+    "group": "rules",
+    "added": "2026-12-22",
+    "en": "Type a spell mid-play and the game's own mechanics change: ground splits, a boss fights by new rules.",
+    "zh": "边玩边输入“咒语”，游戏机制本身就变了：地面裂开，Boss 按新规则出招。"
+   },
+   {
+    "id": "google--playground-unity-spark",
+    "group": "rules",
+    "added": "2026-12-22",
+    "en": "Describe a game and play it at once; ask to change its physics or rules, then publish it.",
+    "zh": "描述一个游戏马上就能玩；要求改物理或规则，再发布出去。"
+   },
+   {
+    "id": "neal-agarwal--infinite-craft",
+    "group": "rules",
+    "added": "2026-12-22",
+    "en": "Every new combination rule is invented on the spot, then kept, so generated rules become the world's fixed law.",
+    "zh": "每条新的组合规则都是当场发明的，随后被固定下来，生成的规则成了这个世界的定律。"
+   },
+   {
+    "id": "google-deepmind--concordia",
+    "group": "rules",
+    "added": "2026-12-22",
+    "en": "A game master model decides what actually happened when characters act, like a tabletop referee.",
+    "zh": "由一个 game master 模型裁定角色行动后真正发生了什么，像桌游里的裁判。"
+   },
+   {
+    "id": "altera--project-sid",
+    "group": "rules",
+    "added": "2026-12-22",
+    "en": "Over 1,000 agents in one Minecraft server vote to change their own tax law.",
+    "zh": "上千个智能体在同一个 Minecraft 服务器里，投票修改自己的税法。"
+   },
+   {
+    "id": "yuqian-sun--ai-nushu",
+    "group": "rules",
+    "added": "2026-12-22",
+    "en": "Two agents grow a new written language, a rule system visitors can then learn.",
+    "zh": "两个智能体发展出一套新的文字，一套观众随后可以学会的规则系统。"
+   },
+   {
+    "id": "ian-cheng--emissaries",
+    "group": "rules",
+    "added": "2026-12-22",
+    "en": "A story-driven agent dropped into a world that has rules but no script.",
+    "zh": "一个想完成故事的角色，被放进只有规则、没有剧本的世界。"
+   },
+   {
+    "id": "google--gamengen",
+    "group": "rules",
+    "added": "2026-12-22",
+    "en": "The counter-example: DOOM's rules learned into pixels, playable but impossible to read or change.",
+    "zh": "反例：DOOM 的规则被学进像素里，能玩，却读不出也改不了。"
    },
    {
     "id": "neal-agarwal--infinite-craft",
