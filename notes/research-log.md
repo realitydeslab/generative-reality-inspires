@@ -109,3 +109,12 @@ Amber's raw words about this project, verbatim, newest at the bottom. Notes belo
 - RA reading (not her words): wants a short list of what to try in Project Genie (and possibly other playable world demos), likely with the rules/persistence questions in mind.
 - Action taken: recommended a try-list in chat.
 
+## 2026-12-22 20:13 SAST · Claude Code session in repo
+
+> 还有什么我值得了解和看的项目 seedworld?
+
+- Answering: after my list of demos to try (Genie, Playground, Frameboy, Agora-2)
+- Logged by: Claude Code (Opus 5.5), route: direct
+- RA reading (not her words): asks about Seed-World and other projects worth knowing.
+- Action taken: answered from the catalog.
+
