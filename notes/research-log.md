@@ -154,3 +154,12 @@ Amber's raw words about this project, verbatim, newest at the bottom. Notes belo
 - RA reading (not her words): venue decision: Scalable Immersion targets Behavior Research Methods. Ranran's 10 Dec email had proposed Criminology (Research Note); Ranran is first author, so this may still need agreeing with her.
 - Action taken: updated the Notion Entry title and added a dated note (her words verbatim).
 
+## 2026-12-22 20:25 SAST · Claude Code session in repo
+
+> 更新 Generative Enactments 条目为 CHI 2027 录用
+
+- Answering: my suggested next step to update the outdated database entry
+- Logged by: Claude Code (Opus 5.6), route: direct
+- RA reading (not her words): update the site entry botao-amber-hu--generative-enactments; Notion records the decision as conditionally accepted (#8457, 18 Dec 2026).
+- Action taken: updated the entry and published.
+

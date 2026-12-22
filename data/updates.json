@@ -5,7 +5,13 @@
   "title_zh": "新增趋势与精选分组：不只生成世界的画面，还要生成世界的规则",
   "summary_en": "A new trend, \"From generated pictures to generated rules\", gathers 28 entries in three layers: rules learned implicitly in pixels (GameGAN, GameNGen), rules handed to code while a video model draws (CSVR, Zing, Mundo, Roblox Reality), and rules that are themselves generated (WIZARD, Playground Unity Spark, Infinite Craft, Concordia, Project Sid). The Highlight tab gains a matching group, \"Generating the rules\", with eight picks including Ian Cheng's Emissaries and AI Nüshu.",
   "summary_zh": "新增趋势“从生成画面到生成规则”，按三层收录 28 个条目：规则隐式地学进像素里（GameGAN、GameNGen）；规则交给代码、视频模型只负责画（CSVR、Zing、Mundo、Roblox Reality）；规则本身被生成（WIZARD、Playground Unity Spark、Infinite Craft、Concordia、Project Sid）。精选页同时新增“生成规则”一组，共 8 条，包括 Ian Cheng 的 Emissaries 和 AI Nüshu。",
-  "changes": [],
+  "changes": [
+   {
+    "en": "Generative Enactments (Botao 'Amber' Hu and colleagues) was conditionally accepted to CHI 2027 in December 2026.",
+    "zh": "Generative Enactments（Botao 'Amber' Hu 等）于 2026 年 12 月获 CHI 2027 有条件录用。",
+    "url": "https://amber.botao.hu/project/generative-enactments"
+   }
+  ],
   "works": []
  },
  {

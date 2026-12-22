@@ -2477,8 +2477,8 @@
     "control"
    ],
    "kind": "research",
-   "description": "Participants act inside a scenario and receive AI-generated first-person video of the consequences, either after a short wait or streamed reactively, so they can watch a situation unfold in response to what they do.",
-   "description_zh": "参与者在一个情境中行动，并收到由 AI 生成的第一人称后果视频（短暂等待后返回，或实时流式反应），从而看到情境随自己的行为展开。",
+   "description": "Participants act inside a scenario and receive AI-generated first-person video of the consequences, either after a short wait or streamed reactively, so they can watch a situation unfold in response to what they do. The paper was conditionally accepted to CHI 2027 in December 2026.",
+   "description_zh": "参与者在一个情境中行动，并收到由 AI 生成的第一人称后果视频（短暂等待后返回，或实时流式反应），从而看到情境随自己的行为展开。论文于 2026 年 12 月获 CHI 2027 有条件录用。",
    "idea_en": "Uses fast, cheap video generation to let people rehearse situations that are unsafe, unethical or not yet possible to stage, with a configuration that researchers can specify and compare.",
    "idea_zh": "借助快速、廉价的视频生成，让人预演那些不安全、不合伦理或尚无法布置的情境，并提供研究者可以设定和比较的配置。",
    "method": "A configuration form specifies how researchers, participants and AI systems propose, generate, contest and revise pathways; illustrated with domestic-robot attention (adversarial, turn-based), bystander intervention (choice-based) and trainee-teacher rehearsal (reactive streaming), with implementation and pilot evidence.",
@@ -2492,6 +2492,7 @@
    "images": [
     "https://images.spr.so/cdn-cgi/imagedelivery/j42No7y-dcokJuNgXeA0ig/e24f1e2a-3433-4a17-a6d6-3cdd234543f0/robot-archetype-06-care-or-control/public"
    ],
+   "exhibited": ["CHI 2027 (conditionally accepted)"],
    "source_url": "https://amber.botao.hu/project/generative-enactments",
    "collections": [
     "agenda-core",

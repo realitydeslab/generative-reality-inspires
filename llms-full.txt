@@ -12459,9 +12459,10 @@ Stories, films and scenarios that are generated or extended around the viewer.
 - Type: Research demo · Timing: Turn-based · Access: Research only
 - Input: Text prompt → Output: Flat video
 - Idea: Uses fast, cheap video generation to let people rehearse situations that are unsafe, unethical or not yet possible to stage, with a configuration that researchers can specify and compare.
-- What it is: Participants act inside a scenario and receive AI-generated first-person video of the consequences, either after a short wait or streamed reactively, so they can watch a situation unfold in response to what they do.
+- What it is: Participants act inside a scenario and receive AI-generated first-person video of the consequences, either after a short wait or streamed reactively, so they can watch a situation unfold in response to what they do. The paper was conditionally accepted to CHI 2027 in December 2026.
 - How it works: A configuration form specifies how researchers, participants and AI systems propose, generate, contest and revise pathways; illustrated with domestic-robot attention (adversarial, turn-based), bystander intervention (choice-based) and trainee-teacher rehearsal (reactive streaming), with implementation and pilot evidence.
 - Capability: Situational reach, Reactivity, Experimental control
+- Recognition: CHI 2027 (conditionally accepted)
 - Images: https://images.spr.so/cdn-cgi/imagedelivery/j42No7y-dcokJuNgXeA0ig/e24f1e2a-3433-4a17-a6d6-3cdd234543f0/robot-archetype-06-care-or-control/public
 - Project page: https://amber.botao.hu/project/generative-enactments
 
