@@ -100,3 +100,12 @@ Amber's raw words about this project, verbatim, newest at the bottom. Notes belo
 - Logged by: Claude Code (Opus 5.5), route: direct
 - Action taken: looked up the Project Genie URL on Google's official pages.
 
+## 2026-12-22 19:54 SAST · Claude Code session in repo
+
+> which demo I need to try
+
+- Answering: after I gave the Project Genie URL
+- Logged by: Claude Code (Opus 5.5), route: direct
+- RA reading (not her words): wants a short list of what to try in Project Genie (and possibly other playable world demos), likely with the rules/persistence questions in mind.
+- Action taken: recommended a try-list in chat.
+
