@@ -92,3 +92,11 @@ Amber's raw words about this project, verbatim, newest at the bottom. Notes belo
 - Logged by: Claude Code (Opus 5.5), route: direct
 - Action taken: answered from the catalog entries on Project Genie / Genie 3 / Genie 4.
 
+## 2026-12-22 19:45 SAST · Claude Code session in repo
+
+> url to web app
+
+- Answering: my answer on how to play Genie
+- Logged by: Claude Code (Opus 5.5), route: direct
+- Action taken: looked up the Project Genie URL on Google's official pages.
+
