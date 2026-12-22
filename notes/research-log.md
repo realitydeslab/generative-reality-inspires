@@ -145,3 +145,12 @@ Amber's raw words about this project, verbatim, newest at the bottom. Notes belo
 - RA reading (not her words): find the Notion Entries for this project and four papers (Generative Enactments @ CHI 2027, Scalable Immersion @ Behavior Research Methods, Generative Reality @ PRESENCE, AI-Generated Reality @ NBH Perspectives) and map how each relates to this database/site.
 - Action taken: searched Notion; mapping in chat.
 
+## 2026-12-22 20:21 SAST · Claude Code session in repo
+
+> Scalable Immersion for  Behavior Research Method
+
+- Answering: my note that the Notion Entry lists Scalable Immersion as "Criminology or BRM (undecided)"
+- Logged by: Claude Code (Opus 5.5), route: direct
+- RA reading (not her words): venue decision: Scalable Immersion targets Behavior Research Methods. Ranran's 10 Dec email had proposed Criminology (Research Note); Ranran is first author, so this may still need agreeing with her.
+- Action taken: updated the Notion Entry title and added a dated note (her words verbatim).
+
