@@ -127,3 +127,12 @@ Amber's raw words about this project, verbatim, newest at the bottom. Notes belo
 - RA reading (not her words): first-hand reaction: the two leading consumer world-model demos (Project Genie, World Labs Frameboy) felt underwhelming. A data point for the lectures and for the "generated rules" argument.
 - Action taken: discussed why in chat; asked what felt lacking.
 
+## 2026-12-22 20:14 SAST · Claude Code session in repo
+
+> generative reality design 这里面有什么值得看和了解的呢 top20？
+
+- Answering: after saying Genie and Frameboy felt underwhelming
+- Logged by: Claude Code (Opus 5.5), route: direct
+- RA reading (not her words): wants a top-20 of what is worth seeing on the site (generative.reality.design), probably weighted toward what is not just "walkable pictures".
+- Action taken: curated a top 20 in chat.
+
