@@ -118,3 +118,12 @@ Amber's raw words about this project, verbatim, newest at the bottom. Notes belo
 - RA reading (not her words): asks about Seed-World and other projects worth knowing.
 - Action taken: answered from the catalog.
 
+## 2026-12-22 20:13 SAST · Claude Code session in repo
+
+> 我genie 和 framerboy都玩了，感觉一般
+
+- Answering: my try-list (Project Genie, Frameboy and others)
+- Logged by: Claude Code (Opus 5.5), route: direct
+- RA reading (not her words): first-hand reaction: the two leading consumer world-model demos (Project Genie, World Labs Frameboy) felt underwhelming. A data point for the lectures and for the "generated rules" argument.
+- Action taken: discussed why in chat; asked what felt lacking.
+
