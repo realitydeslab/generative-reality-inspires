@@ -1,0 +1,42 @@
+{
+ "tencent-hunyuan--hy-world-3": {
+  "zh": "混元世界模型 3.0（Hy World 3）",
+  "src": "original"
+ },
+ "alexander-pondaven--atlas": {
+  "zh": "Atlas：以地图为依托的世界记忆",
+  "src": "translated"
+ },
+ "sihui-ji--stateflow": {
+  "zh": "StateFlow：为视频世界模型建模视线之外的状态演变",
+  "src": "translated"
+ },
+ "guian-fang--pixrenderer": {
+  "zh": "PixRenderer：无需 VAE 的流式参考渲染",
+  "src": "translated"
+ },
+ "xuechen-wang--world2code": {
+  "zh": "World2Code：重新思考视频扩散在代码世界模型中的角色",
+  "src": "translated"
+ },
+ "ye-fang--mora-world": {
+  "zh": "MoRA-World：机器人可以练习的世界",
+  "src": "translated"
+ },
+ "zhiyang-deng--gamecrafter": {
+  "zh": "GameCrafter：生成多玩法游戏世界的智能体框架",
+  "src": "translated"
+ },
+ "yuheng-liu--llscenes": {
+  "zh": "LLScenes：由智能体依据真实扫描建模的三维场景数据集",
+  "src": "translated"
+ },
+ "tianxing-wu--worldflow": {
+  "zh": "WorldFlow：先有状态，后有像素",
+  "src": "translated"
+ },
+ "openai--sound-generation": {
+  "zh": "OpenAI Sound（ChatGPT 与 Codex 的声音生成）",
+  "src": "translated"
+ }
+}

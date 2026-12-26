@@ -1,0 +1,906 @@
+{
+ "batch": "latest-2026-12g",
+ "creators": [
+  {
+   "id": "alexander-pondaven",
+   "name": "Alexander Pondaven",
+   "kind": "person",
+   "role": "Researcher, Odyssey and University of Oxford",
+   "role_zh": "Odyssey 与牛津大学研究者",
+   "based": "UK",
+   "based_zh": "英国",
+   "bio": "First author of Atlas, Odyssey's map-grounded memory for world models, with co-authors at the University of Oxford and MBZUAI.",
+   "bio_zh": "Odyssey 世界模型地图记忆方法 Atlas 的第一作者，合作者来自牛津大学和 MBZUAI。",
+   "why": "Works on world models that remember where things are.",
+   "why_zh": "研究能记住“东西在哪里”的世界模型。",
+   "disciplines": [
+    "ml",
+    "graphics"
+   ],
+   "links": {
+    "site": "https://odyssey.systems/introducing-atlas"
+   },
+   "connected_to": [
+    "odyssey"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "xuechen-wang",
+   "name": "Xuechen Wang",
+   "kind": "person",
+   "role": "Researcher, Westlake AGI Lab",
+   "role_zh": "西湖大学 AGI 实验室研究者",
+   "based": "Hangzhou, China",
+   "based_zh": "中国杭州",
+   "bio": "First author of World2Code, from Chi Zhang's Westlake AGI Lab.",
+   "bio_zh": "World2Code 的第一作者，来自 Chi Zhang 的西湖大学 AGI 实验室。",
+   "why": "Works on turning generated video into worlds that run as code.",
+   "why_zh": "研究如何把生成的视频变成以代码运行的世界。",
+   "disciplines": [
+    "ml",
+    "graphics"
+   ],
+   "links": {
+    "site": "https://kevinwang363.github.io/World2Code/"
+   },
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "tianxing-wu",
+   "name": "Tianxing Wu",
+   "kind": "person",
+   "role": "Researcher, Kling AI Research",
+   "role_zh": "可灵 AI 研究团队研究者",
+   "based": "China",
+   "based_zh": "中国",
+   "bio": "First author of WorldFlow (States Before Pixels), released with Kuaishou's Kling AI Research.",
+   "bio_zh": "WorldFlow（States Before Pixels）的第一作者，该工作与快手可灵 AI 研究团队共同发布。",
+   "why": "Works on video generators that plan a scene's state before drawing it.",
+   "why_zh": "研究先规划场景状态、再绘制画面的视频生成模型。",
+   "disciplines": [
+    "ml"
+   ],
+   "links": {
+    "site": "https://tianxingwu.github.io/"
+   },
+   "connected_to": [
+    "kuaishou"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "ye-fang",
+   "name": "Ye Fang",
+   "kind": "person",
+   "role": "Researcher, Morphi",
+   "role_zh": "Morphi 研究者",
+   "based": "Shanghai, China",
+   "based_zh": "中国上海",
+   "bio": "First author of MoRA-World, by the world model team of the Shanghai robotics company Morphi.",
+   "bio_zh": "MoRA-World 的第一作者，来自上海机器人公司 Morphi 的世界模型团队。",
+   "why": "Works on generated environments that robots can be operated and tested in.",
+   "why_zh": "研究可供机器人操作和测试的生成环境。",
+   "disciplines": [
+    "robotics",
+    "ml"
+   ],
+   "links": {
+    "site": "https://morphi-ai.github.io/world-engine/"
+   },
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "yuheng-liu",
+   "name": "Yuheng Liu",
+   "kind": "person",
+   "role": "Researcher, UC Irvine and LLLab",
+   "role_zh": "加州大学尔湾分校与 LLLab 研究者",
+   "based": "Irvine, USA",
+   "based_zh": "美国尔湾",
+   "bio": "Co-first author of LLScenes, with co-authors at UC San Diego and the University of Pennsylvania.",
+   "bio_zh": "LLScenes 的共同第一作者，合作者来自加州大学圣迭戈分校和宾夕法尼亚大学。",
+   "why": "Works on turning captures of real places into scenes that can be edited part by part.",
+   "why_zh": "研究如何把真实场所的扫描变成可逐件编辑的场景。",
+   "disciplines": [
+    "graphics",
+    "ml"
+   ],
+   "links": {
+    "site": "https://lllab.org/project/llscenes"
+   },
+   "connected_to": [],
+   "discovered_via": "seed"
+  }
+ ],
+ "works": [
+  {
+   "id": "tencent-hunyuan--hy-world-3",
+   "creator_ids": [
+    "tencent-hunyuan"
+   ],
+   "title": "Hy World 3",
+   "year": 2026,
+   "date": "2026-12-22",
+   "field": "worlds-3d",
+   "sub": "explorable",
+   "also": [],
+   "modalities": [
+    "splats",
+    "mesh",
+    "scene-3d"
+   ],
+   "inputs": [
+    "text",
+    "image",
+    "spec"
+   ],
+   "timing": "offline",
+   "access": [
+    "product"
+   ],
+   "lenses": [
+    "persistence",
+    "authoring",
+    "co-creation"
+   ],
+   "kind": "model",
+   "description": "Tencent's third-generation 3D world model turns a sentence, one or more reference images or a panorama into a 3D scene that a person can walk through and keep editing. Agents help split the scene into parts, swap objects for editable meshes and repair damaged areas, and a simple 3D blockout can fix the layout before anything is generated. It is offered in Tencent's web product; no weights had been released as of 26 December 2026.",
+   "description_zh": "腾讯第三代三维世界模型：输入一句话、一张或多张参考图，或一张全景图，即可生成能走进去、也能继续编辑的三维场景。智能体可以协助拆分场景、把物体替换为可编辑的网格，并修复局部瑕疵；也可以先用简单的三维白盒定下布局，再生成场景。目前可在腾讯的网页产品中使用，截至 2026 年 12 月 26 日尚未开放权重。",
+   "idea_en": "The world is not finished when it is generated: single objects can be moved, replaced or repaired without rebuilding the rest.",
+   "idea_zh": "世界生成之后并没有定稿：可以单独移动、替换或修复某个物体，而不必重建其余部分。",
+   "method": "A generator makes panoramas and new views, a reconstructor predicts cameras, depth and Gaussian splats in one pass and then optimises the splats, and a composer lets coding agents edit the scene and insert meshes; a distilled version generates views in real time with the splats as spatial reference.",
+   "method_zh": "生成模块产出全景图和新视角；重建模块一次前向预测相机、深度与高斯泼溅，再做优化；编排模块让编程智能体编辑场景并加入网格资产。另有一个蒸馏版本，以高斯场景为空间参照实时生成视角。",
+   "specs": "8K panoramas · 3DGS + mesh · human rating 3.07/5 vs 2.71 for Hy World 2.1 (Tencent-reported)",
+   "keywords": [
+    "3D world generation",
+    "Gaussian splatting",
+    "scene editing",
+    "coding agent",
+    "blockout"
+   ],
+   "video": {
+    "url": "https://3d-models.hunyuan.tencent.com/world/world3_0/cos/assets/hero.mp4"
+   },
+   "images": [
+    "https://3d-models.hunyuan.tencent.com/world/world3_0/cos/assets/world-a-779fcb8a6786.webp"
+   ],
+   "source_url": "https://3d-models.hunyuan.tencent.com/world/",
+   "collections": [
+    "trend-explicit-3d"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.34622",
+    "arxiv": "2612.34622",
+    "venue": "arXiv 2026",
+    "title": "Hy World 3: Towards High-Resolution, Large-Scale, and Editable 3D Worlds Generation"
+   }
+  },
+  {
+   "id": "alexander-pondaven--atlas",
+   "creator_ids": [
+    "alexander-pondaven",
+    "odyssey"
+   ],
+   "title": "Atlas (map-grounded world memory)",
+   "year": 2026,
+   "date": "2026-12-21",
+   "field": "world-models",
+   "sub": "memory",
+   "also": [],
+   "modalities": [
+    "frame-stream"
+   ],
+   "inputs": [
+    "action",
+    "image"
+   ],
+   "timing": "offline",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "persistence",
+    "reactivity"
+   ],
+   "kind": "research",
+   "description": "A world model from Odyssey that draws its own top-down map while it generates the first-person view, and stores what places look like by map location. When the player returns to a spot in a Minecraft village, the model restores the animal or building that was there, and several characters can share one memory. It is unrelated to World Labs' Atlas.",
+   "description_zh": "Odyssey 的世界模型研究：在生成第一人称画面的同时，自己画出一张俯视地图，并按地图位置记住各处的样子。玩家在 Minecraft 村庄里回到某处时，模型能还原原来在那里的动物或建筑，多个角色还可以共用同一份记忆。它与 World Labs 的 Atlas 无关。",
+   "idea_en": "Memory organised by place instead of by time: it grows with the world explored, not with how long someone has been inside.",
+   "idea_zh": "按地点而不是按时间组织记忆：记忆量随探索过的世界增长，而不是随停留时间增长。",
+   "method": "A diffusion transformer jointly denoises the view and an egocentric map, reading and writing appearance memory at map cells; it is trained on Minecraft with maps rendered by the game engine, so real scenes would need reconstructed maps.",
+   "method_zh": "扩散 Transformer 同时去噪第一人称画面与以自我为中心的地图，并在地图格子上读写外观记忆；模型在 Minecraft 上训练，地图由游戏引擎渲染，因此用于真实场景时需要先重建地图。",
+   "specs": "256×256 · 20 fps playback · 10-minute rollout shown",
+   "keywords": [
+    "spatial memory",
+    "map",
+    "Minecraft",
+    "multi-agent",
+    "world model"
+   ],
+   "video": {
+    "url": "https://odysseyml.github.io/atlas/static/videos/atlas_overview.mp4"
+   },
+   "images": [
+    "https://odysseyml.github.io/atlas/static/images/og_teaser.jpg"
+   ],
+   "source_url": "https://odyssey.systems/introducing-atlas",
+   "collections": [
+    "trend-world-simulators"
+   ],
+   "code_url": "https://github.com/odysseyml/atlas",
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.35528",
+    "arxiv": "2612.35528",
+    "venue": "arXiv 2026",
+    "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation"
+   }
+  },
+  {
+   "id": "sihui-ji--stateflow",
+   "creator_ids": [
+    "sihui-ji",
+    "adobe"
+   ],
+   "title": "StateFlow",
+   "year": 2026,
+   "date": "2026-12-18",
+   "field": "world-models",
+   "sub": "memory",
+   "also": [],
+   "modalities": [
+    "flat-video"
+   ],
+   "inputs": [
+    "image",
+    "camera",
+    "text"
+   ],
+   "timing": "offline",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "persistence",
+    "behavioral-plausibility"
+   ],
+   "kind": "research",
+   "description": "A video world model that keeps events going while the camera looks away. When the view returns, a process seen earlier has moved on by a plausible amount instead of being frozen at the moment it left the frame. Code and base weights are public; the training data is not yet released.",
+   "description_zh": "一个能让事件在镜头移开后继续发展的视频世界模型。镜头转回来时，先前看到的过程已经合理地向前推进，而不是停在离开画面的那一刻。代码和基础权重已公开，训练数据尚未发布。",
+   "idea_en": "Consistency is not the same as stillness: a believable world should have changed when you look back.",
+   "idea_zh": "一致不等于静止：回头再看时，可信的世界应该已经有所变化。",
+   "method": "Built on HY-World 1.5, it picks past frames by camera pose and time, and learns first from clips spliced into other videos to imitate looking away, then from camera-revisit data; a distilled version samples in four steps.",
+   "method_zh": "以 HY-World 1.5 为基础，按相机位姿和时间挑选历史帧；先用插入无关片段的视频模拟“移开视线”，再用镜头重访数据微调，并蒸馏为四步采样。",
+   "specs": "576×320 · 16 fps output · 4 steps on 8× H100",
+   "keywords": [
+    "out-of-sight evolution",
+    "memory",
+    "camera control",
+    "world model"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=epJq49fUj64"
+   },
+   "images": [
+    "https://sihuiji.github.io/StateFlow.github.io/assets/figures/method_v7.webp"
+   ],
+   "source_url": "https://sihuiji.github.io/StateFlow.github.io/",
+   "collections": [
+    "trend-world-simulators"
+   ],
+   "code_url": "https://github.com/SihuiJi/StateFlow",
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.31529",
+    "arxiv": "2612.31529",
+    "venue": "arXiv 2026",
+    "title": "StateFlow: Modeling Out-of-Sight State Evolution of Video World Model"
+   }
+  },
+  {
+   "id": "guian-fang--pixrenderer",
+   "creator_ids": [
+    "guian-fang"
+   ],
+   "title": "PixRenderer",
+   "year": 2026,
+   "date": "2026-12-24",
+   "field": "world-models",
+   "sub": "game",
+   "also": [],
+   "modalities": [
+    "frame-stream"
+   ],
+   "inputs": [
+    "spec",
+    "text",
+    "video"
+   ],
+   "timing": "real-time",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "responsiveness",
+    "control",
+    "perceptual-realism"
+   ],
+   "kind": "model",
+   "description": "A streaming renderer that turns rough output from a game engine or simulator, such as depth maps, skeletons or a few coarse boxes, into photorealistic 720p video. A setting decides how closely the reference is followed. Code and weights are open; the two-GPU engine behind the reported real-time speed is not yet part of the release.",
+   "description_zh": "一个流式渲染模型：把游戏引擎或模拟器的粗糙输出（深度图、骨架，或几个简单方块）变成照片级的 720p 视频，并可设定对参考的遵循程度。代码与权重已开放，但论文中达到实时速度的双 GPU 引擎尚未包含在内。",
+   "idea_en": "The engine keeps the state and the rules, and the model only paints, so a scene can be blocked out with boxes and still look real.",
+   "idea_zh": "状态和规则留在引擎里，模型只负责画面，因此用方块搭出的场景也能看起来真实。",
+   "method": "A 5B model based on Wan2.2-TI2V that replaces the 3D VAE with a colour-invariant structure encoder at the input and a 2D streaming decoder at the output, distilled to four causal steps.",
+   "method_zh": "基于 Wan2.2-TI2V 的 5B 模型，用对颜色不敏感的结构编码器和二维流式解码器取代 3D VAE，并蒸馏为四步因果生成。",
+   "specs": "5B · 1280×704 · 25.65 fps on two workstation GPUs (reported)",
+   "keywords": [
+    "neural rendering",
+    "game engine",
+    "structure control",
+    "streaming",
+    "open weights"
+   ],
+   "video": {
+    "url": "https://enderfga.cn/PixRenderer/media/film/pixrenderer.mp4"
+   },
+   "images": [
+    "https://enderfga.cn/PixRenderer/brand/og.png"
+   ],
+   "source_url": "https://enderfga.cn/PixRenderer/",
+   "collections": [
+    "trend-realtime",
+    "trend-open-weights",
+    "trend-generated-rules"
+   ],
+   "code_url": "https://github.com/Enderfga/PixRenderer",
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.41443",
+    "arxiv": "2612.41443",
+    "venue": "arXiv 2026",
+    "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering"
+   }
+  },
+  {
+   "id": "xuechen-wang--world2code",
+   "creator_ids": [
+    "xuechen-wang"
+   ],
+   "title": "World2Code",
+   "year": 2026,
+   "date": "2026-12-24",
+   "field": "world-models",
+   "sub": "memory",
+   "also": [
+    "worlds-3d"
+   ],
+   "modalities": [
+    "scene-3d",
+    "flat-video"
+   ],
+   "inputs": [
+    "video",
+    "action",
+    "text"
+   ],
+   "timing": "turn-based",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "persistence",
+    "reactivity",
+    "co-creation"
+   ],
+   "kind": "research",
+   "description": "Turns a real or generated video into a world that runs as code, then uses a video model again when something new should happen. In the authors' example a user walks into a café, pulls out a chair and is served a latte; the furnished room and the event come from generated video, and are then rebuilt as objects with physics and rules. The full code is announced but not yet released.",
+   "description_zh": "把真实或生成的视频变成以代码运行的世界，需要发生新事情时再调用视频模型。在作者的示例中，用户走进一家咖啡馆，拉开椅子坐下，店员端来拿铁；室内陈设和事件先由视频模型生成，再重建为带有物理属性和规则的物体。完整代码已预告，但尚未发布。",
+   "idea_en": "Video imagines what could happen and code remembers what did: the two take turns growing one world.",
+   "idea_zh": "视频负责想象可能发生的事，代码负责记住已经发生的事，两者轮流扩展同一个世界。",
+   "method": "Agents reconstruct geometry, physical parameters and interaction rules from a single video and compile them into an executable world, whose coarse proxies then guide video generation of the next event; results are shown qualitatively.",
+   "method_zh": "智能体从单段视频重建几何、物理参数和交互规则，编译成可执行的世界，再用其中的粗略代理引导视频模型生成下一个事件；论文以定性结果为主。",
+   "specs": "Video inference on one A100",
+   "keywords": [
+    "code world model",
+    "coding agent",
+    "video-to-world",
+    "physics"
+   ],
+   "video": {
+    "url": "https://kevinwang363.github.io/World2Code/media/world2code-overview.mp4"
+   },
+   "images": [
+    "https://kevinwang363.github.io/World2Code/media/method-0.jpg"
+   ],
+   "source_url": "https://kevinwang363.github.io/World2Code/",
+   "collections": [
+    "trend-generated-rules",
+    "trend-world-simulators"
+   ],
+   "code_url": "https://github.com/Westlake-AGI-Lab/World2Code",
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.41084",
+    "arxiv": "2612.41084",
+    "venue": "arXiv 2026",
+    "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models"
+   }
+  },
+  {
+   "id": "ye-fang--mora-world",
+   "creator_ids": [
+    "ye-fang"
+   ],
+   "title": "MoRA-World",
+   "year": 2026,
+   "date": "2026-12-23",
+   "field": "world-models",
+   "sub": "simulation",
+   "also": [],
+   "modalities": [
+    "frame-stream"
+   ],
+   "inputs": [
+    "action",
+    "image",
+    "spec"
+   ],
+   "timing": "real-time",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "reactivity",
+    "control",
+    "persistence"
+   ],
+   "kind": "model",
+   "description": "A generated workplace for robots: given the robot's movements, it renders matching views from the head and wrist cameras. A person wearing a headset can also steer the generated scene live with VR controllers. Code is open, and the adapters are available on request together with the MiniMax H3 backbone.",
+   "description_zh": "为机器人生成的练习环境：输入机器人的动作，模型就会渲染出头部和腕部相机的对应画面。人也可以戴上头显，用 VR 手柄实时操控生成的场景。代码已开源，适配器权重可申请获取，需配合 MiniMax H3 主干模型使用。",
+   "idea_en": "The same generated scene can be operated by a person in VR and used to test a robot's policy.",
+   "idea_zh": "同一个生成场景，既能让人在 VR 中操作，也能用来测试机器人的策略。",
+   "method": "A MiniMax H3 video backbone is conditioned on 3D guidance ranging from a gripper path to a full simulated scene, with a viewpoint memory for revisits, pretrained on over 5,000 hours of manipulation video and distilled to four steps.",
+   "method_zh": "以 MiniMax H3 视频模型为主干，接受从夹爪轨迹到完整仿真场景的三维引导，并带有用于重访的视角记忆；在 5,000 多小时操作视频上预训练，再蒸馏为四步。",
+   "specs": "24 fps VR teleoperation · 663 ms median controller-to-headset latency in a 45 fps test",
+   "keywords": [
+    "robot simulation",
+    "VR teleoperation",
+    "MiniMax H3",
+    "viewpoint memory"
+   ],
+   "video": {
+    "url": "https://morphi-ai.github.io/world-engine/assets-v22/MoraWorld-overview-20261201-074227.mp4"
+   },
+   "images": [
+    "https://morphi-ai.github.io/world-engine/previews/cover-share.jpg"
+   ],
+   "source_url": "https://morphi-ai.github.io/world-engine/",
+   "collections": [
+    "trend-physical-ai",
+    "trend-realtime"
+   ],
+   "code_url": "https://github.com/morphi-ai/MoRA-World",
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.40964",
+    "arxiv": "2612.40964",
+    "venue": "arXiv 2026",
+    "title": "MoRA-World: A World Robots Can Practice In"
+   }
+  },
+  {
+   "id": "zhiyang-deng--gamecrafter",
+   "creator_ids": [
+    "zhiyang-deng"
+   ],
+   "title": "GameCrafter",
+   "year": 2026,
+   "date": "2026-12",
+   "field": "worlds-3d",
+   "sub": "layout",
+   "also": [
+    "agents"
+   ],
+   "modalities": [
+    "scene-3d",
+    "mesh",
+    "behavior"
+   ],
+   "inputs": [
+    "text"
+   ],
+   "timing": "offline",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "authoring",
+    "control",
+    "co-creation"
+   ],
+   "kind": "open-source",
+   "description": "Turns one prompt into a playable, editable Unreal Engine level with exploration and a boss fight, viewable in first person, third person or from above. Agents build the environment, characters and animations, play-test the result and repair only the part that failed. The code and ten example worlds are public.",
+   "description_zh": "把一句提示变成可玩、可编辑的 Unreal Engine 关卡，包含探索和 Boss 战，可用第一人称、第三人称或 2.5D 俯视视角游玩。多个智能体搭建环境、角色和动画，自动试玩，并只修复出问题的部分。代码和十个示例世界已公开。",
+   "idea_en": "The output is an ordinary engine project, so the generated world can be opened, corrected and measured.",
+   "idea_zh": "产出的是普通的引擎工程，因此生成的世界可以打开、修改和测量。",
+   "method": "Specialist agents work with Tripo, Blender and Unreal Engine through a shared specification and a graph of artifact dependencies; it was scored by a vision-language model on ten tasks, not by human players.",
+   "method_zh": "多个专职智能体通过共享规格和产物依赖图调用 Tripo、Blender 与 Unreal Engine；评测由视觉语言模型在十个任务上打分，没有真人玩家参与。",
+   "specs": "Unreal Engine project · 3 camera views · 10 released worlds",
+   "keywords": [
+    "Unreal Engine",
+    "coding agents",
+    "game generation",
+    "playtesting"
+   ],
+   "video": {
+    "url": "https://yeyinglab.github.io/GameCrafter/assets/videos/amber_cloister_combat_third_rgb.mp4"
+   },
+   "images": [
+    "https://yeyinglab.github.io/GameCrafter/assets/images/sakura_combat.jpg"
+   ],
+   "source_url": "https://yeyinglab.github.io/GameCrafter/",
+   "collections": [
+    "trend-generated-rules"
+   ],
+   "code_url": "https://github.com/YeyingLab/GameCrafter",
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.31544",
+    "arxiv": "2612.31544",
+    "venue": "arXiv 2026",
+    "title": "GameCrafter: An Agentic Framework for Multi-Gameplay Game World Generation"
+   }
+  },
+  {
+   "id": "yuheng-liu--llscenes",
+   "creator_ids": [
+    "yuheng-liu"
+   ],
+   "title": "LLScenes",
+   "year": 2026,
+   "date": "2026-12-21",
+   "field": "infra",
+   "sub": "benchmarks",
+   "also": [
+    "worlds-3d"
+   ],
+   "modalities": [
+    "scene-3d",
+    "mesh"
+   ],
+   "inputs": [
+    "multi-view"
+   ],
+   "timing": "offline",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "authoring",
+    "control",
+    "diversity"
+   ],
+   "kind": "dataset",
+   "description": "2,000 real places rebuilt by coding agents as editable Blender projects: 1,000 indoor scenes from ScanNet++ and 1,000 outdoor scenes from DL3DV. Objects, materials and lights can be changed one by one and seen again from the original camera path. Access is by request under a research licence.",
+   "description_zh": "由编程智能体重建为可编辑 Blender 工程的 2,000 个真实场所：1,000 个室内场景来自 ScanNet++，1,000 个室外场景来自 DL3DV。物体、材质和灯光可以逐一修改，并沿原来的相机路径重新查看。数据需申请获取，采用研究许可。",
+   "idea_en": "A captured place becomes a set of parts, so an experimenter can change one thing and keep everything else the same.",
+   "idea_zh": "扫描得到的场所变成一组部件，研究者可以只改一处，其余保持不变。",
+   "method": "For each scene an agent estimates the layout from many views, writes Python to build geometry, materials and lighting in Blender, compares renders with the source photos and revises; every scene was reviewed by hand.",
+   "method_zh": "智能体从多视角估计布局，编写 Python 在 Blender 中搭建几何、材质和灯光，再把渲染结果与原照片对比并修改；每个场景都经过人工检查。",
+   "specs": "2,000 scenes · 1.4M views · 1.9M mesh parts",
+   "keywords": [
+    "dataset",
+    "Blender",
+    "coding agent",
+    "ScanNet++",
+    "DL3DV"
+   ],
+   "video": {
+    "url": "https://lllab.org/media/llscenes/demo.mp4"
+   },
+   "images": [],
+   "source_url": "https://lllab.org/project/llscenes",
+   "collections": [
+    "trend-explicit-3d",
+    "trend-grounded"
+   ],
+   "code_url": "https://github.com/lllab-org/llscenes",
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.34577",
+    "arxiv": "2612.34577",
+    "venue": "arXiv 2026",
+    "title": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans"
+   }
+  },
+  {
+   "id": "remy-sabathier--actionmesh-v2",
+   "creator_ids": [
+    "remy-sabathier",
+    "meta"
+   ],
+   "title": "ActionMeshV2",
+   "year": 2026,
+   "date": "2026-12-17",
+   "field": "spatial-4d",
+   "sub": "generative-4d-objects",
+   "also": [
+    "assets"
+   ],
+   "modalities": [
+    "dynamic-4d",
+    "mesh",
+    "splats"
+   ],
+   "inputs": [
+    "video"
+   ],
+   "timing": "offline",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "authoring",
+    "persistence"
+   ],
+   "kind": "model",
+   "description": "Meta's follow-up to ActionMesh makes a 3D character or object move like the subject of a video while its shape stays the same, even over long sequences. It now animates 3D Gaussians as well as meshes. Code, weights and an online demo are public under Meta's licence.",
+   "description_zh": "Meta 的 ActionMesh 后续版本：让三维角色或物体按照视频中的动作运动，并在较长的序列中保持形状不变。除网格外，现在也能驱动三维高斯。代码、权重和在线演示已按 Meta 的许可公开。",
+   "idea_en": "Separating what a thing is from how it moves keeps a generated character recognisable.",
+   "idea_zh": "把“是什么”和“怎么动”分开，生成的角色才不会越动越走样。",
+   "method": "It splits the latent of a pretrained 3D generator into a fixed identity and a pose of 128 surface nodes per frame, and a motion diffusion model generates only the poses from the video.",
+   "method_zh": "把预训练三维生成模型的隐变量拆成固定的身份和每帧 128 个表面节点构成的姿态，再由运动扩散模型根据视频只生成姿态。",
+   "specs": "128 nodes per frame · up to 23% better than ActionMesh on 91-frame sequences (reported)",
+   "keywords": [
+    "video-to-4D",
+    "mesh animation",
+    "Gaussian splatting",
+    "open weights"
+   ],
+   "video": {
+    "url": "https://actionmeshv2.rsabathier.com/videos/teaser/teaser.mp4"
+   },
+   "images": [
+    "https://actionmeshv2.rsabathier.com/videos/social/preview.jpg"
+   ],
+   "source_url": "https://actionmeshv2.rsabathier.com/",
+   "collections": [
+    "trend-4d-generation",
+    "trend-open-weights"
+   ],
+   "code_url": "https://github.com/facebookresearch/ActionMeshV2",
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.29558",
+    "arxiv": "2612.29558",
+    "venue": "arXiv 2026",
+    "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation"
+   }
+  },
+  {
+   "id": "tianxing-wu--worldflow",
+   "creator_ids": [
+    "tianxing-wu",
+    "kuaishou"
+   ],
+   "title": "WorldFlow (States Before Pixels)",
+   "year": 2026,
+   "date": "2026-12-21",
+   "field": "video",
+   "sub": "open",
+   "also": [],
+   "modalities": [
+    "flat-video"
+   ],
+   "inputs": [
+    "text"
+   ],
+   "timing": "offline",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "control",
+    "perceptual-realism"
+   ],
+   "kind": "research",
+   "description": "A text-to-video model that first generates what happens in a scene as an abstract state, and only then draws it. The same state can be drawn again with a different look, or as depth, optical flow, segmentation or human pose. Code and weights are public.",
+   "description_zh": "一个文生视频模型：先以抽象状态生成场景中发生的事，再把它画出来。同一个状态可以换一种外观重新绘制，也可以输出为深度、光流、分割或人体姿态。代码与权重已公开。",
+   "idea_en": "The event is fixed before the picture exists, so its appearance can change while what happens stays the same.",
+   "idea_zh": "先确定事件，再生成画面，因此可以改变外观而保持事件不变。",
+   "method": "One flow model generates V-JEPA features from text and a second renders them in the video latent space of LTX-2.3; the authors report about three times the sampling cost of a single-stage model.",
+   "method_zh": "第一个流模型由文字生成 V-JEPA 特征，第二个在 LTX-2.3 的视频隐空间中把特征渲染成视频；作者称采样成本约为单阶段模型的三倍。",
+   "specs": "768×448 · 5 s · 24 fps",
+   "keywords": [
+    "representation space",
+    "V-JEPA",
+    "text-to-video",
+    "LTX-2.3"
+   ],
+   "video": {
+    "url": "https://tianxingwu.github.io/pages/WorldFlow/assets/media/worldflow-film.mp4"
+   },
+   "images": [
+    "https://tianxingwu.github.io/pages/WorldFlow/assets/share.jpg"
+   ],
+   "source_url": "https://tianxingwu.github.io/pages/WorldFlow/",
+   "collections": [
+    "trend-world-simulators",
+    "trend-open-weights"
+   ],
+   "code_url": "https://github.com/KlingAIResearch/WorldFlow",
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.35523",
+    "arxiv": "2612.35523",
+    "venue": "arXiv 2026",
+    "title": "States Before Pixels: Large-scale Text-to-Video Generation in Representation Space"
+   }
+  },
+  {
+   "id": "bytedance-seed--seedance-2-6",
+   "creator_ids": [
+    "bytedance-seed"
+   ],
+   "title": "Seedance 2.6",
+   "year": 2026,
+   "date": "2026-12-16",
+   "field": "video",
+   "sub": "frontier",
+   "also": [],
+   "modalities": [
+    "flat-video",
+    "speech",
+    "audio"
+   ],
+   "inputs": [
+    "text",
+    "image",
+    "video"
+   ],
+   "timing": "offline",
+   "access": [
+    "api",
+    "product"
+   ],
+   "lenses": [
+    "control",
+    "authoring",
+    "perceptual-realism"
+   ],
+   "kind": "model",
+   "description": "ByteDance's video model with sound, unveiled on 16 December 2026 with a focus on editing and extending existing clips. One generation lasts up to 30 seconds and can draw on images, video and audio as references. API access to the standard version opened on 19 December through Volcano Ark in China and BytePlus elsewhere; the cheaper Flash version was to follow.",
+   "description_zh": "字节跳动的音视频生成模型，2026 年 12 月 16 日发布，重点改进对已有片段的编辑和续写。单次最长生成 30 秒，可参考图像、视频和音频。标准版 API 于 12 月 19 日在国内的火山方舟和海外的 BytePlus 开放，价格更低的 Flash 版随后推出。",
+   "idea_en": "Existing footage becomes the starting point: a scene can be changed or continued instead of generated again.",
+   "idea_zh": "已有的影像成为起点：可以改动或续写一个场景，而不必重新生成。",
+   "method": "ByteDance had not published a technical report for this version as of 26 December 2026.",
+   "method_zh": "截至 2026 年 12 月 26 日，字节跳动尚未发布这一版本的技术报告。",
+   "specs": "720p / 1080p / 4K · up to 30 s · no 480p or draft mode",
+   "keywords": [
+    "text-to-video",
+    "video editing",
+    "video extension",
+    "native audio",
+    "BytePlus"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=zCdpJivOaEU"
+   },
+   "images": [],
+   "source_url": "https://technode.com/2026/12/21/bytedance-opens-seedance-2-6-api-to-developers-drops-low-resolution-draft-mode/",
+   "collections": [
+    "trend-native-audio"
+   ],
+   "api_url": "https://docs.byteplus.com/api/docs/ModelArk/1330310"
+  },
+  {
+   "id": "openai--sound-generation",
+   "creator_ids": [
+    "openai"
+   ],
+   "title": "OpenAI Sound (sound generation in ChatGPT and Codex)",
+   "year": 2026,
+   "date": "2026-12-23",
+   "field": "audio",
+   "sub": "sound",
+   "also": [],
+   "modalities": [
+    "audio",
+    "speech"
+   ],
+   "inputs": [
+    "text"
+   ],
+   "timing": "offline",
+   "access": [
+    "product"
+   ],
+   "lenses": [
+    "authoring",
+    "control"
+   ],
+   "kind": "model",
+   "description": "A text-to-audio model inside ChatGPT and Codex that adds sound effects, ambience, instrumental music and scripted speech to a game, video or animation. The user says what should be heard and when, for example rain throughout and thunder when the sky lights up, and then adjusts it in words. It is available on paid plans, without an API; songs, voice cloning and audio input are not supported.",
+   "description_zh": "ChatGPT 和 Codex 中的文字转音频模型，可为游戏、视频或动画添加音效、环境声、器乐和按台词生成的语音。用户说明要听到什么、何时出现，例如全程下雨、天空亮起时打雷，再用文字继续调整。面向付费用户开放，暂无 API；不支持歌曲、声音克隆和音频输入。",
+   "idea_en": "The agent that builds a small game can now also give it sound, in the same conversation.",
+   "idea_zh": "正在搭建小游戏的智能体，现在可以在同一段对话里为它配上声音。",
+   "method": "A model trained specifically to generate audio from text; requests and results are screened, and each clip carries a SynthID watermark. The architecture is not published.",
+   "method_zh": "专门训练的文字转音频模型；请求和结果都会经过审核，每段音频带有 SynthID 水印。架构未公开。",
+   "specs": "Stereo · paid ChatGPT plans, web and desktop · no API",
+   "keywords": [
+    "sound effects",
+    "ambience",
+    "text-to-audio",
+    "Codex",
+    "SynthID"
+   ],
+   "video": {
+    "url": "https://x.com/OpenAIDevs/status/2135893530501685493"
+   },
+   "images": [],
+   "source_url": "https://deploymentsafety.openai.com/sound",
+   "collections": [
+    "trend-provenance"
+   ]
+  }
+ ],
+ "leads": [
+  {
+   "name": "Seedance 2.6 and Seedance 2.6 Flash (ByteDance, unveiled 2026-12-16)",
+   "why": "Added in latest-2026-12g as bytedance-seed--seedance-2-6 after the API opened on 2026-12-19 and BytePlus posted an official video.",
+   "link": "https://technode.com/2026/12/21/bytedance-opens-seedance-2-6-api-to-developers-drops-low-resolution-draft-mode/",
+   "found_via": "seed",
+   "status": "duplicate"
+  },
+  {
+   "name": "WorldVerse (CASIA and Tencent Hunyuan, arXiv 2612.39578)",
+   "why": "Camera-controlled world model for single, sparse or many views; the project page's videos returned 404 on 2026-12-26. Add when they load.",
+   "link": "https://world-verse.github.io/",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "SyncStream: Implicit Two-View Video Streaming (arXiv 2612.35477)",
+   "why": "Streams two synchronised views of one scene at 7.6 fps; open code and videos, low uptake so far. Candidate for video/realtime.",
+   "link": "https://ebartrum.github.io/syncstream/",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "DragAV (arXiv 2612.34078)",
+   "why": "Motion paths control picture and sound together; open code, weights and a 500K-clip dataset, low uptake so far.",
+   "link": "https://drag-av.github.io/",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Video Editing is a Coding Problem (arXiv 2612.39604) and Camsistency (arXiv 2612.37715)",
+   "why": "Editing video through 3D scene code, and consistent re-rendering along several camera paths; both pages have videos. Check uptake.",
+   "link": "https://nagara214.github.io/video-editing-as-coding/",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Memor (Meta and CMU, 2026-12-23)",
+   "why": "6B spatial intelligence model with shared scene memory; non-commercial weights, no official video found on 2026-12-26.",
+   "link": "https://huggingface.co/facebook/memor",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "HappyShrimp 2.0 (Alibaba, 2026-12-25)",
+   "why": "Music model for tracks up to 10 minutes; no official video found on 2026-12-26.",
+   "link": "https://help.aliyun.com/en/model-studio/newly-released-models",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "TRELLIS.2 Turbo (Voyager, 2026-12-24) and EverWorld-Omni 1.0 (2026-12-23)",
+   "why": "Derivatives of TRELLIS.2 and MiniMax H3; no demo videos. Add only with clear uptake.",
+   "link": "https://huggingface.co/voyager-so/TRELLIS.2-Turbo",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Picsart Firegoat 1.0 (2026-12-23)",
+   "why": "In-house video-with-sound model, 5–15 s clips; official video not checked.",
+   "link": "https://picsart.com/blog/introducing-firegoat-ai-video-model/",
+   "found_via": "seed",
+   "status": "open"
+  }
+ ]
+}

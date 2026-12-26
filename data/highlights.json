@@ -31,6 +31,13 @@
  ],
  "items": [
   {
+   "id": "tencent-hunyuan--hy-world-3",
+   "group": "new",
+   "added": "2026-12-26",
+   "en": "Generate a 3D world from a sentence, then pick up single objects and move or replace them.",
+   "zh": "一句话生成三维世界，然后单独拿起某个物体，移动或替换它。"
+  },
+  {
    "id": "openai--gpt-live-1-2",
    "group": "new",
    "added": "2026-12-21",
@@ -99,6 +106,13 @@
    "added": "2026-12-21",
    "en": "A driving world model you can ask for the accident instead of the safe outcome.",
    "zh": "可以直接要求它生成“出事”而不是“平安”结局的驾驶世界模型。"
+  },
+  {
+   "id": "xuechen-wang--world2code",
+   "group": "rules",
+   "added": "2026-12-26",
+   "en": "Generated video becomes running code: walk into a café, pull out a chair, get served.",
+   "zh": "生成的视频变成能运行的代码：走进咖啡馆，拉开椅子，有人为你端来咖啡。"
   },
   {
    "id": "tencent--wizard",

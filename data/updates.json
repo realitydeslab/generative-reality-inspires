@@ -1,5 +1,33 @@
 [
  {
+  "date": "2026-12-26",
+  "title_en": "Latest research, December 2026: editable worlds from Tencent, world memory tied to a map, and sound generation in ChatGPT",
+  "title_zh": "2026 年 12 月最新研究：腾讯的可编辑世界、以地图为依托的世界记忆，以及 ChatGPT 中的声音生成",
+  "summary_en": "12 new entries, mostly from 17–25 December. Hy World 3 generates 3D scenes that can be taken apart and changed; Odyssey's Atlas and StateFlow work on what a world remembers, and what goes on, while nobody is looking; World2Code, PixRenderer and GameCrafter split the work between code and generative models. Seedance 2.6 and OpenAI's sound model reached users.",
+  "summary_zh": "新增 12 个条目，大多来自 12 月 17 日至 25 日。Hy World 3 生成可以拆分和修改的三维场景；Odyssey 的 Atlas 与 StateFlow 研究无人注视时世界记住了什么、又发生了什么；World2Code、PixRenderer 和 GameCrafter 让代码与生成模型分工。Seedance 2.6 和 OpenAI 的声音模型已向用户开放。",
+  "changes": [
+   {
+    "en": "Zyphra released ZONOS3-Small on 22 December 2026, a larger open (Apache 2.0) sibling of ZONOS3-Mini that also transcribes speech and answers questions about audio.",
+    "zh": "Zyphra 于 2026 年 12 月 22 日发布 ZONOS3-Small，它是 ZONOS3-Mini 的更大版本，同样以 Apache 2.0 开源，并增加了语音转写和音频理解。",
+    "url": "https://zyphra.com/our-work/zonos3-small"
+   }
+  ],
+  "works": [
+   "tencent-hunyuan--hy-world-3",
+   "alexander-pondaven--atlas",
+   "sihui-ji--stateflow",
+   "guian-fang--pixrenderer",
+   "xuechen-wang--world2code",
+   "ye-fang--mora-world",
+   "zhiyang-deng--gamecrafter",
+   "yuheng-liu--llscenes",
+   "remy-sabathier--actionmesh-v2",
+   "tianxing-wu--worldflow",
+   "bytedance-seed--seedance-2-6",
+   "openai--sound-generation"
+  ]
+ },
+ {
   "date": "2026-12-22",
   "title_en": "New trend and Highlight group: generating a world's rules, not only its pictures",
   "title_zh": "新增趋势与精选分组：不只生成世界的画面，还要生成世界的规则",

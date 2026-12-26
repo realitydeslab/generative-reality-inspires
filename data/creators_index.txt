@@ -4,7 +4,7 @@
 a16z | Andreessen Horowitz (a16z) | 1 works
 aashish-rai | Aashish Rai | 1 works
 ace-robotics | ACE Robotics | 1 works
-adobe | Adobe | 8 works
+adobe | Adobe | 9 works
 adventists-ai | Adventists AI | 1 works
 agibot | AgiBot (AGIBOT) | 2 works
 agora | Agora | 2 works
@@ -18,6 +18,7 @@ alaya-lab | Alaya Lab | 8 works
 albert-barque-duran | Albert Barqué-Duran | 1 works
 albert-rizzo | Albert "Skip" Rizzo | 2 works
 alessio-grancini | Alessio Grancini | 1 works
+alexander-pondaven | Alexander Pondaven | 1 works
 alexander-raistrick | Alexander Raistrick | 1 works
 alexander-scarlatos | Alexander Scarlatos | 1 works
 alibaba-ath | Alibaba Token Hub (ATH) | 5 works
@@ -94,7 +95,7 @@ bowen-zhang | Bowen Zhang | 1 works
 boyuan-chen | Boyuan Chen | 1 works
 brian-nlong-zhao | Brian Nlong Zhao | 1 works
 bumblebee-studios | Bumblebee Studios | 1 works
-bytedance-seed | ByteDance Seed | 43 works
+bytedance-seed | ByteDance Seed | 44 works
 byungjun-kim | Byungjun Kim | 1 works
 cai-guo-qiang | Cai Guo-Qiang | 2 works
 camel-ai | CAMEL-AI | 1 works
@@ -213,7 +214,7 @@ gregor-petrikovic | Gregor Petrikovič | 1 works
 guan-ting-lin | Guan-Ting Lin | 1 works
 guanjun-wu | Guanjun Wu | 1 works
 guanzhi-wang | Guanzhi Wang | 1 works
-guian-fang | Guian Fang | 1 works
+guian-fang | Guian Fang | 2 works
 guibao-shen | Guibao Shen | 1 works
 guido-makransky | Guido Makransky | 1 works
 guoxi-huang | Guoxi Huang | 1 works
@@ -363,7 +364,7 @@ koki-nagano | Koki Nagano | 1 works
 kolby-nottingham | Kolby Nottingham | 1 works
 krafton | KRAFTON | 2 works
 krea | Krea | 1 works
-kuaishou | Kuaishou | 27 works
+kuaishou | Kuaishou | 28 works
 kunhao-liu | Kunhao Liu | 1 works
 kyle-johnsen | Kyle Johnsen | 1 works
 kyle-mcdonald | Kyle McDonald | 3 works
@@ -426,7 +427,7 @@ memo-akten | Memo Akten | 2 works
 meng-li-shih | Meng-Li Shih | 1 works
 mengxu-pan | Mengxu Pan | 1 works
 meshy | Meshy | 6 works
-meta | Meta | 47 works
+meta | Meta | 48 works
 method-studios | Method Studios | 1 works
 michael-wiesing | Michael Wiesing | 2 works
 michaela-ternasky-holland | Michaela Ternasky-Holland | 1 works
@@ -468,8 +469,8 @@ nonny-de-la-pena | Nonny de la Peña | 1 works
 nozomu-iwai | Nozomu Iwai | 1 works
 nuance-labs | Nuance Labs | 1 works
 nvidia | NVIDIA | 48 works
-odyssey | Odyssey | 8 works
-openai | OpenAI | 18 works
+odyssey | Odyssey | 9 works
+openai | OpenAI | 19 works
 openbmb | OpenBMB | 1 works
 ophilus-ai | Ophilus.AI | 1 works
 orit-shaer | Orit Shaer | 1 works
@@ -520,7 +521,7 @@ rashawn-ray | Rashawn Ray | 1 works
 reactor | Reactor | 1 works
 reality-design-lab | Reality Design Lab | 2 works
 refik-anadol | Refik Anadol | 6 works
-remy-sabathier | Remy Sabathier | 1 works
+remy-sabathier | Remy Sabathier | 2 works
 replicate | Replicate | 1 works
 rhizomatiks | Rhizomatiks | 1 works
 rhos-ai | RhOS.ai | 1 works
@@ -583,7 +584,7 @@ shuzhe-wang | Shuzhe Wang | 1 works
 shy-kids | shy kids | 1 works
 siddharth-ahuja | Siddharth Ahuja | 1 works
 sidefx | SideFX | 1 works
-sihui-ji | Sihui Ji | 1 works
+sihui-ji | Sihui Ji | 2 works
 sijie-zhao | Sijie Zhao | 1 works
 silicon-intelligence | Silicon Intelligence (Duix) | 2 works
 simile | Simile | 1 works
@@ -631,7 +632,7 @@ tavus | Tavus | 8 works
 tega-brain | Tega Brain | 1 works
 tencent | Tencent | 4 works
 tencent-arc | Tencent ARC Lab | 11 works
-tencent-hunyuan | Tencent Hunyuan | 25 works
+tencent-hunyuan | Tencent Hunyuan | 26 works
 teng-hu | Teng Hu | 1 works
 tesla | Tesla | 2 works
 the-dali-museum | The Dalí Museum | 2 works
@@ -642,6 +643,7 @@ thomas-muller | Thomas Müller | 1 works
 tianji-yu | Tianji Yu | 1 works
 tianqi-liu | Tianqi Liu | 1 works
 tianwei-yin | Tianwei Yin | 1 works
+tianxing-wu | Tianxing Wu | 1 works
 tianye-li | Tianye Li | 1 works
 tianyi-xiao | Tianyi Xiao | 1 works
 tianyu-song-tum | Tianyu Song | 1 works
@@ -710,6 +712,7 @@ xpeng | XPeng | 2 works
 xreal | XREAL | 1 works
 xuanchi-ren | Xuanchi Ren | 1 works
 xudong-xu | Xudong Xu | 1 works
+xuechen-wang | Xuechen Wang | 1 works
 xuemeng-yang | Xuemeng Yang | 1 works
 xueyang-wang | Xueyang Wang | 1 works
 xun-huang | Xun Huang | 1 works
@@ -720,6 +723,7 @@ yanke-song | Yanke Song | 1 works
 yanni-mei | Yanni Mei | 1 works
 yanqin-jiang | Yanqin Jiang | 2 works
 yawen-luo | Yawen Luo | 1 works
+ye-fang | Ye Fang | 1 works
 yehonathan-litman | Yehonathan Litman | 1 works
 yi-hua-huang | Yi-Hua Huang | 1 works
 yichen-chai | Yichen Chai | 1 works
@@ -741,6 +745,7 @@ yu-zhang-ecnu | Yu Zhang | 1 works
 yuanpeng-tu | Yuanpeng Tu | 1 works
 yudong-jin | Yudong Jin | 1 works
 yue-yang | Yue Yang | 1 works
+yuheng-liu | Yuheng Liu | 1 works
 yupei-duan | Yupei Duan | 1 works
 yuqian-sun | Yuqian Sun | 2 works
 yusheng-dai | Yusheng Dai | 1 works
@@ -766,7 +771,7 @@ zhexiao-xiong | Zhexiao Xiong | 1 works
 zhibing-li | Zhibing Li | 1 works
 zhifei-chen | Zhifei Chen | 1 works
 zhipu-ai | Zhipu AI | 3 works
-zhiyang-deng | Zhiyang Deng | 1 works
+zhiyang-deng | Zhiyang Deng | 2 works
 zhiyang-guo | Zhiyang Guo | 1 works
 zhiyuan-li-gbu | Zhiyuan Li | 1 works
 zhiyuan-li-um | Zhiyuan Li | 1 works

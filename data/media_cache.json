@@ -24825,5 +24825,240 @@
   "ok": true,
   "type": "image",
   "content_type": "image/jpeg"
+ },
+ "video:mp4:https://3d-models.hunyuan.tencent.com/world/world3_0/cos/assets/hero.mp4": {
+  "url": "https://3d-models.hunyuan.tencent.com/world/world3_0/cos/assets/hero.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://3d-models.hunyuan.tencent.com/world/world3_0/cos/assets/hero.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://3d-models.hunyuan.tencent.com/world/world3_0/cos/assets/world-a-779fcb8a6786.webp": {
+  "url": "https://3d-models.hunyuan.tencent.com/world/world3_0/cos/assets/world-a-779fcb8a6786.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "arxiv:2612.34622": {
+  "arxiv": "2612.34622",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Hy World 3: Towards High-Resolution, Large-Scale, and Editable 3D Worlds Generation",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.34622"
+ },
+ "video:mp4:https://odysseyml.github.io/atlas/static/videos/atlas_overview.mp4": {
+  "url": "https://odysseyml.github.io/atlas/static/videos/atlas_overview.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://odysseyml.github.io/atlas/static/videos/atlas_overview.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://odysseyml.github.io/atlas/static/images/og_teaser.jpg": {
+  "url": "https://odysseyml.github.io/atlas/static/images/og_teaser.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2612.35528": {
+  "arxiv": "2612.35528",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.35528"
+ },
+ "video:youtube:epJq49fUj64": {
+  "url": "https://www.youtube.com/watch?v=epJq49fUj64",
+  "ok": true,
+  "platform": "youtube",
+  "id": "epJq49fUj64",
+  "title": "StateFlow: Modeling Out-of-Sight State Evolution of Video World Model",
+  "author": "Sihui Ji",
+  "thumbnail": "https://i.ytimg.com/vi/epJq49fUj64/hqdefault.jpg"
+ },
+ "img:https://sihuiji.github.io/StateFlow.github.io/assets/figures/method_v7.webp": {
+  "url": "https://sihuiji.github.io/StateFlow.github.io/assets/figures/method_v7.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "arxiv:2612.31529": {
+  "arxiv": "2612.31529",
+  "ok": true,
+  "type": "arxiv",
+  "title": "StateFlow: Modeling Out-of-Sight State Evolution of Video World Model",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.31529"
+ },
+ "video:mp4:https://enderfga.cn/PixRenderer/media/film/pixrenderer.mp4": {
+  "url": "https://enderfga.cn/PixRenderer/media/film/pixrenderer.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://enderfga.cn/PixRenderer/media/film/pixrenderer.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://enderfga.cn/PixRenderer/brand/og.png": {
+  "url": "https://enderfga.cn/PixRenderer/brand/og.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2612.41443": {
+  "arxiv": "2612.41443",
+  "ok": true,
+  "type": "arxiv",
+  "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.41443"
+ },
+ "video:mp4:https://kevinwang363.github.io/World2Code/media/world2code-overview.mp4": {
+  "url": "https://kevinwang363.github.io/World2Code/media/world2code-overview.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://kevinwang363.github.io/World2Code/media/world2code-overview.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://kevinwang363.github.io/World2Code/media/method-0.jpg": {
+  "url": "https://kevinwang363.github.io/World2Code/media/method-0.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2612.41084": {
+  "arxiv": "2612.41084",
+  "ok": true,
+  "type": "arxiv",
+  "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.41084"
+ },
+ "video:mp4:https://morphi-ai.github.io/world-engine/assets-v22/MoraWorld-overview-20261201-074227.mp4": {
+  "url": "https://morphi-ai.github.io/world-engine/assets-v22/MoraWorld-overview-20261201-074227.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://morphi-ai.github.io/world-engine/assets-v22/MoraWorld-overview-20261201-074227.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://morphi-ai.github.io/world-engine/previews/cover-share.jpg": {
+  "url": "https://morphi-ai.github.io/world-engine/previews/cover-share.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2612.40964": {
+  "arxiv": "2612.40964",
+  "ok": true,
+  "type": "arxiv",
+  "title": "MoRA-World: A World Robots Can Practice In",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.40964"
+ },
+ "video:mp4:https://yeyinglab.github.io/GameCrafter/assets/videos/amber_cloister_combat_third_rgb.mp4": {
+  "url": "https://yeyinglab.github.io/GameCrafter/assets/videos/amber_cloister_combat_third_rgb.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://yeyinglab.github.io/GameCrafter/assets/videos/amber_cloister_combat_third_rgb.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://yeyinglab.github.io/GameCrafter/assets/images/sakura_combat.jpg": {
+  "url": "https://yeyinglab.github.io/GameCrafter/assets/images/sakura_combat.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2612.31544": {
+  "arxiv": "2612.31544",
+  "ok": true,
+  "type": "arxiv",
+  "title": "GameCrafter: An Agentic Framework for Multi-Gameplay Game World Generation",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.31544"
+ },
+ "video:mp4:https://lllab.org/media/llscenes/demo.mp4": {
+  "url": "https://lllab.org/media/llscenes/demo.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://lllab.org/media/llscenes/demo.mp4",
+  "content_type": "video/mp4"
+ },
+ "arxiv:2612.34577": {
+  "arxiv": "2612.34577",
+  "ok": true,
+  "type": "arxiv",
+  "title": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.34577"
+ },
+ "video:mp4:https://actionmeshv2.rsabathier.com/videos/teaser/teaser.mp4": {
+  "url": "https://actionmeshv2.rsabathier.com/videos/teaser/teaser.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://actionmeshv2.rsabathier.com/videos/teaser/teaser.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://actionmeshv2.rsabathier.com/videos/social/preview.jpg": {
+  "url": "https://actionmeshv2.rsabathier.com/videos/social/preview.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2612.29558": {
+  "arxiv": "2612.29558",
+  "ok": true,
+  "type": "arxiv",
+  "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.29558"
+ },
+ "video:mp4:https://tianxingwu.github.io/pages/WorldFlow/assets/media/worldflow-film.mp4": {
+  "url": "https://tianxingwu.github.io/pages/WorldFlow/assets/media/worldflow-film.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://tianxingwu.github.io/pages/WorldFlow/assets/media/worldflow-film.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://tianxingwu.github.io/pages/WorldFlow/assets/share.jpg": {
+  "url": "https://tianxingwu.github.io/pages/WorldFlow/assets/share.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2612.35523": {
+  "arxiv": "2612.35523",
+  "ok": true,
+  "type": "arxiv",
+  "title": "States Before Pixels: Large-scale Text-to-Video Generation in Representation Space",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.35523"
+ },
+ "video:youtube:zCdpJivOaEU": {
+  "url": "https://www.youtube.com/watch?v=zCdpJivOaEU",
+  "ok": true,
+  "platform": "youtube",
+  "id": "zCdpJivOaEU",
+  "title": "Seedance 2.6 in Motion | An Immersive AI Ski Film | BytePlus",
+  "author": "BytePlus",
+  "thumbnail": "https://i.ytimg.com/vi/zCdpJivOaEU/hqdefault.jpg"
+ },
+ "video:x:2135893530501685493": {
+  "url": "https://x.com/OpenAIDevs/status/2135893530501685493",
+  "ok": true,
+  "platform": "x",
+  "id": "2135893530501685493",
+  "author": "OpenAI Developers",
+  "title": "We’ve improved sound generation in ChatGPT and Codex. Generate and layer realistic audio effects, ambience, instrumental music, and speech in high-fidelity stereo for your games, videos, and worlds. H"
+ },
+ "ytmax:epJq49fUj64": {
+  "url": "https://i.ytimg.com/vi/epJq49fUj64/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:zCdpJivOaEU": {
+  "url": "https://i.ytimg.com/vi/zCdpJivOaEU/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
  }
 }

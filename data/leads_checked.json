@@ -3376,6 +3376,14 @@
   "batch": "latest-2026-12e"
  },
  {
+  "name": "Seedance 2.6 and Seedance 2.6 Flash (ByteDance, unveiled 2026-12-16)",
+  "why": "Added in latest-2026-12g as bytedance-seed--seedance-2-6 after the API opened on 2026-12-19 and BytePlus posted an official video.",
+  "link": "https://technode.com/2026/12/21/bytedance-opens-seedance-2-6-api-to-developers-drops-low-resolution-draft-mode/",
+  "found_via": "seed",
+  "status": "duplicate",
+  "batch": "latest-2026-12g"
+ },
+ {
   "name": "Eleven Lipsync (ElevenLabs, 2026-12-17)",
   "why": "Added in latest-2026-12f as elevenlabs--eleven-lipsync: an offline lip-sync model for pre-recorded video, with ElevenLabs' launch video.",
   "link": "https://elevenlabs.io/blog/eleven-lipsync",

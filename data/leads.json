@@ -440,14 +440,6 @@
   "batch": "latest-2026-12d"
  },
  {
-  "name": "Seedance 2.6 and Seedance 2.6 Flash (ByteDance, unveiled 2026-12-16)",
-  "why": "Rechecked 2026-12-20: still no Seedance 2.6 page on seed.bytedance.com and no official launch video; API access has not been announced. Unveiled at Volcano Engine FORCE with steadier motion, closer prompt adherence, better editing and extension than Seedance 2.5; Seedance 3.0 is expected around Spring Festival 2027. Recorded as a status change on bytedance-seed--seedance-2-5; add as its own entry once the API and an official launch video are out.",
-  "link": "https://technode.com/2026/12/16/bytedance-launches-seedance-2-6-with-improved-video-editing-and-extension/",
-  "found_via": "bytedance-seed",
-  "status": "open",
-  "batch": "latest-2026-12e"
- },
- {
   "name": "OpenAI Skydive (ChatGPT sees and operates a Mac in real time, 2026-12-14)",
   "why": "Announced 2026-12-14: Skydive lets ChatGPT see and operate a Mac in real time, guided by typed or voice instructions. It is a computer-use agent rather than generated media, so probably outside the gallery's scope; recheck if it is combined with live voice or an avatar.",
   "link": "https://openai.com/index/meet-skydive",
@@ -590,6 +582,70 @@
   "found_via": "xmax-ai",
   "status": "open",
   "batch": "latest-2026-12f"
+ },
+ {
+  "name": "WorldVerse (CASIA and Tencent Hunyuan, arXiv 2612.39578)",
+  "why": "Camera-controlled world model for single, sparse or many views; the project page's videos returned 404 on 2026-12-26. Add when they load.",
+  "link": "https://world-verse.github.io/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12g"
+ },
+ {
+  "name": "SyncStream: Implicit Two-View Video Streaming (arXiv 2612.35477)",
+  "why": "Streams two synchronised views of one scene at 7.6 fps; open code and videos, low uptake so far. Candidate for video/realtime.",
+  "link": "https://ebartrum.github.io/syncstream/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12g"
+ },
+ {
+  "name": "DragAV (arXiv 2612.34078)",
+  "why": "Motion paths control picture and sound together; open code, weights and a 500K-clip dataset, low uptake so far.",
+  "link": "https://drag-av.github.io/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12g"
+ },
+ {
+  "name": "Video Editing is a Coding Problem (arXiv 2612.39604) and Camsistency (arXiv 2612.37715)",
+  "why": "Editing video through 3D scene code, and consistent re-rendering along several camera paths; both pages have videos. Check uptake.",
+  "link": "https://nagara214.github.io/video-editing-as-coding/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12g"
+ },
+ {
+  "name": "Memor (Meta and CMU, 2026-12-23)",
+  "why": "6B spatial intelligence model with shared scene memory; non-commercial weights, no official video found on 2026-12-26.",
+  "link": "https://huggingface.co/facebook/memor",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12g"
+ },
+ {
+  "name": "HappyShrimp 2.0 (Alibaba, 2026-12-25)",
+  "why": "Music model for tracks up to 10 minutes; no official video found on 2026-12-26.",
+  "link": "https://help.aliyun.com/en/model-studio/newly-released-models",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12g"
+ },
+ {
+  "name": "TRELLIS.2 Turbo (Voyager, 2026-12-24) and EverWorld-Omni 1.0 (2026-12-23)",
+  "why": "Derivatives of TRELLIS.2 and MiniMax H3; no demo videos. Add only with clear uptake.",
+  "link": "https://huggingface.co/voyager-so/TRELLIS.2-Turbo",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12g"
+ },
+ {
+  "name": "Picsart Firegoat 1.0 (2026-12-23)",
+  "why": "In-house video-with-sound model, 5–15 s clips; official video not checked.",
+  "link": "https://picsart.com/blog/introducing-firegoat-ai-video-model/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12g"
  },
  {
   "name": "Frontier3DBench: Benchmarking Coding Agents for 3D Creation (arXiv 2611.09017)",
