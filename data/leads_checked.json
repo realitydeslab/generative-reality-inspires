@@ -3416,6 +3416,14 @@
   "batch": "latest-2026-12f"
  },
  {
+  "name": "WorldVerse (CASIA and Tencent Hunyuan, arXiv 2612.39578)",
+  "why": "Added in latest-2026-12h as yuxue-yang--worldverse with the official YouTube film.",
+  "link": "https://world-verse.github.io/",
+  "found_via": "seed",
+  "status": "duplicate",
+  "batch": "latest-2026-12h"
+ },
+ {
   "name": "Niantic Spatial Gaussian splat relighting (beta, 2026-09-19)",
   "why": "Covered in round 5 by niantic-spatial--scene-variation (relighting plus object interaction, 2026-11-10).",
   "link": "https://radiancefields.com/niantic-spatial-launches-gaussian-splat-relighting",

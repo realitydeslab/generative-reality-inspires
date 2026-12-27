@@ -25060,5 +25060,192 @@
   "ok": true,
   "type": "image",
   "content_type": "image/jpeg"
+ },
+ "video:youtube:ArVEbkXNUds": {
+  "url": "https://www.youtube.com/watch?v=ArVEbkXNUds",
+  "ok": true,
+  "platform": "youtube",
+  "id": "ArVEbkXNUds",
+  "title": "I, ERICA: Intelligent Embodied Real-time Interactive Codec Agents",
+  "author": "Vasu Agrawal",
+  "thumbnail": "https://i.ytimg.com/vi/ArVEbkXNUds/hqdefault.jpg"
+ },
+ "img:https://vasuagrawal.com/publications/ierica/assets/teaser_fig1.jpg": {
+  "url": "https://vasuagrawal.com/publications/ierica/assets/teaser_fig1.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2612.41148": {
+  "arxiv": "2612.41148",
+  "ok": true,
+  "type": "arxiv",
+  "title": "I, ERICA: Intelligent Embodied Real-time Interactive Codec Agents",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.41148"
+ },
+ "video:mp4:https://evophys.com/demos/phystory/showreel.mp4?v=22dd6a20": {
+  "url": "https://evophys.com/demos/phystory/showreel.mp4?v=22dd6a20",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://evophys.com/demos/phystory/showreel.mp4?v=22dd6a20",
+  "content_type": "video/mp4"
+ },
+ "img:https://evophys.com/demos/phystory/film.webp": {
+  "url": "https://evophys.com/demos/phystory/film.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "video:youtube:TS6JEPuj6jw": {
+  "url": "https://www.youtube.com/watch?v=TS6JEPuj6jw",
+  "ok": true,
+  "platform": "youtube",
+  "id": "TS6JEPuj6jw",
+  "title": "WorldVerse: Any Views To Compose, One World To Traverse",
+  "author": "Yuxue Yang",
+  "thumbnail": "https://i.ytimg.com/vi/TS6JEPuj6jw/hqdefault.jpg"
+ },
+ "img:https://world-verse.github.io/posters/film.jpg": {
+  "url": "https://world-verse.github.io/posters/film.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2612.39578": {
+  "arxiv": "2612.39578",
+  "ok": true,
+  "type": "arxiv",
+  "title": "WorldVerse: Any Views To Compose, One World To Traverse",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.39578"
+ },
+ "video:mp4:https://primecai.github.io/lcwm/videos/teaser.mp4": {
+  "url": "https://primecai.github.io/lcwm/videos/teaser.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://primecai.github.io/lcwm/videos/teaser.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://primecai.github.io/lcwm/videos/teaser.jpg": {
+  "url": "https://primecai.github.io/lcwm/videos/teaser.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2612.41447": {
+  "arxiv": "2612.41447",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Strongly Language-Centric Causal World Models",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.41447"
+ },
+ "video:mp4:https://aslyansky-m.github.io/spatial-memory-codec/media/teaser-v30-720p.mp4": {
+  "url": "https://aslyansky-m.github.io/spatial-memory-codec/media/teaser-v30-720p.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://aslyansky-m.github.io/spatial-memory-codec/media/teaser-v30-720p.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://aslyansky-m.github.io/spatial-memory-codec/media/teaser-v30.jpg": {
+  "url": "https://aslyansky-m.github.io/spatial-memory-codec/media/teaser-v30.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2612.36761": {
+  "arxiv": "2612.36761",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Learning a Spatial Memory Codec for Video World Models",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.36761"
+ },
+ "video:mp4:https://katted8.github.io/RISE/assets/media/trajectory.mp4": {
+  "url": "https://katted8.github.io/RISE/assets/media/trajectory.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://katted8.github.io/RISE/assets/media/trajectory.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://katted8.github.io/RISE/assets/media/hero.webp": {
+  "url": "https://katted8.github.io/RISE/assets/media/hero.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "doi:10.1145/3829340.3842290": {
+  "doi": "10.1145/3829340.3842290",
+  "ok": true,
+  "type": "doi",
+  "title": "RISE: Reconstructing Interactive 3D Scene from a Single Image",
+  "year": 2026,
+  "venue": "Proceedings of the SIGGRAPH Asia 2026 Conference Papers",
+  "url": "https://doi.org/10.1145/3829340.3842290"
+ },
+ "arxiv:2612.38588": {
+  "arxiv": "2612.38588",
+  "ok": true,
+  "type": "arxiv",
+  "title": "RISE: Reconstructing Interactive 3D Scene from a Single Image",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.38588"
+ },
+ "video:mp4:https://yinoqifu00.github.io/parts-to-sim/media/robot.mp4": {
+  "url": "https://yinoqifu00.github.io/parts-to-sim/media/robot.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://yinoqifu00.github.io/parts-to-sim/media/robot.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://yinoqifu00.github.io/parts-to-sim/figures/teaser.webp": {
+  "url": "https://yinoqifu00.github.io/parts-to-sim/figures/teaser.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "arxiv:2612.39800": {
+  "arxiv": "2612.39800",
+  "ok": true,
+  "type": "arxiv",
+  "title": "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.39800"
+ },
+ "video:mp4:https://kyungwoncho.github.io/EgoUniVerse/web/overview/teaser_plate_video.mp4": {
+  "url": "https://kyungwoncho.github.io/EgoUniVerse/web/overview/teaser_plate_video.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://kyungwoncho.github.io/EgoUniVerse/web/overview/teaser_plate_video.mp4",
+  "content_type": "video/mp4"
+ },
+ "arxiv:2612.37754": {
+  "arxiv": "2612.37754",
+  "ok": true,
+  "type": "arxiv",
+  "title": "EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.37754"
+ },
+ "arxiv:2612.39090": {
+  "arxiv": "2612.39090",
+  "ok": true,
+  "type": "arxiv",
+  "title": "StreamRender-H3: Interactive Coding Worlds with Real-time Streaming Diffusion Render",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.39090"
+ },
+ "ytmax:ArVEbkXNUds": {
+  "url": "https://i.ytimg.com/vi/ArVEbkXNUds/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:TS6JEPuj6jw": {
+  "url": "https://i.ytimg.com/vi/TS6JEPuj6jw/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
  }
 }

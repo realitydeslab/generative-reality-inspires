@@ -608,7 +608,13 @@
     "trend-world-simulators",
     "trend-realtime",
     "trend-open-weights"
-   ]
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.39090",
+    "arxiv": "2612.39090",
+    "venue": "arXiv 2026",
+    "title": "StreamRender-H3: Interactive Coding Worlds with Real-time Streaming Diffusion Render"
+   }
   }
  ],
  "leads": [

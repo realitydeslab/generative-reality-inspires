@@ -1,0 +1,730 @@
+{
+ "batch": "latest-2026-12h",
+ "creators": [
+  {
+   "id": "vasu-agrawal",
+   "name": "Vasu Agrawal",
+   "kind": "person",
+   "role": "Researcher, Meta",
+   "role_zh": "Meta 研究者",
+   "based": "United States",
+   "based_zh": "美国",
+   "bio": "First author of I, ERICA, Meta's system for conversational Codec Avatars in VR.",
+   "bio_zh": "I, ERICA 的第一作者；该系统把可对话的 Codec Avatar 放进 VR。",
+   "why": "Works on giving spoken agents a photoreal body in shared 3D space.",
+   "why_zh": "研究如何让语音智能体在共享三维空间中拥有逼真的身体。",
+   "disciplines": [
+    "graphics",
+    "ml"
+   ],
+   "links": {
+    "site": "https://vasuagrawal.com/p/ierica"
+   },
+   "connected_to": [
+    "meta"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "evophys",
+   "name": "EvoPhys AI",
+   "kind": "company",
+   "role": "AI company building world models of physical interaction",
+   "role_zh": "研究物理交互世界模型的 AI 公司",
+   "based": "China",
+   "based_zh": "中国",
+   "bio": "Develops predictive models of physical interaction, including the PhyStory world model and the LotusTea-Bench memory benchmark.",
+   "bio_zh": "开发物理交互的预测模型，包括世界模型 PhyStory 和记忆基准 LotusTea-Bench。",
+   "why": "Publishes open weights for a hand-driven, first-person world model that remembers what was put where.",
+   "why_zh": "公开了一个由双手驱动的第一人称世界模型的权重，它能记住东西放在了哪里。",
+   "disciplines": [
+    "ml",
+    "robotics"
+   ],
+   "links": {
+    "site": "https://evophys.com/"
+   },
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "xiaocong-zeng",
+   "name": "Xiaocong Zeng",
+   "kind": "person",
+   "role": "Researcher, Sun Yat-sen University",
+   "role_zh": "中山大学研究者",
+   "based": "Guangzhou, China",
+   "based_zh": "中国广州",
+   "bio": "First author of RISE (SIGGRAPH Asia 2026).",
+   "bio_zh": "RISE（SIGGRAPH Asia 2026）的第一作者。",
+   "why": "Works on turning a photo into a scene whose doors and drawers open.",
+   "why_zh": "研究如何把一张照片变成门和抽屉都能打开的场景。",
+   "disciplines": [
+    "graphics",
+    "ml"
+   ],
+   "links": {
+    "site": "https://katted8.github.io/RISE/"
+   },
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "shengqu-cai",
+   "name": "Shengqu Cai",
+   "kind": "person",
+   "role": "Researcher, Stanford University",
+   "role_zh": "斯坦福大学研究者",
+   "based": "Stanford, US",
+   "based_zh": "美国斯坦福",
+   "bio": "First author of Strongly Language-Centric Causal World Models, with Gordon Wetzstein, Leonidas Guibas and Maneesh Agrawala.",
+   "bio_zh": "《Strongly Language-Centric Causal World Models》的第一作者，合作者包括 Gordon Wetzstein、Leonidas Guibas 和 Maneesh Agrawala。",
+   "why": "Studies how written state can keep a generated world stable.",
+   "why_zh": "研究如何用文字写下的状态让生成的世界保持稳定。",
+   "disciplines": [
+    "ml",
+    "graphics"
+   ],
+   "links": {
+    "site": "https://primecai.github.io/"
+   },
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "maksym-aslianskyi",
+   "name": "Maksym Aslianskyi",
+   "kind": "person",
+   "role": "Researcher, Tel Aviv University",
+   "role_zh": "特拉维夫大学研究者",
+   "based": "Tel Aviv, Israel",
+   "based_zh": "以色列特拉维夫",
+   "bio": "First author of a learned spatial memory codec for video world models (ICLR 2027).",
+   "bio_zh": "视频世界模型空间记忆编解码器论文（ICLR 2027）的第一作者。",
+   "why": "Works on compact long-term memory for generated places.",
+   "why_zh": "研究为生成的地点建立紧凑的长期记忆。",
+   "disciplines": [
+    "ml",
+    "graphics"
+   ],
+   "links": {
+    "site": "https://aslyansky-m.github.io/spatial-memory-codec/"
+   },
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "xinyu-lian",
+   "name": "Xinyu Lian",
+   "kind": "person",
+   "role": "Researcher, Fudan University and Shanghai AI Laboratory",
+   "role_zh": "复旦大学、上海人工智能实验室研究者",
+   "based": "Shanghai, China",
+   "based_zh": "中国上海",
+   "bio": "Co-first author of From Parts to Sim (ICLR 2027).",
+   "bio_zh": "From Parts to Sim（ICLR 2027）的共同第一作者。",
+   "why": "Works on generating objects that move correctly inside a simulator.",
+   "why_zh": "研究如何生成在模拟器中能正确运动的物体。",
+   "disciplines": [
+    "ml",
+    "graphics"
+   ],
+   "links": {
+    "site": "https://yinoqifu00.github.io/parts-to-sim/"
+   },
+   "connected_to": [
+    "shanghai-ai-lab"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "kyungwon-cho",
+   "name": "Kyungwon Cho",
+   "kind": "person",
+   "role": "Researcher, Seoul National University",
+   "role_zh": "首尔大学研究者",
+   "based": "Seoul, South Korea",
+   "based_zh": "韩国首尔",
+   "bio": "First author of EgoUniVerse, with Hanbyul Joo's group.",
+   "bio_zh": "EgoUniVerse 的第一作者，来自 Hanbyul Joo 的研究组。",
+   "why": "Links what a person sees to how their whole body moves.",
+   "why_zh": "把人眼所见与全身动作联系起来。",
+   "disciplines": [
+    "ml",
+    "graphics"
+   ],
+   "links": {
+    "site": "https://kyungwoncho.github.io/EgoUniVerse/"
+   },
+   "connected_to": [],
+   "discovered_via": "seed"
+  }
+ ],
+ "works": [
+  {
+   "id": "vasu-agrawal--i-erica",
+   "creator_ids": [
+    "vasu-agrawal",
+    "meta"
+   ],
+   "title": "I, ERICA",
+   "year": 2026,
+   "date": "2026-12",
+   "field": "avatars",
+   "sub": "conversational",
+   "also": [
+    "genxr"
+   ],
+   "modalities": [
+    "avatar",
+    "speech",
+    "motion"
+   ],
+   "inputs": [
+    "speech",
+    "body"
+   ],
+   "timing": "real-time",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "behavioral-plausibility",
+    "perceptual-realism",
+    "responsiveness"
+   ],
+   "kind": "research",
+   "description": "A photoreal, full-body conversational agent that shares a VR user's space. A person in a headset speaks to her and walks around; she answers aloud with facial expression and gesture and turns to face them. In a study with 20 participants most ranked the full system first, but the median reply took 1.6 s.",
+   "description_zh": "一个与 VR 用户共处同一空间的逼真全身对话智能体。戴着头显的人可以和她说话、在周围走动；她会开口回答，配合表情和手势，并转身面向对方。在 20 人参与的研究中，多数人把完整系统排在第一，但回应延迟的中位数为 1.6 秒。",
+   "idea_en": "Moves the conversational agent off the flat screen: she has a body, a place in the room and a sense of where you stand. Reply delay is now the visible gap.",
+   "idea_zh": "让对话智能体离开平面屏幕：她有身体，在房间里有自己的位置，也知道你站在哪里。如今最明显的差距是回应延迟。",
+   "method": "Speech recognition, Llama 3.1 8B and a streaming text-to-speech model drive separate face and body motion models whose codes are decoded into a Codec Avatar of 256k Gaussians; servers render it and stream to the headset. Users can interrupt, but the agent takes turns and cannot yet backchannel or overlap.",
+   "method_zh": "语音识别、Llama 3.1 8B 与流式语音合成依次驱动面部和身体动作模型，再解码为由 25.6 万个高斯构成的 Codec Avatar，由服务器渲染并传到头显。用户可以打断她，但她仍是轮流说话，还不能附和或与人同时说话。",
+   "specs": "120 Hz stereo · 256k Gaussians · 1.6 s median latency · VR study N = 20",
+   "keywords": [
+    "Codec Avatars",
+    "embodied agent",
+    "VR",
+    "proxemics",
+    "Gaussian avatar",
+    "user study"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=ArVEbkXNUds"
+   },
+   "images": [
+    "https://vasuagrawal.com/publications/ierica/assets/teaser_fig1.jpg"
+   ],
+   "source_url": "https://vasuagrawal.com/p/ierica",
+   "collections": [
+    "trend-full-duplex",
+    "trend-realtime"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.41148",
+    "arxiv": "2612.41148",
+    "venue": "arXiv 2026",
+    "title": "I, ERICA: Intelligent Embodied Real-time Interactive Codec Agents"
+   }
+  },
+  {
+   "id": "evophys--phystory",
+   "creator_ids": [
+    "evophys"
+   ],
+   "title": "PhyStory",
+   "year": 2026,
+   "date": "2026-12-21",
+   "field": "world-models",
+   "sub": "memory",
+   "also": [],
+   "modalities": [
+    "frame-stream"
+   ],
+   "inputs": [
+    "image",
+    "camera",
+    "body"
+   ],
+   "timing": "real-time",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "persistence",
+    "reactivity"
+   ],
+   "kind": "model",
+   "description": "A first-person world model driven by the movement of the user's head and hands. Reach out and it opens a drawer or lifts a cup; close the drawer, look away, and it recalls what was inside. In one demo, using a version tuned to that kind of room, bread put in a microwave is still there nearly six minutes later.",
+   "description_zh": "一个由用户头部和双手动作驱动的第一人称世界模型。伸出手，它就会打开抽屉或拿起杯子；关上抽屉、移开视线后，它仍记得里面放了什么。在一段使用专门微调版本的演示中，放进微波炉的面包在近六分钟后依然在里面。",
+   "idea_en": "Memory here means remembering what hands did, not only what a place looked like: swapping one archived image changes what the drawer contains.",
+   "idea_zh": "这里的记忆不只是记住地点的样子，还要记住双手做过什么：只替换一张存档图像，抽屉里的东西就会改变。",
+   "method": "A 5B video diffusion transformer reads up to 2,048 past frames (about 17 minutes at 2 fps) with head poses and hand skeletons through linear and sparse attention, then is distilled to three steps for live control, including input from a Quest 3S; it takes no text prompts.",
+   "method_zh": "一个 50 亿参数的视频扩散 Transformer，通过线性与稀疏注意力读取最多 2,048 帧历史（每秒 2 帧，约 17 分钟）及对应的头部位姿和手部骨架，再蒸馏为三步采样以支持实时控制，可接入 Quest 3S；不接受文字提示。",
+   "specs": "5B · 480×640 · 30 fps · 0.76 s compute per second of video on one B300 (developer-reported)",
+   "keywords": [
+    "egocentric",
+    "hand interaction",
+    "long-term memory",
+    "open weights",
+    "Quest 3S",
+    "world model"
+   ],
+   "video": {
+    "url": "https://evophys.com/demos/phystory/showreel.mp4?v=22dd6a20"
+   },
+   "images": [
+    "https://evophys.com/demos/phystory/film.webp"
+   ],
+   "source_url": "https://evophys.com/models/phystory/",
+   "collections": [
+    "trend-realtime",
+    "trend-world-simulators",
+    "trend-open-weights",
+    "trend-china-open"
+   ],
+   "paper": {
+    "url": "https://evophys.com/research/phystory/PhyStory.pdf",
+    "venue": "Technical report, EvoPhys AI 2026",
+    "title": "PhyStory Technical Report: Persistent Chronological Memory and Real-Time Egocentric World Modeling"
+   },
+   "code_url": "https://github.com/EvoPhys-AI/PhyStory"
+  },
+  {
+   "id": "yuxue-yang--worldverse",
+   "creator_ids": [
+    "yuxue-yang",
+    "tencent-hunyuan"
+   ],
+   "title": "WorldVerse",
+   "year": 2026,
+   "date": "2026-12-23",
+   "field": "world-models",
+   "sub": "memory",
+   "also": [
+    "worlds-3d"
+   ],
+   "modalities": [
+    "flat-video"
+   ],
+   "inputs": [
+    "image",
+    "multi-view",
+    "camera"
+   ],
+   "timing": "offline",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "persistence",
+    "control"
+   ],
+   "kind": "model",
+   "description": "A camera-controlled world model that starts from one image, a few photos or a rough 3D scene and generates the views you ask for: a smooth path, several routes at once, or scattered single viewpoints. Going back to the same spot brings back the same view. Code and weights are public.",
+   "description_zh": "一个可控制相机的世界模型：从一张图、几张照片或粗略的三维场景出发，按要求生成视图，可以是一条平滑路径、同时展开的多条路线，也可以是零散的单个视点。回到同一地点时，看到的仍是同一景象。代码与权重已公开。",
+   "idea_en": "Orders views by where the camera is, not when the frame was made, so a loop back counts as nearby.",
+   "idea_zh": "按相机所在的位置而不是帧的先后来排列视图，因此绕一圈回到原处也算“相邻”。",
+   "method": "Fine-tunes Wan2.1-I2V-14B with one latent per view, position encoding based on camera-pose rank, and optional point-cloud or Gaussian guidance; a four-step autoregressive variant handles long paths.",
+   "method_zh": "在 Wan2.1-I2V-14B 上微调：每个视图单独编码，位置编码依据相机位姿的排序，并可加入点云或高斯泼溅引导；另有四步自回归版本用于长路径。",
+   "specs": "17B · 832×480, up to 720p · 4-step autoregressive variant",
+   "keywords": [
+    "camera control",
+    "novel view synthesis",
+    "spatial memory",
+    "open weights",
+    "Wan2.1"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=TS6JEPuj6jw"
+   },
+   "images": [
+    "https://world-verse.github.io/posters/film.jpg"
+   ],
+   "source_url": "https://world-verse.github.io/",
+   "collections": [
+    "trend-world-simulators",
+    "trend-open-weights",
+    "trend-china-open"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.39578",
+    "arxiv": "2612.39578",
+    "venue": "arXiv 2026",
+    "title": "WorldVerse: Any Views To Compose, One World To Traverse"
+   },
+   "code_url": "https://github.com/YuxueYang1204/WorldVerse"
+  },
+  {
+   "id": "shengqu-cai--language-centric-world-models",
+   "creator_ids": [
+    "shengqu-cai"
+   ],
+   "title": "Strongly Language-Centric Causal World Models",
+   "year": 2026,
+   "date": "2026-12-24",
+   "field": "world-models",
+   "sub": "memory",
+   "also": [],
+   "modalities": [
+    "frame-stream"
+   ],
+   "inputs": [
+    "action"
+   ],
+   "timing": "offline",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "persistence",
+    "control"
+   ],
+   "kind": "research",
+   "description": "A Minecraft world model that writes before it draws. Before every 0.2 s of video a language model sets down a dense description of the world's state, and the video generator renders it. The authors show 50-second rollouts and report less drift and better memory than versions with less text.",
+   "description_zh": "一个先写后画的 Minecraft 世界模型：每生成 0.2 秒视频之前，语言模型先写下对世界状态的详细描述，再由视频生成器画出来。作者展示了 50 秒的连续生成，并报告其漂移更少、记忆更好，优于文字较少的版本。",
+   "idea_en": "The world's state becomes a running text that a researcher could read, which pixels alone never offer. So far it is shown only in Minecraft.",
+   "idea_zh": "世界的状态变成一份持续更新、研究者可以读懂的文字，这是单靠像素做不到的。目前只在 Minecraft 中验证。",
+   "method": "A language model and a flow-matching video generator share attention over an interleaved history of text and video and are trained jointly on Minecraft bot and human play.",
+   "method_zh": "语言模型与流匹配视频生成器在文字和视频交错的历史上共享注意力，并用 Minecraft 的机器人与真人游玩数据联合训练。",
+   "specs": "~190 text tokens per 0.2 s chunk · 5 state updates per second · 50 s rollouts",
+   "keywords": [
+    "language model",
+    "dense state",
+    "Minecraft",
+    "drift",
+    "memory"
+   ],
+   "video": {
+    "url": "https://primecai.github.io/lcwm/videos/teaser.mp4"
+   },
+   "images": [
+    "https://primecai.github.io/lcwm/videos/teaser.jpg"
+   ],
+   "source_url": "https://primecai.github.io/lcwm/",
+   "collections": [
+    "trend-world-simulators"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.41447",
+    "arxiv": "2612.41447",
+    "venue": "arXiv 2026",
+    "title": "Strongly Language-Centric Causal World Models"
+   }
+  },
+  {
+   "id": "maksym-aslianskyi--spatial-memory-codec",
+   "creator_ids": [
+    "maksym-aslianskyi",
+    "google-deepmind"
+   ],
+   "title": "Spatial Memory Codec",
+   "year": 2026,
+   "date": "2026-12-22",
+   "field": "world-models",
+   "sub": "memory",
+   "also": [],
+   "modalities": [
+    "flat-video"
+   ],
+   "inputs": [
+    "image",
+    "camera"
+   ],
+   "timing": "offline",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "persistence"
+   ],
+   "kind": "research",
+   "description": "An add-on memory for video world models that stores past views in compact entries and looks them up by camera position. When the camera returns to a place, the generator recalls it instead of inventing it again. The authors show recall from archives of nearly two hours of footage.",
+   "description_zh": "为视频世界模型外加的记忆模块：把看过的画面压缩成小条目，并按相机位置检索。镜头回到某处时，生成器会回想起那里的样子，而不是重新编造。作者展示了从近两小时的画面存档中找回内容。",
+   "idea_en": "Treats memory as compression: keep little, but keep it where the camera can find it again.",
+   "idea_zh": "把记忆当作压缩问题：存得少，但要让镜头回来时找得到。",
+   "method": "A causal geometry encoder writes up to four entries per eight frames, and a reader scores a landmark for each entry against the requested pose and opens only the best matches, whose features guide a diffusion transformer.",
+   "method_zh": "因果几何编码器每八帧最多写入四个条目；读取器将每个条目的“地标”与所需位姿比对，只打开最匹配的几个，再用其特征引导扩散 Transformer。",
+   "specs": "28.3 fps on one B200 (four-step model) · archives of nearly 2 hours",
+   "keywords": [
+    "spatial memory",
+    "revisit",
+    "compression",
+    "retrieval",
+    "world model"
+   ],
+   "video": {
+    "url": "https://aslyansky-m.github.io/spatial-memory-codec/media/teaser-v30-720p.mp4"
+   },
+   "images": [
+    "https://aslyansky-m.github.io/spatial-memory-codec/media/teaser-v30.jpg"
+   ],
+   "source_url": "https://aslyansky-m.github.io/spatial-memory-codec/",
+   "collections": [
+    "trend-world-simulators",
+    "ml-conf"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.36761",
+    "arxiv": "2612.36761",
+    "venue": "ICLR 2027",
+    "title": "Learning a Spatial Memory Codec for Video World Models"
+   }
+  },
+  {
+   "id": "xiaocong-zeng--rise",
+   "creator_ids": [
+    "xiaocong-zeng",
+    "tripo-ai"
+   ],
+   "title": "RISE",
+   "year": 2026,
+   "date": "2026-12",
+   "field": "worlds-3d",
+   "sub": "image-to-scene",
+   "also": [
+    "assets"
+   ],
+   "modalities": [
+    "scene-3d",
+    "mesh"
+   ],
+   "inputs": [
+    "image"
+   ],
+   "timing": "offline",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "reactivity",
+    "authoring"
+   ],
+   "kind": "research",
+   "description": "Turns one photo of a room into a 3D scene whose parts work: cupboard doors swing and drawers slide. On the project page you can drag them open yourself. Code is announced but not yet released.",
+   "description_zh": "把一张房间照片变成部件可以活动的三维场景：柜门能转开，抽屉能拉出。在项目页上可以亲手拖动打开。代码已预告，尚未发布。",
+   "idea_en": "A generated room becomes a setting for behavior once its doors open; most photo-to-scene tools stop at how it looks.",
+   "idea_zh": "门能打开，生成的房间才能成为行为发生的场所；多数“照片变场景”工具只做到外观。",
+   "method": "Predicts coarse shapes and layout, generates open and closed states of each object to recover its joints, then refines geometry and texture and assembles the scene.",
+   "method_zh": "先预测粗略形状和布局，再为每个物体生成开、合两种状态以推断关节，最后细化几何与纹理并组合成场景。",
+   "specs": "1 image → articulated 3D scene",
+   "keywords": [
+    "articulated objects",
+    "single image",
+    "interactive scene",
+    "simulation-ready"
+   ],
+   "video": {
+    "url": "https://katted8.github.io/RISE/assets/media/trajectory.mp4"
+   },
+   "images": [
+    "https://katted8.github.io/RISE/assets/media/hero.webp"
+   ],
+   "source_url": "https://katted8.github.io/RISE/",
+   "collections": [
+    "trend-explicit-3d",
+    "siggraph"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.38588",
+    "arxiv": "2612.38588",
+    "venue": "SIGGRAPH Asia 2026",
+    "title": "RISE: Reconstructing Interactive 3D Scene from a Single Image",
+    "doi": "10.1145/3829340.3842290"
+   }
+  },
+  {
+   "id": "xinyu-lian--from-parts-to-sim",
+   "creator_ids": [
+    "xinyu-lian",
+    "shanghai-ai-lab"
+   ],
+   "title": "From Parts to Sim",
+   "year": 2026,
+   "date": "2026-12-23",
+   "field": "assets",
+   "sub": "objects",
+   "also": [],
+   "modalities": [
+    "mesh"
+   ],
+   "inputs": [
+    "image",
+    "text"
+   ],
+   "timing": "offline",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "reactivity",
+    "authoring"
+   ],
+   "kind": "research",
+   "description": "Generates objects that already know how they move. From an image or a text prompt it builds the meshes, groups the parts that move together, and sets joints, limits and physical properties, then exports to USD or URDF. The team trained robots on the results in simulation and tested them on a real microwave and laptop.",
+   "description_zh": "生成自带运动方式的物体：根据图片或文字构建网格，把一起运动的部件归为一组，并设定关节、活动范围和物理属性，然后导出为 USD 或 URDF。团队用这些资产在模拟中训练机器人，再到真实的微波炉和笔记本电脑上测试。",
+   "idea_en": "Props for a generated scene that respond to being used, not only to being looked at.",
+   "idea_zh": "为生成场景提供能被使用、而不只是被观看的道具。",
+   "method": "One autoregressive transformer writes layout, part meshes, rigid links and joints as a single sequence, co-trained on 430K part-aware assets and 30K simulation-ready ones.",
+   "method_zh": "一个自回归 Transformer 把布局、部件网格、刚性连杆和关节写成同一条序列，用 43 万个带部件标注的资产和 3 万个可直接模拟的资产联合训练。",
+   "specs": "92% joint-type accuracy · 3.4° mean axis error on PartNet-Mobility · USD / URDF export",
+   "keywords": [
+    "articulated objects",
+    "simulation-ready",
+    "USD",
+    "URDF",
+    "autoregressive"
+   ],
+   "video": {
+    "url": "https://yinoqifu00.github.io/parts-to-sim/media/robot.mp4"
+   },
+   "images": [
+    "https://yinoqifu00.github.io/parts-to-sim/figures/teaser.webp"
+   ],
+   "source_url": "https://yinoqifu00.github.io/parts-to-sim/",
+   "collections": [
+    "trend-explicit-3d",
+    "trend-physical-ai",
+    "ml-conf"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.39800",
+    "arxiv": "2612.39800",
+    "venue": "ICLR 2027",
+    "title": "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets"
+   }
+  },
+  {
+   "id": "kyungwon-cho--egouniverse",
+   "creator_ids": [
+    "kyungwon-cho",
+    "nvidia"
+   ],
+   "title": "EgoUniVerse",
+   "year": 2026,
+   "date": "2026-12-22",
+   "field": "world-models",
+   "sub": "simulation",
+   "also": [
+    "assets"
+   ],
+   "modalities": [
+    "flat-video",
+    "motion"
+   ],
+   "inputs": [
+    "image",
+    "text",
+    "body"
+   ],
+   "timing": "offline",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "behavioral-plausibility",
+    "control"
+   ],
+   "kind": "research",
+   "description": "Generates a first-person video together with the head and full-body motion of the person wearing the camera, from one frame and a text prompt. It also works the other way: it recovers the body motion from a video, or makes the video that a given motion would produce.",
+   "description_zh": "根据一帧画面和文字提示，同时生成第一人称视频以及佩戴相机者的头部与全身动作。它也能反向工作：从视频中还原身体动作，或根据给定动作生成对应的视频。",
+   "idea_en": "Ties what someone sees to what their body does, including the parts outside the frame.",
+   "idea_zh": "把一个人看到的与身体所做的联系起来，包括画面之外的身体部位。",
+   "method": "Camera and body poses are drawn as video-like 2D maps and denoised alongside the video by an extra network tower built on Cosmos3-Nano.",
+   "method_zh": "把相机和身体位姿画成类似视频的二维图，由建立在 Cosmos3-Nano 之上的附加网络分支与视频一起去噪。",
+   "specs": "512×512 · 53 frames at 10 fps",
+   "keywords": [
+    "egocentric",
+    "full-body motion",
+    "joint generation",
+    "Cosmos 3"
+   ],
+   "video": {
+    "url": "https://kyungwoncho.github.io/EgoUniVerse/web/overview/teaser_plate_video.mp4"
+   },
+   "images": [],
+   "source_url": "https://kyungwoncho.github.io/EgoUniVerse/",
+   "collections": [
+    "trend-world-simulators"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.37754",
+    "arxiv": "2612.37754",
+    "venue": "arXiv 2026",
+    "title": "EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations"
+   }
+  }
+ ],
+ "leads": [
+  {
+   "name": "WorldVerse (CASIA and Tencent Hunyuan, arXiv 2612.39578)",
+   "why": "Added in latest-2026-12h as yuxue-yang--worldverse with the official YouTube film.",
+   "link": "https://world-verse.github.io/",
+   "found_via": "seed",
+   "status": "duplicate"
+  },
+  {
+   "name": "Joi 1: Real-Time Causal Streaming Avatar Generation (arXiv 2612.35768)",
+   "why": "Real-time full-duplex avatar system, 35 fps at 720p on one H800 (developer-reported); no project page or video linked from the paper on 2026-12-27.",
+   "link": "https://arxiv.org/abs/2612.35768",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Tango-Realtime 36B and Lite 9B (arXiv 2612.40543)",
+   "why": "Turns turn-based omni models into full-duplex audio-visual ones; live calls are waitlist only and the demo film has no direct video URL (2026-12-27).",
+   "link": "https://tango.today.ai/",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "VoxWM: A Self-Evolving Voxel World Model (arXiv 2612.37697)",
+   "why": "Explicit voxel map with separate networks for expansion, off-screen physics and rendering; page has videos, GitHub has 2 stars. Check uptake and venue.",
+   "link": "https://mengmaor.github.io/VoxWM/",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "HOI-World (arXiv 2612.40471)",
+   "why": "Generates video and 4D hand-object point clouds together; page has video. Candidate for spatial-4d if code appears.",
+   "link": "https://hoiworld4d.github.io/",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "RetakeBench and MTS-Bench (arXiv 2612.41441 and 2612.32905)",
+   "why": "Benchmarks for extreme-viewpoint retakes and for spatial consequences in video models (the second at ICLR 2027); both have videos. Add once another lab reports scores.",
+   "link": "https://retakebench.cvmlgroup.web.illinois.edu/",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "S2S3D: Scene-to-Scene Translation in 3D (arXiv 2612.36757)",
+   "why": "Restyles a whole Gaussian scene consistently; code is Apache 2.0. The project page blocks automated access, so no video could be verified on 2026-12-27.",
+   "link": "https://yuheng.ink/project-page/scene-to-scene/",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Prax: continuous visual semantics for video generation (arXiv 2612.41068)",
+   "why": "A language model plans visual tokens for a video generator; weights and a demo video are public, no uptake yet.",
+   "link": "https://multimedia-semantic-analytics-lab.github.io/Prax/",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "OpenPersonGS (2026-12-24)",
+   "why": "Open-source single-photo to Gaussian human pipeline (MIT, 211 GitHub stars in three days); check what is new beyond the models it combines and find a demo video.",
+   "link": "https://github.com/justianbuilds/OpenPersonGS",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Avatars as a Medium for Anonymized Sharing of Personal Testimonials (arXiv 2612.32594)",
+   "why": "A 2×2 experiment in which AI avatars retold real testimonials: rated lower on authenticity and empathy, with no significant difference in message acceptance or prosocial attitudes. Candidate for behavioral / genai-research once a venue is known.",
+   "link": "https://arxiv.org/abs/2612.32594",
+   "found_via": "seed",
+   "status": "open"
+  }
+ ]
+}

@@ -584,14 +584,6 @@
   "batch": "latest-2026-12f"
  },
  {
-  "name": "WorldVerse (CASIA and Tencent Hunyuan, arXiv 2612.39578)",
-  "why": "Camera-controlled world model for single, sparse or many views; the project page's videos returned 404 on 2026-12-26. Add when they load.",
-  "link": "https://world-verse.github.io/",
-  "found_via": "seed",
-  "status": "open",
-  "batch": "latest-2026-12g"
- },
- {
   "name": "SyncStream: Implicit Two-View Video Streaming (arXiv 2612.35477)",
   "why": "Streams two synchronised views of one scene at 7.6 fps; open code and videos, low uptake so far. Candidate for video/realtime.",
   "link": "https://ebartrum.github.io/syncstream/",
@@ -646,6 +638,78 @@
   "found_via": "seed",
   "status": "open",
   "batch": "latest-2026-12g"
+ },
+ {
+  "name": "Joi 1: Real-Time Causal Streaming Avatar Generation (arXiv 2612.35768)",
+  "why": "Real-time full-duplex avatar system, 35 fps at 720p on one H800 (developer-reported); no project page or video linked from the paper on 2026-12-27.",
+  "link": "https://arxiv.org/abs/2612.35768",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12h"
+ },
+ {
+  "name": "Tango-Realtime 36B and Lite 9B (arXiv 2612.40543)",
+  "why": "Turns turn-based omni models into full-duplex audio-visual ones; live calls are waitlist only and the demo film has no direct video URL (2026-12-27).",
+  "link": "https://tango.today.ai/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12h"
+ },
+ {
+  "name": "VoxWM: A Self-Evolving Voxel World Model (arXiv 2612.37697)",
+  "why": "Explicit voxel map with separate networks for expansion, off-screen physics and rendering; page has videos, GitHub has 2 stars. Check uptake and venue.",
+  "link": "https://mengmaor.github.io/VoxWM/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12h"
+ },
+ {
+  "name": "HOI-World (arXiv 2612.40471)",
+  "why": "Generates video and 4D hand-object point clouds together; page has video. Candidate for spatial-4d if code appears.",
+  "link": "https://hoiworld4d.github.io/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12h"
+ },
+ {
+  "name": "RetakeBench and MTS-Bench (arXiv 2612.41441 and 2612.32905)",
+  "why": "Benchmarks for extreme-viewpoint retakes and for spatial consequences in video models (the second at ICLR 2027); both have videos. Add once another lab reports scores.",
+  "link": "https://retakebench.cvmlgroup.web.illinois.edu/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12h"
+ },
+ {
+  "name": "S2S3D: Scene-to-Scene Translation in 3D (arXiv 2612.36757)",
+  "why": "Restyles a whole Gaussian scene consistently; code is Apache 2.0. The project page blocks automated access, so no video could be verified on 2026-12-27.",
+  "link": "https://yuheng.ink/project-page/scene-to-scene/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12h"
+ },
+ {
+  "name": "Prax: continuous visual semantics for video generation (arXiv 2612.41068)",
+  "why": "A language model plans visual tokens for a video generator; weights and a demo video are public, no uptake yet.",
+  "link": "https://multimedia-semantic-analytics-lab.github.io/Prax/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12h"
+ },
+ {
+  "name": "OpenPersonGS (2026-12-24)",
+  "why": "Open-source single-photo to Gaussian human pipeline (MIT, 211 GitHub stars in three days); check what is new beyond the models it combines and find a demo video.",
+  "link": "https://github.com/justianbuilds/OpenPersonGS",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12h"
+ },
+ {
+  "name": "Avatars as a Medium for Anonymized Sharing of Personal Testimonials (arXiv 2612.32594)",
+  "why": "A 2×2 experiment in which AI avatars retold real testimonials: rated lower on authenticity and empathy, with no significant difference in message acceptance or prosocial attitudes. Candidate for behavioral / genai-research once a venue is known.",
+  "link": "https://arxiv.org/abs/2612.32594",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12h"
  },
  {
   "name": "Frontier3DBench: Benchmarking Coding Agents for 3D Creation (arXiv 2611.09017)",

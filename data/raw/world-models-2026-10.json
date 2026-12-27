@@ -464,8 +464,8 @@
         "reactivity"
       ],
       "kind": "product",
-      "description": "Alibaba's real-time world-model product: in Directing mode a person steers a running scene for up to three minutes with text, voice or images, and in Wandering (later Adventure) mode explores an expanding world in first or third person; the HappyOyster 1.0 upgrade (2026-06-17) added sprinting, jumping, attacking, mounting horses or vehicles, and a rewind that returns to key moments to branch the story.",
-      "description_zh": "阿里巴巴推出的实时世界模型产品：在“执导”模式中，用户可用文字、语音或图片引导一段持续演进的场景，最长三分钟；在“漫游”（后改为“冒险”）模式中，可以第一或第三人称探索不断延展的世界。2026 年 6 月 17 日的 HappyOyster 1.0 加入了冲刺、跳跃、攻击、骑马或进入载具等动作，并可回溯到关键时刻，让剧情走向另一条分支。",
+      "description": "Alibaba's real-time world-model product: in Directing mode a person steers a running scene for up to three minutes with text, voice or images, and in Wandering (later Adventure) mode explores an expanding world in first or third person; the HappyOyster 1.0 upgrade (2026-06-17) added sprinting, jumping, attacking, mounting horses or vehicles, and a rewind that returns to key moments to branch the story. HappyOyster 1.5 (2026-12-15) runs for more than three minutes at 720p with sound and adds memory for places and characters.",
+      "description_zh": "阿里巴巴推出的实时世界模型产品：在“执导”模式中，用户可用文字、语音或图片引导一段持续演进的场景，最长三分钟；在“漫游”（后改为“冒险”）模式中，可以第一或第三人称探索不断延展的世界。2026 年 6 月 17 日的 HappyOyster 1.0 加入了冲刺、跳跃、攻击、骑马或进入载具等动作，并可回溯到关键时刻，让剧情走向另一条分支。2026 年 12 月 15 日的 HappyOyster 1.5 可连续生成三分钟以上的 720p 有声画面，并加入了对地点和角色的记忆。",
       "idea_en": "Treats a world model as a live directing tool: the person can step in at any moment and rewind to branch the story, which is closer to running a scenario than to rendering a clip.",
       "idea_zh": "把世界模型当作现场导演工具：人可以随时介入，也能回溯到某一刻改走另一条分支，更像在运行一个情境，而不是渲染一段视频。",
       "method": "A natively multimodal video model trained on long-form video that takes text, navigation actions and images as continuous control signals and generates audio and video in one stream; the architecture is not published.",

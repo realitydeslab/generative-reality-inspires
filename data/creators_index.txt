@@ -180,6 +180,7 @@ etched | Etched | 1 works
 evercoast | Evercoast | 1 works
 everstone-studio | Everstone Studio | 1 works
 evonne-ng | Evonne Ng | 2 works
+evophys | EvoPhys AI | 1 works
 eyeline-labs | Eyeline Labs (Netflix) | 1 works
 fal | fal | 1 works
 fangfu-liu | Fangfu Liu | 1 works
@@ -206,7 +207,7 @@ gisele-tong | Gisele Tong (Tong Hua) | 1 works
 goodai | GoodAI | 1 works
 goodby-silverstein-partners | Goodby Silverstein & Partners | 2 works
 google | Google | 34 works
-google-deepmind | Google DeepMind | 49 works
+google-deepmind | Google DeepMind | 50 works
 gottfried-haider | Gottfried Haider | 1 works
 gracia-ai | Gracia | 1 works
 gradium | Gradium | 1 works
@@ -368,6 +369,7 @@ kuaishou | Kuaishou | 28 works
 kunhao-liu | Kunhao Liu | 1 works
 kyle-johnsen | Kyle Johnsen | 1 works
 kyle-mcdonald | Kyle McDonald | 3 works
+kyungwon-cho | Kyungwon Cho | 1 works
 kyutai | Kyutai | 5 works
 laith-tahboub | Laith Tahboub | 1 works
 latitude | Latitude | 1 works
@@ -400,6 +402,7 @@ luma-ai | Luma AI | 5 works
 lvmin-zhang | Lvmin Zhang | 1 works
 lynn-hershman-leeson | Lynn Hershman Leeson | 1 works
 madis-vasser | Madis Vasser | 1 works
+maksym-aslianskyi | Maksym Aslianskyi | 1 works
 mango-tv | Mango TV | 1 works
 manycore | Manycore Tech | 2 works
 mar-gonzalez-franco | Mar Gonzalez-Franco | 2 works
@@ -427,7 +430,7 @@ memo-akten | Memo Akten | 2 works
 meng-li-shih | Meng-Li Shih | 1 works
 mengxu-pan | Mengxu Pan | 1 works
 meshy | Meshy | 6 works
-meta | Meta | 48 works
+meta | Meta | 49 works
 method-studios | Method Studios | 1 works
 michael-wiesing | Michael Wiesing | 2 works
 michaela-ternasky-holland | Michaela Ternasky-Holland | 1 works
@@ -468,7 +471,7 @@ noiz-ai | Noiz AI | 1 works
 nonny-de-la-pena | Nonny de la Peña | 1 works
 nozomu-iwai | Nozomu Iwai | 1 works
 nuance-labs | Nuance Labs | 1 works
-nvidia | NVIDIA | 48 works
+nvidia | NVIDIA | 49 works
 odyssey | Odyssey | 9 works
 openai | OpenAI | 19 works
 openbmb | OpenBMB | 1 works
@@ -562,10 +565,11 @@ sensetime | SenseTime | 2 works
 sesame | Sesame | 2 works
 seung-wook-kim | Seung Wook Kim | 1 works
 shaira-berg | Shaira Berg | 1 works
-shanghai-ai-lab | Shanghai AI Laboratory | 7 works
+shanghai-ai-lab | Shanghai AI Laboratory | 8 works
 shaoting-peng | Shaoting Peng | 1 works
 shenghai-yuan | Shenghai Yuan | 1 works
 shengjun-zhang | Shengjun Zhang | 1 works
+shengqu-cai | Shengqu Cai | 1 works
 shengshu | Shengshu Technology (Vidu) | 8 works
 shenhan-qian | Shenhan Qian | 1 works
 shenyuan-gao | Shenyuan Gao | 2 works
@@ -632,7 +636,7 @@ tavus | Tavus | 8 works
 tega-brain | Tega Brain | 1 works
 tencent | Tencent | 4 works
 tencent-arc | Tencent ARC Lab | 11 works
-tencent-hunyuan | Tencent Hunyuan | 26 works
+tencent-hunyuan | Tencent Hunyuan | 27 works
 teng-hu | Teng Hu | 1 works
 tesla | Tesla | 2 works
 the-dali-museum | The Dalí Museum | 2 works
@@ -658,7 +662,7 @@ tomoki-itamiya | Tomoki Itamiya | 1 works
 tong-wu | Tong Wu | 1 works
 transitional-forms | Transitional Forms | 1 works
 trevor-paglen | Trevor Paglen | 1 works
-tripo-ai | Tripo AI (VAST) | 13 works
+tripo-ai | Tripo AI (VAST) | 14 works
 tsai-shien-chen | Tsai-Shien Chen | 1 works
 tsehaye-haidemariam | Tsehaye Haidemariam | 1 works
 tsinghua-fib-lab | Tsinghua University FIB Lab | 3 works
@@ -672,6 +676,7 @@ usc-shoah-foundation | USC Shoah Foundation | 1 works
 uthana | Uthana | 1 works
 valve | Valve | 1 works
 varjo | Varjo | 1 works
+vasu-agrawal | Vasu Agrawal | 1 works
 vedal | Vedal | 1 works
 video-rebirth | Video Rebirth | 1 works
 viggle | Viggle | 1 works
@@ -699,12 +704,14 @@ xai | xAI (SpaceXSI) | 2 works
 xgen-labs | XGEN Labs | 1 works
 xiangyue-zhang | Xiangyue Zhang | 1 works
 xianhao-carton-liu | Xianhao Carton Liu | 1 works
+xiaocong-zeng | Xiaocong Zeng | 1 works
 xiaofeng-mao | Xiaofeng Mao | 1 works
 xiaomi | Xiaomi | 2 works
 xiaoran-yang | Xiaoran Yang | 1 works
 xindi-wu | Xindi Wu | 1 works
 xinhang-liu | Xinhang Liu | 1 works
 xinyang-li | Xinyang Li | 1 works
+xinyu-lian | Xinyu Lian | 1 works
 xinyu-ning | Xinyu Ning | 1 works
 xinyu-wang-thu | Xinyu Wang | 2 works
 xmax-ai | Xmax AI | 1 works
@@ -753,7 +760,7 @@ yuting-wen | Yuting Wen | 1 works
 yuwei-guo | Yuwei Guo | 1 works
 yuxuan-bian | Yuxuan Bian | 1 works
 yuxuan-zhang-qwen | Yuxuan Zhang | 1 works
-yuxue-yang | Yuxue Yang | 1 works
+yuxue-yang | Yuxue Yang | 2 works
 yuyang-zhao | Yuyang Zhao | 1 works
 yvain-tisserand | Yvain Tisserand | 1 works
 zack-london | Zack London (Gossip Goblin) | 1 works

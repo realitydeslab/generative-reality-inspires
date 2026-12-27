@@ -1,0 +1,30 @@
+{
+ "vasu-agrawal--i-erica": {
+  "zh": "I, ERICA：VR 中的实时具身对话智能体",
+  "src": "translated"
+ },
+ "shengqu-cai--language-centric-world-models": {
+  "zh": "以语言为核心的因果世界模型",
+  "src": "translated"
+ },
+ "maksym-aslianskyi--spatial-memory-codec": {
+  "zh": "视频世界模型的空间记忆编解码器",
+  "src": "translated"
+ },
+ "xiaocong-zeng--rise": {
+  "zh": "RISE：由单张图像重建可交互三维场景",
+  "src": "translated"
+ },
+ "xinyu-lian--from-parts-to-sim": {
+  "zh": "从部件到模拟：自下而上生成可直接模拟的三维资产",
+  "src": "translated"
+ },
+ "yuxue-yang--worldverse": {
+  "zh": "WorldVerse：任意视图组合，同一世界穿行",
+  "src": "translated"
+ },
+ "kyungwon-cho--egouniverse": {
+  "zh": "EgoUniVerse：统一的第一人称世界建模",
+  "src": "translated"
+ }
+}

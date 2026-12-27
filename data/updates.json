@@ -1,5 +1,34 @@
 [
  {
+  "date": "2026-12-27",
+  "title_en": "Latest research, December 2026: a conversational agent with a body in VR, and worlds that remember what your hands did",
+  "title_zh": "2026 年 12 月最新研究：在 VR 中拥有身体的对话智能体，以及记得你双手做过什么的世界",
+  "summary_en": "8 new entries, mostly papers posted from 21 to 25 December. Meta's I, ERICA puts a photoreal, full-body talking agent in the same VR space as the user. PhyStory, WorldVerse, a language-centric Minecraft model and a spatial memory codec take four routes to a world that remembers. RISE and From Parts to Sim generate rooms and objects with doors and drawers that open.",
+  "summary_zh": "新增 8 个条目，大多是 12 月 21 日至 25 日发布的论文。Meta 的 I, ERICA 让逼真的全身对话智能体与用户共处同一个 VR 空间。PhyStory、WorldVerse、一个以语言为核心的 Minecraft 模型和一种空间记忆编解码器，用四种方法让世界拥有记忆。RISE 与 From Parts to Sim 生成的房间和物体，门和抽屉都能打开。",
+  "changes": [
+   {
+    "en": "Alibaba released HappyOyster 1.5 on 15 December 2026: more than three minutes of continuous 720p video with sound, changed by text while it runs, with added memory for places and characters.",
+    "zh": "阿里巴巴于 2026 年 12 月 15 日发布 HappyOyster 1.5：可连续生成三分钟以上的 720p 有声视频，运行中可用文字修改，并加入了对地点和角色的记忆。",
+    "url": "https://technode.com/2026/12/16/alibabas-latest-ai-release-adds-to-the-global-race-for-world-models/"
+   },
+   {
+    "en": "NVIDIA's StreamRender-H3, listed since October, now has a paper (arXiv, 23 December 2026).",
+    "zh": "10 月已收录的 NVIDIA StreamRender-H3 现已发表论文（arXiv，2026 年 12 月 23 日）。",
+    "url": "https://arxiv.org/abs/2612.39090"
+   }
+  ],
+  "works": [
+   "vasu-agrawal--i-erica",
+   "evophys--phystory",
+   "yuxue-yang--worldverse",
+   "shengqu-cai--language-centric-world-models",
+   "maksym-aslianskyi--spatial-memory-codec",
+   "xiaocong-zeng--rise",
+   "xinyu-lian--from-parts-to-sim",
+   "kyungwon-cho--egouniverse"
+  ]
+ },
+ {
   "date": "2026-12-26",
   "title_en": "Latest research, December 2026: editable worlds from Tencent, world memory tied to a map, and sound generation in ChatGPT",
   "title_zh": "2026 年 12 月最新研究：腾讯的可编辑世界、以地图为依托的世界记忆，以及 ChatGPT 中的声音生成",
