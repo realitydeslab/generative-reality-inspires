@@ -134,7 +134,7 @@
    ],
    "timing": "full-duplex",
    "access": [
-    "research"
+    "open"
    ],
    "lenses": [
     "responsiveness",
@@ -142,8 +142,8 @@
     "co-creation"
    ],
    "kind": "research",
-   "description": "Duo v1 from Ant Research (inclusionAI) is a 'reciprocal world model': a generated person on screen keeps watching and hearing the user through camera and microphone while answering in real time, and can be interrupted, take objects the user holds up, change the scene around them or play audio-visual games without mouse or keyboard. The technical report appeared on 2026-11-11 with demo films; code and weights were linked but not yet public as of 2026-11-13.",
-   "description_zh": "Duo v1 是蚂蚁研究院（inclusionAI）提出的“互惠世界模型”：屏幕上生成的人物通过摄像头和麦克风持续看着、听着用户，同时实时回应，可以被打断，能“接过”用户举起的物品、改变身边的场景，或者在不用鼠标键盘的情况下一起玩视听游戏。技术报告于 2026-11-11 发布并附演示视频；截至 2026-11-13，页面列出的代码和权重尚未公开。",
+   "description": "Duo v1 from Ant Research (inclusionAI) is a 'reciprocal world model': a generated person on screen keeps watching and hearing the user through camera and microphone while answering in real time, and can be interrupted, take objects the user holds up, change the scene around them or play audio-visual games without mouse or keyboard. The technical report appeared on 2026-11-11 with demo films, and code and v1 weights followed. The Duo 1.2 weights, released on 28 December 2026, improve picture quality and turn-taking and remove the limit on session length; the team shows a three-hour session.",
+   "description_zh": "Duo v1 是蚂蚁研究院（inclusionAI）提出的“互惠世界模型”：屏幕上生成的人物通过摄像头和麦克风持续看着、听着用户，同时实时回应，可以被打断，能“接过”用户举起的物品、改变身边的场景，或者在不用鼠标键盘的情况下一起玩视听游戏。技术报告于 2026-11-11 发布并附演示视频，随后公开了代码和 v1 权重。2026 年 12 月 28 日发布的 Duo 1.2 权重提升了画质和轮流发言的自然度，并取消了时长限制；团队展示了一段连续三小时的会话。",
    "idea_en": "Treats the other person as part of the world model: the same system decides when to join in and renders the joint audio-visual response, which makes a shared situation, not just a talking head.",
    "idea_zh": "把“对方这个人”视为世界模型的一部分：同一个系统决定何时参与，并渲染出音视频一体的回应，构成的是一个共享情境，而不只是一个说话的头像。",
    "method": "An autoregressive Intent module adapted from a Qwen multimodal language model decides, chunk by chunk, whether and how to participate, and a causal audio-visual diffusion transformer initialised from MiniMax weights renders synchronised speech and half- or full-body video in roughly 0.7 s chunks (17 frames at 24 fps) on a shared timeline, with dual rollout distillation against train-test drift.",
@@ -172,8 +172,10 @@
    "source_url": "https://duo-v1.github.io/",
    "collections": [
     "trend-full-duplex",
-    "trend-world-simulators"
-   ]
+    "trend-world-simulators",
+    "trend-open-weights"
+   ],
+   "code_url": "https://github.com/inclusionAI/Duo"
   },
   {
    "id": "kandinsky-lab--kandinsky-s2v",

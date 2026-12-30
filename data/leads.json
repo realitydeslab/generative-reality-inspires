@@ -432,14 +432,6 @@
   "batch": "latest-2026-12d"
  },
  {
-  "name": "ACE Music V1 Flash (open weights, 2026-12-11)",
-  "why": "Local edition of a hosted song model: reported to produce songs of up to 10 minutes at 48 kHz on an 8 GB GPU, with native ComfyUI support; weights under a community licence. Found through a third-party roundup; the model card and an official video were not checked.",
-  "link": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-  "found_via": "seed",
-  "status": "open",
-  "batch": "latest-2026-12d"
- },
- {
   "name": "OpenAI Skydive (ChatGPT sees and operates a Mac in real time, 2026-12-14)",
   "why": "Announced 2026-12-14: Skydive lets ChatGPT see and operate a Mac in real time, guided by typed or voice instructions. It is a computer-use agent rather than generated media, so probably outside the gallery's scope; recheck if it is combined with live voice or an avatar.",
   "link": "https://openai.com/index/meet-skydive",
@@ -710,6 +702,94 @@
   "found_via": "seed",
   "status": "open",
   "batch": "latest-2026-12h"
+ },
+ {
+  "name": "Qwen-Audio-4 family (Alibaba, 2026-12-30)",
+  "why": "Qwen-Audio-4-Live, TTS and speech recognition reported by TechNode on release day; no official post or demo video found yet. Successor to alibaba-tongyi--qwen-audio-3-1-live: add once an official page or video is up.",
+  "link": "https://technode.com/2026/12/30/alibaba-launches-qwen-audio-4-models-trained-partly-on-its-own-ai-chips/",
+  "found_via": "alibaba-tongyi",
+  "status": "open",
+  "batch": "latest-2026-12i"
+ },
+ {
+  "name": "Joi C1-Avatar (Tencent, weights 2026-12-22, arXiv 2612.35768)",
+  "why": "Follow-up to the Joi 1 lead: Turbo weights and code are public and run at 29 fps on one RTX 4090 (developer-reported). The project page with the videos (joi.qq.com) did not load on 2026-12-30, so no video could be verified.",
+  "link": "https://huggingface.co/tencent/Joi-C1-Avatar",
+  "found_via": "tencent",
+  "status": "open",
+  "batch": "latest-2026-12i"
+ },
+ {
+  "name": "StreamingR2V (arXiv 2612.46912)",
+  "why": "Characters can enter or leave a long video while it is being generated; the demo page has many videos but is still an anonymous submission without code. Add when the venue or release is known.",
+  "link": "https://sr2v-demo.github.io/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12i"
+ },
+ {
+  "name": "EmbSocialBench (arXiv 2612.46056)",
+  "why": "Tests whether an embodied agent responds to people around it, such as someone collapsing; five frontier models did so in 32% of scenarios. Page has videos. Add under agents or infra/benchmarks once data is released or others report scores.",
+  "link": "https://yutoshibata07.github.io/EmbSocialBench/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12i"
+ },
+ {
+  "name": "VisualFD-27k (arXiv 2612.46430)",
+  "why": "Open 27,000-hour dataset of synthetic audio-visual full-duplex dialogue; page has a video. Add under infra/benchmarks if a released model trains on it.",
+  "link": "https://slai-aitp-team.github.io/VisualFD-27K/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12i"
+ },
+ {
+  "name": "ProxyAnything (arXiv 2612.42000), WorldGPT (arXiv 2612.41293) and Reelvolve (arXiv 2612.45391)",
+  "why": "Three code-to-video papers from the last week of December 2026 in which a 3D program guides a video model; project pages exist, very low uptake so far.",
+  "link": "https://wangpuyi.github.io/ProxyAnything-page/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12i"
+ },
+ {
+  "name": "Evo4D (arXiv 2612.45392)",
+  "why": "Keeps an executable 4D scene program so events off screen carry on; page has videos, no code. Compare with StateFlow and EvolveWM.",
+  "link": "https://jzr99.github.io/Evo4D/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12i"
+ },
+ {
+  "name": "PwP: Panoramas without Panoramas (arXiv 2612.46997) and TerraWeld (arXiv 2612.42213)",
+  "why": "360° driving video learned from perspective footage only, and Gaussian worlds built from generated panoramas; both pages have videos. Check code and uptake.",
+  "link": "https://pwp-360.github.io/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12i"
+ },
+ {
+  "name": "DaCapo (arXiv 2612.41409), LiveHuman-Omni (arXiv 2612.42025) and Baram (arXiv 2612.46015)",
+  "why": "Real-time character replacement, combined control of appearance, motion and voice, and a 480p talking avatar with released weights; no verified video for DaCapo or Baram on 2026-12-30.",
+  "link": "https://github.com/Mahfaerac/DaCapo",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12i"
+ },
+ {
+  "name": "Joint 360-degree video and object-level spatial audio for VR (Kim, arXiv 2612.44450)",
+  "why": "Training-free generation of 360° video in which each sound comes from its visible source; no project page or video found on 2026-12-30.",
+  "link": "https://arxiv.org/abs/2612.44450",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12i"
+ },
+ {
+  "name": "CompWorld (ICLR 2027, arXiv 2612.46951) and WorldShop (arXiv 2612.41455)",
+  "why": "Combining keyboard, camera and robot-arm actions in one world model, and editing an interactive world without retraining; no project pages found on 2026-12-30.",
+  "link": "https://arxiv.org/abs/2612.46951",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12i"
  },
  {
   "name": "Frontier3DBench: Benchmarking Coding Agents for 3D Creation (arXiv 2611.09017)",

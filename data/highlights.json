@@ -31,6 +31,20 @@
  ],
  "items": [
   {
+   "id": "wuyang-li--glimmer",
+   "group": "new",
+   "added": "2026-12-30",
+   "en": "Describe something and it appears in your phone's live camera view, moving as if it were there.",
+   "zh": "说出一样东西，它就出现在手机的实时画面里，像真的在那儿一样活动。"
+  },
+  {
+   "id": "siyuan-ma--pixelworld",
+   "group": "surprising",
+   "added": "2026-12-30",
+   "en": "Video without a video model: a language model writes code that paints every frame.",
+   "zh": "没有视频模型的视频：语言模型写代码，逐帧画出画面。"
+  },
+  {
    "id": "vasu-agrawal--i-erica",
    "group": "new",
    "added": "2026-12-27",

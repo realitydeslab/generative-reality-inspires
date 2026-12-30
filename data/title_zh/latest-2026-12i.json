@@ -1,0 +1,46 @@
+{
+ "opengwm--gwm-elysium-v1": {
+  "zh": "GWM-Elysium-v1：智能体驱动的实时全模态流式世界模型",
+  "src": "translated"
+ },
+ "wuyang-li--glimmer": {
+  "zh": "Glimmer：把想象带入现实的生成式增强现实",
+  "src": "translated"
+ },
+ "sibo-wu--genfusion360": {
+  "zh": "GenFusion360：用不断演化的全景记忆想象世界",
+  "src": "translated"
+ },
+ "zijie-wu--worldbind": {
+  "zh": "WorldBind：以面元为锚的持久世界记忆",
+  "src": "translated"
+ },
+ "zhengyuan-lin--vividworld": {
+  "zh": "VividWorld：智能体生成可探索的动态三维世界",
+  "src": "translated"
+ },
+ "haowen-sun--panoexchange": {
+  "zh": "PanoExchange：以共享全景状态实现一致的多智能体世界",
+  "src": "translated"
+ },
+ "siyuan-ma--pixelworld": {
+  "zh": "PixelWorld：用像素编程生成符合物理的视频",
+  "src": "translated"
+ },
+ "jingchuan-hu--strokeform": {
+  "zh": "StrokeForm：有语义的伴随语音手势生成",
+  "src": "translated"
+ },
+ "bohan-li--omninwm-fast": {
+  "zh": "OmniNWM-fast：面向自动驾驶的实时交互四维世界模型",
+  "src": "translated"
+ },
+ "yimu-team--yimu-v1": {
+  "zh": "YiMu v1：实时指挥你的虚拟人",
+  "src": "translated"
+ },
+ "tencent-hunyuan--worldclaw-2": {
+  "zh": "WorldClaw 2.0：智能体生成可交互的三维世界",
+  "src": "translated"
+ }
+}

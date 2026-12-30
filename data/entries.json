@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27",
+ "generated": "2026-12-30",
  "taxonomy": {
   "fields": [
    {
@@ -3158,7 +3158,7 @@
    "why_zh": "开源的混元3D 模型是全球使用最多的三维生成模型之一，HY-Motion 则把文生动作扩展到十亿参数规模。",
    "based_zh": "中国深圳",
    "discovered_via": "seed",
-   "work_count": 27
+   "work_count": 28
   },
   {
    "id": "adobe",
@@ -3844,7 +3844,7 @@
    "why_zh": "Realtime-Venus 是一类开源对话模型的代表：边说边听，并把任务交给后台执行。",
    "based_zh": "中国杭州",
    "discovered_via": "seed",
-   "work_count": 7
+   "work_count": 9
   },
   {
    "id": "cheng-kuang-chang",
@@ -4201,7 +4201,7 @@
    "why_zh": "它的 MiniCPM-o 模型把全双工视听交互带到可以本地运行的小型设备上。",
    "based_zh": "中国北京",
    "discovered_via": "seed",
-   "work_count": 1
+   "work_count": 2
   },
   {
    "id": "stepfun",
@@ -11804,6 +11804,243 @@
    "work_count": 1
   },
   {
+   "id": "opengwm",
+   "links": {
+    "site": "https://opengwm.github.io/GWM-Elysium-v1/",
+    "github": "https://github.com/OpenGWM",
+    "huggingface": "https://huggingface.co/OpenGWM"
+   },
+   "connected_to": [],
+   "name": "OpenGWM (Shanghai Innovation Institute)",
+   "kind": "lab",
+   "role": "Open world-model team at the Shanghai Innovation Institute",
+   "role_zh": "上海创智学院的开放世界模型团队",
+   "based": "Shanghai, China",
+   "based_zh": "中国上海",
+   "bio": "The Elysium team at the Shanghai Innovation Institute, which publishes the GWM-Elysium streaming world model and its code.",
+   "bio_zh": "上海创智学院的 Elysium 团队，发布了流式世界模型 GWM-Elysium 及其代码。",
+   "why": "Puts live editing, avatars and spatial rendering behind one planner and one streaming renderer.",
+   "why_zh": "用一个规划器和一个流式渲染器统一实时编辑、虚拟人和空间渲染。",
+   "disciplines": [
+    "ml"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "yimu-team",
+   "links": {
+    "site": "https://yimu-vidgen.github.io/v1/",
+    "github": "https://github.com/YiMu-VidGen",
+    "huggingface": "https://huggingface.co/YiMu-VidGen"
+   },
+   "connected_to": [],
+   "name": "YiMu Team",
+   "kind": "lab",
+   "role": "Research team behind the YiMu interactive video models",
+   "role_zh": "YiMu 交互式视频模型的研究团队",
+   "based": "Not stated",
+   "based_zh": "未注明",
+   "bio": "Authors of the YiMu technical report, a family of models for interactive video generation.",
+   "bio_zh": "YiMu 技术报告的作者团队，研究面向交互的视频生成模型系列。",
+   "why": "Works on avatars that take direction while they are being generated.",
+   "why_zh": "研究可以在生成过程中接受指令的虚拟人。",
+   "disciplines": [
+    "ml"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "wuyang-li",
+   "links": {
+    "site": "https://glimmer-antgroup.github.io/Glimmer/"
+   },
+   "connected_to": [
+    "ant-group"
+   ],
+   "name": "Wuyang Li",
+   "kind": "person",
+   "role": "Researcher, Glimmer Team, Ant Group",
+   "role_zh": "蚂蚁集团 Glimmer 团队研究者",
+   "based": "China",
+   "based_zh": "中国",
+   "bio": "First author of Glimmer, a generative augmented reality system from Ant Group.",
+   "bio_zh": "蚂蚁集团生成式增强现实系统 Glimmer 的第一作者。",
+   "why": "Works on generated content that stays put in a live camera view.",
+   "why_zh": "研究如何让生成内容稳定地留在实时摄像头画面里。",
+   "disciplines": [
+    "graphics",
+    "ml"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "sibo-wu",
+   "links": {
+    "site": "https://sibo2rr.github.io/GenFusion360/"
+   },
+   "connected_to": [],
+   "name": "Sibo Wu",
+   "kind": "person",
+   "role": "Researcher, Westlake University",
+   "role_zh": "西湖大学研究者",
+   "based": "Hangzhou, China",
+   "based_zh": "中国杭州",
+   "bio": "First author of GenFusion360, with co-authors at the University of Hong Kong and TU Munich.",
+   "bio_zh": "GenFusion360 的第一作者，合作者来自香港大学和慕尼黑工业大学。",
+   "why": "Uses a few panoramas as the memory of a generated 3D scene.",
+   "why_zh": "用少量全景图充当生成三维场景的记忆。",
+   "disciplines": [
+    "graphics"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "zhengyuan-lin",
+   "links": {
+    "site": "https://zylinh.github.io/VividWorld/"
+   },
+   "connected_to": [
+    "alaya-lab"
+   ],
+   "name": "Zhengyuan Lin",
+   "kind": "person",
+   "role": "Researcher, The University of Tokyo and Alaya Lab",
+   "role_zh": "东京大学与 Alaya Lab 研究者",
+   "based": "Tokyo, Japan",
+   "based_zh": "日本东京",
+   "bio": "Co-first author of VividWorld, an agent framework that builds animated 3D worlds.",
+   "bio_zh": "VividWorld 的共同第一作者；该智能体框架可搭建会动的三维世界。",
+   "why": "Shows agents building a world that moves as well as one that can be explored.",
+   "why_zh": "展示智能体如何搭建既能探索、又会运动的世界。",
+   "disciplines": [
+    "graphics",
+    "ml"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "haowen-sun",
+   "links": {
+    "site": "https://haowensun-me.github.io/panoexchange/"
+   },
+   "connected_to": [],
+   "name": "Haowen Sun",
+   "kind": "person",
+   "role": "Researcher, Tsinghua University",
+   "role_zh": "清华大学研究者",
+   "based": "Beijing, China",
+   "based_zh": "中国北京",
+   "bio": "Co-first author of PanoExchange, a multi-agent world model.",
+   "bio_zh": "多智能体世界模型 PanoExchange 的共同第一作者。",
+   "why": "Works on keeping one generated world consistent for several viewers.",
+   "why_zh": "研究如何让同一个生成世界在多个观察者眼中保持一致。",
+   "disciplines": [
+    "ml",
+    "graphics"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "siyuan-ma",
+   "links": {
+    "site": "https://spherelab.ai/PixelWorld/",
+    "github": "https://github.com/Sphere-AI-Lab"
+   },
+   "connected_to": [],
+   "name": "Siyuan Ma",
+   "kind": "person",
+   "role": "Researcher, Sphere AI Lab",
+   "role_zh": "Sphere AI Lab 研究者",
+   "based": "Not stated",
+   "based_zh": "未注明",
+   "bio": "First author of PixelWorld, in which a language model writes video frames as code.",
+   "bio_zh": "PixelWorld 的第一作者；该方法让语言模型用代码直接写出视频画面。",
+   "why": "Tests whether physical events can be programmed rather than sampled.",
+   "why_zh": "检验物理事件能否由程序写出，而不是由模型采样得到。",
+   "disciplines": [
+    "ml"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "jingchuan-hu",
+   "links": {
+    "site": "https://pixelai-team.github.io/TaoGesture/",
+    "github": "https://github.com/alibaba/Taobao3D"
+   },
+   "connected_to": [],
+   "name": "Jingchuan Hu",
+   "kind": "person",
+   "role": "Researcher, Taobao3D Team, Alibaba Group",
+   "role_zh": "阿里巴巴集团 Taobao3D 团队研究者",
+   "based": "China",
+   "based_zh": "中国",
+   "bio": "First author of StrokeForm (ICLR 2027), on semantic co-speech gesture.",
+   "bio_zh": "StrokeForm（ICLR 2027）的第一作者，研究有语义的伴随语音手势。",
+   "why": "Gives avatars gestures whose form and timing can be specified.",
+   "why_zh": "让虚拟人的手势在形态和时机上都可以指定。",
+   "disciplines": [
+    "graphics",
+    "ml"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "ace-music",
+   "links": {
+    "site": "https://acemusic.ai/",
+    "github": "https://github.com/ACE-Music",
+    "huggingface": "https://huggingface.co/ACE-Music"
+   },
+   "connected_to": [],
+   "name": "ACE Music",
+   "kind": "company",
+   "role": "AI music model developer",
+   "role_zh": "AI 音乐模型开发商",
+   "based": "Not stated",
+   "based_zh": "未注明",
+   "bio": "Develops the ACE Music v1 song model and its downloadable edition, ACE Music v1 Flash.",
+   "bio_zh": "开发歌曲生成模型 ACE Music v1 及其可下载版本 ACE Music v1 Flash。",
+   "why": "Publishes song-generation weights that run on one consumer GPU.",
+   "why_zh": "公开了可在单张消费级 GPU 上运行的歌曲生成权重。",
+   "disciplines": [
+    "speech"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "bohan-li",
+   "links": {
+    "site": "https://omninwm-fast.pages.dev/"
+   },
+   "connected_to": [],
+   "name": "Bohan Li",
+   "kind": "person",
+   "role": "Researcher, Eastern Institute of Technology, Ningbo and Shanghai Jiao Tong University",
+   "role_zh": "宁波东方理工大学与上海交通大学研究者",
+   "based": "Ningbo, China",
+   "based_zh": "中国宁波",
+   "bio": "First author of OmniNWM-fast, a real-time 4D driving world model.",
+   "bio_zh": "实时四维驾驶世界模型 OmniNWM-fast 的第一作者。",
+   "why": "Separates how a generated scene evolves from where it is viewed.",
+   "why_zh": "把生成场景的演变与观看它的位置分开。",
+   "disciplines": [
+    "graphics",
+    "robotics"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
    "id": "blender-foundation",
    "links": {
     "site": "https://www.blender.org",
@@ -11851,7 +12088,7 @@
    "bio_zh": "Sperid 最初把博物馆扫描成可漫游的高斯泼溅世界；其研究部门 Speridlabs 开发用于三维重建与生成的基础模型，包括 Iris 图像模型和 Idol 图像转泼溅模型。",
    "why_zh": "发布了开放权重的 Idol，可在消费级 GPU 上几秒内把一张图像变成完整的高斯泼溅物体。",
    "discovered_via": "seed",
-   "work_count": 1
+   "work_count": 2
   },
   {
    "id": "hao-yu-zju",
@@ -12501,7 +12738,7 @@
    "discovered_via": "seed",
    "based": "Wuhan, CN",
    "based_zh": "中国武汉",
-   "work_count": 2
+   "work_count": 3
   },
   {
    "id": "bowen-zhang",
@@ -14989,7 +15226,7 @@
    "why_zh": "其立体转换工作面向在头显中播放普通视频。",
    "based_zh": "中国深圳",
    "discovered_via": "seed",
-   "work_count": 11
+   "work_count": 12
   },
   {
    "id": "tianwei-yin",
@@ -17990,7 +18227,7 @@
    "bio_zh": "一家研究 AI 游戏创作、世界模型与游戏智能体的实验室，发布了 Yume 交互世界模型（2025）、Sekai 探索数据集以及开源的 AlayaWorld 框架（2026）。",
    "why_zh": "开源交互世界模型最稳定的来源之一：公开权重、代码和部分训练数据。",
    "discovered_via": "seed",
-   "work_count": 8
+   "work_count": 9
   },
   {
    "id": "xiaofeng-mao",
@@ -20502,6 +20739,1027 @@
     "doi": "10.1145/3829340.3842290"
    },
    "title_zh": "RISE：由单张图像重建可交互三维场景",
+   "disciplines": [
+    "graphics",
+    "ml"
+   ]
+  },
+  {
+   "id": "sibo-wu--genfusion360",
+   "creator_ids": [
+    "sibo-wu"
+   ],
+   "title": "GenFusion360",
+   "year": 2026,
+   "date": "2026-12-29",
+   "field": "worlds-3d",
+   "sub": "image-to-scene",
+   "modalities": [
+    "splats",
+    "image"
+   ],
+   "inputs": [
+    "image",
+    "multi-view"
+   ],
+   "timing": "offline",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "persistence",
+    "authoring"
+   ],
+   "kind": "research",
+   "description": "Turns a few ordinary photos into a 3D scene that can still change its mind. The scene is remembered as a small set of 360° panoramas; new photos or edits revise the relevant panoramas, and the 3D scene is rebuilt from them.",
+   "description_zh": "把几张普通照片变成一个仍可修正的三维场景。场景以少量 360° 全景图的形式被记住；加入新照片或修改后，相关全景图会随之更新，再据此重建三维场景。",
+   "idea_en": "Treats a generated place as a draft: when real evidence arrives, the invented parts give way to it instead of being locked in.",
+   "idea_zh": "把生成的地方当作草稿：一旦有真实画面补充进来，原先虚构的部分就会让位，而不会被固定下来。",
+   "method": "A feed-forward model reconstructs an initial scene whose renderings guide a diffusion model to generate and jointly revise panoramas at several camera centres; the same reconstruction model turns the panoramas into Gaussians.",
+   "method_zh": "前馈模型先重建初始场景，其渲染结果引导扩散模型在多个相机中心生成并联合修订全景图；同一重建模型再把全景图转换为高斯。",
+   "specs": "8 panoramas +2.31 dB PSNR over 16 perspective views at equal patch tokens (developer-reported) · MIT-licensed code, weights on Hugging Face",
+   "keywords": [
+    "panorama",
+    "scene memory",
+    "Gaussian splatting",
+    "sparse photos",
+    "feed-forward",
+    "西湖大学"
+   ],
+   "video": {
+    "url": "https://sibo2rr.github.io/GenFusion360/asset/project-film/genfusion360.mp4",
+    "platform": "mp4",
+    "id": "https://sibo2rr.github.io/GenFusion360/asset/project-film/genfusion360.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "source_url": "https://sibo2rr.github.io/GenFusion360/",
+   "code_url": "https://github.com/Inception3D/GenFusion360",
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.47188",
+    "arxiv": "2612.47188",
+    "venue": "arXiv 2026",
+    "title": "Imagine a World with an Evolving Panoramic Memory"
+   },
+   "also": [
+    "spatial-4d"
+   ],
+   "collections": [
+    "trend-explicit-3d"
+   ],
+   "images": [],
+   "title_zh": "GenFusion360：用不断演化的全景记忆想象世界",
+   "disciplines": [
+    "graphics"
+   ]
+  },
+  {
+   "id": "bohan-li--omninwm-fast",
+   "creator_ids": [
+    "bohan-li"
+   ],
+   "title": "OmniNWM-fast",
+   "year": 2026,
+   "date": "2026-12-29",
+   "field": "world-models",
+   "sub": "simulation",
+   "modalities": [
+    "frame-stream",
+    "splats",
+    "dynamic-4d"
+   ],
+   "inputs": [
+    "image",
+    "action",
+    "camera"
+   ],
+   "timing": "real-time",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "responsiveness",
+    "persistence",
+    "control"
+   ],
+   "kind": "research",
+   "description": "A driving simulator generated from one image. As the car drives, each new frame also updates a 4D scene, so you can leave the car's path, look from elsewhere or freeze time. It also predicts what the car's laser scanner would measure.",
+   "description_zh": "一个由单张图像生成的驾驶模拟器。车辆行驶时，每一帧新画面都会同步更新一个四维场景，因此可以离开车辆路线、换个位置看，或让时间静止。它还能预测车上激光雷达会测到什么。",
+   "idea_en": "Separates what happens from where you stand, so one generated traffic event can be replayed from the driver's seat, the pavement or above.",
+   "idea_zh": "把“发生了什么”与“站在哪里看”分开，同一起生成的交通事件可以分别从驾驶座、人行道或空中重看。",
+   "method": "A 50-step generator is distilled into a few-step causal model with a rolling cache; each decoded frame updates a four-layer 4D Gaussian scene without per-scene optimisation, a refiner fills gaps, and a sensor head predicts occupancy and LiDAR.",
+   "method_zh": "把 50 步生成器蒸馏成带滚动缓存的少步因果模型；每个解码帧直接更新四层 4D 高斯场景，无需逐场景优化；精修模块填补空缺，传感器头预测占据栅格和激光雷达数据。",
+   "specs": "19.2 fps (4 steps) or 31.5 fps (2 steps) on eight H100s · refined views at 29 Hz on one GPU (developer-reported) · tested on nuScenes and nuPlan",
+   "keywords": [
+    "driving world model",
+    "4D Gaussian splatting",
+    "real-time",
+    "LiDAR simulation",
+    "free viewpoint"
+   ],
+   "video": {
+    "url": "https://omninwm-fast.pages.dev/media/teaser.mp4",
+    "platform": "mp4",
+    "id": "https://omninwm-fast.pages.dev/media/teaser.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "source_url": "https://omninwm-fast.pages.dev/",
+   "images": [
+    "https://omninwm-fast.pages.dev/media/teaser.jpg"
+   ],
+   "code_url": "https://github.com/Ma-Zhuang/OmniNWM/tree/fast",
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.46525",
+    "arxiv": "2612.46525",
+    "venue": "arXiv 2026",
+    "title": "OmniNWM-fast: Real-Time Interactive 4D World Modeling for Autonomous Driving"
+   },
+   "also": [
+    "spatial-4d"
+   ],
+   "collections": [
+    "trend-physical-ai",
+    "trend-realtime"
+   ],
+   "title_zh": "OmniNWM-fast：面向自动驾驶的实时交互四维世界模型",
+   "disciplines": [
+    "graphics",
+    "robotics"
+   ]
+  },
+  {
+   "id": "haowen-sun--panoexchange",
+   "creator_ids": [
+    "haowen-sun"
+   ],
+   "title": "PanoExchange",
+   "year": 2026,
+   "date": "2026-12-29",
+   "field": "world-models",
+   "sub": "memory",
+   "modalities": [
+    "flat-video",
+    "immersive-video"
+   ],
+   "inputs": [
+    "image",
+    "camera",
+    "text"
+   ],
+   "timing": "offline",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "persistence",
+    "diversity"
+   ],
+   "kind": "research",
+   "description": "Generates what several people see in the same world at the same time. Alongside each person's view, the model generates one shared 360° video of the place, and all views draw on it, so what two people both see matches better.",
+   "description_zh": "生成多个人同时在同一世界中看到的画面。模型在生成每个人视角的同时，还生成一段共享的 360° 视频，所有视角都以它为依据，因此两人共同看到的部分更加一致。",
+   "idea_en": "A shared panorama acts as the common ground for a multi-user generated world, a step towards situations two participants can be in together.",
+   "idea_zh": "共享全景图成为多人生成世界的共同依据，向“两位参与者共处同一情境”迈进了一步。",
+   "method": "Depth-guided alignment projects the first views into a sparse panorama and completes it; PanoExchange Attention then passes features both ways between panoramic and perspective streams using geometric correspondences. Trained with the authors' PanoXAgent dataset.",
+   "method_zh": "先用深度引导的对齐把初始视角投影成稀疏全景图并补全，再由 PanoExchange Attention 依据几何对应关系在全景流与透视流之间双向交换特征。训练使用作者构建的 PanoXAgent 数据集。",
+   "keywords": [
+    "multi-agent",
+    "shared world",
+    "panoramic video",
+    "world model",
+    "multi-view consistency",
+    "清华大学"
+   ],
+   "video": {
+    "url": "https://haowensun-me.github.io/panoexchange/static/videos/overview.mp4",
+    "platform": "mp4",
+    "id": "https://haowensun-me.github.io/panoexchange/static/videos/overview.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "source_url": "https://haowensun-me.github.io/panoexchange/",
+   "images": [
+    "https://haowensun-me.github.io/panoexchange/static/images/fig_teaser.webp"
+   ],
+   "code_url": "https://github.com/sunboy0617/PanoExchange",
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.47118",
+    "arxiv": "2612.47118",
+    "venue": "arXiv 2026",
+    "title": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State"
+   },
+   "also": [
+    "video"
+   ],
+   "collections": [
+    "trend-world-simulators"
+   ],
+   "title_zh": "PanoExchange：以共享全景状态实现一致的多智能体世界",
+   "disciplines": [
+    "graphics",
+    "ml"
+   ]
+  },
+  {
+   "id": "siyuan-ma--pixelworld",
+   "creator_ids": [
+    "siyuan-ma"
+   ],
+   "title": "PixelWorld",
+   "year": 2026,
+   "date": "2026-12-29",
+   "field": "world-models",
+   "sub": "simulation",
+   "modalities": [
+    "flat-video"
+   ],
+   "inputs": [
+    "text",
+    "image"
+   ],
+   "timing": "offline",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "behavioral-plausibility",
+    "control"
+   ],
+   "kind": "research",
+   "description": "Makes video with no video model at all. A language model writes a Python program that works out how things move and paints every frame pixel by pixel. The authors report that it beats diffusion and hybrid systems on physical-video benchmarks.",
+   "description_zh": "完全不用视频模型来做视频。语言模型编写一段 Python 程序，计算物体如何运动，并逐像素画出每一帧。作者称，它在物理视频基准上超过了扩散模型和混合系统。",
+   "idea_en": "The video is a program, so mass, speed or timing can be read, changed and rerun exactly, which a sampled video does not allow.",
+   "idea_zh": "视频本身就是程序，因此质量、速度和时机都可以查看、修改并精确重跑，这是采样生成的视频做不到的。",
+   "method": "Training-free: an LLM writes and runs code that computes the dynamics and outputs raw RGB frames directly, without a physics engine, 3D renderer or diffusion model; 14 language models were compared on the physical video tasks.",
+   "method_zh": "无需训练：大语言模型编写并运行代码，计算动态并直接输出 RGB 画面，不使用物理引擎、三维渲染器或扩散模型；作者在物理视频任务上比较了 14 个语言模型。",
+   "specs": "9 benchmarks · best results with GPT-6.3-Astra (developer-reported) · Apache 2.0",
+   "keywords": [
+    "pixel programming",
+    "code world model",
+    "physics",
+    "LLM",
+    "training-free"
+   ],
+   "video": {
+    "url": "https://spherelab.ai/PixelWorld/media/pixelworld_promo_v2.mp4",
+    "platform": "mp4",
+    "id": "https://spherelab.ai/PixelWorld/media/pixelworld_promo_v2.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "source_url": "https://spherelab.ai/PixelWorld/",
+   "images": [
+    "https://spherelab.ai/PixelWorld/media/pixelworld_promo_v2_poster.jpg"
+   ],
+   "code_url": "https://github.com/Sphere-AI-Lab/PixelWorld",
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.47147",
+    "arxiv": "2612.47147",
+    "venue": "arXiv 2026",
+    "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming"
+   },
+   "also": [
+    "video"
+   ],
+   "collections": [
+    "trend-generated-rules"
+   ],
+   "title_zh": "PixelWorld：用像素编程生成符合物理的视频",
+   "disciplines": [
+    "ml"
+   ]
+  },
+  {
+   "id": "jingchuan-hu--strokeform",
+   "creator_ids": [
+    "jingchuan-hu"
+   ],
+   "title": "StrokeForm (TaoGesture)",
+   "year": 2026,
+   "date": "2026-12-29",
+   "field": "avatars",
+   "sub": "nonverbal",
+   "modalities": [
+    "motion",
+    "avatar"
+   ],
+   "inputs": [
+    "speech",
+    "text"
+   ],
+   "timing": "offline",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "behavioral-plausibility",
+    "control"
+   ],
+   "kind": "research",
+   "description": "Gives a speaking avatar gestures that mean something, such as spread fingers on \"five\", timed to the word. You can ask for a different form of the same gesture while the speech and timing stay fixed. The team also shows its avatars responding in real time on Apple Vision Pro.",
+   "description_zh": "让说话的虚拟人做出有含义的手势，例如说到“五”时张开五指，并与该词同步。在语音和时机不变的情况下，可以换成同一手势的另一种形态。团队还展示了虚拟人在 Apple Vision Pro 上的实时互动。",
+   "idea_en": "Gesture becomes a variable: the same sentence at the same moment, with a pointing finger or an open hand, for studying what the body adds to speech.",
+   "idea_zh": "手势成为一个变量：同一句话、同一时刻，可以伸手指，也可以摊开手，用来研究身体为语言增添了什么。",
+   "method": "A fine-tuned language model links a gesture form to a trigger word, a scheduler places the stroke peak, a grounded tokenizer maps arm, palm and hand shape to fixed tokens, and a speech-conditioned infiller generates the motion around them.",
+   "method_zh": "微调后的语言模型把手势形态与触发词对应起来，调度器确定手势顶点的时间，具身分词器把手臂、手掌和手形映射为固定词元，再由语音条件的补全模型生成前后动作。",
+   "specs": "planner: Qwen3-8B with LoRA · evaluated on BEAT2 · SMPL-X motion",
+   "keywords": [
+    "co-speech gesture",
+    "nonverbal behaviour",
+    "motion tokens",
+    "avatar",
+    "Apple Vision Pro",
+    "Taobao3D",
+    "淘宝"
+   ],
+   "video": {
+    "url": "https://pixelai-team.github.io/TaoGesture/playground/en/tour.mp4",
+    "platform": "mp4",
+    "id": "https://pixelai-team.github.io/TaoGesture/playground/en/tour.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "source_url": "https://pixelai-team.github.io/TaoGesture/",
+   "images": [
+    "https://pixelai-team.github.io/TaoGesture/assets/demos/multi.jpg"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.46211",
+    "arxiv": "2612.46211",
+    "venue": "ICLR 2027",
+    "title": "StrokeForm: Semantic Co-Speech Gesture Generation with Kinematically Grounded Motion Tokens"
+   },
+   "also": [
+    "assets"
+   ],
+   "collections": [
+    "ml-conf"
+   ],
+   "title_zh": "StrokeForm：有语义的伴随语音手势生成",
+   "disciplines": [
+    "graphics",
+    "ml"
+   ]
+  },
+  {
+   "id": "zhengyuan-lin--vividworld",
+   "creator_ids": [
+    "zhengyuan-lin",
+    "alaya-lab"
+   ],
+   "title": "VividWorld",
+   "year": 2026,
+   "date": "2026-12-29",
+   "field": "worlds-3d",
+   "sub": "explorable",
+   "modalities": [
+    "scene-3d",
+    "dynamic-4d"
+   ],
+   "inputs": [
+    "text"
+   ],
+   "timing": "offline",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "authoring",
+    "persistence",
+    "diversity"
+   ],
+   "kind": "research",
+   "description": "Writes a whole animated 3D world from one sentence, such as Edinburgh Old Town after the rain. A planner agent researches the subject, builders model and animate it, and reviewers walk through the result and send it back for changes. Parts of the worlds can be explored in the browser.",
+   "description_zh": "根据一句话搭建整个会动的三维世界，例如“雨后的爱丁堡老城”。规划智能体先查资料，建造智能体负责建模和制作动画，评审智能体在成品中走一遍后提出修改意见。部分世界可以在浏览器里探索。",
+   "idea_en": "Because motion is stored in the scene rather than in a video, visitors can stop time, go back or look from elsewhere and still find the same events.",
+   "idea_zh": "运动保存在场景里而不是视频里，因此访客可以暂停时间、返回原处或换个位置看，看到的仍是同样的事件。",
+   "method": "A planner writes a shared world specification, builder agents model and animate assets with detail set by what reachable viewpoints can see, reviewer agents inspect views, walkthroughs and motion clips, and a supervisor directs revisions.",
+   "method_zh": "规划智能体编写共享的世界说明；建造智能体按可到达视角的可见程度分配建模细节，并制作动画；评审智能体检查画面、漫游过程和动作片段；监督智能体统筹修改。",
+   "specs": "single text prompt · editable assets and motion · web preview of selected scenes",
+   "keywords": [
+    "agentic generation",
+    "dynamic 3D world",
+    "text-to-world",
+    "4D",
+    "explorable"
+   ],
+   "video": {
+    "url": "https://zylinh.github.io/VividWorld/media/film/film.mp4",
+    "platform": "mp4",
+    "id": "https://zylinh.github.io/VividWorld/media/film/film.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "source_url": "https://zylinh.github.io/VividWorld/",
+   "images": [
+    "https://zylinh.github.io/VividWorld/thumb.jpg"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.46643",
+    "arxiv": "2612.46643",
+    "venue": "arXiv 2026",
+    "title": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds"
+   },
+   "also": [
+    "spatial-4d"
+   ],
+   "collections": [
+    "trend-explicit-3d",
+    "trend-4d-generation"
+   ],
+   "title_zh": "VividWorld：智能体生成可探索的动态三维世界",
+   "disciplines": [
+    "games",
+    "graphics",
+    "ml"
+   ]
+  },
+  {
+   "id": "zijie-wu--worldbind",
+   "creator_ids": [
+    "zijie-wu",
+    "tencent-arc"
+   ],
+   "title": "WorldBind",
+   "year": 2026,
+   "date": "2026-12-29",
+   "field": "world-models",
+   "sub": "memory",
+   "modalities": [
+    "frame-stream",
+    "flat-video"
+   ],
+   "inputs": [
+    "image",
+    "camera"
+   ],
+   "timing": "offline",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "persistence",
+    "perceptual-realism"
+   ],
+   "kind": "model",
+   "description": "A video world model that remembers surfaces. In one demo the camera turns around a classroom for a minute, and the chalk writing on the board is unchanged each time it comes back into view; the paper also tests repeated visits to the same place.",
+   "description_zh": "一个会记住物体表面的视频世界模型。在一段演示中，镜头在教室里环顾一分钟，黑板每次重新入镜时，上面的粉笔字都没有变；论文还测试了多次重访同一地点的情况。",
+   "idea_en": "Small print and fine texture survive leaving and coming back, a precondition for any task in which people must recall what they saw.",
+   "idea_zh": "细小文字和纹理在离开后再回来时依然保留；凡是要求人回忆所见内容的任务，都以此为前提。",
+   "method": "Surface correspondences are tracked in 2D, 3D surfels are updated only when rays from several views agree, and appearance is taken from trusted earlier keyframes warped to the new view. A 50-step base and a few-step distilled version are released.",
+   "method_zh": "在二维空间追踪表面对应关系，只有多个视角的光线一致时才更新三维面元，外观则取自可信的早期关键帧并变换到新视角。团队公开了 50 步的基础版和少步蒸馏版。",
+   "specs": "961 frames at 16 fps (60 s) in the longest teaser · Base (50 steps) and Fast (distilled) weights · Apache 2.0",
+   "keywords": [
+    "world model",
+    "spatial memory",
+    "surfels",
+    "revisit consistency",
+    "camera control",
+    "open weights"
+   ],
+   "video": {
+    "url": "https://jarrentwu1031.github.io/WorldBind/teaser_videos/classroom_worldbind_orbia_o3_long.mp4",
+    "platform": "mp4",
+    "id": "https://jarrentwu1031.github.io/WorldBind/teaser_videos/classroom_worldbind_orbia_o3_long.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "source_url": "https://jarrentwu1031.github.io/WorldBind/",
+   "images": [
+    "https://jarrentwu1031.github.io/WorldBind/assets/posters/teaser--classroom.jpg"
+   ],
+   "code_url": "https://github.com/TencentARC/WorldBind",
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.47186",
+    "arxiv": "2612.47186",
+    "venue": "arXiv 2026",
+    "title": "WorldBind: Surfel-Anchored Memory for Persistent World Generation"
+   },
+   "collections": [
+    "trend-world-simulators",
+    "trend-open-weights"
+   ],
+   "also": [],
+   "title_zh": "WorldBind：以面元为锚的持久世界记忆",
+   "disciplines": [
+    "graphics",
+    "ml"
+   ]
+  },
+  {
+   "id": "opengwm--gwm-elysium-v1",
+   "creator_ids": [
+    "opengwm"
+   ],
+   "title": "GWM-Elysium-v1",
+   "year": 2026,
+   "date": "2026-12-28",
+   "field": "world-models",
+   "sub": "general",
+   "modalities": [
+    "frame-stream",
+    "flat-video",
+    "audio"
+   ],
+   "inputs": [
+    "text",
+    "image",
+    "video"
+   ],
+   "timing": "real-time",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "co-creation",
+    "reactivity",
+    "persistence"
+   ],
+   "kind": "model",
+   "description": "One streaming model for seven jobs: making video with sound, editing it live, following references, playing a conversational avatar, and rendering from rough 3D proxies or splats, including views shown in a headset. A planner turns what the user says into instructions for the next stretch of video.",
+   "description_zh": "一个流式模型承担七类任务：生成有声视频、实时编辑、按参考图生成、扮演可对话的虚拟人，以及依据粗略的三维代理或高斯泼溅进行渲染，其中包括头显中的视图。规划器把用户的话转成下一段视频的指令。",
+   "idea_en": "Splits a live world into a planner that keeps track of what should happen and a renderer that shows it, so changing the story does not mean restarting the video.",
+   "idea_zh": "把实时世界分成两部分：规划器记录应该发生什么，渲染器把它呈现出来，因此改变剧情不必重新开始生成视频。",
+   "method": "A bidirectional MiniMax-H3 base is turned into a four-step causal renderer shared by all seven tasks; a multimodal planner holds intent, state and memory and passes instructions through a common control protocol.",
+   "method_zh": "把双向的 MiniMax-H3 基础模型改造成七类任务共用的四步因果渲染器；多模态规划器保存意图、状态和记忆，并通过统一的控制协议下达指令。",
+   "specs": "720p with synchronised audio · 24 fps · 17-frame chunks · 4 denoising steps · seam break rate 0.6% over 238 multi-turn sessions (developer-reported) · weights under the MiniMax H3 licence",
+   "keywords": [
+    "world model",
+    "streaming",
+    "live editing",
+    "conversational avatar",
+    "proxy rendering",
+    "omni",
+    "open weights",
+    "上海创智学院"
+   ],
+   "video": {
+    "url": "https://opengwm.github.io/GWM-Elysium-v1/media/clips/overview_intro_film.mp4",
+    "platform": "mp4",
+    "id": "https://opengwm.github.io/GWM-Elysium-v1/media/clips/overview_intro_film.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "source_url": "https://opengwm.github.io/GWM-Elysium-v1/",
+   "images": [
+    "https://opengwm.github.io/GWM-Elysium-v1/media/thumbs/sp_01_museum_hmd.jpg"
+   ],
+   "code_url": "https://github.com/OpenGWM/GWM-Elysium",
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.45408",
+    "arxiv": "2612.45408",
+    "venue": "Technical report (arXiv 2026)",
+    "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction"
+   },
+   "also": [
+    "video",
+    "avatars"
+   ],
+   "collections": [
+    "trend-omni",
+    "trend-realtime",
+    "trend-china-open"
+   ],
+   "title_zh": "GWM-Elysium-v1：智能体驱动的实时全模态流式世界模型",
+   "disciplines": [
+    "ml"
+   ]
+  },
+  {
+   "id": "wuyang-li--glimmer",
+   "creator_ids": [
+    "wuyang-li",
+    "ant-group"
+   ],
+   "title": "Glimmer",
+   "year": 2026,
+   "date": "2026-12-28",
+   "field": "genxr",
+   "sub": "restyle",
+   "modalities": [
+    "frame-stream",
+    "flat-video"
+   ],
+   "inputs": [
+    "surroundings",
+    "video",
+    "text"
+   ],
+   "timing": "real-time",
+   "access": [
+    "product",
+    "research"
+   ],
+   "lenses": [
+    "co-creation",
+    "situational-reach",
+    "perceptual-realism"
+   ],
+   "kind": "research",
+   "description": "Say what you want to see, and Glimmer adds it to the live view of a phone camera, where it moves and stays as you look around. Ant Group calls this generative augmented reality; the page says it can be tried in the Lingguang app under \"Imagine\".",
+   "description_zh": "说出你想看到的东西，Glimmer 就把它加进手机摄像头的实时画面，它会动，并在你四处看时留在画面里。蚂蚁集团称之为生成式增强现实；页面称可在“灵光”App 的“想象”中试用。",
+   "idea_en": "Augmented reality without a 3D model or an anchor: the added content is generated into the camera stream, so anything that can be described can appear in the room.",
+   "idea_zh": "不需要三维模型和锚点的增强现实：新增内容直接生成在摄像头画面里，凡是能描述的东西都可以出现在房间中。",
+   "method": "A streaming video editor is trained with Sync Flow, which aligns the dynamics of generation and extension, and Ref Shuffle, which keeps identity while the scene changes; training pairs are synthesised with vision-language and offline video models.",
+   "method_zh": "流式视频编辑模型采用两项训练设计：Sync Flow 对齐“生成”与“续写”的动态，Ref Shuffle 在场景变化时保持主体身份；训练样本对由视觉语言模型和离线视频模型合成。",
+   "specs": "31.15 points (of 100) above the best compared method in blinded human evaluation (developer-reported) · code announced, not released as of 30 December 2026",
+   "keywords": [
+    "generative AR",
+    "live camera",
+    "video editing",
+    "streaming",
+    "mobile",
+    "灵光",
+    "蚂蚁集团"
+   ],
+   "video": {
+    "url": "https://glimmer-antgroup.github.io/Glimmer/media/product/Demo.mp4",
+    "platform": "mp4",
+    "id": "https://glimmer-antgroup.github.io/Glimmer/media/product/Demo.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "source_url": "https://glimmer-antgroup.github.io/Glimmer/",
+   "images": [
+    "https://glimmer-antgroup.github.io/Glimmer/assets/posters/african-savanna__Glimmer.jpg"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.44688",
+    "arxiv": "2612.44688",
+    "venue": "Technical report (arXiv 2026)",
+    "title": "Bringing Imagination to Life in Generative Augmented Reality"
+   },
+   "also": [
+    "video"
+   ],
+   "collections": [
+    "trend-in-situ-xr",
+    "trend-realtime"
+   ],
+   "title_zh": "Glimmer：把想象带入现实的生成式增强现实",
+   "disciplines": [
+    "graphics",
+    "ml",
+    "speech"
+   ]
+  },
+  {
+   "id": "ant-group--llada3-live",
+   "creator_ids": [
+    "ant-group"
+   ],
+   "title": "LLaDA3.0-Live",
+   "year": 2026,
+   "date": "2026-12-28",
+   "field": "audio",
+   "sub": "duplex-speech",
+   "modalities": [
+    "speech",
+    "dialogue"
+   ],
+   "inputs": [
+    "speech"
+   ],
+   "timing": "full-duplex",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "responsiveness",
+    "reactivity"
+   ],
+   "kind": "model",
+   "description": "An open (Apache 2.0) Chinese and English speech model that listens while it speaks: it talks through a brief \"mm-hmm\" and stops when interrupted. While an agent searches or works on a desktop in the background, the user can change the request by voice.",
+   "description_zh": "一个开源（Apache 2.0）的中英文语音模型，说话时仍在听：听到简短的“嗯嗯”会继续说，被打断则停下。后台智能体在搜索或操作桌面时，用户可以直接用语音修改要求。",
+   "idea_en": "Tells a listener's \"mm-hmm\" from a real interruption, which is the small behaviour that makes a spoken character feel attentive rather than scripted.",
+   "idea_zh": "能区分听者的“嗯嗯”和真正的打断；正是这种细微行为，让语音角色显得在用心听，而不是照本宣科。",
+   "method": "A streaming audio encoder, a 7.9B mixture-of-experts Thinker (1.3B active) that drafts tokens by block diffusion and verifies them autoregressively, and a streaming Talker share one causal timeline.",
+   "method_zh": "流式音频编码器、7.9B 混合专家 Thinker（1.3B 激活，用块扩散起草词元，再以自回归方式验证）和流式 Talker 共享一条因果时间线。",
+   "specs": "7.9B (1.3B active) · 600 ms to stop after an interruption, 990 ms to reply after it ends · 24 kHz speech, about 10 ms to first frame (developer-reported)",
+   "keywords": [
+    "full-duplex",
+    "speech-to-speech",
+    "backchannel",
+    "interruption",
+    "task delegation",
+    "block diffusion",
+    "open weights",
+    "inclusionAI"
+   ],
+   "video": {
+    "url": "https://www.inclusion-ai.org/LLaDA-Research/research/llada3-live/voice.mp4",
+    "platform": "mp4",
+    "id": "https://www.inclusion-ai.org/LLaDA-Research/research/llada3-live/voice.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "source_url": "https://www.inclusion-ai.org/LLaDA-Research/blog/llada3-live/",
+   "images": [
+    "https://inclusionai.github.io/LLaDA-Research/research/llada3-live/search.webp"
+   ],
+   "code_url": "https://github.com/inclusionAI/LLaDA3.0-Live",
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.44721",
+    "arxiv": "2612.44721",
+    "venue": "Technical report (arXiv 2026)",
+    "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex"
+   },
+   "collections": [
+    "trend-full-duplex",
+    "trend-open-weights"
+   ],
+   "also": [],
+   "disciplines": [
+    "ml",
+    "speech"
+   ]
+  },
+  {
+   "id": "openbmb--minicpm-o-5-5",
+   "creator_ids": [
+    "openbmb"
+   ],
+   "title": "MiniCPM-o 5.5",
+   "year": 2026,
+   "date": "2026-12-28",
+   "field": "audio",
+   "sub": "duplex-speech",
+   "modalities": [
+    "speech",
+    "dialogue",
+    "behavior"
+   ],
+   "inputs": [
+    "speech",
+    "video",
+    "text"
+   ],
+   "timing": "full-duplex",
+   "access": [
+    "open",
+    "api"
+   ],
+   "lenses": [
+    "responsiveness",
+    "reactivity",
+    "control"
+   ],
+   "kind": "model",
+   "description": "An open (Apache 2.0) model that watches live video, listens, talks, reasons and calls tools at the same time. It keeps the conversation going while a tool runs, and developers can set what it watches for, when it speaks up and when it acts without speaking.",
+   "description_zh": "一个开源（Apache 2.0）模型，能同时看实时视频、听、说、推理并调用工具。工具运行时它仍继续对话；开发者可以设定它关注什么、何时主动开口、何时只行动不出声。",
+   "idea_en": "An interlocutor that can do things in the scene while it talks, with turn-taking rules a researcher can write down and pin to a downloadable version.",
+   "idea_zh": "一个能边说话边在场景中做事的对话者；轮流发言的规则可以由研究者写明，并锁定在一个可下载的版本上。",
+   "method": "A 35B mixture-of-experts model with about 3B active parameters interleaves video and audio input, speech output, reasoning and tool calls on one timeline by time-division multiplexing.",
+   "method_zh": "一个 35B 混合专家模型（约 3B 激活参数）通过时分复用，把音视频输入、语音输出、推理和工具调用交织在同一条时间线上。",
+   "specs": "35B-A3B · 7.58 GiB memory and 0.88 s P95 frame-level decision latency on an M4 iPad · FDB v1.5 86.4, FDB v3 60.0 (developer-reported)",
+   "keywords": [
+    "full-duplex",
+    "omni-modal",
+    "tool calling",
+    "on-device",
+    "open weights",
+    "面壁智能"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=VZRT1rIzvOo",
+    "platform": "youtube",
+    "id": "VZRT1rIzvOo",
+    "thumbnail": "https://i.ytimg.com/vi/VZRT1rIzvOo/maxresdefault.jpg",
+    "embeddable": true
+   },
+   "source_url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+   "images": [
+    "https://raw.githubusercontent.com/OpenBMB/MiniCPM-o/main/assets/minicpmo5dot5/video_cover.png"
+   ],
+   "code_url": "https://github.com/OpenBMB/MiniCPM-o",
+   "api_url": "https://platform.modelbest.ai/console/docs/api/o5_5",
+   "also": [
+    "agents"
+   ],
+   "collections": [
+    "trend-full-duplex",
+    "trend-open-weights",
+    "trend-omni"
+   ],
+   "paper": {},
+   "disciplines": [
+    "ml",
+    "speech"
+   ]
+  },
+  {
+   "id": "sperid-labs--mundus-dev",
+   "creator_ids": [
+    "sperid-labs"
+   ],
+   "title": "Mundus Dev",
+   "year": 2026,
+   "date": "2026-12-28",
+   "field": "worlds-3d",
+   "sub": "explorable",
+   "modalities": [
+    "splats",
+    "scene-3d"
+   ],
+   "inputs": [
+    "text",
+    "image"
+   ],
+   "timing": "offline",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "authoring",
+    "situational-reach",
+    "persistence"
+   ],
+   "kind": "model",
+   "description": "The downloadable version of Speridlabs' Mundus: it turns text, photos or a 360° panorama into a Gaussian splat scene on one consumer GPU. A fast variant makes a scene to look at from its starting point; the full variant also generates what is hidden from there, so you can walk through it.",
+   "description_zh": "Speridlabs 的 Mundus 的可下载版本：在单张消费级 GPU 上，把文字、照片或 360° 全景图变成高斯泼溅场景。快速版生成的场景适合从起点观看；完整版还会生成从起点看不到的部分，因此可以走进去。",
+   "idea_en": "A walkable place made on a lab's own machine in a quarter of an hour, kept as a file that every participant can enter unchanged.",
+   "idea_zh": "在实验室自己的机器上，一刻钟就能做出一个可以走动的地方，并保存为文件，让每位参与者进入完全相同的场景。",
+   "method": "A generative 3D model builds a Gaussian scene from a prompt, photos or a panorama; the full variant adds a stage that generates regions hidden from the starting viewpoint. The hosted Mundus Pro uses a different architecture.",
+   "method_zh": "一个三维生成模型根据提示词、照片或全景图构建高斯场景；完整版会额外生成起始视角看不到的区域。托管服务 Mundus Pro 采用另一种架构。",
+   "specs": "about 1 min (fast) or 11–15 min (walkable) on an RTX 4090 · 24 GB VRAM · free for research; own licence with a revenue limit for commercial use",
+   "keywords": [
+    "world generation",
+    "Gaussian splatting",
+    "text-to-3D",
+    "image-to-3D",
+    "panorama",
+    "open weights",
+    "Speridlabs"
+   ],
+   "video": {
+    "url": "https://speridlabs.com/assets/research/mundus/reel-720.mp4",
+    "platform": "mp4",
+    "id": "https://speridlabs.com/assets/research/mundus/reel-720.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "source_url": "https://speridlabs.com/research/mundus",
+   "images": [
+    "https://speridlabs.com/og?path=/research/mundus"
+   ],
+   "code_url": "https://github.com/speridlabs/mundus-dev",
+   "collections": [
+    "trend-explicit-3d",
+    "trend-open-weights"
+   ],
+   "paper": {},
+   "also": [],
+   "disciplines": [
+    "graphics",
+    "ml"
+   ]
+  },
+  {
+   "id": "yimu-team--yimu-v1",
+   "creator_ids": [
+    "yimu-team"
+   ],
+   "title": "YiMu v1",
+   "year": 2026,
+   "date": "2026-12-28",
+   "field": "avatars",
+   "sub": "portrait",
+   "modalities": [
+    "avatar",
+    "speech",
+    "flat-video"
+   ],
+   "inputs": [
+    "image",
+    "speech",
+    "text"
+   ],
+   "timing": "real-time",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "responsiveness",
+    "control",
+    "co-creation"
+   ],
+   "kind": "model",
+   "description": "An avatar that takes direction while it is on screen. From one picture, a voice sample and a stream of text instructions, it generates speech and video together; you can tell it what to say, when to pause, to pick up a mug or stand up, or to change the colour of its jacket mid-shot.",
+   "description_zh": "一个可以边出镜边听指挥的虚拟人。只需一张图片、一段声音样本和一连串文字指令，它就能同时生成语音和画面；你可以让它说什么、何时停顿、拿起杯子或站起来，也可以在镜头中途更换外套颜色。",
+   "idea_en": "Speech, gesture, object use and scene changes all go through one timed script, so the same performance can be specified line by line and varied one line at a time.",
+   "idea_zh": "语音、手势、使用物品和场景变化都写在同一份带时间的脚本里，因此可以逐行设定一场表演，也可以每次只改一行。",
+   "method": "MiniMax-H3 is adapted to causal generation by teacher forcing on general and then time-annotated avatar video, followed by few-step causal distillation and windowed distribution matching over long rollouts.",
+   "method_zh": "先在通用视频、再在带时间标注的虚拟人视频上用教师强制把 MiniMax-H3 改造成因果生成，然后进行少步因果蒸馏，并在长序列上做窗口化分布匹配。",
+   "specs": "1344×768 at 24 fps · 900 ms to first frame (parallel, low-precision inference; developer-reported) · 17-frame chunks · 32 kHz stereo · weights under the MiniMax H3 licence",
+   "keywords": [
+    "streaming avatar",
+    "audio-video generation",
+    "live editing",
+    "object interaction",
+    "voice control",
+    "open weights"
+   ],
+   "video": {
+    "url": "https://huggingface.co/YiMu-VidGen/YiMu-v1/resolve/main/assets/assistant.mp4",
+    "platform": "mp4",
+    "id": "https://huggingface.co/YiMu-VidGen/YiMu-v1/resolve/main/assets/assistant.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "source_url": "https://yimu-vidgen.github.io/v1/",
+   "images": [
+    "https://yimu-vidgen.github.io/v1/assets/img/yimu-share.png"
+   ],
+   "code_url": "https://github.com/YiMu-VidGen/YiMu",
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.45409",
+    "arxiv": "2612.45409",
+    "venue": "Technical report (arXiv 2026)",
+    "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control"
+   },
+   "also": [
+    "video"
+   ],
+   "collections": [
+    "trend-realtime",
+    "trend-native-audio",
+    "trend-open-weights"
+   ],
+   "title_zh": "YiMu v1：实时指挥你的虚拟人",
+   "disciplines": [
+    "ml"
+   ]
+  },
+  {
+   "id": "tencent-hunyuan--worldclaw-2",
+   "creator_ids": [
+    "tencent-hunyuan"
+   ],
+   "title": "WorldClaw 2.0",
+   "year": 2026,
+   "date": "2026-12-27",
+   "field": "worlds-3d",
+   "sub": "layout",
+   "modalities": [
+    "scene-3d",
+    "mesh",
+    "motion"
+   ],
+   "inputs": [
+    "text",
+    "image",
+    "spec"
+   ],
+   "timing": "offline",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "authoring",
+    "behavioral-plausibility",
+    "control"
+   ],
+   "kind": "research",
+   "description": "A team of agents builds a 3D world from text, a picture or rough geometry, and the world works: drawers open, an espresso machine and an air fryer have moving parts, and people, animals and robots move through it with simulated physics. Examples include a chalet where a robot shuts off an overflowing shower.",
+   "description_zh": "一组智能体根据文字、图片或粗略几何搭建三维世界，而且这个世界“能用”：抽屉可以拉开，咖啡机和空气炸锅有活动部件，人物、动物和机器人在物理模拟下活动其间。示例包括一座木屋，机器人会在里面关掉正在漫水的淋浴。",
+   "idea_en": "Moves from scenes you can look at to scenes where things can happen: the agents define the joints and motions an activity needs, then test them in a simulator.",
+   "idea_zh": "从“可以看的场景”走向“事情能够发生的场景”：智能体定义一项活动所需的关节和动作，再放进模拟器里检验。",
+   "method": "Hy4 writes a shared world script, builds terrain and places generated, retrieved or procedural assets; GPT-6.3 Astra or Claude Opus 5.5 refines the scene from rendered views, and MuJoCo simulates joints, characters and contacts both offline and during exploration.",
+   "method_zh": "Hy4 编写共享的世界脚本、构建地形，并放置生成、检索或程序化建模的资产；GPT-6.3 Astra 或 Claude Opus 5.5 根据渲染画面修正场景；MuJoCo 在离线检验和实时探索中模拟关节、角色与接触。",
+   "specs": "text, image or coarse 3D input · MuJoCo physics · paper and demos only; no code for 2.0 as of 30 December 2026",
+   "keywords": [
+    "agentic generation",
+    "interactive scene",
+    "articulated objects",
+    "physics simulation",
+    "character animation",
+    "腾讯混元"
+   ],
+   "video": {
+    "url": "https://tencent-hunyuan.github.io/Hunyuan3D-WorldClaw/media/worldclaw-2.0-full-demo-v66-en-1080p.mp4",
+    "platform": "mp4",
+    "id": "https://tencent-hunyuan.github.io/Hunyuan3D-WorldClaw/media/worldclaw-2.0-full-demo-v66-en-1080p.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "source_url": "https://tencent-hunyuan.github.io/Hunyuan3D-WorldClaw/",
+   "images": [
+    "https://tencent-hunyuan.github.io/Hunyuan3D-WorldClaw/assets/rift/classic-lanes.webp"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.43629",
+    "arxiv": "2612.43629",
+    "venue": "arXiv 2026",
+    "title": "WorldClaw 2.0: Agentic Generation of Interactive 3D Worlds"
+   },
+   "also": [
+    "assets"
+   ],
+   "collections": [
+    "trend-explicit-3d",
+    "trend-generated-rules"
+   ],
+   "title_zh": "WorldClaw 2.0：智能体生成可交互的三维世界",
    "disciplines": [
     "graphics",
     "ml"
@@ -23662,6 +24920,74 @@
    ]
   },
   {
+   "id": "ace-music--ace-music-v1-flash",
+   "creator_ids": [
+    "ace-music"
+   ],
+   "title": "ACE Music v1 Flash",
+   "year": 2026,
+   "date": "2026-12-11",
+   "field": "audio",
+   "sub": "sound",
+   "modalities": [
+    "audio"
+   ],
+   "inputs": [
+    "text",
+    "speech"
+   ],
+   "timing": "offline",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "authoring",
+    "diversity"
+   ],
+   "kind": "model",
+   "description": "A song generator that runs on a home computer. From a style description and lyrics it writes a complete song with vocals, and it starts playing within seconds, before the song is finished. It is the downloadable edition of the hosted ACE Music v1; the paper followed on 24 December.",
+   "description_zh": "一个能在家用电脑上运行的歌曲生成器。根据风格描述和歌词写出带人声的完整歌曲，并在整首歌完成之前，几秒内就开始播放。它是托管服务 ACE Music v1 的可下载版本；论文于 12 月 24 日发布。",
+   "idea_en": "Music for a scene can be made on the local machine and start almost at once, close to scoring a situation while it is happening.",
+   "idea_zh": "场景配乐可以在本地生成，并几乎立刻开始播放，接近于为正在发生的情境即时配乐。",
+   "method": "A looped 1.95B-parameter Transformer reuses its eight middle layers to write a song plan, an optional score and semantic music tokens, and a flow-matching diffusion Transformer renders overlapping windows of them as they arrive.",
+   "method_zh": "一个 19.5 亿参数的循环 Transformer 重复使用中间八层，写出歌曲规划、可选乐谱和音乐语义词元；流匹配扩散 Transformer 在词元到达时按重叠窗口渲染成音频。",
+   "specs": "8 GB VRAM · about 4.4 s to first sound on an RTX 5090 · 8.7× faster than real time on an H20 (developer-reported) · community licence for the weights",
+   "keywords": [
+    "music generation",
+    "text-to-song",
+    "local inference",
+    "streaming audio",
+    "looped transformer",
+    "open weights",
+    "third-party video"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=tCoC9O93i10",
+    "platform": "youtube",
+    "id": "tCoC9O93i10",
+    "thumbnail": "https://i.ytimg.com/vi/tCoC9O93i10/maxresdefault.jpg",
+    "embeddable": true
+   },
+   "source_url": "https://acemusic.ai/acemusic-v1-flash/",
+   "images": [
+    "https://acemusic.ai/public/assets/share-brand-2.png"
+   ],
+   "code_url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.40640",
+    "arxiv": "2612.40640",
+    "venue": "arXiv 2026",
+    "title": "ACE Music v1 Flash: Loop Is All You Need for SOTA Music Generation"
+   },
+   "collections": [
+    "trend-open-weights"
+   ],
+   "also": [],
+   "disciplines": [
+    "speech"
+   ]
+  },
+  {
    "id": "synthesia--express-live",
    "creator_ids": [
     "synthesia"
@@ -25570,6 +26896,7 @@
    ],
    "timing": "offline",
    "access": [
+    "open",
     "api",
     "product"
    ],
@@ -25578,13 +26905,13 @@
     "authoring"
    ],
    "kind": "model",
-   "description": "Sand.ai's flagship video model, released on 24 November 2026: it generates 1080p clips of 4 to 30 seconds with dialogue, sound effects and music in one pass, accepts up to 20 image, video and audio references, and can edit a chosen moment without regenerating the clip. It is served through Sand.ai's app and API; unlike MAGI-1 and the 114B MAGI-2 Preview of August 2026, the weights of the full model had not been published as of December 2026.",
-   "description_zh": "Sand.ai 于 2026 年 11 月 24 日发布的旗舰视频模型：一次生成 4 到 30 秒的 1080p 片段，同时带有对白、音效和音乐；最多接受 20 个图像、视频和音频参考，并能只修改片段中的某一刻而不必整段重做。模型通过 Sand.ai 的应用和 API 提供；与 MAGI-1 和 2026 年 8 月的 114B MAGI-2 Preview 不同，完整模型的权重截至 2026 年 12 月尚未公开。",
+   "description": "Sand.ai's flagship video model, released on 24 November 2026: it generates 1080p clips of 4 to 30 seconds with dialogue, sound effects and music in one pass, accepts up to 20 image, video and audio references, and can edit a chosen moment without regenerating the clip. It is served through Sand.ai's app and API. On 28 December 2026 Sand.ai also published the weights of the base model, which generates 540p or 720p video with stereo sound, under a licence that requires written permission for commercial use.",
+   "description_zh": "Sand.ai 于 2026 年 11 月 24 日发布的旗舰视频模型：一次生成 4 到 30 秒的 1080p 片段，同时带有对白、音效和音乐；最多接受 20 个图像、视频和音频参考，并能只修改片段中的某一刻而不必整段重做。模型通过 Sand.ai 的应用和 API 提供。2026 年 12 月 28 日，Sand.ai 还公开了基础模型的权重，可生成 540p 或 720p 的立体声有声视频；其许可证规定商业使用须取得书面授权。",
    "idea_en": "Half-minute scenes with sound at about a seventh of the price of comparable models make it cheaper to produce many variants of a staged situation, though the result is still watched rather than acted in.",
    "idea_zh": "带声音的半分钟场景，价格约为同类模型的七分之一，让批量制作同一情境的多个版本更便宜；但成品仍是用来看的，而不是可以在其中行动的。",
    "method": "Sand.ai describes a 480-billion-parameter mixture-of-experts video-and-audio model, about four times the size of its August 2026 preview, with multimodal reference conditioning and timeline-level control.",
    "method_zh": "Sand.ai 称这是一个 4800 亿参数的混合专家音视频模型，规模约为 2026 年 8 月预览版的四倍，支持多模态参考条件和时间线级别的控制。",
-   "specs": "480B parameters (mixture of experts) · 1080p · 4–30 s · native audio · up to 20 references · $0.08 per second via API · Artificial Analysis Video Arena v2.1 image-to-video with audio: 1,165 Elo on 2026-11-25, statistically tied for first (developer- and arena-reported)",
+   "specs": "480B parameters (mixture of experts) · 1080p · 4–30 s · native audio · up to 20 references · $0.08 per second via API · Artificial Analysis Video Arena v2.1 image-to-video with audio: 1,165 Elo on 2026-11-25, statistically tied for first (developer- and arena-reported) · open base weights: 540p/720p, 8 GPUs with about 240 GB each",
    "keywords": [
     "text-to-video",
     "image-to-video",
@@ -25603,9 +26930,11 @@
     "embeddable": true
    },
    "source_url": "https://sand.ai/blog/magi-2/",
+   "code_url": "https://github.com/SandAI-org/MAGI-2",
    "collections": [
     "trend-native-audio",
-    "trend-cost"
+    "trend-cost",
+    "trend-open-weights"
    ],
    "images": [],
    "paper": {},
@@ -26961,7 +28290,7 @@
    ],
    "timing": "full-duplex",
    "access": [
-    "research"
+    "open"
    ],
    "lenses": [
     "responsiveness",
@@ -26969,8 +28298,8 @@
     "co-creation"
    ],
    "kind": "research",
-   "description": "Duo v1 from Ant Research (inclusionAI) is a 'reciprocal world model': a generated person on screen keeps watching and hearing the user through camera and microphone while answering in real time, and can be interrupted, take objects the user holds up, change the scene around them or play audio-visual games without mouse or keyboard. The technical report appeared on 2026-11-11 with demo films; code and weights were linked but not yet public as of 2026-11-13.",
-   "description_zh": "Duo v1 是蚂蚁研究院（inclusionAI）提出的“互惠世界模型”：屏幕上生成的人物通过摄像头和麦克风持续看着、听着用户，同时实时回应，可以被打断，能“接过”用户举起的物品、改变身边的场景，或者在不用鼠标键盘的情况下一起玩视听游戏。技术报告于 2026-11-11 发布并附演示视频；截至 2026-11-13，页面列出的代码和权重尚未公开。",
+   "description": "Duo v1 from Ant Research (inclusionAI) is a 'reciprocal world model': a generated person on screen keeps watching and hearing the user through camera and microphone while answering in real time, and can be interrupted, take objects the user holds up, change the scene around them or play audio-visual games without mouse or keyboard. The technical report appeared on 2026-11-11 with demo films, and code and v1 weights followed. The Duo 1.2 weights, released on 28 December 2026, improve picture quality and turn-taking and remove the limit on session length; the team shows a three-hour session.",
+   "description_zh": "Duo v1 是蚂蚁研究院（inclusionAI）提出的“互惠世界模型”：屏幕上生成的人物通过摄像头和麦克风持续看着、听着用户，同时实时回应，可以被打断，能“接过”用户举起的物品、改变身边的场景，或者在不用鼠标键盘的情况下一起玩视听游戏。技术报告于 2026-11-11 发布并附演示视频，随后公开了代码和 v1 权重。2026 年 12 月 28 日发布的 Duo 1.2 权重提升了画质和轮流发言的自然度，并取消了时长限制；团队展示了一段连续三小时的会话。",
    "idea_en": "Treats the other person as part of the world model: the same system decides when to join in and renders the joint audio-visual response, which makes a shared situation, not just a talking head.",
    "idea_zh": "把“对方这个人”视为世界模型的一部分：同一个系统决定何时参与，并渲染出音视频一体的回应，构成的是一个共享情境，而不只是一个说话的头像。",
    "method": "An autoregressive Intent module adapted from a Qwen multimodal language model decides, chunk by chunk, whether and how to participate, and a causal audio-visual diffusion transformer initialised from MiniMax weights renders synchronised speech and half- or full-body video in roughly 0.7 s chunks (17 frames at 24 fps) on a shared timeline, with dual rollout distillation against train-test drift.",
@@ -27003,8 +28332,10 @@
    "source_url": "https://duo-v1.github.io/",
    "collections": [
     "trend-full-duplex",
-    "trend-world-simulators"
+    "trend-world-simulators",
+    "trend-open-weights"
    ],
+   "code_url": "https://github.com/inclusionAI/Duo",
    "title_zh": "Duo v1：面向全双工交互的互惠世界模型",
    "disciplines": [
     "ml",
@@ -39234,14 +40565,14 @@
    ],
    "date": "2026-08-07",
    "video": {
-    "url": "https://tencent-hunyuan.github.io/Hunyuan3D-WorldClaw/media/worldclaw-teaser.mp4",
+    "url": "https://tencent-hunyuan.github.io/Hunyuan3D-WorldClaw/v1/media/worldclaw-teaser.mp4",
     "platform": "mp4",
-    "id": "https://tencent-hunyuan.github.io/Hunyuan3D-WorldClaw/media/worldclaw-teaser.mp4",
+    "id": "https://tencent-hunyuan.github.io/Hunyuan3D-WorldClaw/v1/media/worldclaw-teaser.mp4",
     "thumbnail": "",
     "embeddable": true
    },
    "images": [
-    "https://tencent-hunyuan.github.io/Hunyuan3D-WorldClaw/assets/worldclaw-share.jpg"
+    "https://tencent-hunyuan.github.io/Hunyuan3D-WorldClaw/v1/assets/worldclaw-share.jpg"
    ],
    "paper": {
     "title": "WorldClaw: Agentic 3D Open-World Generation at Scale",
@@ -39249,7 +40580,7 @@
     "arxiv": "2608.05248",
     "url": "https://arxiv.org/abs/2608.05248"
    },
-   "source_url": "https://tencent-hunyuan.github.io/Hunyuan3D-WorldClaw/",
+   "source_url": "https://tencent-hunyuan.github.io/Hunyuan3D-WorldClaw/v1/",
    "code_url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-WorldClaw",
    "collections": [
     "trend-explicit-3d"
@@ -104550,6 +105881,47 @@
  ],
  "updates": [
   {
+   "date": "2026-12-30",
+   "title_en": "Latest research, December 2026: imagined things in your camera view, open models that talk while they act, and worlds built by teams of agents",
+   "title_zh": "2026 年 12 月最新研究：出现在摄像头画面里的想象之物、边说边做的开源模型，以及由智能体团队搭建的世界",
+   "summary_en": "15 new entries, mostly from 27–29 December. Ant Group's Glimmer adds described things to a live camera view; MiniCPM-o 5.5 and LLaDA3.0-Live are open voice models that keep talking while tools run; YiMu and GWM-Elysium take direction while they generate. WorldClaw 2.0 and VividWorld use agents to build 3D worlds with working parts and motion, and Mundus Dev makes a walkable scene on one consumer GPU.",
+   "summary_zh": "新增 15 个条目，大多来自 12 月 27 日至 29 日。蚂蚁集团的 Glimmer 把用文字描述的东西加进实时摄像头画面；MiniCPM-o 5.5 与 LLaDA3.0-Live 是工具运行时仍能继续对话的开源语音模型；YiMu 和 GWM-Elysium 可以在生成过程中接受指令。WorldClaw 2.0 与 VividWorld 用智能体搭建带活动部件和动态的三维世界，Mundus Dev 则能在单张消费级 GPU 上生成可以走动的场景。",
+   "changes": [
+    {
+     "en": "Sand.ai published the weights of the MAGI-2 base model on 28 December 2026: 482B parameters, 540p or 720p video with stereo sound. It needs eight GPUs with about 240 GB of memory each, and commercial use needs a separate licence.",
+     "zh": "Sand.ai 于 2026 年 12 月 28 日公开 MAGI-2 基础模型的权重：4820 亿参数，可生成 540p 或 720p 的立体声有声视频。运行需要 8 张各约 240 GB 显存的 GPU，商业使用须另行取得许可。",
+     "url": "https://huggingface.co/sand-ai/MAGI-2"
+    },
+    {
+     "en": "Ant Group released the weights of Duo 1.2 on 28 December 2026: better picture quality, more natural turn-taking and no limit on session length.",
+     "zh": "蚂蚁集团于 2026 年 12 月 28 日发布 Duo 1.2 的权重：画质更好，轮流发言更自然，会话时长不再受限。",
+     "url": "https://github.com/inclusionAI/Duo"
+    },
+    {
+     "en": "Alibaba released the Qwen-Audio-4 voice models on 30 December 2026, including Qwen-Audio-4-Live, which listens and speaks at the same time; it follows Qwen-Audio-3.1-Live of November.",
+     "zh": "阿里巴巴于 2026 年 12 月 30 日发布 Qwen-Audio-4 系列语音模型，其中 Qwen-Audio-4-Live 可以同时听和说，是 11 月 Qwen-Audio-3.1-Live 的后续版本。",
+     "url": "https://technode.com/2026/12/30/alibaba-launches-qwen-audio-4-models-trained-partly-on-its-own-ai-chips/"
+    }
+   ],
+   "works": [
+    "openbmb--minicpm-o-5-5",
+    "ant-group--llada3-live",
+    "sperid-labs--mundus-dev",
+    "opengwm--gwm-elysium-v1",
+    "yimu-team--yimu-v1",
+    "tencent-hunyuan--worldclaw-2",
+    "wuyang-li--glimmer",
+    "sibo-wu--genfusion360",
+    "zijie-wu--worldbind",
+    "zhengyuan-lin--vividworld",
+    "haowen-sun--panoexchange",
+    "siyuan-ma--pixelworld",
+    "jingchuan-hu--strokeform",
+    "ace-music--ace-music-v1-flash",
+    "bohan-li--omninwm-fast"
+   ]
+  },
+  {
    "date": "2026-12-27",
    "title_en": "Latest research, December 2026: a conversational agent with a body in VR, and worlds that remember what your hands did",
    "title_zh": "2026 年 12 月最新研究：在 VR 中拥有身体的对话智能体，以及记得你双手做过什么的世界",
@@ -105588,6 +106960,20 @@
    }
   ],
   "items": [
+   {
+    "id": "wuyang-li--glimmer",
+    "group": "new",
+    "added": "2026-12-30",
+    "en": "Describe something and it appears in your phone's live camera view, moving as if it were there.",
+    "zh": "说出一样东西，它就出现在手机的实时画面里，像真的在那儿一样活动。"
+   },
+   {
+    "id": "siyuan-ma--pixelworld",
+    "group": "surprising",
+    "added": "2026-12-30",
+    "en": "Video without a video model: a language model writes code that paints every frame.",
+    "zh": "没有视频模型的视频：语言模型写代码，逐帧画出画面。"
+   },
    {
     "id": "vasu-agrawal--i-erica",
     "group": "new",

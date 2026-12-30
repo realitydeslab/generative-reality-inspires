@@ -2444,10 +2444,10 @@
    ],
    "date": "2026-08-07",
    "video": {
-    "url": "https://tencent-hunyuan.github.io/Hunyuan3D-WorldClaw/media/worldclaw-teaser.mp4"
+    "url": "https://tencent-hunyuan.github.io/Hunyuan3D-WorldClaw/v1/media/worldclaw-teaser.mp4"
    },
    "images": [
-    "https://tencent-hunyuan.github.io/Hunyuan3D-WorldClaw/assets/worldclaw-share.jpg"
+    "https://tencent-hunyuan.github.io/Hunyuan3D-WorldClaw/v1/assets/worldclaw-share.jpg"
    ],
    "paper": {
     "title": "WorldClaw: Agentic 3D Open-World Generation at Scale",
@@ -2455,7 +2455,7 @@
     "arxiv": "2608.05248",
     "url": "https://arxiv.org/abs/2608.05248"
    },
-   "source_url": "https://tencent-hunyuan.github.io/Hunyuan3D-WorldClaw/",
+   "source_url": "https://tencent-hunyuan.github.io/Hunyuan3D-WorldClaw/v1/",
    "code_url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-WorldClaw",
    "collections": [
     "trend-explicit-3d"

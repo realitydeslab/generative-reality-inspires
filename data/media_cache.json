@@ -25247,5 +25247,327 @@
   "ok": true,
   "type": "image",
   "content_type": "image/jpeg"
+ },
+ "video:youtube:VZRT1rIzvOo": {
+  "url": "https://www.youtube.com/watch?v=VZRT1rIzvOo",
+  "ok": true,
+  "platform": "youtube",
+  "id": "VZRT1rIzvOo",
+  "title": "🚀 MiniCPM-o 5.5 is now open source, the first native full-duplex omnimodal agent model.",
+  "author": "OpenBMB",
+  "thumbnail": "https://i.ytimg.com/vi/VZRT1rIzvOo/hqdefault.jpg"
+ },
+ "img:https://raw.githubusercontent.com/OpenBMB/MiniCPM-o/main/assets/minicpmo5dot5/video_cover.png": {
+  "url": "https://raw.githubusercontent.com/OpenBMB/MiniCPM-o/main/assets/minicpmo5dot5/video_cover.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "video:mp4:https://www.inclusion-ai.org/LLaDA-Research/research/llada3-live/voice.mp4": {
+  "url": "https://www.inclusion-ai.org/LLaDA-Research/research/llada3-live/voice.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://www.inclusion-ai.org/LLaDA-Research/research/llada3-live/voice.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://inclusionai.github.io/LLaDA-Research/research/llada3-live/search.webp": {
+  "url": "https://inclusionai.github.io/LLaDA-Research/research/llada3-live/search.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "arxiv:2612.44721": {
+  "arxiv": "2612.44721",
+  "ok": true,
+  "type": "arxiv",
+  "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.44721"
+ },
+ "video:mp4:https://speridlabs.com/assets/research/mundus/reel-720.mp4": {
+  "url": "https://speridlabs.com/assets/research/mundus/reel-720.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://speridlabs.com/assets/research/mundus/reel-720.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://speridlabs.com/og?path=/research/mundus": {
+  "url": "https://speridlabs.com/og?path=/research/mundus",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:mp4:https://opengwm.github.io/GWM-Elysium-v1/media/clips/overview_intro_film.mp4": {
+  "url": "https://opengwm.github.io/GWM-Elysium-v1/media/clips/overview_intro_film.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://opengwm.github.io/GWM-Elysium-v1/media/clips/overview_intro_film.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://opengwm.github.io/GWM-Elysium-v1/media/thumbs/sp_01_museum_hmd.jpg": {
+  "url": "https://opengwm.github.io/GWM-Elysium-v1/media/thumbs/sp_01_museum_hmd.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2612.45408": {
+  "arxiv": "2612.45408",
+  "ok": true,
+  "type": "arxiv",
+  "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.45408"
+ },
+ "video:mp4:https://huggingface.co/YiMu-VidGen/YiMu-v1/resolve/main/assets/assistant.mp4": {
+  "url": "https://huggingface.co/YiMu-VidGen/YiMu-v1/resolve/main/assets/assistant.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://huggingface.co/YiMu-VidGen/YiMu-v1/resolve/main/assets/assistant.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://yimu-vidgen.github.io/v1/assets/img/yimu-share.png": {
+  "url": "https://yimu-vidgen.github.io/v1/assets/img/yimu-share.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2612.45409": {
+  "arxiv": "2612.45409",
+  "ok": true,
+  "type": "arxiv",
+  "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.45409"
+ },
+ "video:mp4:https://tencent-hunyuan.github.io/Hunyuan3D-WorldClaw/media/worldclaw-2.0-full-demo-v66-en-1080p.mp4": {
+  "url": "https://tencent-hunyuan.github.io/Hunyuan3D-WorldClaw/media/worldclaw-2.0-full-demo-v66-en-1080p.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://tencent-hunyuan.github.io/Hunyuan3D-WorldClaw/media/worldclaw-2.0-full-demo-v66-en-1080p.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://tencent-hunyuan.github.io/Hunyuan3D-WorldClaw/assets/rift/classic-lanes.webp": {
+  "url": "https://tencent-hunyuan.github.io/Hunyuan3D-WorldClaw/assets/rift/classic-lanes.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "arxiv:2612.43629": {
+  "arxiv": "2612.43629",
+  "ok": true,
+  "type": "arxiv",
+  "title": "WorldClaw 2.0: Agentic Generation of Interactive 3D Worlds",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.43629"
+ },
+ "video:mp4:https://glimmer-antgroup.github.io/Glimmer/media/product/Demo.mp4": {
+  "url": "https://glimmer-antgroup.github.io/Glimmer/media/product/Demo.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://glimmer-antgroup.github.io/Glimmer/media/product/Demo.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://glimmer-antgroup.github.io/Glimmer/assets/posters/african-savanna__Glimmer.jpg": {
+  "url": "https://glimmer-antgroup.github.io/Glimmer/assets/posters/african-savanna__Glimmer.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2612.44688": {
+  "arxiv": "2612.44688",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Bringing Imagination to Life in Generative Augmented Reality",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.44688"
+ },
+ "video:mp4:https://sibo2rr.github.io/GenFusion360/asset/project-film/genfusion360.mp4": {
+  "url": "https://sibo2rr.github.io/GenFusion360/asset/project-film/genfusion360.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://sibo2rr.github.io/GenFusion360/asset/project-film/genfusion360.mp4",
+  "content_type": "video/mp4"
+ },
+ "arxiv:2612.47188": {
+  "arxiv": "2612.47188",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Imagine a World with an Evolving Panoramic Memory",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.47188"
+ },
+ "video:mp4:https://jarrentwu1031.github.io/WorldBind/teaser_videos/classroom_worldbind_orbia_o3_long.mp4": {
+  "url": "https://jarrentwu1031.github.io/WorldBind/teaser_videos/classroom_worldbind_orbia_o3_long.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://jarrentwu1031.github.io/WorldBind/teaser_videos/classroom_worldbind_orbia_o3_long.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://jarrentwu1031.github.io/WorldBind/assets/posters/teaser--classroom.jpg": {
+  "url": "https://jarrentwu1031.github.io/WorldBind/assets/posters/teaser--classroom.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2612.47186": {
+  "arxiv": "2612.47186",
+  "ok": true,
+  "type": "arxiv",
+  "title": "WorldBind: Surfel-Anchored Memory for Persistent World Generation",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.47186"
+ },
+ "video:mp4:https://zylinh.github.io/VividWorld/media/film/film.mp4": {
+  "url": "https://zylinh.github.io/VividWorld/media/film/film.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://zylinh.github.io/VividWorld/media/film/film.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://zylinh.github.io/VividWorld/thumb.jpg": {
+  "url": "https://zylinh.github.io/VividWorld/thumb.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2612.46643": {
+  "arxiv": "2612.46643",
+  "ok": true,
+  "type": "arxiv",
+  "title": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.46643"
+ },
+ "video:mp4:https://haowensun-me.github.io/panoexchange/static/videos/overview.mp4": {
+  "url": "https://haowensun-me.github.io/panoexchange/static/videos/overview.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://haowensun-me.github.io/panoexchange/static/videos/overview.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://haowensun-me.github.io/panoexchange/static/images/fig_teaser.webp": {
+  "url": "https://haowensun-me.github.io/panoexchange/static/images/fig_teaser.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "arxiv:2612.47118": {
+  "arxiv": "2612.47118",
+  "ok": true,
+  "type": "arxiv",
+  "title": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.47118"
+ },
+ "video:mp4:https://spherelab.ai/PixelWorld/media/pixelworld_promo_v2.mp4": {
+  "url": "https://spherelab.ai/PixelWorld/media/pixelworld_promo_v2.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://spherelab.ai/PixelWorld/media/pixelworld_promo_v2.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://spherelab.ai/PixelWorld/media/pixelworld_promo_v2_poster.jpg": {
+  "url": "https://spherelab.ai/PixelWorld/media/pixelworld_promo_v2_poster.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2612.47147": {
+  "arxiv": "2612.47147",
+  "ok": true,
+  "type": "arxiv",
+  "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.47147"
+ },
+ "video:mp4:https://pixelai-team.github.io/TaoGesture/playground/en/tour.mp4": {
+  "url": "https://pixelai-team.github.io/TaoGesture/playground/en/tour.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://pixelai-team.github.io/TaoGesture/playground/en/tour.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://pixelai-team.github.io/TaoGesture/assets/demos/multi.jpg": {
+  "url": "https://pixelai-team.github.io/TaoGesture/assets/demos/multi.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2612.46211": {
+  "arxiv": "2612.46211",
+  "ok": true,
+  "type": "arxiv",
+  "title": "StrokeForm: Semantic Co-Speech Gesture Generation with Kinematically Grounded Motion Tokens",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.46211"
+ },
+ "video:youtube:tCoC9O93i10": {
+  "url": "https://www.youtube.com/watch?v=tCoC9O93i10",
+  "ok": true,
+  "platform": "youtube",
+  "id": "tCoC9O93i10",
+  "title": "This FREE Open-Source Music AI Just Beat Suno v6 on Benchmarks! (16 Live Genre & Language Tests)",
+  "author": "AIQUEST",
+  "thumbnail": "https://i.ytimg.com/vi/tCoC9O93i10/hqdefault.jpg"
+ },
+ "img:https://acemusic.ai/public/assets/share-brand-2.png": {
+  "url": "https://acemusic.ai/public/assets/share-brand-2.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2612.40640": {
+  "arxiv": "2612.40640",
+  "ok": true,
+  "type": "arxiv",
+  "title": "ACE Music v1 Flash: Loop Is All You Need for SOTA Music Generation",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.40640"
+ },
+ "video:mp4:https://omninwm-fast.pages.dev/media/teaser.mp4": {
+  "url": "https://omninwm-fast.pages.dev/media/teaser.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://omninwm-fast.pages.dev/media/teaser.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://omninwm-fast.pages.dev/media/teaser.jpg": {
+  "url": "https://omninwm-fast.pages.dev/media/teaser.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2612.46525": {
+  "arxiv": "2612.46525",
+  "ok": true,
+  "type": "arxiv",
+  "title": "OmniNWM-fast: Real-Time Interactive 4D World Modeling for Autonomous Driving",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.46525"
+ },
+ "video:mp4:https://tencent-hunyuan.github.io/Hunyuan3D-WorldClaw/v1/media/worldclaw-teaser.mp4": {
+  "url": "https://tencent-hunyuan.github.io/Hunyuan3D-WorldClaw/v1/media/worldclaw-teaser.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://tencent-hunyuan.github.io/Hunyuan3D-WorldClaw/v1/media/worldclaw-teaser.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://tencent-hunyuan.github.io/Hunyuan3D-WorldClaw/v1/assets/worldclaw-share.jpg": {
+  "url": "https://tencent-hunyuan.github.io/Hunyuan3D-WorldClaw/v1/assets/worldclaw-share.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:VZRT1rIzvOo": {
+  "url": "https://i.ytimg.com/vi/VZRT1rIzvOo/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:tCoC9O93i10": {
+  "url": "https://i.ytimg.com/vi/tCoC9O93i10/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
  }
 }

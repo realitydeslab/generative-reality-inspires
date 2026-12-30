@@ -801,10 +801,10 @@
   },
   {
    "name": "ACE Music V1 Flash (open weights, 2026-12-11)",
-   "why": "Local edition of a hosted song model: reported to produce songs of up to 10 minutes at 48 kHz on an 8 GB GPU, with native ComfyUI support; weights under a community licence. Found through a third-party roundup; the model card and an official video were not checked.",
+   "why": "Added in latest-2026-12i as ace-music--ace-music-v1-flash. Local edition of a hosted song model: reported to produce songs of up to 10 minutes at 48 kHz on an 8 GB GPU, with native ComfyUI support; weights under a community licence. Found through a third-party roundup; the model card and an official video were not checked.",
    "link": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
    "found_via": "seed",
-   "status": "open"
+   "status": "duplicate"
   },
   {
    "name": "The Endless Museum (VR museum built from Wikipedia, announced 2026-12-15)",
