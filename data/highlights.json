@@ -31,6 +31,20 @@
  ],
  "items": [
   {
+   "id": "openai--gpt-ada",
+   "group": "new",
+   "added": "2026-12-31",
+   "en": "Download and play two small games whose worlds were built by an AI model in two weeks.",
+   "zh": "下载试玩两个小游戏：它们的世界由 AI 模型在两周内搭建完成。"
+  },
+  {
+   "id": "steve-darlow--pocket-avatar",
+   "group": "fun",
+   "added": "2026-12-31",
+   "en": "Turn one photo into someone who talks back, right in your browser.",
+   "zh": "在浏览器里，把一张照片变成会和你对话的人。"
+  },
+  {
    "id": "wuyang-li--glimmer",
    "group": "new",
    "added": "2026-12-30",

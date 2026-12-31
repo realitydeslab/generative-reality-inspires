@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30",
+ "generated": "2026-12-31",
  "taxonomy": {
   "fields": [
    {
@@ -2155,7 +2155,7 @@
    "discovered_via": "seed",
    "based": "San Francisco, CA, US",
    "based_zh": "美国加州旧金山",
-   "work_count": 19
+   "work_count": 20
   },
   {
    "id": "nvidia",
@@ -3158,7 +3158,7 @@
    "why_zh": "开源的混元3D 模型是全球使用最多的三维生成模型之一，HY-Motion 则把文生动作扩展到十亿参数规模。",
    "based_zh": "中国深圳",
    "discovered_via": "seed",
-   "work_count": 28
+   "work_count": 29
   },
   {
    "id": "adobe",
@@ -4174,7 +4174,7 @@
    "why_zh": "Qwen-Omni 是实验室可以自行部署的最强开源“语音进、语音出”模型之一。",
    "based_zh": "中国杭州",
    "discovered_via": "seed",
-   "work_count": 24
+   "work_count": 25
   },
   {
    "id": "openbmb",
@@ -12041,6 +12041,147 @@
    "work_count": 1
   },
   {
+   "id": "louison-lu",
+   "links": {
+    "site": "https://louisonlu.github.io/"
+   },
+   "connected_to": [],
+   "name": "Louison Lu",
+   "kind": "person",
+   "role": "Researcher, University of Southern California",
+   "role_zh": "南加州大学研究者",
+   "based": "Los Angeles, USA",
+   "based_zh": "美国洛杉矶",
+   "bio": "Co-first author, with Qi Pan, of PwP, a 360° video model made with Bosch Research.",
+   "bio_zh": "与 Qi Pan 同为 PwP 的共同第一作者；PwP 是与博世研究院合作的 360° 视频模型。",
+   "why": "Makes full surround video for fields where no 360° footage exists.",
+   "why_zh": "为缺少 360° 素材的领域生成完整的环绕视频。",
+   "disciplines": [
+    "graphics",
+    "ml"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "minghong-cai",
+   "links": {
+    "site": "https://cinelong.github.io/project"
+   },
+   "connected_to": [],
+   "name": "Minghong Cai",
+   "kind": "person",
+   "role": "Researcher, The Chinese University of Hong Kong",
+   "role_zh": "香港中文大学研究者",
+   "based": "Hong Kong, China",
+   "based_zh": "中国香港",
+   "bio": "First author of CineLong, a long multi-shot video model with sound.",
+   "bio_zh": "多镜头有声长视频模型 CineLong 的第一作者。",
+   "why": "Works on keeping people, voices and places the same across minutes of generated video.",
+   "why_zh": "研究如何让人物、声音和地点在几分钟的生成视频中保持一致。",
+   "disciplines": [
+    "ml",
+    "graphics"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "shengrong-gu",
+   "links": {
+    "site": "https://mahfaerac.github.io/DaCapo/",
+    "github": "https://github.com/Mahfaerac"
+   },
+   "connected_to": [],
+   "name": "Shengrong Gu",
+   "kind": "person",
+   "role": "Researcher, Nanjing University",
+   "role_zh": "南京大学研究者",
+   "based": "Nanjing, China",
+   "based_zh": "中国南京",
+   "bio": "First author of DaCapo, a character replacement system made with Tencent and HKUST.",
+   "bio_zh": "角色替换系统 DaCapo 的第一作者，该系统与腾讯、香港科技大学合作完成。",
+   "why": "Swaps who appears in a long video while keeping the performance and the scene.",
+   "why_zh": "在保留表演和场景的前提下，替换长视频中出现的人。",
+   "disciplines": [
+    "graphics",
+    "ml"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "steve-darlow",
+   "links": {
+    "site": "https://darlow.me",
+    "github": "https://github.com/kerpopule",
+    "huggingface": "https://huggingface.co/darlow"
+   },
+   "connected_to": [],
+   "name": "Steve Darlow",
+   "kind": "person",
+   "role": "Independent developer",
+   "role_zh": "独立开发者",
+   "based": "Not stated",
+   "based_zh": "未注明",
+   "bio": "Maker of Pocket Avatar, an open-source talking avatar that runs in a web page.",
+   "bio_zh": "开源项目 Pocket Avatar 的作者，这是一个在网页中运行的对话虚拟人。",
+   "why": "Brings a conversational face to ordinary phones and laptops without a server.",
+   "why_zh": "不用服务器，就让会对话的面孔出现在普通手机和笔记本电脑上。",
+   "disciplines": [
+    "ml",
+    "hci"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "yuning-gong",
+   "links": {
+    "site": "https://ealicesora.github.io/TerraWeld/"
+   },
+   "connected_to": [
+    "tencent-hunyuan"
+   ],
+   "name": "Yuning Gong",
+   "kind": "person",
+   "role": "Researcher, Sichuan University and Tencent",
+   "role_zh": "四川大学与腾讯研究者",
+   "based": "Chengdu, China",
+   "based_zh": "中国成都",
+   "bio": "Co-first author, with Chenjie Cao, of TerraWeld, a method for turning generated views into 3D worlds.",
+   "bio_zh": "与 Chenjie Cao 同为 TerraWeld 的共同第一作者，该方法把生成的视图变成三维世界。",
+   "why": "Works on generated places that hold together when you return to them.",
+   "why_zh": "研究重访时仍保持一致的生成场景。",
+   "disciplines": [
+    "graphics"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "younggeun-lee",
+   "links": {
+    "github": "https://github.com/Younggeun-L"
+   },
+   "connected_to": [],
+   "name": "Younggeun Lee",
+   "kind": "person",
+   "role": "Researcher, Sungkyunkwan University",
+   "role_zh": "成均馆大学研究者",
+   "based": "South Korea",
+   "based_zh": "韩国",
+   "bio": "Co-first author, with Byeonghyeon Lee, of FlashLVSM, a fast neural renderer for captured scenes.",
+   "bio_zh": "与 Byeonghyeon Lee 同为 FlashLVSM 的共同第一作者，这是一个用于实拍场景的快速神经渲染器。",
+   "why": "Makes a photographed place viewable at headset-class frame rates without building a 3D model.",
+   "why_zh": "不建三维模型，也能以头显级帧率浏览拍摄过的地点。",
+   "disciplines": [
+    "graphics"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
    "id": "blender-foundation",
    "links": {
     "site": "https://www.blender.org",
@@ -18961,7 +19102,7 @@
    "why_zh": "其“Yan 团队”展示了 1080p、60 fps 的游戏模拟，以及可用文字编辑的世界。",
    "based_zh": "中国深圳",
    "discovered_via": "tencent-hunyuan",
-   "work_count": 4
+   "work_count": 6
   },
   {
    "id": "pixverse",
@@ -20745,6 +20886,287 @@
    ]
   },
   {
+   "id": "minghong-cai--cinelong",
+   "creator_ids": [
+    "minghong-cai"
+   ],
+   "title": "CineLong",
+   "year": 2026,
+   "date": "2026-12-30",
+   "field": "video",
+   "sub": "realtime",
+   "modalities": [
+    "flat-video",
+    "speech",
+    "audio"
+   ],
+   "inputs": [
+    "text",
+    "image"
+   ],
+   "timing": "offline",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "persistence",
+    "perceptual-realism"
+   ],
+   "kind": "model",
+   "description": "Generates stories several minutes long, with many shots, speech and sound, and keeps the same characters, voices and places when they return. Code, weights and a test set are public.",
+   "description_zh": "生成长达数分钟、包含多个镜头、对白和声音的故事，人物、嗓音和地点再次出现时仍保持一致。代码、权重和测试集均已公开。",
+   "idea_en": "Remembers how someone sounded as well as how they looked, so a scenario can bring a person back minutes later as the same person.",
+   "idea_zh": "不仅记得一个人的样子，也记得他的声音，因此情境可以在几分钟后让同一个人再次出现。",
+   "method": "An add-on to MiniMax-H3 makes the video in chunks; an agent picks which earlier shots and sounds to recall for each new chunk, and training includes the model's own errors so that mistakes build up less.",
+   "method_zh": "以 MiniMax-H3 的附加模块分段生成视频；智能体为每个新片段挑选需要回忆的早期镜头和声音，训练时还加入模型自身的误差，以减少错误累积。",
+   "specs": "sample film 196 s, 832×480 · trained on 708,794 videos (about 20,000 hours)",
+   "keywords": [
+    "long video",
+    "multi-shot",
+    "audio-visual",
+    "memory",
+    "narrative",
+    "MiniMax H3",
+    "open weights"
+   ],
+   "video": {
+    "url": "https://cinelong.github.io/project/videos/featured/mammamia_agent_from_5p5s.mp4",
+    "platform": "mp4",
+    "id": "https://cinelong.github.io/project/videos/featured/mammamia_agent_from_5p5s.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.48799",
+    "arxiv": "2612.48799",
+    "venue": "ICLR 2027",
+    "title": "CineLong: Consistent Long-Horizon Multi-Shot Audio-Visual Generation"
+   },
+   "source_url": "https://cinelong.github.io/project",
+   "code_url": "https://github.com/onevfall/CineLong",
+   "collections": [
+    "trend-native-audio",
+    "trend-open-weights",
+    "ml-conf"
+   ],
+   "images": [],
+   "also": [],
+   "title_zh": "CineLong：连贯的多镜头有声长视频",
+   "disciplines": [
+    "graphics",
+    "ml"
+   ]
+  },
+  {
+   "id": "steve-darlow--pocket-avatar",
+   "creator_ids": [
+    "steve-darlow"
+   ],
+   "title": "Pocket Avatar",
+   "year": 2026,
+   "date": "2026-12-30",
+   "field": "avatars",
+   "sub": "conversational",
+   "modalities": [
+    "avatar",
+    "speech",
+    "dialogue"
+   ],
+   "inputs": [
+    "image",
+    "speech",
+    "text"
+   ],
+   "timing": "turn-based",
+   "access": [
+    "open",
+    "product"
+   ],
+   "lenses": [
+    "authoring",
+    "responsiveness"
+   ],
+   "kind": "open-source",
+   "description": "An open-source avatar that runs inside a web page: one photo becomes a face that speaks, listens, nods and can be interrupted. Pictures and voice stay in the browser, and with a small downloaded language model it can hold a conversation offline. It speaks 31 languages. The developer notes that hands do not gesture and the head does not turn far.",
+   "description_zh": "一个在网页中运行的开源虚拟人：一张照片就能变成会说话、会倾听、会点头、也能被打断的面孔。照片和声音都留在浏览器里；再下载一个小型语言模型，就能离线对话。它支持 31 种语言。开发者说明，它的手不会做手势，头部转动幅度也有限。",
+   "idea_en": "Participants could talk to a generated person on their own phone, with no server receiving their face or voice.",
+   "idea_zh": "参与者可以在自己的手机上与生成的人物交谈，没有服务器接收他们的面孔或声音。",
+   "method": "A larger talking-head network runs once to learn a new face; after that a 2.1 MB network draws each frame on the device's graphics chip through WebGPU.",
+   "method_zh": "较大的说话人头网络只运行一次，用来学习新面孔；之后由一个 2.1 MB 的网络通过 WebGPU 在设备的图形芯片上绘制每一帧。",
+   "specs": "2.1 MB face renderer · 60 fps · 31 languages · needs WebGPU (Chrome or Edge 121+, Safari 26+) · code Apache 2.0, models CC BY 4.0 (developer-reported)",
+   "keywords": [
+    "talking head",
+    "in-browser",
+    "WebGPU",
+    "on-device",
+    "privacy",
+    "offline",
+    "open source"
+   ],
+   "video": {
+    "url": "https://cdn.jsdelivr.net/gh/kerpopule/pocket-avatar@1.0.0/docs/pocket-avatar.mp4",
+    "platform": "mp4",
+    "id": "https://cdn.jsdelivr.net/gh/kerpopule/pocket-avatar@1.0.0/docs/pocket-avatar.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "images": [
+    "https://cdn.jsdelivr.net/gh/kerpopule/pocket-avatar@1.0.0/docs/hero.webp"
+   ],
+   "source_url": "https://darlow.me/avatar",
+   "code_url": "https://github.com/kerpopule/pocket-avatar",
+   "collections": [
+    "trend-open-weights",
+    "trend-cost"
+   ],
+   "paper": {},
+   "also": [],
+   "title_zh": "口袋虚拟人 Pocket Avatar",
+   "disciplines": [
+    "hci",
+    "ml"
+   ]
+  },
+  {
+   "id": "alibaba-tongyi--qwen-audio-4-live",
+   "creator_ids": [
+    "alibaba-tongyi"
+   ],
+   "title": "Qwen-Audio-4-Live",
+   "year": 2026,
+   "date": "2026-12-30",
+   "field": "audio",
+   "sub": "duplex-speech",
+   "modalities": [
+    "speech",
+    "dialogue"
+   ],
+   "inputs": [
+    "speech",
+    "text"
+   ],
+   "timing": "full-duplex",
+   "access": [
+    "api"
+   ],
+   "lenses": [
+    "responsiveness",
+    "reactivity",
+    "behavioral-plausibility"
+   ],
+   "kind": "model",
+   "description": "Alibaba Qwen's newer hosted voice model, which listens and speaks at the same time. It uses context, intonation and pauses to tell hesitation or an \"uh-huh\" from a real interruption, can cut in itself, and handles conversations with several people. Harder tasks go to a background model while the talk continues. It was released with separate speech recognition and text-to-speech models.",
+   "description_zh": "阿里巴巴通义千问较新的托管语音模型，可以同时听和说。它根据语境、语调和停顿区分犹豫、附和与真正的打断，也会主动插话，并支持多人对话。较难的任务交给后台模型处理，对话照常继续。同时发布的还有独立的语音识别模型和语音合成模型。",
+   "idea_en": "A spoken character that can also interrupt you, and that can wait on standby at half price, which suits long sessions where people are often silent.",
+   "idea_zh": "一个也会打断你的语音角色；待机时按半价计费，适合参与者经常沉默的长时间会话。",
+   "method": "A foreground speech model handles the conversation and simple tool calls, and passes complex tasks to a background reasoning model; each has its own set of tools.",
+   "method_zh": "前台语音模型负责对话和简单的工具调用，把复杂任务交给后台推理模型；两者各有自己的工具集。",
+   "specs": "$0.00065 per active second, $0.000325 on standby (international) · 64K input context · hosted API only",
+   "keywords": [
+    "full-duplex",
+    "speech-to-speech",
+    "voice agent",
+    "interruption",
+    "multi-party",
+    "task delegation",
+    "通义千问",
+    "third-party video"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=qkVZLnmK7Zw",
+    "platform": "youtube",
+    "id": "qkVZLnmK7Zw",
+    "thumbnail": "https://i.ytimg.com/vi/qkVZLnmK7Zw/maxresdefault.jpg",
+    "embeddable": true
+   },
+   "images": [
+    "https://pbs.twimg.com/media/Ha1Yb5fbcAAJR5J.jpg?name=orig"
+   ],
+   "source_url": "https://x.com/Alibaba_Qwen/status/2138470285439598687",
+   "api_url": "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-4-live",
+   "also": [
+    "agents"
+   ],
+   "collections": [
+    "trend-full-duplex",
+    "trend-cost"
+   ],
+   "paper": {},
+   "disciplines": [
+    "ml",
+    "speech"
+   ]
+  },
+  {
+   "id": "younggeun-lee--flashlvsm",
+   "creator_ids": [
+    "younggeun-lee"
+   ],
+   "title": "FlashLVSM",
+   "year": 2026,
+   "date": "2026-12-29",
+   "field": "spatial-4d",
+   "sub": "feed-forward",
+   "modalities": [
+    "frame-stream"
+   ],
+   "inputs": [
+    "multi-view",
+    "camera"
+   ],
+   "timing": "real-time",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "responsiveness",
+    "perceptual-realism"
+   ],
+   "kind": "research",
+   "description": "Shows a photographed place from new viewpoints in real time without building a mesh or splats. Its speed stays the same whether it is given 32 photos or 256, and picture quality improves as more are added.",
+   "description_zh": "不建网格或高斯泼溅，就能实时显示一个拍摄过的地点的新视角。无论输入 32 张还是 256 张照片，速度都不变，照片越多画质越好。",
+   "idea_en": "More photos of a real place no longer mean slower viewing, one of the limits on using neural renderers for live walkthroughs.",
+   "idea_zh": "为真实地点多拍照片不再拖慢浏览速度，而这曾是神经渲染器用于实时漫游的限制之一。",
+   "method": "A Depth Anything 3 encoder caches the photos in small groups; each new view reads only its nearest group, drops the less relevant half of the tokens and renders with a six-block transformer.",
+   "method_zh": "用 Depth Anything 3 编码器把照片分成小组并缓存；每个新视角只读取最近的一组，舍弃相关性较低的一半词元，再用六层 Transformer 渲染。",
+   "specs": "78 fps at 512×512 and 188 fps at 256×256 on one RTX 5090 · 32–256 input views (developer-reported)",
+   "keywords": [
+    "novel view synthesis",
+    "neural rendering",
+    "real-time",
+    "transformer",
+    "view synthesis"
+   ],
+   "video": {
+    "url": "https://younggeun-l.github.io/flashlvsm/static/videos/teaser512_5c3af5.mp4",
+    "platform": "mp4",
+    "id": "https://younggeun-l.github.io/flashlvsm/static/videos/teaser512_5c3af5.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "images": [
+    "https://younggeun-l.github.io/flashlvsm/static/videos/teaser512_5c3af5.jpg"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.46632",
+    "arxiv": "2612.46632",
+    "venue": "ICLR 2027",
+    "title": "FlashLVSM: A Constant-Time View-Synthesis Transformer"
+   },
+   "source_url": "https://younggeun-l.github.io/flashlvsm/",
+   "code_url": "https://github.com/Younggeun-L/flashlvsm",
+   "collections": [
+    "trend-feed-forward",
+    "trend-realtime",
+    "ml-conf"
+   ],
+   "also": [],
+   "title_zh": "FlashLVSM：恒定耗时的新视角合成",
+   "disciplines": [
+    "graphics"
+   ]
+  },
+  {
    "id": "sibo-wu--genfusion360",
    "creator_ids": [
     "sibo-wu"
@@ -21026,6 +21448,76 @@
    ],
    "title_zh": "PixelWorld：用像素编程生成符合物理的视频",
    "disciplines": [
+    "ml"
+   ]
+  },
+  {
+   "id": "louison-lu--pwp",
+   "creator_ids": [
+    "louison-lu"
+   ],
+   "title": "PwP: Panoramas without Panoramas",
+   "year": 2026,
+   "date": "2026-12-29",
+   "field": "video",
+   "sub": "immersive",
+   "modalities": [
+    "immersive-video"
+   ],
+   "inputs": [
+    "image",
+    "camera",
+    "text"
+   ],
+   "timing": "offline",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "situational-reach",
+    "diversity"
+   ],
+   "kind": "model",
+   "description": "Makes a full 360° video from a single ordinary image, a set of car cameras or a 360° frame, following a chosen camera path. A prompt can change the weather or season. It learned street scenes from ordinary car-camera footage, with no 360° driving video. Made by USC and Bosch Research.",
+   "description_zh": "根据一张普通图像、一组车载摄像头画面或一帧 360° 图像，沿指定的镜头路径生成完整的 360° 视频；提示词可以改变天气或季节。它从普通车载摄像头画面中学会街景，没有用到 360° 驾驶视频。由南加州大学与博世研究院完成。",
+   "idea_en": "Surround video for a headset can be made for settings that nobody has filmed in 360°, as long as ordinary multi-camera footage exists.",
+   "idea_zh": "只要有普通的多机位素材，就能为没人拍过 360° 的场景制作可在头显中观看的环绕视频。",
+   "method": "A video diffusion model first learns general 360° video, then adapts to street scenes from multi-camera footage alone; a point cloud built from the input steers the camera.",
+   "method_zh": "视频扩散模型先学习通用的 360° 视频，再仅凭多机位素材适应街景；由输入画面构建的点云控制镜头。",
+   "specs": "1024×512, 93 frames at 10 fps (optional upscaling to 3840×1920) · about 20–25 min per clip on an 80–96 GB GPU",
+   "keywords": [
+    "360° video",
+    "panorama",
+    "camera control",
+    "driving scenes",
+    "outpainting",
+    "open weights"
+   ],
+   "video": {
+    "url": "https://pwp-360.github.io/videos/teaser/pwp_teaser.mp4",
+    "platform": "mp4",
+    "id": "https://pwp-360.github.io/videos/teaser/pwp_teaser.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "images": [
+    "https://raw.githubusercontent.com/PwP-360/PwP/main/assets/teaser.jpg"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.46997",
+    "arxiv": "2612.46997",
+    "venue": "arXiv 2026",
+    "title": "PwP: Panoramas without Panoramas: Camera-Controlled 360° Video from Any View via Perspective-Only Adaptation"
+   },
+   "source_url": "https://pwp-360.github.io/",
+   "code_url": "https://github.com/PwP-360/PwP",
+   "collections": [
+    "trend-open-weights"
+   ],
+   "also": [],
+   "title_zh": "PwP：不用全景素材的 360° 视频生成",
+   "disciplines": [
+    "graphics",
     "ml"
    ]
   },
@@ -21766,6 +22258,146 @@
    ]
   },
   {
+   "id": "yuning-gong--terraweld",
+   "creator_ids": [
+    "yuning-gong",
+    "tencent-hunyuan"
+   ],
+   "title": "TerraWeld",
+   "year": 2026,
+   "date": "2026-12-25",
+   "field": "worlds-3d",
+   "sub": "explorable",
+   "modalities": [
+    "splats",
+    "scene-3d"
+   ],
+   "inputs": [
+    "image"
+   ],
+   "timing": "offline",
+   "access": [
+    "research"
+   ],
+   "lenses": [
+    "persistence",
+    "perceptual-realism"
+   ],
+   "kind": "research",
+   "description": "Turns a few generated panoramas, which never quite agree with each other, into one Gaussian splat world that can be explored and revisited. The project page shows 18 walkthroughs, from an underwater temple to an overgrown office. No code has been released.",
+   "description_zh": "把几张彼此并不完全一致的生成全景图，变成一个可以探索和重访的高斯泼溅世界。项目页展示了 18 段漫游，从水下神殿到草木丛生的办公室。目前没有公开代码。",
+   "idea_en": "Small disagreements between generated views blur signs and window frames; repairing one spot at a time keeps the details people look at closely.",
+   "idea_zh": "生成视图之间的细小分歧会让招牌和窗框变模糊；逐点修复可以保住人们会凑近看的细节。",
+   "method": "It aligns predicted depth into one scaffold and places Gaussians on it, then restores the views at one location at a time with a one-step diffusion model and refines the scene to match.",
+   "method_zh": "先把预测的深度对齐成统一的骨架并放置高斯点，再用一步扩散模型逐个位置修复视图，并据此优化场景。",
+   "specs": "620 refinement updates per scene · evaluated on 50 scenes",
+   "keywords": [
+    "world generation",
+    "Gaussian splatting",
+    "panorama",
+    "scene refinement",
+    "Tencent"
+   ],
+   "video": {
+    "url": "https://ealicesora.github.io/TerraWeld/assets/temple.mp4",
+    "platform": "mp4",
+    "id": "https://ealicesora.github.io/TerraWeld/assets/temple.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "images": [
+    "https://ealicesora.github.io/TerraWeld/assets/office.webp"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.42213",
+    "arxiv": "2612.42213",
+    "venue": "arXiv 2026",
+    "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views"
+   },
+   "source_url": "https://ealicesora.github.io/TerraWeld/",
+   "collections": [
+    "trend-explicit-3d"
+   ],
+   "also": [],
+   "title_zh": "TerraWeld：由不完美的生成视图构建持久三维世界",
+   "disciplines": [
+    "graphics",
+    "ml"
+   ]
+  },
+  {
+   "id": "shengrong-gu--dacapo",
+   "creator_ids": [
+    "shengrong-gu",
+    "tencent"
+   ],
+   "title": "DaCapo",
+   "year": 2026,
+   "date": "2026-12-24",
+   "field": "video",
+   "sub": "control",
+   "modalities": [
+    "flat-video"
+   ],
+   "inputs": [
+    "video",
+    "image",
+    "text"
+   ],
+   "timing": "real-time",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "diversity",
+    "control",
+    "perceptual-realism"
+   ],
+   "kind": "model",
+   "description": "Replaces the people in a long video with characters from reference images. Movement, lighting, background, bystanders and sound stay as they were. It needs no masks or pose tracking, can swap several people at once, and was tested on ten-minute videos.",
+   "description_zh": "把长视频中的人换成参考图里的角色，动作、光线、背景、旁人和声音都保持原样。它不需要遮罩或姿态追踪，可以同时替换多人，并在十分钟的视频上做过测试。",
+   "idea_en": "The same recorded scene can be shown with different people in it, which is what a study of how appearance changes judgement needs.",
+   "idea_zh": "同一段录像可以换上不同的人来播放，这正是研究外貌如何影响判断时所需要的。",
+   "method": "One adapter on the LTX-2.5 video model first edits sparse keyframes to fix each new identity, then carries the change through the video chunk by chunk in four denoising steps.",
+   "method_zh": "在 LTX-2.5 视频模型上加一个适配器，先编辑稀疏的关键帧来确定新身份，再用四步去噪逐段把改动传递到整段视频。",
+   "specs": "27.3 fps at 768p on eight H100 · released single-GPU version needs 80 GB and is not real time · Apache 2.0 adapter (developer-reported)",
+   "keywords": [
+    "character replacement",
+    "video editing",
+    "mask-free",
+    "long video",
+    "LTX-2.5",
+    "open weights"
+   ],
+   "video": {
+    "url": "https://mahfaerac.github.io/DaCapo/media/DaCapo_promo_60s.mp4",
+    "platform": "mp4",
+    "id": "https://mahfaerac.github.io/DaCapo/media/DaCapo_promo_60s.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.41409",
+    "arxiv": "2612.41409",
+    "venue": "arXiv 2026",
+    "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos"
+   },
+   "source_url": "https://mahfaerac.github.io/DaCapo/",
+   "code_url": "https://github.com/Mahfaerac/DaCapo",
+   "collections": [
+    "trend-realtime",
+    "trend-open-weights"
+   ],
+   "images": [],
+   "also": [],
+   "title_zh": "DaCapo：分钟级视频的实时角色替换",
+   "disciplines": [
+    "games",
+    "graphics",
+    "ml"
+   ]
+  },
+  {
    "id": "guian-fang--pixrenderer",
    "creator_ids": [
     "guian-fang"
@@ -22391,6 +23023,74 @@
    ]
   },
   {
+   "id": "tencent--joi-c1-avatar",
+   "creator_ids": [
+    "tencent"
+   ],
+   "title": "Joi C1-Avatar",
+   "year": 2026,
+   "date": "2026-12-22",
+   "field": "avatars",
+   "sub": "conversational",
+   "modalities": [
+    "avatar",
+    "flat-video"
+   ],
+   "inputs": [
+    "image",
+    "speech",
+    "text"
+   ],
+   "timing": "real-time",
+   "access": [
+    "open"
+   ],
+   "lenses": [
+    "responsiveness",
+    "perceptual-realism",
+    "behavioral-plausibility"
+   ],
+   "kind": "model",
+   "description": "Tencent's streaming avatar turns one portrait and live speech into a talking, singing or gesturing character, and takes text instructions for movement while it runs. The Turbo version is downloadable and runs in real time on one consumer graphics card. The full Joi C1 system adds a full-duplex voice model, which is promised but not yet released. The licence excludes the EU, the UK, South Korea and the US.",
+   "description_zh": "腾讯的流式虚拟人：用一张肖像和实时语音，生成会说话、唱歌或做手势的角色，运行中还能接受文字动作指令。Turbo 版可以下载，在单张消费级显卡上实时运行。完整的 Joi C1 系统还包括一个全双工语音模型，官方承诺开放但尚未发布。许可协议不适用于欧盟、英国、韩国和美国。",
+   "idea_en": "A live, directable face that a lab can run on one desktop machine, but only where the licence allows it.",
+   "idea_zh": "一张可以实时指挥的面孔，实验室用一台台式机就能运行，但仅限许可协议允许的地区。",
+   "method": "A bidirectional video model (MiniMax H3) is distilled into a causal streaming one; prompt anchoring helps it follow new instructions, and a short audio look-ahead keeps the lips in time.",
+   "method_zh": "把双向视频模型（MiniMax H3）蒸馏为因果流式模型；提示词锚定帮助它跟随新指令，短暂的音频前瞻让口型保持同步。",
+   "specs": "Turbo: 360p upscaled to 540p, 29 fps on one RTX 4090 · full version: 28 fps at 1080p on two H800 (developer-reported)",
+   "keywords": [
+    "streaming avatar",
+    "lip sync",
+    "text-directed motion",
+    "consumer GPU",
+    "open weights",
+    "MiniMax H3",
+    "腾讯"
+   ],
+   "images": [
+    "https://huggingface.co/tencent/Joi-C1-Avatar/resolve/main/joi-avatar.webp"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.35768",
+    "arxiv": "2612.35768",
+    "venue": "Technical report (arXiv 2026)",
+    "title": "Joi C1: Real-Time Causal Streaming Avatar Generation and Full-Duplex Interactive Intelligence"
+   },
+   "source_url": "https://huggingface.co/tencent/Joi-C1-Avatar",
+   "code_url": "https://github.com/Tencent/Joi-C1-Avatar",
+   "collections": [
+    "trend-realtime",
+    "trend-open-weights",
+    "trend-full-duplex"
+   ],
+   "video": {},
+   "also": [],
+   "disciplines": [
+    "games",
+    "ml"
+   ]
+  },
+  {
    "id": "maksym-aslianskyi--spatial-memory-codec",
    "creator_ids": [
     "maksym-aslianskyi",
@@ -22526,6 +23226,78 @@
     "graphics",
     "ml",
     "robotics"
+   ]
+  },
+  {
+   "id": "openai--gpt-ada",
+   "creator_ids": [
+    "openai"
+   ],
+   "title": "GPT-Ada",
+   "year": 2026,
+   "date": "2026-12-21",
+   "field": "worlds-3d",
+   "sub": "layout",
+   "modalities": [
+    "scene-3d",
+    "mesh",
+    "motion"
+   ],
+   "inputs": [
+    "text",
+    "image",
+    "video"
+   ],
+   "timing": "offline",
+   "access": [
+    "preview"
+   ],
+   "lenses": [
+    "authoring",
+    "control",
+    "situational-reach"
+   ],
+   "kind": "model",
+   "description": "An OpenAI model that builds editable 3D worlds by writing code and working in professional 3D software. OpenAI used it to make two small Unreal Engine games in two weeks: one rebuilds the island and characters of the coming animated film CRITTERZ from clips and concept art, and the other, Bite Size Town, is an original. Both games can be downloaded; the model itself is only open to selected organisations through the OpenAI Voyager programme.",
+   "description_zh": "OpenAI 的模型，通过编写代码和操作专业三维软件来搭建可编辑的三维世界。OpenAI 用它在两周内做出两个小型虚幻引擎游戏：一个根据影片片段和概念图，重建了即将推出的动画电影《CRITTERZ》中的岛屿与角色；另一个《Bite Size Town》是原创作品。两个游戏都可下载；模型本身只通过 OpenAI Voyager 计划向选定机构开放。",
+   "idea_en": "The result is a normal game project, with separate objects, rigs and rules, so a researcher could change one thing in a scene and leave everything else the same.",
+   "idea_zh": "产出是普通的游戏工程，物体、骨骼和规则各自独立，因此研究者可以只改动场景中的一处，其余保持不变。",
+   "method": "The model writes code and drives 3D tools to produce geometry, materials, animation and game mechanics, with people directing it through Codex and custom editing tools; the architecture is not published.",
+   "method_zh": "模型编写代码并操作三维工具，生成几何、材质、动画和游戏机制，由人通过 Codex 和定制编辑工具来指挥；架构未公开。",
+   "specs": "2 game prototypes in about 2 weeks · about 600 breakable objects in Bite Size Town · Unreal Engine 5.9 · Mac and Windows downloads (developer-reported)",
+   "keywords": [
+    "editable 3D",
+    "agentic 3D",
+    "Unreal Engine",
+    "game development",
+    "animation",
+    "CRITTERZ",
+    "Bite Size Town",
+    "OpenAI Voyager"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Fe1KhJWR-UI",
+    "platform": "youtube",
+    "id": "Fe1KhJWR-UI",
+    "thumbnail": "https://i.ytimg.com/vi/Fe1KhJWR-UI/maxresdefault.jpg",
+    "embeddable": true
+   },
+   "source_url": "https://openai.com/index/next-generation-game-development/",
+   "images": [
+    "https://images.ctfassets.net/kftzwdyauwt9/1ywJwFJ3cXyiyMXx7CQX0P/1fc493e973a231e095bcb7a2d81a6107/96420aeeab47b267ac7b63c22605582c.jpg",
+    "https://images.ctfassets.net/kftzwdyauwt9/5jtohKcaFNWxpsq470aURO/d856ae8bb74fd01f93ba88be23a21e8a/bc76e4e432a6c1812b1fac0bd5d44e5f.jpg"
+   ],
+   "also": [
+    "assets",
+    "agents"
+   ],
+   "collections": [
+    "trend-explicit-3d",
+    "trend-generated-rules"
+   ],
+   "paper": {},
+   "disciplines": [
+    "ml"
    ]
   },
   {
@@ -23941,7 +24713,8 @@
    "sub": "general",
    "modalities": [
     "frame-stream",
-    "flat-video"
+    "flat-video",
+    "audio"
    ],
    "inputs": [
     "text",
@@ -23958,8 +24731,8 @@
     "control"
    ],
    "kind": "model",
-   "description": "ByteDance's first officially announced world model under the Doubao name, unveiled at the Volcano Engine FORCE conference on 16 December 2026 and offered by invitation on Volcano Ark. From a text prompt, a first-frame image or both, Seed-World 1.0 Preview streams a world that the user steers in real time with the W/A/S/D keys and the mouse, and changes with typed instructions such as making the sky darker, by dragging a path, or by accepting the system's suggestions. A session lasts up to 60 seconds and ends with a 720p, 24 fps MP4 and a JSONL log of every interaction. A World can be kept and opened again in new Sessions.",
-   "description_zh": "字节跳动首个以豆包名义正式发布的世界模型，2026 年 12 月 16 日在火山引擎 FORCE 大会上亮相，目前在火山方舟上邀测。Seed-World 1.0 Preview 可根据一段文字、一张首帧图片或两者结合，实时生成一个可由用户操控的世界：用 W/A/S/D 键和鼠标移动与转动视角，用文字指令改变场景（例如“让天色变暗”），也可以拖出一条路径，或采纳系统给出的建议。每次会话最长 60 秒，结束后生成一段 720p、24 帧/秒的 MP4 和记录每次交互的 JSONL 日志。一个“世界”可以保存下来，在新的会话中再次打开。",
+   "description": "ByteDance's first officially announced world model under the Doubao name, unveiled at the Volcano Engine FORCE conference on 16 December 2026 and offered by invitation on Volcano Ark. From a text prompt, a first-frame image or both, Seed-World 1.0 Preview streams a world that the user steers in real time with the W/A/S/D keys and the mouse, and changes with typed instructions such as making the sky darker, by dragging a path, or by accepting the system's suggestions. A session lasts up to 60 seconds and ends with a 720p, 24 fps MP4 and a JSONL log of every interaction. A World can be kept and opened again in new Sessions. The official launch as SeedWorld on 29 December 2026 also showed 4D scenes built from a 3D layout, bullet-time camera moves and sound generated with the picture; it remains invitation-only, with a waitlist.",
+   "description_zh": "字节跳动首个以豆包名义正式发布的世界模型，2026 年 12 月 16 日在火山引擎 FORCE 大会上亮相，目前在火山方舟上邀测。Seed-World 1.0 Preview 可根据一段文字、一张首帧图片或两者结合，实时生成一个可由用户操控的世界：用 W/A/S/D 键和鼠标移动与转动视角，用文字指令改变场景（例如“让天色变暗”），也可以拖出一条路径，或采纳系统给出的建议。每次会话最长 60 秒，结束后生成一段 720p、24 帧/秒的 MP4 和记录每次交互的 JSONL 日志。一个“世界”可以保存下来，在新的会话中再次打开。2026 年 12 月 29 日以 SeedWorld 之名正式发布时，还展示了由三维布局搭建的 4D 场景、子弹时间运镜，以及与画面同步生成的声音；目前仍为邀测，并开放候补名单。",
    "idea_en": "Separates the world from the visit: a World is a reusable starting point and each Session a logged, replayable run, so an interactive generation becomes something that can be kept, compared and studied.",
    "idea_zh": "把“世界”和“到访”分开：世界是可以反复使用的起点，每次会话则是一次有日志、可回放的运行，交互式生成因此成了可以保存、比较和研究的对象。",
    "method": "The model (doubao-seed-world-1-0-preview-261215) is served as a real-time stream through Volcano Ark; a Web SDK (@volcengine/seed-world) sends key, mouse, text and drag-path events and receives frames. After a session the service returns the video and the interaction log.",
@@ -23972,7 +24745,8 @@
     "text-driven world events",
     "session log",
     "Doubao",
-    "Volcano Ark"
+    "Volcano Ark",
+    "SeedWorld"
    ],
    "video": {
     "url": "https://asset.ark-doc-resources.cn/videos/seed-world/seed-world-kitchen.mp4",
@@ -23989,7 +24763,8 @@
    "api_url": "https://ark.volcengine.com/region:cn-beijing/docs/seed-world-web-sdk",
    "collections": [
     "trend-world-simulators",
-    "trend-realtime"
+    "trend-realtime",
+    "trend-native-audio"
    ],
    "paper": {},
    "also": [],
@@ -105881,6 +106656,31 @@
  ],
  "updates": [
   {
+   "date": "2026-12-31",
+   "title_en": "Latest research, December 2026: editable worlds built by a model that uses 3D software, and talking avatars on a phone or one graphics card",
+   "title_zh": "2026 年 12 月最新研究：由会用三维软件的模型搭建的可编辑世界，以及在手机或单张显卡上运行的对话虚拟人",
+   "summary_en": "9 new entries: five from 29–30 December and four from the week before. OpenAI's GPT-Ada builds editable 3D worlds, and two small games made with it can be downloaded. Qwen-Audio-4-Live listens while it speaks and can interrupt; Joi C1-Avatar and Pocket Avatar bring talking characters to a single graphics card and to a web page. CineLong keeps voices and faces the same across minutes of video, and PwP makes 360° street video without 360° training footage of streets.",
+   "summary_zh": "新增 9 个条目：五个来自 12 月 29 日至 30 日，四个来自此前一周。OpenAI 的 GPT-Ada 能搭建可编辑的三维世界，用它制作的两个小游戏可以下载。Qwen-Audio-4-Live 边说边听，也会主动打断；Joi C1-Avatar 和 Pocket Avatar 分别让对话角色在单张显卡上和网页中运行。CineLong 在几分钟的视频中保持嗓音和面孔一致，PwP 无需 360° 街景训练素材就能生成 360° 街景视频。",
+   "changes": [
+    {
+     "en": "ByteDance officially launched SeedWorld on 29 December 2026, the model listed here as Seed-World 1.0 Preview. The launch adds a public site and waitlist and shows building 4D scenes from a 3D layout, freezing time while the camera moves, and sound generated with the picture. Access is still limited to invited companies.",
+     "zh": "字节跳动于 2026 年 12 月 29 日正式发布 SeedWorld，即本站收录的 Seed-World 1.0 Preview。此次发布新增公开网站和候补名单，并展示了由三维布局搭建 4D 场景、镜头移动时冻结时间，以及与画面同步生成声音等功能。目前仍只向受邀企业开放。",
+     "url": "https://seed.bytedance.com/en/blog/world-model-seedworld-launch"
+    }
+   ],
+   "works": [
+    "openai--gpt-ada",
+    "alibaba-tongyi--qwen-audio-4-live",
+    "tencent--joi-c1-avatar",
+    "steve-darlow--pocket-avatar",
+    "shengrong-gu--dacapo",
+    "minghong-cai--cinelong",
+    "louison-lu--pwp",
+    "yuning-gong--terraweld",
+    "younggeun-lee--flashlvsm"
+   ]
+  },
+  {
    "date": "2026-12-30",
    "title_en": "Latest research, December 2026: imagined things in your camera view, open models that talk while they act, and worlds built by teams of agents",
    "title_zh": "2026 年 12 月最新研究：出现在摄像头画面里的想象之物、边说边做的开源模型，以及由智能体团队搭建的世界",
@@ -106960,6 +107760,20 @@
    }
   ],
   "items": [
+   {
+    "id": "openai--gpt-ada",
+    "group": "new",
+    "added": "2026-12-31",
+    "en": "Download and play two small games whose worlds were built by an AI model in two weeks.",
+    "zh": "下载试玩两个小游戏：它们的世界由 AI 模型在两周内搭建完成。"
+   },
+   {
+    "id": "steve-darlow--pocket-avatar",
+    "group": "fun",
+    "added": "2026-12-31",
+    "en": "Turn one photo into someone who talks back, right in your browser.",
+    "zh": "在浏览器里，把一张照片变成会和你对话的人。"
+   },
    {
     "id": "wuyang-li--glimmer",
     "group": "new",

@@ -25569,5 +25569,173 @@
   "ok": true,
   "type": "image",
   "content_type": "image/jpeg"
+ },
+ "video:youtube:Fe1KhJWR-UI": {
+  "url": "https://www.youtube.com/watch?v=Fe1KhJWR-UI",
+  "ok": true,
+  "platform": "youtube",
+  "id": "Fe1KhJWR-UI",
+  "title": "The future of game development",
+  "author": "OpenAI",
+  "thumbnail": "https://i.ytimg.com/vi/Fe1KhJWR-UI/hqdefault.jpg"
+ },
+ "img:https://images.ctfassets.net/kftzwdyauwt9/1ywJwFJ3cXyiyMXx7CQX0P/1fc493e973a231e095bcb7a2d81a6107/96420aeeab47b267ac7b63c22605582c.jpg": {
+  "url": "https://images.ctfassets.net/kftzwdyauwt9/1ywJwFJ3cXyiyMXx7CQX0P/1fc493e973a231e095bcb7a2d81a6107/96420aeeab47b267ac7b63c22605582c.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://images.ctfassets.net/kftzwdyauwt9/5jtohKcaFNWxpsq470aURO/d856ae8bb74fd01f93ba88be23a21e8a/bc76e4e432a6c1812b1fac0bd5d44e5f.jpg": {
+  "url": "https://images.ctfassets.net/kftzwdyauwt9/5jtohKcaFNWxpsq470aURO/d856ae8bb74fd01f93ba88be23a21e8a/bc76e4e432a6c1812b1fac0bd5d44e5f.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:qkVZLnmK7Zw": {
+  "url": "https://www.youtube.com/watch?v=qkVZLnmK7Zw",
+  "ok": true,
+  "platform": "youtube",
+  "id": "qkVZLnmK7Zw",
+  "title": "Qwen Audio 4 TTS, ASR and Live are now on EmpirioLabs AI",
+  "author": "EmpirioLabs AI",
+  "thumbnail": "https://i.ytimg.com/vi/qkVZLnmK7Zw/hqdefault.jpg"
+ },
+ "img:https://pbs.twimg.com/media/Ha1Yb5fbcAAJR5J.jpg?name=orig": {
+  "url": "https://pbs.twimg.com/media/Ha1Yb5fbcAAJR5J.jpg?name=orig",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://huggingface.co/tencent/Joi-C1-Avatar/resolve/main/joi-avatar.webp": {
+  "url": "https://huggingface.co/tencent/Joi-C1-Avatar/resolve/main/joi-avatar.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "arxiv:2612.35768": {
+  "arxiv": "2612.35768",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Joi C1: Real-Time Causal Streaming Avatar Generation and Full-Duplex Interactive Intelligence",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.35768"
+ },
+ "video:mp4:https://cdn.jsdelivr.net/gh/kerpopule/pocket-avatar@1.0.0/docs/pocket-avatar.mp4": {
+  "url": "https://cdn.jsdelivr.net/gh/kerpopule/pocket-avatar@1.0.0/docs/pocket-avatar.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://cdn.jsdelivr.net/gh/kerpopule/pocket-avatar@1.0.0/docs/pocket-avatar.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://cdn.jsdelivr.net/gh/kerpopule/pocket-avatar@1.0.0/docs/hero.webp": {
+  "url": "https://cdn.jsdelivr.net/gh/kerpopule/pocket-avatar@1.0.0/docs/hero.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "video:mp4:https://mahfaerac.github.io/DaCapo/media/DaCapo_promo_60s.mp4": {
+  "url": "https://mahfaerac.github.io/DaCapo/media/DaCapo_promo_60s.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://mahfaerac.github.io/DaCapo/media/DaCapo_promo_60s.mp4",
+  "content_type": "video/mp4"
+ },
+ "arxiv:2612.41409": {
+  "arxiv": "2612.41409",
+  "ok": true,
+  "type": "arxiv",
+  "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.41409"
+ },
+ "video:mp4:https://cinelong.github.io/project/videos/featured/mammamia_agent_from_5p5s.mp4": {
+  "url": "https://cinelong.github.io/project/videos/featured/mammamia_agent_from_5p5s.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://cinelong.github.io/project/videos/featured/mammamia_agent_from_5p5s.mp4",
+  "content_type": "video/mp4"
+ },
+ "arxiv:2612.48799": {
+  "arxiv": "2612.48799",
+  "ok": true,
+  "type": "arxiv",
+  "title": "CineLong: Consistent Long-Horizon Multi-Shot Audio-Visual Generation",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.48799"
+ },
+ "video:mp4:https://pwp-360.github.io/videos/teaser/pwp_teaser.mp4": {
+  "url": "https://pwp-360.github.io/videos/teaser/pwp_teaser.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://pwp-360.github.io/videos/teaser/pwp_teaser.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://raw.githubusercontent.com/PwP-360/PwP/main/assets/teaser.jpg": {
+  "url": "https://raw.githubusercontent.com/PwP-360/PwP/main/assets/teaser.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2612.46997": {
+  "arxiv": "2612.46997",
+  "ok": true,
+  "type": "arxiv",
+  "title": "PwP: Panoramas without Panoramas: Camera-Controlled 360$^\\circ$ Video from Any View via Perspective-Only Adaptation",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.46997"
+ },
+ "video:mp4:https://ealicesora.github.io/TerraWeld/assets/temple.mp4": {
+  "url": "https://ealicesora.github.io/TerraWeld/assets/temple.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://ealicesora.github.io/TerraWeld/assets/temple.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://ealicesora.github.io/TerraWeld/assets/office.webp": {
+  "url": "https://ealicesora.github.io/TerraWeld/assets/office.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "arxiv:2612.42213": {
+  "arxiv": "2612.42213",
+  "ok": true,
+  "type": "arxiv",
+  "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.42213"
+ },
+ "video:mp4:https://younggeun-l.github.io/flashlvsm/static/videos/teaser512_5c3af5.mp4": {
+  "url": "https://younggeun-l.github.io/flashlvsm/static/videos/teaser512_5c3af5.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://younggeun-l.github.io/flashlvsm/static/videos/teaser512_5c3af5.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://younggeun-l.github.io/flashlvsm/static/videos/teaser512_5c3af5.jpg": {
+  "url": "https://younggeun-l.github.io/flashlvsm/static/videos/teaser512_5c3af5.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2612.46632": {
+  "arxiv": "2612.46632",
+  "ok": true,
+  "type": "arxiv",
+  "title": "FlashLVSM: A Constant-Time View-Synthesis Transformer",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.46632"
+ },
+ "ytmax:Fe1KhJWR-UI": {
+  "url": "https://i.ytimg.com/vi/Fe1KhJWR-UI/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:qkVZLnmK7Zw": {
+  "url": "https://i.ytimg.com/vi/qkVZLnmK7Zw/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
  }
 }

@@ -632,14 +632,6 @@
   "batch": "latest-2026-12g"
  },
  {
-  "name": "Joi 1: Real-Time Causal Streaming Avatar Generation (arXiv 2612.35768)",
-  "why": "Real-time full-duplex avatar system, 35 fps at 720p on one H800 (developer-reported); no project page or video linked from the paper on 2026-12-27.",
-  "link": "https://arxiv.org/abs/2612.35768",
-  "found_via": "seed",
-  "status": "open",
-  "batch": "latest-2026-12h"
- },
- {
   "name": "Tango-Realtime 36B and Lite 9B (arXiv 2612.40543)",
   "why": "Turns turn-based omni models into full-duplex audio-visual ones; live calls are waitlist only and the demo film has no direct video URL (2026-12-27).",
   "link": "https://tango.today.ai/",
@@ -704,22 +696,6 @@
   "batch": "latest-2026-12h"
  },
  {
-  "name": "Qwen-Audio-4 family (Alibaba, 2026-12-30)",
-  "why": "Qwen-Audio-4-Live, TTS and speech recognition reported by TechNode on release day; no official post or demo video found yet. Successor to alibaba-tongyi--qwen-audio-3-1-live: add once an official page or video is up.",
-  "link": "https://technode.com/2026/12/30/alibaba-launches-qwen-audio-4-models-trained-partly-on-its-own-ai-chips/",
-  "found_via": "alibaba-tongyi",
-  "status": "open",
-  "batch": "latest-2026-12i"
- },
- {
-  "name": "Joi C1-Avatar (Tencent, weights 2026-12-22, arXiv 2612.35768)",
-  "why": "Follow-up to the Joi 1 lead: Turbo weights and code are public and run at 29 fps on one RTX 4090 (developer-reported). The project page with the videos (joi.qq.com) did not load on 2026-12-30, so no video could be verified.",
-  "link": "https://huggingface.co/tencent/Joi-C1-Avatar",
-  "found_via": "tencent",
-  "status": "open",
-  "batch": "latest-2026-12i"
- },
- {
   "name": "StreamingR2V (arXiv 2612.46912)",
   "why": "Characters can enter or leave a long video while it is being generated; the demo page has many videos but is still an anonymous submission without code. Add when the venue or release is known.",
   "link": "https://sr2v-demo.github.io/",
@@ -760,17 +736,9 @@
   "batch": "latest-2026-12i"
  },
  {
-  "name": "PwP: Panoramas without Panoramas (arXiv 2612.46997) and TerraWeld (arXiv 2612.42213)",
-  "why": "360° driving video learned from perspective footage only, and Gaussian worlds built from generated panoramas; both pages have videos. Check code and uptake.",
-  "link": "https://pwp-360.github.io/",
-  "found_via": "seed",
-  "status": "open",
-  "batch": "latest-2026-12i"
- },
- {
-  "name": "DaCapo (arXiv 2612.41409), LiveHuman-Omni (arXiv 2612.42025) and Baram (arXiv 2612.46015)",
-  "why": "Real-time character replacement, combined control of appearance, motion and voice, and a 480p talking avatar with released weights; no verified video for DaCapo or Baram on 2026-12-30.",
-  "link": "https://github.com/Mahfaerac/DaCapo",
+  "name": "LiveHuman-Omni (arXiv 2612.42025) and Baram (arXiv 2612.46015)",
+  "why": "Combined control of appearance, motion and voice, and a 480p talking avatar with released weights; no verified video for Baram on 2026-12-30.",
+  "link": "https://arxiv.org/abs/2612.42025",
   "found_via": "seed",
   "status": "open",
   "batch": "latest-2026-12i"
@@ -790,6 +758,62 @@
   "found_via": "seed",
   "status": "open",
   "batch": "latest-2026-12i"
+ },
+ {
+  "name": "DofiAvatar (arXiv 2612.47762)",
+  "why": "Real-time avatars on Huawei Ascend chips at a reported $0.005 per generated minute; the project page had no video on 2026-12-31.",
+  "link": "https://dofiavatar.github.io/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12j"
+ },
+ {
+  "name": "Horizon4D (arXiv 2612.47492)",
+  "why": "Text to long 4D mesh animation, trained on an artist-made 1,600-hour dataset; no project page or video found on 2026-12-31.",
+  "link": "https://arxiv.org/abs/2612.47492",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12j"
+ },
+ {
+  "name": "Kandinsky3D (ai-forever, code 2026-12-29)",
+  "why": "Open image-to-3D model with PBR textures (Apache 2.0, 8.77B geometry model); no demo video found on 2026-12-31.",
+  "link": "https://github.com/ai-forever/Kandinsky3D",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12j"
+ },
+ {
+  "name": "Realtime-Venus-Omni-1.5 (Ant Group, arXiv 2612.45903)",
+  "why": "Successor to ant-group--realtime-venus: turn-taking latency reported to fall from 1.87 to 0.82 s; no 1.5 weights or demo found on 2026-12-31.",
+  "link": "https://arxiv.org/abs/2612.45903",
+  "found_via": "ant-group",
+  "status": "open",
+  "batch": "latest-2026-12j"
+ },
+ {
+  "name": "Spatial Life of Tropes (CHI 2027, arXiv 2612.47690)",
+  "why": "Everyday objects and gestures carry story meaning in mixed reality (18 participants); no video, and the system is not generative.",
+  "link": "https://arxiv.org/abs/2612.47690",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12j"
+ },
+ {
+  "name": "CodeWorld-Bench (YiMu, arXiv 2612.45348)",
+  "why": "Benchmark for pipelines in which a coded 3D scene guides a video model; page, data and film are public. Add under infra/benchmarks if others report scores.",
+  "link": "https://yimu-vidgen.github.io/CodeWorld-Bench/",
+  "found_via": "yimu-team",
+  "status": "open",
+  "batch": "latest-2026-12j"
+ },
+ {
+  "name": "Perceive, Remember, Respond (survey, arXiv 2612.43209)",
+  "why": "Survey of interactive streaming video generation, with a useful account of control-to-display delay; paper only.",
+  "link": "https://arxiv.org/abs/2612.43209",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12j"
  },
  {
   "name": "Frontier3DBench: Benchmarking Coding Agents for 3D Creation (arXiv 2611.09017)",

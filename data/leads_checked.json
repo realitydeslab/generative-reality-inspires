@@ -3432,6 +3432,38 @@
   "batch": "latest-2026-12h"
  },
  {
+  "name": "Joi 1: Real-Time Causal Streaming Avatar Generation (arXiv 2612.35768)",
+  "why": "Real-time full-duplex avatar system, 35 fps at 720p on one H800 (developer-reported); no project page or video linked from the paper on 2026-12-27.",
+  "link": "https://arxiv.org/abs/2612.35768",
+  "found_via": "seed",
+  "status": "duplicate",
+  "batch": "latest-2026-12h"
+ },
+ {
+  "name": "Qwen-Audio-4 family (Alibaba, 2026-12-30)",
+  "why": "Qwen-Audio-4-Live, TTS and speech recognition reported by TechNode on release day; no official post or demo video found yet. Successor to alibaba-tongyi--qwen-audio-3-1-live: add once an official page or video is up.",
+  "link": "https://technode.com/2026/12/30/alibaba-launches-qwen-audio-4-models-trained-partly-on-its-own-ai-chips/",
+  "found_via": "alibaba-tongyi",
+  "status": "duplicate",
+  "batch": "latest-2026-12i"
+ },
+ {
+  "name": "Joi C1-Avatar (Tencent, weights 2026-12-22, arXiv 2612.35768)",
+  "why": "Follow-up to the Joi 1 lead: Turbo weights and code are public and run at 29 fps on one RTX 4090 (developer-reported). The project page with the videos (joi.qq.com) did not load on 2026-12-30, so no video could be verified.",
+  "link": "https://huggingface.co/tencent/Joi-C1-Avatar",
+  "found_via": "tencent",
+  "status": "duplicate",
+  "batch": "latest-2026-12i"
+ },
+ {
+  "name": "PwP: Panoramas without Panoramas (arXiv 2612.46997) and TerraWeld (arXiv 2612.42213)",
+  "why": "360° driving video learned from perspective footage only, and Gaussian worlds built from generated panoramas; both pages have videos. Check code and uptake.",
+  "link": "https://pwp-360.github.io/",
+  "found_via": "seed",
+  "status": "duplicate",
+  "batch": "latest-2026-12i"
+ },
+ {
   "name": "Niantic Spatial Gaussian splat relighting (beta, 2026-09-19)",
   "why": "Covered in round 5 by niantic-spatial--scene-variation (relighting plus object interaction, 2026-11-10).",
   "link": "https://radiancefields.com/niantic-spatial-launches-gaussian-splat-relighting",

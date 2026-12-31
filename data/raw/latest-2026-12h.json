@@ -668,7 +668,7 @@
    "why": "Real-time full-duplex avatar system, 35 fps at 720p on one H800 (developer-reported); no project page or video linked from the paper on 2026-12-27.",
    "link": "https://arxiv.org/abs/2612.35768",
    "found_via": "seed",
-   "status": "open"
+   "status": "duplicate"
   },
   {
    "name": "Tango-Realtime 36B and Lite 9B (arXiv 2612.40543)",

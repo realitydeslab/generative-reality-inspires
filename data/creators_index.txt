@@ -25,7 +25,7 @@ alexander-scarlatos | Alexander Scarlatos | 1 works
 alibaba-ath | Alibaba Token Hub (ATH) | 5 works
 alibaba-quark | Alibaba Quark | 1 works
 alibaba-taobao | Alibaba Taobao & Tmall Group (TaoLive AIGC) | 1 works
-alibaba-tongyi | Alibaba Tongyi (Qwen) | 24 works
+alibaba-tongyi | Alibaba Tongyi (Qwen) | 25 works
 alon-shoa | Alon Shoa | 1 works
 altera | Altera (Fundamental Research Labs) | 1 works
 alterstaff | AlterStaff | 1 works
@@ -400,6 +400,7 @@ livekit | LiveKit | 1 works
 liyuan-zhu | Liyuan Zhu | 1 works
 lmarena | Arena (formerly LMArena) | 1 works
 longwen-zhang | Longwen Zhang | 1 works
+louison-lu | Louison Lu | 1 works
 lu-ling | Lu Ling | 1 works
 lukas-hollein | Lukas Höllein | 1 works
 luma-ai | Luma AI | 5 works
@@ -441,6 +442,7 @@ michaela-ternasky-holland | Michaela Ternasky-Holland | 1 works
 michal-geyer | Michal Geyer | 1 works
 microsoft | Microsoft | 19 works
 midjourney | Midjourney | 1 works
+minghong-cai | Minghong Cai | 1 works
 mingyu-ouyang | Mingyu Ouyang | 2 works
 minhyuk-che | Minhyuk Che | 1 works
 minimax | MiniMax | 7 works
@@ -477,7 +479,7 @@ nozomu-iwai | Nozomu Iwai | 1 works
 nuance-labs | Nuance Labs | 1 works
 nvidia | NVIDIA | 49 works
 odyssey | Odyssey | 9 works
-openai | OpenAI | 19 works
+openai | OpenAI | 20 works
 openbmb | OpenBMB | 2 works
 opengwm | OpenGWM (Shanghai Innovation Institute) | 1 works
 ophilus-ai | Ophilus.AI | 1 works
@@ -575,6 +577,7 @@ shaoting-peng | Shaoting Peng | 1 works
 shenghai-yuan | Shenghai Yuan | 1 works
 shengjun-zhang | Shengjun Zhang | 1 works
 shengqu-cai | Shengqu Cai | 1 works
+shengrong-gu | Shengrong Gu | 1 works
 shengshu | Shengshu Technology (Vidu) | 8 works
 shenhan-qian | Shenhan Qian | 1 works
 shenyuan-gao | Shenyuan Gao | 2 works
@@ -624,6 +627,7 @@ stanislaw-szymanowicz | Stanislaw Szymanowicz | 1 works
 stanley-hamstra | Stanley J. Hamstra | 1 works
 stepfun | StepFun | 6 works
 stephanie-dinkins | Stephanie Dinkins | 2 works
+steve-darlow | Steve Darlow | 1 works
 stijn-spanhove | Stijn Spanhove | 2 works
 streameval-team | StreamEval Team | 1 works
 strivr | Strivr | 1 works
@@ -641,9 +645,9 @@ talespin | Talespin | 1 works
 tareq-alsaleh | Tareq Alsaleh | 1 works
 tavus | Tavus | 8 works
 tega-brain | Tega Brain | 1 works
-tencent | Tencent | 4 works
+tencent | Tencent | 6 works
 tencent-arc | Tencent ARC Lab | 12 works
-tencent-hunyuan | Tencent Hunyuan | 28 works
+tencent-hunyuan | Tencent Hunyuan | 29 works
 teng-hu | Teng Hu | 1 works
 tesla | Tesla | 2 works
 the-dali-museum | The Dalí Museum | 2 works
@@ -755,6 +759,7 @@ yiyi-cai | Yiyi Cai | 1 works
 yongzhen-hu | Yongzhen Hu | 1 works
 yoojin-han | Yoojin Han | 1 works
 you-zhe-xie | You-Zhe Xie | 1 works
+younggeun-lee | Younggeun Lee | 1 works
 yu-han-meta | Yu Han | 1 works
 yu-shang | Yu Shang | 1 works
 yu-zhang-ecnu | Yu Zhang | 1 works
@@ -762,6 +767,7 @@ yuanpeng-tu | Yuanpeng Tu | 1 works
 yudong-jin | Yudong Jin | 1 works
 yue-yang | Yue Yang | 1 works
 yuheng-liu | Yuheng Liu | 1 works
+yuning-gong | Yuning Gong | 1 works
 yupei-duan | Yupei Duan | 1 works
 yuqian-sun | Yuqian Sun | 2 works
 yusheng-dai | Yusheng Dai | 1 works

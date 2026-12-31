@@ -603,7 +603,8 @@
    "sub": "general",
    "modalities": [
     "frame-stream",
-    "flat-video"
+    "flat-video",
+    "audio"
    ],
    "inputs": [
     "text",
@@ -620,8 +621,8 @@
     "control"
    ],
    "kind": "model",
-   "description": "ByteDance's first officially announced world model under the Doubao name, unveiled at the Volcano Engine FORCE conference on 16 December 2026 and offered by invitation on Volcano Ark. From a text prompt, a first-frame image or both, Seed-World 1.0 Preview streams a world that the user steers in real time with the W/A/S/D keys and the mouse, and changes with typed instructions such as making the sky darker, by dragging a path, or by accepting the system's suggestions. A session lasts up to 60 seconds and ends with a 720p, 24 fps MP4 and a JSONL log of every interaction. A World can be kept and opened again in new Sessions.",
-   "description_zh": "字节跳动首个以豆包名义正式发布的世界模型，2026 年 12 月 16 日在火山引擎 FORCE 大会上亮相，目前在火山方舟上邀测。Seed-World 1.0 Preview 可根据一段文字、一张首帧图片或两者结合，实时生成一个可由用户操控的世界：用 W/A/S/D 键和鼠标移动与转动视角，用文字指令改变场景（例如“让天色变暗”），也可以拖出一条路径，或采纳系统给出的建议。每次会话最长 60 秒，结束后生成一段 720p、24 帧/秒的 MP4 和记录每次交互的 JSONL 日志。一个“世界”可以保存下来，在新的会话中再次打开。",
+   "description": "ByteDance's first officially announced world model under the Doubao name, unveiled at the Volcano Engine FORCE conference on 16 December 2026 and offered by invitation on Volcano Ark. From a text prompt, a first-frame image or both, Seed-World 1.0 Preview streams a world that the user steers in real time with the W/A/S/D keys and the mouse, and changes with typed instructions such as making the sky darker, by dragging a path, or by accepting the system's suggestions. A session lasts up to 60 seconds and ends with a 720p, 24 fps MP4 and a JSONL log of every interaction. A World can be kept and opened again in new Sessions. The official launch as SeedWorld on 29 December 2026 also showed 4D scenes built from a 3D layout, bullet-time camera moves and sound generated with the picture; it remains invitation-only, with a waitlist.",
+   "description_zh": "字节跳动首个以豆包名义正式发布的世界模型，2026 年 12 月 16 日在火山引擎 FORCE 大会上亮相，目前在火山方舟上邀测。Seed-World 1.0 Preview 可根据一段文字、一张首帧图片或两者结合，实时生成一个可由用户操控的世界：用 W/A/S/D 键和鼠标移动与转动视角，用文字指令改变场景（例如“让天色变暗”），也可以拖出一条路径，或采纳系统给出的建议。每次会话最长 60 秒，结束后生成一段 720p、24 帧/秒的 MP4 和记录每次交互的 JSONL 日志。一个“世界”可以保存下来，在新的会话中再次打开。2026 年 12 月 29 日以 SeedWorld 之名正式发布时，还展示了由三维布局搭建的 4D 场景、子弹时间运镜，以及与画面同步生成的声音；目前仍为邀测，并开放候补名单。",
    "idea_en": "Separates the world from the visit: a World is a reusable starting point and each Session a logged, replayable run, so an interactive generation becomes something that can be kept, compared and studied.",
    "idea_zh": "把“世界”和“到访”分开：世界是可以反复使用的起点，每次会话则是一次有日志、可回放的运行，交互式生成因此成了可以保存、比较和研究的对象。",
    "method": "The model (doubao-seed-world-1-0-preview-261215) is served as a real-time stream through Volcano Ark; a Web SDK (@volcengine/seed-world) sends key, mouse, text and drag-path events and receives frames. After a session the service returns the video and the interaction log.",
@@ -634,7 +635,8 @@
     "text-driven world events",
     "session log",
     "Doubao",
-    "Volcano Ark"
+    "Volcano Ark",
+    "SeedWorld"
    ],
    "video": {
     "url": "https://asset.ark-doc-resources.cn/videos/seed-world/seed-world-kitchen.mp4"
@@ -647,7 +649,8 @@
    "api_url": "https://ark.volcengine.com/region:cn-beijing/docs/seed-world-web-sdk",
    "collections": [
     "trend-world-simulators",
-    "trend-realtime"
+    "trend-realtime",
+    "trend-native-audio"
    ]
   },
   {
